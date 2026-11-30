@@ -460,5 +460,11 @@
     "b": "toefl-for-australia-and-new-zealand",
     "sim": 0.55,
     "reason": "Reviewed 2026-09-15 (australia-nz, body 0.55 — sat at 0.54 until the editorial-process description prefixes were stripped site-wide). Distinct query intent: two different tests (PTE Academic vs TOEFL iBT) with different owners, formats and visa-acceptance rules for the same destination. KEEP; residual overlap is the shared AU/NZ admission-vs-visa English-evidence framing. Re-flags if edited worse."
+  },
+  {
+    "a": "how-to-get-admission-in-hse-university",
+    "b": "how-to-get-admission-in-itmo-university",
+    "sim": 0.55,
+    "reason": "Reviewed 2026-11-26 (russia, body 0.55): two distinct universities (HSE: economics, social sciences and data; ITMO: IT, photonics and engineering) sharing one boilerplate sentence. Overlap reached the 0.55 line only because the ITMO guide's long sentences were split into shorter ones, wording unchanged in substance. Re-flags if edited worse (drift/ceiling)."
   }
 ]

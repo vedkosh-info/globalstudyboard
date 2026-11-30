@@ -122,8 +122,8 @@ export default function SignInSheet({
   return (
     <div
       // Layer stack: dock z-1200 (.gsb-dock), recent-pages backdrop z-1300 / panel
-      // z-1400, tester-invite dialog z-1550, THIS sheet z-1575, report-AI dialog
-      // z-1600. The two dialogs never open together (the App trigger sits in the
+      // z-1400, tester-invite dialog z-1550, this sheet z-1575.
+      // The two dialogs never open together (the App trigger sits in the
       // inert context bar while this is open, and vice versa), but distinct tiers
       // keep the stack unambiguous.
       className="fixed inset-0 z-[1575] flex items-end justify-center bg-stone-900/50 p-0 sm:items-center sm:p-4"

@@ -1,100 +1,11 @@
-// Prebuild guard: QA, immutable paths, licenses, provenance, dimensions and byte caps.
-// Reads small binary headers directly, so no sharp or network is needed at build time.
-import { existsSync, readdirSync, statSync, readFileSync } from 'node:fs';
-import { join, extname } from 'node:path';
-import { IMAGE_REGISTRY, type ImageProvenance } from '../lib/images.generated';
+// Check editorial photo evidence, placements and the files actually served.
+import { existsSync, lstatSync, readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { PHOTO_REGISTRY } from '../lib/photo-registry';
+import { GUIDE_PHOTOS, REGION_PHOTOS, TOPIC_PHOTOS } from '../lib/images';
 import { COLLEGES } from '../lib/colleges';
-
-interface ManifestImage {
-  publicUrl: string;
-  optimizedBase?: string;
-  alt: string;
-  qa?: { status: string };
-  provenance?: {
-    kind: string;
-    sourceUrl?: string;
-    originalUrl?: string;
-    author?: string;
-    license?: string;
-    licenseUrl?: string;
-    evidence?: string;
-    verifiedAt?: string;
-    subject?: string;
-    institutionSlug?: string;
-  };
-}
-const ROOT = 'public/images';
-const problems: string[] = [];
-const PHOTO_FIELDS = ['sourceUrl', 'originalUrl', 'author', 'license', 'licenseUrl', 'evidence', 'verifiedAt', 'subject'] as const;
-const manifest = JSON.parse(readFileSync('image-pipeline/manifest.json', 'utf8')) as { images: ManifestImage[] };
-const manifestByKey = new Map<string, ManifestImage>();
-const knownFiles = new Set<string>();
-const collegeSlugs = new Set(COLLEGES.map((c) => c.slug));
-const today = new Date().toISOString().slice(0, 10);
-const validDate = (s: string): boolean => /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s)) && new Date(s).toISOString().slice(0, 10) === s && s <= today;
-const stable = (value: unknown): string => JSON.stringify(value, (_key, v: unknown) =>
-  v !== null && typeof v === 'object' && !Array.isArray(v)
-    ? Object.fromEntries(Object.entries(v).sort(([a], [b]) => a.localeCompare(b))) : v);
-const variants = (base: string) => ({ src: `${base}.avif`, srcWebp: `${base}.webp`, srcSm: `${base}-sm.avif`, srcSmWebp: `${base}-sm.webp` });
-
-function httpsUrl(s: string | undefined): URL | null {
-  if (typeof s !== 'string') return null;
-  try {
-    const url = new URL(s);
-    return url.protocol === 'https:' && !url.username && !url.password ? url : null;
-  } catch { return null; }
-}
-function provenanceFor(im: ManifestImage): ImageProvenance | null {
-  const p = im.provenance ?? { kind: 'ai' };
-  if (p.kind === 'ai') return { kind: 'ai' };
-  if (p.kind !== 'photo') return null;
-  const fields = Object.fromEntries(PHOTO_FIELDS.map((f) => [f, p[f]?.trim()]));
-  return { kind: 'photo', ...fields, ...(p.institutionSlug !== undefined ? { institutionSlug: p.institutionSlug } : {}) } as ImageProvenance;
-}
-
-for (const im of manifest.images) {
-  if (typeof im.publicUrl !== 'string' || !/^\/images\/[a-z0-9/-]+\.webp$/.test(im.publicUrl)) {
-    problems.push('MANIFEST: invalid publicUrl'); continue;
-  }
-  const key = im.publicUrl.replace(/^\/images\//, '').replace(/\.webp$/, '');
-  if (manifestByKey.has(key)) problems.push(`DUPLICATE manifest key: ${key}`);
-  manifestByKey.set(key, im);
-  const base = im.optimizedBase ?? `/images/${key}`;
-  if (!/^\/images\/[a-z0-9-]+(?:\/[a-z0-9-]+)*$/.test(base)) { problems.push(`PATH: ${key} has an unsafe optimizedBase`); continue; }
-  for (const path of Object.values(variants(base))) {
-    if (knownFiles.has(path)) problems.push(`DUPLICATE asset path: ${path}`);
-    knownFiles.add(path);
-  }
-  // Pending/retired assets may exist while a review is in progress, but cannot enter the registry.
-  if (im.qa?.status !== 'pass') continue;
-  if (!Object.hasOwn(IMAGE_REGISTRY, key)) problems.push(`UNREGISTERED: ${key} passed QA but is absent from the registry`);
-  const p = im.provenance ?? { kind: 'ai' };
-  if (p.kind === 'ai') {
-    if (im.optimizedBase !== undefined && im.optimizedBase !== `/images/${key}`) problems.push(`PATH: ${key} has an unsupported AI optimizedBase`);
-    continue;
-  }
-  if (p.kind !== 'photo') { problems.push(`PROVENANCE: ${key} has unknown kind`); continue; }
-  for (const f of PHOTO_FIELDS) if (typeof p[f] !== 'string' || !p[f]?.trim()) problems.push(`PROVENANCE: ${key} needs ${f}`);
-  if (!/^\/images\/.*-photo-[a-f0-9]{8}$/.test(base)) problems.push(`IMMUTABLE: ${key} photo needs a hashed optimizedBase`);
-  const source = httpsUrl(p.sourceUrl);
-  // Commons is evidence for this file's license, never an admissions-fact source.
-  let filePage = false;
-  try { filePage = Boolean(source && source.hostname === 'commons.wikimedia.org' && /^\/wiki\/File:.+/.test(decodeURIComponent(source.pathname))); } catch { /* malformed encoding */ }
-  if (!filePage || source?.search || source?.hash) problems.push(`SOURCE: ${key} needs the specific HTTPS Wikimedia Commons File page`);
-  const original = httpsUrl(p.originalUrl);
-  if (!original || original.hostname !== 'upload.wikimedia.org' || !original.pathname.startsWith('/wikipedia/commons/') || original.search || original.hash) problems.push(`SOURCE: ${key} needs an HTTPS Commons original image URL`);
-  if (p.license === 'CC0-1.0') {
-    if (p.licenseUrl !== 'https://creativecommons.org/publicdomain/zero/1.0/') problems.push(`LICENSE: ${key} needs the exact CC0 deed URL`);
-  } else if (p.license === 'public-domain') {
-    if (p.licenseUrl !== 'https://creativecommons.org/publicdomain/mark/1.0/' || !p.evidence?.trim()) problems.push(`LICENSE: ${key} needs public-domain evidence and the Public Domain Mark URL`);
-  } else problems.push(`LICENSE: ${key} license must be CC0-1.0 or documented public-domain`);
-  if (!validDate(p.verifiedAt ?? '')) problems.push(`PROVENANCE: ${key} needs a valid, non-future verifiedAt date`);
-  if (p.institutionSlug !== undefined && !collegeSlugs.has(p.institutionSlug)) problems.push(`SUBJECT: ${key} names an unknown institutionSlug`);
-  if (p.institutionSlug !== undefined) {
-    const college = COLLEGES.find((item) => item.slug === p.institutionSlug);
-    if (college && !key.startsWith(`regions/${college.region}/`)) problems.push(`SUBJECT: ${key} does not match the institution's destination`);
-  }
-}
+import { GUIDES } from '../lib/guides';
+import { TOPICS } from '../lib/topics';
 
 // Parse dimensions from the formats emitted by our encoder. No decompression is needed.
 type Dimensions = { width: number; height: number };
@@ -141,93 +52,99 @@ function dimensions(buf: Buffer, format: '.avif' | '.webp'): Dimensions | null {
 }
 
 const CAPS = { src: 100 * 1024, srcWebp: 180 * 1024, srcSm: 30 * 1024, srcSmWebp: 45 * 1024 } as const;
-for (const [key, entry] of Object.entries(IMAGE_REGISTRY)) {
-  const im = manifestByKey.get(key);
-  if (!im) { problems.push(`STALE registry: ${key} has no manifest record`); continue; }
-  if (im.qa?.status !== 'pass') problems.push(`QA: ${key} is registered despite status ${im.qa?.status ?? 'pending'}`);
-  if (typeof im.alt !== 'string' || im.alt.trim() !== entry.alt || !entry.alt.trim()) problems.push(`STALE alt: ${key}`);
-  if (stable(entry.provenance) !== stable(provenanceFor(im))) problems.push(`STALE provenance: ${key}`);
-  const expected = variants(im.optimizedBase ?? `/images/${key}`);
-  for (const slot of Object.keys(CAPS) as (keyof typeof CAPS)[]) {
-    const path = entry[slot];
-    if (path !== expected[slot]) problems.push(`STALE path: ${key} ${slot}`);
-    const file = join('public', path);
-    if (!existsSync(file)) { problems.push(`MISSING: ${key} → ${path}`); continue; }
-    const size = statSync(file).size;
-    if (size > CAPS[slot]) problems.push(`BYTE CAP: ${path} is ${size} bytes (limit ${CAPS[slot]})`);
-    const format = extname(file);
-    const actual = format === '.avif' || format === '.webp' ? dimensions(readFileSync(file), format) : null;
-    const small = slot === 'srcSm' || slot === 'srcSmWebp';
-    const width = small ? entry.widthSm : entry.width;
-    const height = small ? entry.heightSm : entry.height;
-    if (!actual || actual.width !== width || actual.height !== height) problems.push(`DIMENSIONS: ${path} disagrees with registry ${width}×${height}`);
-    if (!Number.isInteger(width) || !Number.isInteger(height) || width <= 0 || height <= 0 || width > (small ? 560 : 1400) || Math.abs(width * 9 - height * 16) > 8) problems.push(`CROP: ${path} needs a correctly sized 16:9 variant`);
+const problems: string[] = [];
+const knownFiles = new Set<string>();
+const institutions = new Set<string>();
+const colleges = new Map(COLLEGES.map((college) => [college.slug, college]));
+const usedKeys = new Set<string>();
+const cc0 = 'https://creativecommons.org/publicdomain/zero/1.0/';
+const publicDomainMark = 'https://creativecommons.org/publicdomain/mark/1.0/';
+// Editorial review dates use the project's calendar day on every build host.
+const editorialToday = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit',
+}).format(new Date());
+
+for (const [placements, slugs] of [
+  [GUIDE_PHOTOS, new Set(GUIDES.map((guide) => guide.slug))],
+  [TOPIC_PHOTOS, new Set(TOPICS.map((topic) => topic.slug))],
+] as const) {
+  for (const [slug, key] of Object.entries(placements)) {
+    if (!slugs.has(slug) || !Object.hasOwn(PHOTO_REGISTRY, key) || PHOTO_REGISTRY[key].provenance.institutionSlug) {
+      problems.push(`PLACEMENT: ${slug} must use a registered contextual photo`);
+    }
+    usedKeys.add(key);
   }
 }
-const walk = (d: string): string[] => existsSync(d) ? readdirSync(d).flatMap((n) => {
-  const p = join(d, n);
-  return statSync(p).isDirectory() ? walk(p) : [p];
-}) : [];
-for (const file of walk(ROOT)) {
-  const ext = extname(file).toLowerCase();
-  if (ext === '.png' || ext === '.jpg' || ext === '.jpeg' || ext === '.tif' || ext === '.tiff') problems.push(`RAW SOURCE: ${file} belongs in ignored image-pipeline/raw, outside shipped public assets`);
-  if ((ext === '.avif' || ext === '.webp') && !knownFiles.has('/' + file.replace(/^public\//, ''))) problems.push(`UNREGISTERED FILE: ${file}`);
+for (const [region, key] of Object.entries(REGION_PHOTOS)) {
+  if (!Object.hasOwn(PHOTO_REGISTRY, key) || !key.startsWith(`regions/${region}/`)) {
+    problems.push(`PLACEMENT: ${region} must use a registered photo of that destination`);
+  }
+  usedKeys.add(key);
 }
 
-// An AI archetype must never pretend to show a real named institution.
-const GENERIC = new Set([
-  // structural words
-  'university', 'universität', 'universite', 'université', 'college', 'institute', 'institution',
-  'school', 'faculty', 'academy', 'the', 'of', 'and', 'for', 'de', 'di', 'du', 'des', 'la', 'le',
-  'van', 'im', 'in', 'first', 'general', 'public', 'open', 'modern', 'autonomous', 'deemed',
-  'central', 'federal', 'royal', 'imperial', 'city', 'national', 'state', 'international',
-  'new', 'south', 'north', 'east', 'west', 'saint', 'st', 'higher', 'education', 'learning', 'campus', 'research',
-  // English function words inside an official name ("named after"), not the institution
-  'named', 'after',
-  // subject / field words — these appear in honest archetype alts ("a physics optics bench")
-  'technology', 'technological', 'science', 'sciences', 'medical', 'medicine', 'management',
-  'engineering', 'business', 'law', 'arts', 'art', 'design', 'media', 'music', 'commerce', 'economics',
-  'physics', 'chemistry', 'biology', 'social', 'applied', 'technical', 'computer', 'information',
-  'health', 'nursing', 'dental', 'pharmacy', 'agriculture', 'veterinary', 'polytechnic', 'women',
-  // demonyms + COUNTRY names are region descriptors, not institution identifiers
-  // (cities stay blocked — "Bombay", "Tokyo", "Cambridge" are specific real places)
-  'american', 'indian', 'australian', 'canadian', 'british', 'european', 'india', 'china',
-  'japan', 'korea', 'canada', 'australia', 'ireland', 'france', 'germany', 'russia', 'malaysia',
-  'thailand', 'philippines', 'taiwan', 'qatar', 'oman', 'bahrain', 'kuwait', 'saudi', 'arabia',
-  'emirates', 'zealand', 'kingdom', 'states',
-  // A long table and a business case room are generic. “Beach” and “Reserve” still identify the schools.
-  'long', 'case',
-]);
-const tokens = new Set<string>();
-for (const c of COLLEGES) {
-  for (const w of c.nameEn.toLowerCase().split(/[^a-z0-9]+/)) {
-    if (w.length >= 4 && !GENERIC.has(w)) tokens.add(w);
+for (const [key, entry] of Object.entries(PHOTO_REGISTRY)) {
+  const { provenance: photo } = entry;
+  const date = new Date(photo.verifiedAt);
+  const validDate = /^\d{4}-\d{2}-\d{2}$/.test(photo.verifiedAt) && !Number.isNaN(+date) &&
+    date.toISOString().slice(0, 10) === photo.verifiedAt && photo.verifiedAt <= editorialToday;
+  const validLicense = (photo.license === 'CC0-1.0' && photo.licenseUrl === cc0) ||
+    (photo.license === 'public-domain' && photo.licenseUrl === publicDomainMark);
+  if (photo.kind !== 'photo' || !validDate || !validLicense || !entry.alt.trim() ||
+      !photo.author.trim() || !photo.subject.trim() || !photo.evidence.trim() ||
+      !photo.sourceUrl.startsWith('https://') || !photo.originalUrl.startsWith('https://') ||
+      photo.sourceUrl === photo.originalUrl) {
+    problems.push(`PROVENANCE: ${key} needs a real photograph with file-level source, credit and rights evidence`);
   }
-  // acronym-style short names (IIT, AIIMS, MIT, UBC…) are distinctive as whole words
-  for (const w of c.nameEn.split(/[^A-Za-z]+/)) {
-    if (/^[A-Z]{2,6}$/.test(w)) tokens.add(w.toLowerCase());
+
+  if (photo.institutionSlug) {
+    const college = colleges.get(photo.institutionSlug);
+    if (!college || !key.startsWith(`regions/${college.region}/`) || institutions.has(photo.institutionSlug)) {
+      problems.push(`INSTITUTION: ${key} must match one named institution and its destination`);
+    }
+    institutions.add(photo.institutionSlug);
+  } else if (!usedKeys.has(key)) {
+    problems.push(`UNUSED PHOTO: ${key} needs a reviewed placement`);
   }
-}
-const wordRe = (t: string) => new RegExp(`\\b${t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i');
-for (const [key, e] of Object.entries(IMAGE_REGISTRY)) {
-  if (e.provenance.kind !== 'ai') continue;
-  // Match the caption and the FILE name, not the folder — `regions/india/…` is a
-  // controlled path that legitimately carries the region slug.
-  const hay = `${e.alt} ${key.split('/').pop() ?? ''}`;
-  for (const t of tokens) {
-    if (wordRe(t).test(hay)) {
-      problems.push(`RULE A: ${key} names a real institution token "${t}" — images are archetypes, never a named campus`);
-      break;
+
+  const base = entry.src.replace(/\.avif$/, '');
+  if (!base.startsWith(`/images/${key}-photo-`) || !/^[a-z0-9/-]+-photo-[a-f0-9]{8,64}$/.test(base)) {
+    problems.push(`PATH: ${key} must use a versioned local photo URL`);
+    continue;
+  }
+  for (const slot of Object.keys(CAPS) as (keyof typeof CAPS)[]) {
+    const small = slot === 'srcSm' || slot === 'srcSmWebp';
+    const format = slot.endsWith('Webp') ? '.webp' : '.avif';
+    const path = `${base}${small ? '-sm' : ''}${format}`;
+    const file = join('public', path);
+    if (entry[slot] !== path || knownFiles.has(file) || !existsSync(file) || !lstatSync(file).isFile()) {
+      problems.push(`FILE: ${key} is missing a unique local variant at ${path}`);
+      continue;
+    }
+    knownFiles.add(file);
+    const bytes = readFileSync(file);
+    const actual = dimensions(bytes, format);
+    const width = small ? entry.widthSm : entry.width;
+    const height = small ? entry.heightSm : entry.height;
+    if (bytes.length > CAPS[slot]) problems.push(`BYTE CAP: ${path} exceeds ${CAPS[slot]} bytes`);
+    if (!actual || actual.width !== width || actual.height !== height || width < 1 ||
+        width > (small ? 560 : 1400) || Math.abs(width * 9 - height * 16) > 8) {
+      problems.push(`DIMENSIONS: ${path} must match the registry and its 16:9 size limit`);
     }
   }
 }
 
-const n = Object.keys(IMAGE_REGISTRY).length;
-if (problems.length) {
-  console.error(`\ncheck-images: ${problems.length} problem(s) across ${n} registered image(s):`);
-  for (const problem of problems) console.error('  ✗ ' + problem);
-  console.error('\nFix metadata/QA or asset files, then run node image-pipeline/build-registry.mjs.\n');
-  process.exit(1);
+function checkDirectory(directory: string) {
+  for (const entry of readdirSync(directory, { withFileTypes: true })) {
+    const file = join(directory, entry.name);
+    if (entry.isDirectory()) checkDirectory(file);
+    else if (!knownFiles.has(file)) problems.push(`UNREGISTERED FILE: ${file}`);
+  }
 }
-const photos = Object.values(IMAGE_REGISTRY).filter((entry) => entry.provenance.kind === 'photo').length;
-console.log(`check-images: ${n} QA-passed image(s), ${photos} open-source photo(s), registry ⇄ manifest ⇄ disk consistent; licenses, provenance, dimensions and byte caps pass.`);
+if (existsSync('public/images')) checkDirectory('public/images');
+
+if (problems.length) {
+  console.error(problems.join('\n'));
+  process.exitCode = 1;
+} else {
+  console.log(`check-images: ${Object.keys(PHOTO_REGISTRY).length} photographs, ${knownFiles.size} registered files. Provenance fields, placement, dimensions and budgets pass.`);
+}

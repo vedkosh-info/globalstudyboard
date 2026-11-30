@@ -16,6 +16,8 @@ import { getSupabaseBrowserClient } from '@/lib/supabase/client';
 import { checkToolSession, CONNECTION_LOST, explainLoadFailure, isUnansweredWrite, SESSION_ENDED, sessionMessage, TIMED_OUT, withDeadline, type ToolSession, type WriteOutcome } from '@/lib/tools-shared';
 import { ToolLoadError, ToolOffline, ToolSetup, ToolSkeleton, ToolSessionEnded } from '@/components/tools/ToolStates';
 import { useRegion } from '@/components/RegionProvider';
+import { useAudience } from '@/components/AudienceProvider';
+import { defaultAudienceFor } from '@/lib/audience';
 import CountrySelect from '@/components/tools/CountrySelect';
 import RegionFlag from '@/components/RegionFlag';
 import { REGIONS_ALPHABETICAL, getRegionBySlug, type Region, type RegionSlug } from '@/lib/regions';
@@ -23,6 +25,8 @@ import {
   APPLICATION_STATUSES,
   DATE_RE,
   LIMITS,
+  POST_OFFER_DOMESTIC_CHECKLIST,
+  POST_OFFER_INTERNATIONAL_CHECKLIST,
   PRIORITIES,
   PRIORITY_LABEL,
   STARTER_CHECKLIST,
@@ -719,6 +723,67 @@ export default function PlannerApp() {
     [fail, session],
   );
 
+  const addChecklistBatch = useCallback(
+    async (
+      applicationId: string,
+      template: ReadonlyArray<{ title: string; kind: TaskKind }>,
+      label: string,
+    ): Promise<WriteOutcome> => {
+      const targetApp = apps.find((a) => a.id === applicationId);
+      if (!targetApp) return null;
+      const existingTitles = new Set(
+        tasks
+          .filter((t) => t.application_id === applicationId)
+          .map((t) => t.title.trim().toLowerCase()),
+      );
+      const missing = template.filter((item) => !existingTitles.has(item.title.trim().toLowerCase()));
+      if (missing.length === 0) {
+        setNotice({ tone: 'ok', text: `All ${label} items are already in ${targetApp.name}’s checklist.` });
+        return null;
+      }
+      const unknown = addUnconfirmed(`the ${label} checklist for ${targetApp.name}`);
+      const got: { rows?: PlannerTask[] } = {};
+      const why = await underDeadline(unknown, async (signal, expired, progress) => {
+        const s = await session();
+        if (typeof s === 'string') return s;
+        progress.sent = true;
+        const { data, error, status } = await s.supabase
+          .from('planner_tasks')
+          .insert(
+            missing.map((item) => ({
+              user_id: s.user.id,
+              application_id: applicationId,
+              title: item.title,
+              kind: item.kind,
+              due_on: null,
+            })),
+          )
+          .select('*')
+          .abortSignal(signal);
+        if (expired()) return null;
+        if (error || !data) {
+          if (/planner_tasks_cap/.test(error?.message ?? '')) {
+            return `You have reached the ${LIMITS.tasks.toLocaleString('en-US')}-item limit — remove items you no longer need, then try again.`;
+          }
+          if (unanswered(status, error)) return unknown;
+          progress.refused = 'Could not add the checklist items. Please try again.';
+          return fail(progress.refused);
+        }
+        got.rows = data as PlannerTask[];
+        return null;
+      });
+      const inserted = got.rows;
+      if (why || !inserted) return why ?? unknown;
+      setTasks((prev) => [...prev, ...inserted]);
+      setNotice({
+        tone: 'ok',
+        text: `Added ${inserted.length} ${label} ${inserted.length === 1 ? 'step' : 'steps'} to ${targetApp.name}.`,
+      });
+      return null;
+    },
+    [apps, fail, session, tasks],
+  );
+
   const toggleTask = useCallback(
     async (id: string, done: boolean): Promise<WriteOutcome> => {
       setTasks((prev) => prev.map((t) => (t.id === id ? { ...t, done } : t)));
@@ -977,6 +1042,13 @@ export default function PlannerApp() {
                     onSaveNotes={(notes) => patchApplication(app.id, { notes }, 'Notes saved.')}
                     onDelete={() => void deleteApplication(app.id).then(report)}
                     onAddTask={(t) => addTask({ application_id: app.id, ...t })}
+                    onAddPostOffer={(kind) =>
+                      addChecklistBatch(
+                        app.id,
+                        kind === 'domestic' ? POST_OFFER_DOMESTIC_CHECKLIST : POST_OFFER_INTERNATIONAL_CHECKLIST,
+                        kind === 'domestic' ? 'domestic post-offer' : 'international post-offer & visa',
+                      )
+                    }
                     onToggleTask={(id, done) => void toggleTask(id, done).then(report)}
                     onDeleteTask={(id) => void deleteTask(id).then(report)}
                     headingRef={(el) => {
@@ -1484,6 +1556,7 @@ function ApplicationCard({
   onSaveNotes,
   onDelete,
   onAddTask,
+  onAddPostOffer,
   onToggleTask,
   onDeleteTask,
   headingRef,
@@ -1500,6 +1573,8 @@ function ApplicationCard({
   onDelete: () => void;
   /** Resolves to null when it saved, or the reason it did not (shown under the add form). */
   onAddTask: (t: { title: string; kind: TaskKind; due_on: string | null }) => Promise<WriteOutcome>;
+  /** Adds non-duplicate post-offer enrolment/arrival checklist items for domestic or international students. */
+  onAddPostOffer: (kind: 'domestic' | 'international') => Promise<WriteOutcome>;
   onToggleTask: (id: string, done: boolean) => void;
   onDeleteTask: (id: string) => void;
   headingRef: (el: HTMLHeadingElement | null) => void;
@@ -1514,6 +1589,9 @@ function ApplicationCard({
   const [taskDue, setTaskDue] = useState('');
   const [taskError, setTaskError] = useState('');
   const [taskBusy, setTaskBusy] = useState(false);
+  const [postOfferBusy, setPostOfferBusy] = useState<null | 'domestic' | 'international'>(null);
+  const [postOfferError, setPostOfferError] = useState('');
+  const { chosenAudience } = useAudience();
   const taskBusyRef = useRef(false);
   const taskInputRef = useRef<HTMLInputElement>(null);
   const removeBtnRef = useRef<HTMLButtonElement>(null);
@@ -1650,6 +1728,61 @@ function ApplicationCard({
               </a>
             )}
           </div>
+          {(app.status === 'offer' || app.status === 'accepted') && (() => {
+            const lower = new Set(tasks.map((t) => t.title.trim().toLowerCase()));
+            const domComplete = POST_OFFER_DOMESTIC_CHECKLIST.every((i) => lower.has(i.title.trim().toLowerCase()));
+            const intlComplete = POST_OFFER_INTERNATIONAL_CHECKLIST.every((i) => lower.has(i.title.trim().toLowerCase()));
+            const primary = chosenAudience ?? defaultAudienceFor(app.region);
+            const order: ReadonlyArray<'domestic' | 'international'> =
+              primary === 'domestic' ? ['domestic', 'international'] : ['international', 'domestic'];
+            return (
+              <div className="mt-3 rounded-xl border border-forest-200 bg-forest-50/60 p-3.5">
+                <p className="m-0 text-xs font-semibold uppercase tracking-wide text-forest-800">
+                  Post-offer enrolment &amp; arrival steps
+                </p>
+                <p className="m-0 mt-1 text-xs leading-relaxed text-stone-700">
+                  Add an editable post-offer checklist tailored to your status — confirm exact deadlines, documents and visa rules on the official site.
+                </p>
+                <div className="mt-2.5 flex flex-wrap gap-2">
+                  {order.map((kind) => {
+                    const isDom = kind === 'domestic';
+                    const alreadyAdded = isDom ? domComplete : intlComplete;
+                    const busyHere = postOfferBusy === kind;
+                    return (
+                      <button
+                        key={kind}
+                        type="button"
+                        disabled={alreadyAdded || postOfferBusy !== null}
+                        aria-busy={busyHere || undefined}
+                        onClick={() => {
+                          setPostOfferBusy(kind);
+                          setPostOfferError('');
+                          void onAddPostOffer(kind)
+                            .then((why) => setPostOfferError(why ?? ''))
+                            .finally(() => setPostOfferBusy(null));
+                        }}
+                        className={BTN_SECONDARY}
+                      >
+                        <Plus className="h-4 w-4" aria-hidden="true" />
+                        {busyHere
+                          ? 'Adding…'
+                          : alreadyAdded
+                            ? isDom
+                              ? 'Domestic steps added'
+                              : 'International steps added'
+                            : isDom
+                              ? 'Add domestic post-offer steps'
+                              : 'Add international & visa steps'}
+                      </button>
+                    );
+                  })}
+                </div>
+                <p role="alert" className={`m-0 mt-2 text-xs text-red-700 ${postOfferError ? '' : 'sr-only'}`}>
+                  {postOfferError}
+                </p>
+              </div>
+            );
+          })()}
           {tasks.length === 0 ? (
             <p className="mt-2 text-sm text-stone-700">Nothing here yet — add the deadline and documents this university asks for.</p>
           ) : (

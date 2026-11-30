@@ -519,12 +519,14 @@ export const USA_STATE_COVERAGE: College[] = [
       },
     ],
     sources: [
-      { url: 'https://catalog.olemiss.edu/university/history.pdf', label: '1844 university charter and 1848 opening of the Oxford-area campus', readOn: '2026-11-25' },
+      { url: 'https://olemiss.edu/admissions/why-the-university-of-mississippi/index.php', label: 'About the University of Mississippi and Oxford campus', readOn: '2026-11-28' },
+      { url: 'https://olemiss.edu/admissions/undergraduate-admissions/', label: 'Undergraduate Admissions — University of Mississippi', readOn: '2026-11-28' },
       { url: 'https://nces.ed.gov/collegenavigator/?id=176017', label: 'NCES College Navigator campus and degree inventory', readOn: '2026-11-25' },
       { url: 'https://olemiss.edu/admissions/undergraduate-admissions/application-process/international-students/', label: 'International undergraduate English-proficiency options', readOn: '2026-11-25' },
       { url: 'https://gradschool.olemiss.edu/academics-and-admissions/admissions/', label: 'Graduate admission and application information', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'university-of-missouri',

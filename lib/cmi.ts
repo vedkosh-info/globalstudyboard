@@ -27,6 +27,8 @@ import { isRegionCategory, categoryLabel, regionCategoryPath, REGION_CATEGORIES 
 import { tracksForRegion, getTrack } from './tracks';
 import { collegePlaceTrail, getPlace, placeHref, publishedPlaces, publishedTrail } from './college-places';
 import { sectionAnchors, RESERVED_GUIDE_ANCHORS } from './section-anchors';
+import { ADMISSIONS_CALENDARS } from './admissions-calendar';
+import { DOMESTIC_REGION_GUIDANCE } from './domestic-routes';
 
 export type ContentType = 'college' | 'exam' | 'region' | 'guide' | 'place';
 
@@ -261,9 +263,18 @@ export function validateContent(): CmiReport {
       if (!c.lastVerified) {
         errors.push(`College "${c.slug}" has category "${c.category}" but no lastVerified — a categorized profile requires a full source read.`);
       }
-      if (BANNED_COLLEGE_PROSE_RE.test(c.descriptionEn)) {
-        errors.push(`College "${c.slug}" descriptionEn contains a banned editorial token.`);
-      }
+    }
+    if (BANNED_COLLEGE_PROSE_RE.test(c.descriptionEn)) {
+      errors.push(`College "${c.slug}" descriptionEn contains a banned editorial token.`);
+    }
+    if (c.ranking && !c.lastVerified) {
+      errors.push(`College "${c.slug}" carries a ranking without lastVerified.`);
+    }
+    if (c.ranking?.qs && !c.ranking.qsYear) {
+      errors.push(`College "${c.slug}" carries a QS ranking without qsYear.`);
+    }
+    if (c.ranking?.the && !c.ranking.theYear) {
+      errors.push(`College "${c.slug}" carries a THE ranking without theYear.`);
     }
     if (c.instructionNote && BANNED_COLLEGE_PROSE_RE.test(c.instructionNote.text)) {
       errors.push(`College "${c.slug}" instructionNote.text contains a banned editorial token.`);
@@ -406,6 +417,14 @@ export function validateContent(): CmiReport {
     if (g.sources.length === 0) {
       warnings.push(`Guide "${g.titleEn}" lists no Tier-1 sources.`);
     }
+    const sourceUrls = new Set(g.sources.map((source) => source.url));
+    for (const part of [...g.sections, ...g.faqs]) {
+      for (const url of part.sourceUrls ?? []) {
+        if (!sourceUrls.has(url)) {
+          errors.push(`Guide "${g.slug}" cites "${url}" inline but does not list it in sources.`);
+        }
+      }
+    }
     for (const exSlug of g.relatedExamSlugs) {
       if (!EXAM_SLUGS.has(exSlug)) {
         errors.push(`Guide "${g.titleEn}" references exam slug "${exSlug}", which does not exist.`);
@@ -503,6 +522,43 @@ export function validateContent(): CmiReport {
     }
   }
 
+  // — Regional Admissions Calendars & Domestic Route Guidance —
+  for (const r of REGIONS) {
+    const cal = ADMISSIONS_CALENDARS[r.slug];
+    if (!cal || cal.milestones.length === 0) {
+      errors.push(`Admissions calendar for "${r.slug}" is missing or empty.`);
+    } else {
+      for (const m of cal.milestones) {
+        if (!/^https:\/\//.test(m.sourceUrl)) {
+          errors.push(`Admissions calendar (${r.slug}) milestone "${m.title}" must use an https:// sourceUrl.`);
+        }
+        if (m.examSlug && !EXAM_SLUGS.has(m.examSlug)) {
+          errors.push(`Admissions calendar (${r.slug}) milestone "${m.title}" references unknown examSlug "${m.examSlug}".`);
+        }
+        if (m.guideSlug && !guideSlugs.has(m.guideSlug)) {
+          errors.push(`Admissions calendar (${r.slug}) milestone "${m.title}" references unknown guideSlug "${m.guideSlug}".`);
+        }
+      }
+    }
+    if (r.slug !== 'india') {
+      const dom = DOMESTIC_REGION_GUIDANCE[r.slug];
+      if (!dom) {
+        errors.push(`DOMESTIC_REGION_GUIDANCE is missing entry for "${r.slug}".`);
+      } else {
+        for (const gs of dom.guideSlugs) {
+          if (!guideSlugs.has(gs)) {
+            errors.push(`DOMESTIC_REGION_GUIDANCE["${r.slug}"] references unknown guideSlug "${gs}".`);
+          }
+        }
+        for (const lnk of dom.officialLinks) {
+          if (!/^https:\/\//.test(lnk.url)) {
+            errors.push(`DOMESTIC_REGION_GUIDANCE["${r.slug}"] portal "${lnk.label}" must use an https:// URL.`);
+          }
+        }
+      }
+    }
+  }
+
   return {
     errors,
     warnings,
@@ -537,6 +593,8 @@ const GROUP_LABELS: Record<string, string> = {
   regions: 'Destinations',
   guides: 'Guides',
   topics: 'Topics',
+  fields: 'Fields of study',
+  calendar: 'Admissions calendar',
   scholarships: 'Scholarships',
   ask: 'Ask GSB',
   'gsb-ai': 'Ask GSB',
@@ -622,6 +680,18 @@ export function breadcrumbsFor(barePath: string): Crumb[] {
     }
   }
 
+  // Global field hub → Home > Fields of study > {Field}
+  if (group === 'fields' && child) {
+    const fieldLabel = (SPECIALIZATION_LABELS as Record<string, string>)[child];
+    if (fieldLabel) {
+      return [
+        home,
+        { label: 'Fields of study', href: '/fields' },
+        { label: fieldLabel },
+      ];
+    }
+  }
+
   // Topic hub → Home > [{Region} >] Topics > {Topic}  (region only for destination-gated hubs)
   if (group === 'topics' && child) {
     const topic = getTopicBySlug(child);
@@ -663,6 +733,29 @@ export function breadcrumbsFor(barePath: string): Crumb[] {
             { label: categoryLabel('universities', region.slug), href: regionCategoryPath(region.slug, 'universities') },
             ...trail.slice(0, -1).map((p) => ({ label: p.name, href: placeHref(p) })),
             { label: place.name },
+          ];
+        }
+      }
+      // Region admissions calendar → Home › {Region} › Admissions calendar
+      if (sub === 'calendar' && segments.length === 3) {
+        return [
+          home,
+          { label: region.displayName, href: `/regions/${region.slug}` },
+          { label: 'Admissions calendar' },
+        ];
+      }
+      // Region × Field hub → Home › {Region} › Universities › {Field}
+      if (sub === 'fields' && segments[3]) {
+        const fieldLabel = (SPECIALIZATION_LABELS as Record<string, string>)[segments[3]];
+        if (fieldLabel) {
+          return [
+            home,
+            { label: region.displayName, href: `/regions/${region.slug}` },
+            {
+              label: categoryLabel('universities', region.slug),
+              href: regionCategoryPath(region.slug, 'universities'),
+            },
+            { label: fieldLabel },
           ];
         }
       }

@@ -102,3 +102,64 @@ export function readableParagraphs(
 export function firstParagraph(text: string | undefined | null): string {
   return readableParagraphs(text)[0] ?? '';
 }
+
+/** A rendered block: a short paragraph, or a list written as "- item" lines. */
+export type ProseBlock =
+  | { kind: 'p'; text: string }
+  | { kind: 'ul' | 'ol'; items: string[] };
+
+const LIST_ITEM = /^\s*(?:[-•]|\*(?!\*)|(\d{1,2})[.)])\s+(\S.*)$/;
+
+/**
+ * Like `readableParagraphs`, but lines written as "- item", "• item" or
+ * "1. item" become list items instead of one run-on paragraph with literal
+ * dashes (27 guide sections stored lists this way). Paragraph text is split
+ * into short paragraphs exactly as `readableParagraphs` does.
+ */
+export function readableBlocks(text: string | undefined | null): ProseBlock[] {
+  if (!text) return [];
+  const out: ProseBlock[] = [];
+  const pushList = (kind: 'ul' | 'ol', item: string) => {
+    const last = out[out.length - 1];
+    if (last && last.kind === kind) last.items.push(item);
+    else out.push({ kind, items: [item] });
+  };
+  for (const raw of text.split(/\n\s*\n/)) {
+    let para: string[] = [];
+    let inList = false;
+    const flush = () => {
+      for (const p of readableParagraphs(para.join(' '))) out.push({ kind: 'p', text: p });
+      para = [];
+    };
+    for (const line of raw.split('\n')) {
+      const m = LIST_ITEM.exec(line);
+      if (m) {
+        flush();
+        pushList(m[1] ? 'ol' : 'ul', m[2].trim());
+        inList = true;
+      } else if (inList && /^\s{2,}\S/.test(line)) {
+        const last = out[out.length - 1];
+        if (last && last.kind !== 'p') last.items[last.items.length - 1] += ` ${line.trim()}`;
+      } else if (line.trim()) {
+        inList = false;
+        para.push(line.trim());
+      }
+    }
+    flush();
+  }
+  return out;
+}
+
+/** Split "**bold**" spans out of a line of stored prose. */
+export function inlineBold(text: string): { text: string; bold: boolean }[] {
+  const parts: { text: string; bold: boolean }[] = [];
+  const re = /\*\*([^*]+)\*\*/g;
+  let last = 0;
+  for (let m = re.exec(text); m; m = re.exec(text)) {
+    if (m.index > last) parts.push({ text: text.slice(last, m.index), bold: false });
+    parts.push({ text: m[1], bold: true });
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) parts.push({ text: text.slice(last), bold: false });
+  return parts.map((p) => ({ ...p, text: p.text.replace(/\*\*/g, '') }));
+}

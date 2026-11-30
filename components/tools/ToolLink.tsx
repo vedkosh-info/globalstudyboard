@@ -1,6 +1,7 @@
 'use client';
 
-import Link from 'next/link';
+import type Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { useRouter } from 'next/navigation';
 import { useEffect, useRef, type ComponentProps } from 'react';
 import { resumableFragment } from '@/lib/auth-events';
@@ -26,7 +27,8 @@ import { handOffToTool, releaseHandOff, type ToolHandOff } from '@/components/to
  * copied link, no JavaScript — where a full page load does not scroll for it.
  * A fragment outside the allow-list (lib/auth-events) is left to next/link.
  */
-type ToolLinkProps = Omit<ComponentProps<typeof Link>, 'href' | 'onNavigate'> & { href: string };
+// Prefetches on hover, focus or touch only (IntentLink): tool links sit in the chrome of every page.
+type ToolLinkProps = Omit<ComponentProps<typeof Link>, 'href' | 'onNavigate' | 'prefetch'> & { href: string };
 
 export default function ToolLink({ href, ...rest }: ToolLinkProps) {
   const router = useRouter();
@@ -40,11 +42,11 @@ export default function ToolLink({ href, ...rest }: ToolLinkProps) {
   );
 
   const at = href.indexOf('#');
-  if (at < 0 || !resumableFragment(href.slice(at))) return <Link href={href} {...rest} />;
+  if (at < 0 || !resumableFragment(href.slice(at))) return <IntentLink href={href} {...rest} />;
   const path = href.slice(0, at);
   const fragment = href.slice(at + 1);
   return (
-    <Link
+    <IntentLink
       href={href}
       {...rest}
       onNavigate={(event) => {

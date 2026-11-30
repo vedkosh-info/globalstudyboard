@@ -1412,10 +1412,12 @@ function ProgrammeFeeAdds({
   const busyRef = useRef(false);
   if (fees.length === 0) return null;
 
+  const feeRowKey = (fee: ProgrammeFee) => `${fee.sourceUrl}::${fee.programme}::${fee.year}::${fee.appliesTo}`;
+
   const add = async (fee: ProgrammeFee) => {
     if (busyRef.current) return;
     busyRef.current = true;
-    setBusyId(fee.sourceUrl);
+    setBusyId(feeRowKey(fee));
     setError('');
     try {
       const why = await onAdd({
@@ -1437,7 +1439,7 @@ function ProgrammeFeeAdds({
   return (
     <div className="space-y-2">
       {fees.map((fee) => (
-        <div key={fee.sourceUrl}>
+        <div key={feeRowKey(fee)}>
           <button type="button" className={BTN_FEE} disabled={busyId !== null} onClick={() => void add(fee)}>
             <Plus className="h-4 w-4 shrink-0" aria-hidden="true" />
             Add {fee.programme}, {fee.year}, {fee.appliesTo}: {formatMoney(amountToCents(fee.amount), fee.currency)} per year

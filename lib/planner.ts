@@ -102,6 +102,35 @@ export const STARTER_CHECKLIST: ReadonlyArray<{ title: string; kind: TaskKind }>
   { title: 'Application fee paid and submission confirmed', kind: 'application' },
 ];
 
+/**
+ * Optional post-offer enrolment checklist templates offered on `offer` and
+ * `accepted` applications. Branched by Domestic vs International status so
+ * home students get fee-status/student-finance reminders while international
+ * students get visa-sponsorship and arrival steps. Generic and editable: the
+ * student confirms exact items and deadlines on the official university and
+ * government portals.
+ */
+export const POST_OFFER_DOMESTIC_CHECKLIST: ReadonlyArray<{ title: string; kind: TaskKind }> = [
+  { title: 'Review offer conditions, acceptance deadline and deposit rules on the official portal', kind: 'application' },
+  { title: 'Submit final official transcripts or board/degree certificates as required', kind: 'document' },
+  { title: 'Confirm fee status and submit domestic student finance, loan or scholarship forms', kind: 'scholarship' },
+  { title: 'Apply for university accommodation or local student housing before the deadline', kind: 'other' },
+  { title: 'Complete health, immunisation or campus registration forms required by the university', kind: 'document' },
+  { title: 'Activate student IT account, enrol in first-term courses and confirm tuition due dates', kind: 'application' },
+  { title: 'Register for orientation and confirm reporting / start-of-term dates', kind: 'other' },
+];
+
+export const POST_OFFER_INTERNATIONAL_CHECKLIST: ReadonlyArray<{ title: string; kind: TaskKind }> = [
+  { title: 'Review offer conditions, acceptance deadline and deposit refund rules on the official portal', kind: 'application' },
+  { title: 'Request official visa sponsorship document (e.g. I-20, CAS, PAL/LOA, CoE or admission letter)', kind: 'visa' },
+  { title: 'Prepare financial proof and submit student visa application via the official government portal', kind: 'visa' },
+  { title: 'Submit final official transcripts, degree certificates and translations/attestations if required', kind: 'document' },
+  { title: 'Confirm scholarship, tuition grant or fee-payment schedule and international transfer lead time', kind: 'scholarship' },
+  { title: 'Apply for campus housing and check official arrival, health-insurance and immunisation rules', kind: 'other' },
+  { title: 'Book travel only after confirming visa guidance and the university’s latest arrival date', kind: 'visa' },
+  { title: 'Complete international orientation, in-country registration and course enrolment on arrival', kind: 'application' },
+];
+
 // ── Limits (mirror the database CHECKs) ─────────────────────────────────────
 
 export const LIMITS = {

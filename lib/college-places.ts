@@ -12,12 +12,14 @@
 // by place even before a place has enough profiles for a page of its own.
 // ─────────────────────────────────────────────────────────────────────────────
 import { COLLEGES, type College, type CollegeCountry } from './colleges';
-import { REGION_SLUGS, getRegionBySlug, type RegionSlug } from './regions';
+import { ENTRANCE_EXAMS, type EntranceExam } from './admission-guides';
+import { REGION_SLUGS, getRegionBySlug, matchesRegion, type RegionSlug } from './regions';
 import { categoryLabel } from './region-nav';
 import {
   CITY_ALIASES,
   MIN_PLACE_PROFILES,
   PLACE_COUNTRIES,
+  PLACE_EXAM_SLUGS,
   SINGLE_COUNTRY_REGIONS,
   SUBDIVISIONS,
   type PlaceSubdivision,
@@ -249,13 +251,32 @@ export function placeNoun(region: RegionSlug): string {
 /** Search title within the 70-character limit; drops the tail rather than the place. */
 export function placeTitle(n: PlaceNode): string {
   const head = `${placeNoun(n.region)} in ${n.prose}`;
-  const full = `${head}: Profiles & How to Apply`;
+  const full = `${head}: Institution Profiles`;
   return full.length <= 70 ? full : head;
 }
 
 export function placeDescription(n: PlaceNode): string {
   const count = n.colleges.length;
-  return `Browse ${count} institution profiles in ${n.prose}, with locations, degree levels, official links and admission tests where recorded.`;
+  const where = n.level === 'subdivision' ? `${n.prose}, ${PLACE_COUNTRIES[n.country].name}` : n.prose;
+  return `Browse ${count} institution profiles in ${where}. The directory lists locations and admission tests where recorded.`;
+}
+
+/** Reviewed entrance & proficiency exams mapped explicitly to this country or state page. */
+export function placeExams(
+  n: Pick<PlaceNode, 'level' | 'country' | 'segments'>,
+): EntranceExam[] {
+  const key =
+    n.level === 'country'
+      ? n.country
+      : n.level === 'subdivision'
+        ? `${n.country}:${n.segments[n.segments.length - 1]}`
+        : null;
+  if (!key) return [];
+  const slugs = PLACE_EXAM_SLUGS[key];
+  if (!slugs?.length) return [];
+  return slugs
+    .map((slug) => ENTRANCE_EXAMS.find((e) => e.slug === slug))
+    .filter((e): e is EntranceExam => Boolean(e));
 }
 
 /** Problems that block the build (scripts/check-places.ts). */
@@ -304,6 +325,45 @@ export function placeIssues(): string[] {
     }
   };
   for (const r of REGION_SLUGS) if (getRegionBySlug(r)) check(placeRoots(r));
+
+  // Validate PLACE_EXAM_SLUGS (docs/GLOBAL_COLLEGE_DIRECTORY_ARCHITECTURE.md §5.4).
+  const singleCountries = new Set<string>(Object.values(SINGLE_COUNTRY_REGIONS));
+  const examBySlug = new Map(ENTRANCE_EXAMS.map((e) => [e.slug, e]));
+  for (const [key, slugs] of Object.entries(PLACE_EXAM_SLUGS)) {
+    let country: CollegeCountry | undefined;
+    if (key.includes(':')) {
+      const [c, subSlug] = key.split(':');
+      if (c in PLACE_COUNTRIES && SUBDIVISIONS[c as CollegeCountry]?.entries.some((e) => e.slug === subSlug)) {
+        country = c as CollegeCountry;
+      } else {
+        issues.push(`PLACE_EXAM_SLUGS["${key}"]: unknown country:subdivision.`);
+      }
+    } else if (key in PLACE_COUNTRIES) {
+      if (singleCountries.has(key)) {
+        issues.push(`PLACE_EXAM_SLUGS["${key}"]: single-country destination has no country place page; map by state or use region.keyExamSlugs.`);
+      } else {
+        country = key as CollegeCountry;
+      }
+    } else {
+      issues.push(`PLACE_EXAM_SLUGS["${key}"]: unknown place key.`);
+    }
+    if (slugs.length === 0) {
+      issues.push(`PLACE_EXAM_SLUGS["${key}"]: empty exam list.`);
+    }
+    const seen = new Set<string>();
+    const countryRegion = country ? [...(regionOf.get(country) ?? [])][0] : undefined;
+    for (const s of slugs) {
+      if (seen.has(s)) issues.push(`PLACE_EXAM_SLUGS["${key}"]: duplicate exam slug "${s}".`);
+      seen.add(s);
+      const exam = examBySlug.get(s);
+      if (!exam) {
+        issues.push(`PLACE_EXAM_SLUGS["${key}"]: exam slug "${s}" does not exist in ENTRANCE_EXAMS.`);
+      } else if (countryRegion && !matchesRegion(countryRegion, exam.region, exam.regions)) {
+        issues.push(`PLACE_EXAM_SLUGS["${key}"]: exam "${s}" does not belong to region "${countryRegion}".`);
+      }
+    }
+  }
+
   return issues;
 }
 

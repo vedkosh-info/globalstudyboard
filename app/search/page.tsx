@@ -3,8 +3,8 @@ import { pageMetadata } from '@/lib/seo';
 import { Suspense } from 'react';
 
 import SearchClient from '@/components/SearchClient';
-import Link from 'next/link';
 import { SEARCH_UI } from '@/lib/search-ui';
+import IntentLink from '@/components/IntentLink';
 
 // A query-driven results page should not be indexed as content.
 export const metadata: Metadata = pageMetadata({
@@ -31,8 +31,10 @@ export default function SearchPage() {
           </div>
           <noscript><p className="text-stone-600">{SEARCH_UI.noScript}</p></noscript>
           <div className="flex flex-wrap gap-3 text-sm">
-            <Link href="/regions" className="underline underline-offset-2">{SEARCH_UI.browseDestinations}</Link>
-            <Link href="/topics" className="underline underline-offset-2">{SEARCH_UI.browseTopics}</Link>
+            <IntentLink href="/regions" className="underline underline-offset-2">{SEARCH_UI.browseDestinations}</IntentLink>
+            <IntentLink href="/fields" className="underline underline-offset-2">{SEARCH_UI.browseFields}</IntentLink>
+            <IntentLink href="/calendar" className="underline underline-offset-2">{SEARCH_UI.browseCalendars}</IntentLink>
+            <IntentLink href="/topics" className="underline underline-offset-2">{SEARCH_UI.browseTopics}</IntentLink>
           </div>
         </div>
       }>

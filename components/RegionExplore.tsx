@@ -1,9 +1,9 @@
 import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 import { getRegionBySlug, type RegionSlug } from '@/lib/regions';
 import { REGION_CATEGORIES, categoryLabel, regionCategoryPath } from '@/lib/region-nav';
 import RegionFlag from '@/components/RegionFlag';
-import { gsbAiHref } from '@/lib/gsb-ai-links';
+import { askHref } from '@/lib/ask-links';
 
 /**
  * "Continue exploring {Region}" strip for content detail pages. It uses the
@@ -28,8 +28,8 @@ export default function RegionExplore({ region }: { region: RegionSlug }) {
         Continue exploring {r.proseName}
       </h2>
       <p className="text-stone-600 text-sm leading-relaxed mb-4 max-w-2xl">
-        Universities, entrance tests, costs and visa facts for {r.proseName} — all in one place,
-        each linked to its official source.
+        Universities, entrance tests, costs and visa facts for {r.proseName}, in one place, with
+        links to the official sources.
       </p>
       <div className="mb-4 flex flex-wrap gap-2">
         {REGION_CATEGORIES.map((cat) => (
@@ -53,7 +53,7 @@ export default function RegionExplore({ region }: { region: RegionSlug }) {
           <ArrowUpRight className="h-4 w-4" />
         </Link>
         <Link
-          href={gsbAiHref({ region: r.slug })}
+          href={askHref({ region: r.slug })}
           className="inline-flex items-center gap-2 rounded-full border border-forest-300 bg-white px-5 py-2.5 text-sm font-semibold text-forest-700 no-underline transition-colors hover:border-forest-400 hover:bg-forest-50"
         >
           Ask GSB about {r.proseName}

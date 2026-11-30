@@ -10,7 +10,7 @@ export const metadata: Metadata = pageMetadata({
   path: '/terms',
 });
 
-const LAST_UPDATED = '18 September 2026';
+const LAST_UPDATED = '29 November 2026';
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -73,7 +73,7 @@ export default function TermsPage() {
           <li>Use the site for lawful, personal, non-commercial research.</li>
           <li>Do not scrape, republish or resell our content at scale without permission.</li>
           <li>Do not attempt to disrupt, attack, or gain unauthorised access to the site.</li>
-          <li>Do not use the site or Ask GSB to facilitate academic dishonesty.</li>
+          <li>Do not use the site to facilitate academic dishonesty.</li>
           <li>Do not create accounts automatically, in bulk, or on behalf of someone else.</li>
         </ul>
       </Section>
@@ -108,14 +108,6 @@ export default function TermsPage() {
             .
           </li>
         </ul>
-      </Section>
-
-      <Section title="Ask GSB">
-        <p>
-          Ask GSB writes answers automatically and can be incomplete or wrong. Treat its answers
-          as a starting point, not a final authority, and confirm important details with official
-          sources.
-        </p>
       </Section>
 
       <Section title="Third-party links &amp; advertising">

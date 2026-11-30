@@ -7,6 +7,8 @@ import {
 } from '../../lib/analytics';
 import { createAnalyticsRuntime } from '../../lib/analytics-runtime';
 import { REGIONS } from '../../lib/regions';
+import { SPECIALIZATIONS } from '../../lib/college-taxonomy';
+import { placeHref, publishedPlaces } from '../../lib/college-places';
 import {
   invalidateBrowserAnalyticsMemory, readBrowserAnalyticsConsent, saveBrowserAnalyticsConsent,
 } from '../../lib/analytics-browser';
@@ -65,16 +67,26 @@ test('consent expires, rejects malformed/old/future records, and stores no ident
 
 test('canonical public URLs remove query/fragment and preserve every destination and section', () => {
   assert.deepEqual(analyticsPage(origin + '/guides/example?email=private#token=secret', origin + '/guides/example'), { location: origin + '/guides/example', title: 'Guides | GlobalStudyBoard' });
+  assert.deepEqual(analyticsPage(origin + '/fields', origin + '/fields'), { location: origin + '/fields', title: 'Fields | GlobalStudyBoard' });
+  assert.deepEqual(analyticsPage(origin + '/calendar', origin + '/calendar'), { location: origin + '/calendar', title: 'Calendar | GlobalStudyBoard' });
+  for (const spec of SPECIALIZATIONS) {
+    const path = `/fields/${spec}`;
+    assert.ok(analyticsPage(origin + path, origin + path), path);
+  }
   for (const region of REGIONS) {
-    for (const category of ['', '/guides', '/universities', '/exams', '/scholarships', '/track/undergraduate']) {
+    for (const category of ['', '/guides', '/universities', '/exams', '/scholarships', '/calendar', '/track/undergraduate', '/fields/computing']) {
       const path = `/regions/${region.slug}${category}`;
       assert.ok(analyticsPage(origin + path, origin + path), path);
     }
   }
+  for (const place of publishedPlaces()) {
+    const path = placeHref(place);
+    assert.ok(analyticsPage(origin + path, origin + path), path);
+  }
 });
 
 test('private, untrusted, preview, stale-canonical and unknown paths never qualify', () => {
-  for (const path of ['/ask', '/search', '/login', '/auth/callback', '/account', '/account/private', '/admin', '/api/account/export', '/tools/application-check', '/tools/cost-planner/report', '/testers', '/guides/person@example.com', '/guides/%70rivate', '/guides/a/b']) assert.equal(analyticsPage(origin + path, origin + path), null, path);
+  for (const path of ['/ask', '/search', '/login', '/auth/callback', '/account', '/account/private', '/admin', '/api/account/export', '/tools/application-check', '/tools/cost-planner/report', '/testers', '/guides/person@example.com', '/guides/%70rivate', '/guides/a/b', '/fields/a/b', '/calendar/extra', '/regions/usa/universities/a/b/c/d']) assert.equal(analyticsPage(origin + path, origin + path), null, path);
   for (const host of ['http://localhost:5000', 'https://preview.vercel.app', 'https://globalstudyboard.com', 'https://www.globalstudyboard.com.evil.example']) assert.equal(analyticsPage(host + '/', origin + '/'), null);
   assert.equal(analyticsPage(origin + '/guides/private-name', origin + '/'), null);
   assert.equal(analyticsPage(origin + '/guides/example', null), null);

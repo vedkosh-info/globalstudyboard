@@ -8,6 +8,7 @@ import {
 } from './college-taxonomy';
 import { USA_BATCH } from './colleges/batches/usa';
 import { INDIA_BATCH } from './colleges/batches/india';
+import { INDIA_STATE_COVERAGE_BATCH } from './colleges/batches/india-state-coverage';
 import { AUSTRALIA_NZ_BATCH } from './colleges/batches/australia-nz';
 import { UK_IRELAND_BATCH } from './colleges/batches/uk-ireland';
 import { EUROPE_BATCH } from './colleges/batches/europe';
@@ -380,7 +381,7 @@ const LEGACY_COLLEGES: College[] = [
     ],
     lastVerified: '2026-11-23',
   },
-  {"id":"nus","slug":"national-university-of-singapore","nameEn":"National University of Singapore","type":"research-university","region":"east-southeast-asia","country":"singapore","city":"Singapore","established":1905,"ranking":{"qs":8},"admissionExams":["SAT / ACT","A-Levels / IB Diploma (or equivalent national qualification)","TOEFL / IELTS (English proficiency)"],"applicationPlatform":"Direct via university (NUS online application portal)","programLevels":["bachelors","masters","phd"],"englishTaught":true,"websiteUrl":"https://www.nus.edu.sg","descriptionEn":"The National University of Singapore (NUS) is a comprehensive public research university in Singapore, with institutional origins tracing back to a medical school founded in 1905. It offers a broad range of undergraduate, graduate and doctoral programmes across disciplines such as engineering, computing, medicine, business, law and the sciences, with English as the medium of instruction. Its main campus is at Kent Ridge in Singapore.","courses":["Computer Science & Computing","Engineering","Medicine","Business Administration","Law","Life Sciences"]},
+  {"id":"nus","slug":"national-university-of-singapore","nameEn":"National University of Singapore","type":"research-university","region":"east-southeast-asia","country":"singapore","city":"Singapore","established":1905,"admissionExams":["SAT / ACT","A-Levels / IB Diploma (or equivalent national qualification)","TOEFL / IELTS (English proficiency)"],"applicationPlatform":"Direct via university (NUS online application portal)","programLevels":["bachelors","masters","phd"],"englishTaught":true,"websiteUrl":"https://www.nus.edu.sg","descriptionEn":"The National University of Singapore (NUS) is a comprehensive public research university in Singapore, with institutional origins tracing back to a medical school founded in 1905. It offers a broad range of undergraduate, graduate and doctoral programmes across disciplines such as engineering, computing, medicine, business, law and the sciences, with English as the medium of instruction. Its main campus is at Kent Ridge in Singapore.","courses":["Computer Science & Computing","Engineering","Medicine","Business Administration","Law","Life Sciences"]},
   {
     id: 'kyoto-u',
     slug: 'kyoto-university',
@@ -623,7 +624,7 @@ const LEGACY_COLLEGES: College[] = [
     ],
     lastVerified: '2026-11-23',
   },
-  {"id":"smu","slug":"singapore-management-university","nameEn":"Singapore Management University","type":"research-university","region":"east-southeast-asia","country":"singapore","city":"Singapore","established":2000,"ranking":{"qs":411},"admissionExams":["High-school qualification (Singapore-Cambridge A-Levels / IB Diploma / SAT / recognised national qualifications)","English proficiency (TOEFL / IELTS) where required"],"applicationPlatform":"Direct via university (admissions.smu.edu.sg)","programLevels":["bachelors","masters","phd"],"englishTaught":true,"websiteUrl":"https://www.smu.edu.sg","descriptionEn":"Singapore Management University (SMU), established in 2000, is a publicly funded university in central Singapore known for its interactive, seminar-style teaching and its focus on business, economics, law, computing and the social sciences. It is organised into several specialist schools and colleges and describes itself as a research-intensive institution addressing Asian issues of global relevance. Programmes are taught in English, and international applicants apply directly through the university's admissions portals.","courses":["Business Management","Accountancy","Economics","Law","Computing and Information Systems","Social Sciences"]},
+  {"id":"smu","slug":"singapore-management-university","nameEn":"Singapore Management University","type":"research-university","region":"east-southeast-asia","country":"singapore","city":"Singapore","established":2000,"admissionExams":["High-school qualification (Singapore-Cambridge A-Levels / IB Diploma / SAT / recognised national qualifications)","English proficiency (TOEFL / IELTS) where required"],"applicationPlatform":"Direct via university (admissions.smu.edu.sg)","programLevels":["bachelors","masters","phd"],"englishTaught":true,"websiteUrl":"https://www.smu.edu.sg","descriptionEn":"Singapore Management University (SMU), established in 2000, is a publicly funded university in central Singapore with seminar-style teaching and a focus on business, economics, law, computing and the social sciences. It is organised into specialist schools and colleges and describes itself as a research-intensive institution addressing Asian issues of global relevance. Programmes are taught in English, and international applicants apply directly through the university's admissions portals.","courses":["Business Management","Accountancy","Economics","Law","Computing and Information Systems","Social Sciences"]},
   {
     id: 'hku',
     slug: 'university-of-hong-kong',
@@ -1471,7 +1472,7 @@ const LEGACY_COLLEGES: College[] = [
     ],
     lastVerified: '2026-11-23',
   },
-  {"id":"chula","slug":"chulalongkorn-university","nameEn":"Chulalongkorn University","type":"research-university","region":"east-southeast-asia","country":"thailand","city":"Bangkok","established":1917,"ranking":{"qs":221},"admissionExams":["English proficiency: IELTS / TOEFL","SAT (required by many international undergraduate programs)","High school transcripts / diploma (undergraduate); bachelor's degree + transcripts (graduate)"],"applicationPlatform":"Direct via university (each international program)","programLevels":["bachelors","masters","phd"],"englishTaught":true,"websiteUrl":"https://www.chula.ac.th/en/","descriptionEn":"Chulalongkorn University is a public research university in Bangkok, Thailand, and the country's oldest institution of higher education, established in 1917. It offers undergraduate, master's and doctoral programs across faculties spanning engineering, medicine, science, arts, law and business, including a range of international (English-taught) programs open to overseas students. Admission requirements, English-proficiency thresholds and tuition for international applicants are set by each individual program and should be verified on the official university website.","courses":["Engineering","Medicine","Science","Commerce and Accountancy (Business)","Arts and Humanities","Law"]},
+  {"id":"chula","slug":"chulalongkorn-university","nameEn":"Chulalongkorn University","type":"research-university","region":"east-southeast-asia","country":"thailand","city":"Bangkok","established":1917,"admissionExams":["English proficiency: IELTS / TOEFL","SAT (required by many international undergraduate programs)","High school transcripts / diploma (undergraduate); bachelor's degree + transcripts (graduate)"],"applicationPlatform":"Direct via university (each international program)","programLevels":["bachelors","masters","phd"],"englishTaught":true,"websiteUrl":"https://www.chula.ac.th/en/","descriptionEn":"Chulalongkorn University is a public research university in Bangkok, Thailand, and the country's oldest institution of higher education, established in 1917. It offers undergraduate, master's and doctoral programs across faculties spanning engineering, medicine, science, arts, law and business, including a range of international (English-taught) programs open to overseas students. Admission requirements, English-proficiency thresholds and tuition for international applicants are set by each individual program and should be verified on the official university website.","courses":["Engineering","Medicine","Science","Commerce and Accountancy (Business)","Arts and Humanities","Law"]},
 /* ==EASTASIA_COLLEGES_END== */
   // ─────────────────────────── USA (20) ───────────────────────────
   {
@@ -1966,7 +1967,7 @@ const LEGACY_COLLEGES: College[] = [
     state: 'New Jersey',
     established: 1746,
     establishmentLabel: 'Chartered',
-    admissionExams: ['SAT / ACT (test-optional for fall 2027 entry; required from the 2027-28 admission cycle)', 'TOEFL / IELTS Academic / Duolingo / PTE Academic (English proficiency for applicants who are not exempt)'],
+    admissionExams: ['SAT / ACT (optional for fall 2027 entry; required for fall 2028 entry, with an exception for active military personnel)', 'TOEFL / IELTS Academic / Duolingo / PTE Academic (English proficiency for applicants who are not exempt)'],
     programLevels: ['bachelors', 'masters', 'phd'],
     websiteUrl: 'https://www.princeton.edu',
     descriptionEn:
@@ -1998,7 +1999,7 @@ const LEGACY_COLLEGES: College[] = [
       {
         audience: 'domestic',
         level: 'undergraduate',
-        text: 'First-year applicants apply online through the Common Application and also submit the Princeton-specific questions and a graded written paper. SAT or ACT scores are optional for fall 2027 entry; testing is required again for fall 2028 entry.',
+        text: 'First-year applicants apply online through the Common Application and also submit the Princeton-specific questions and a graded written paper. Check Princeton’s separate testing policy for your entry year.',
         sourceUrl: 'https://admission.princeton.edu/apply/application-checklist',
       },
       {
@@ -2022,7 +2023,8 @@ const LEGACY_COLLEGES: College[] = [
       {
         url: 'https://admission.princeton.edu/apply/standardized-testing',
         label: 'Standardized Testing',
-        readOn: '2026-11-23',
+        readOn: '2026-11-26',
+        section: 'admission-tests',
       },
       {
         url: 'https://admission.princeton.edu/apply/international-students',
@@ -2894,8 +2896,9 @@ const LEGACY_COLLEGES: College[] = [
       {
         audience: 'international',
         level: 'undergraduate',
-        text: 'Applicants who require a visa to study in the United States, or who will graduate from a high school outside the United States, apply as international applicants and can show English proficiency with TOEFL, IELTS or the Duolingo English Test, among other listed ways.',
-        sourceUrl: 'https://admissions.berkeley.edu/apply-to-berkeley/international-students/requirements-for-international-students/',
+        text: 'Applicants who need a visa to study in the United States should follow Berkeley’s international instructions. Berkeley treats U.S. citizens and permanent residents finishing high school abroad as domestic applicants with foreign credentials. Check the first-year requirements for how to demonstrate English proficiency.',
+        sourceUrl: 'https://admissions.berkeley.edu/apply-to-berkeley/international-students/',
+        readOn: '2026-11-26',
       },
       {
         audience: 'domestic',
@@ -2941,6 +2944,7 @@ const LEGACY_COLLEGES: College[] = [
         label: 'Office of Undergraduate Admissions — First-Year Policies (test-free)',
         readOn: '2026-11-24',
       },
+      { url: 'https://admissions.berkeley.edu/apply-to-berkeley/international-students/', label: 'Applicant classification and foreign school credentials', readOn: '2026-11-26' },
     ],
     lastVerified: '2026-11-24',
     contentUpdated: '2026-11-26',
@@ -2955,7 +2959,7 @@ const LEGACY_COLLEGES: College[] = [
     country: 'usa',
     city: 'Los Angeles',
     state: 'California',
-    admissionExams: ['SAT / ACT (not considered for admission or scholarship purposes)', 'TOEFL / IELTS / Duolingo English Test (undergraduate applicants with less than three years of instruction in English)', 'TOEFL iBT / IELTS Academic (graduate applicants who do not hold a degree from an institution where English is the sole language of instruction)'],
+    admissionExams: ['SAT / ACT (not considered for admission or scholarship purposes)', 'TOEFL / IELTS / Duolingo English Test (undergraduate English proficiency, depending on secondary schooling)', 'TOEFL iBT / IELTS Academic (graduate applicants who do not hold a degree from an institution where English is the sole language of instruction)'],
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
     websiteUrl: 'https://www.ucla.edu',
     descriptionEn:
@@ -3018,7 +3022,7 @@ const LEGACY_COLLEGES: College[] = [
       {
         audience: 'international',
         level: 'undergraduate',
-        text: 'International applicants with less than three years of instruction in English demonstrate English proficiency with the TOEFL, the IELTS or the Duolingo English Test.',
+        text: 'UCLA says applicants whose secondary schooling was entirely in English meet its undergraduate English requirement. If some or all secondary schooling was in a country where English was not the language of instruction, UCLA requires proof of proficiency for applicants with under three years of instruction in English. Check its international admissions page.',
         sourceUrl: 'https://admission.ucla.edu/apply/international-applicants',
       },
       {
@@ -3053,7 +3057,8 @@ const LEGACY_COLLEGES: College[] = [
       {
         url: 'https://admission.ucla.edu/apply/international-applicants',
         label: 'UCLA Undergraduate Admission — International Applicants',
-        readOn: '2026-11-24',
+        readOn: '2026-11-26',
+        section: 'admission-tests',
       },
       {
         url: 'https://admission.ucla.edu/apply',
@@ -4366,7 +4371,6 @@ const LEGACY_COLLEGES: College[] = [
     city: 'Oxford',
     state: 'England',
     established: 1096,
-    ranking: { qs: 3 },
     // 2027 entry (ox.ac.uk admissions tests page, read 30 Sep 2026): UCAT for
     // Medicine and Graduate-entry Medicine, LNAT for Law, and the UAT-UK tests —
     // ESAT, TMUA or TARA — for other listed courses; not every course has a test.
@@ -4384,24 +4388,134 @@ const LEGACY_COLLEGES: College[] = [
     id: 'cambridge',
     slug: 'university-of-cambridge',
     nameEn: 'University of Cambridge',
-    type: 'research-university',
+    type: 'public-university',
+    category: 'public-research-university',
     region: 'uk-ireland',
     country: 'uk',
     city: 'Cambridge',
     state: 'England',
     established: 1209,
-    ranking: { qs: 5 },
-    // 2027 entry (undergraduate.study.cam.ac.uk admission tests and STEP pages,
-    // read 30 Sep 2026): UCAT for Medicine, LNAT for Law, ESAT or TMUA for the
-    // courses that set them; STEP is part of almost all Mathematics offers.
+    // 2027 entry (undergraduate.study.cam.ac.uk admission tests and STEP pages):
+    // UCAT for Medicine, LNAT for Law, ESAT or TMUA for the courses that set them;
+    // STEP is part of almost all Mathematics offers.
     admissionExams: ['A-Levels / IB', 'UCAT (Medicine)', 'LNAT (Law)', 'ESAT / TMUA (by course)', 'STEP (Mathematics offers)', 'IELTS', 'TOEFL'],
-    applicationPlatform: 'UCAS + My Cambridge Application',
+    applicationPlatform: 'UCAS + My Cambridge Application (undergraduate); Applicant Portal (postgraduate)',
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: true,
     websiteUrl: 'https://www.cam.ac.uk',
     descriptionEn:
-      'Cambridge\'s 29 undergraduate colleges house and support undergraduates and provide supervisions (Cambridge\'s equivalent of Oxford\'s tutorials). The Mathematical Tripos and Natural Sciences Tripos are particularly famous. Interviews held in December.',
-    courses: ['Mathematics', 'Natural Sciences', 'Engineering', 'Computer Science', 'Economics'],
+      'University of Cambridge is a public research university in Cambridge, England, UK, established in 1209.',
+    courses: [],
+    organisation: [
+      {
+        name: 'School of Arts and Humanities',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://www.cam.ac.uk/colleges-and-departments/department-a-z',
+      },
+      {
+        name: 'Faculty of Architecture and History of Art',
+        specialization: 'architecture-design',
+        sourceUrl: 'https://www.cam.ac.uk/colleges-and-departments/department-a-z',
+      },
+      {
+        name: 'School of the Humanities and Social Sciences',
+        specialization: 'social-sciences',
+        sourceUrl: 'https://www.cam.ac.uk/colleges-and-departments/department-a-z',
+      },
+      {
+        name: 'Faculty of Education',
+        specialization: 'education',
+        sourceUrl: 'https://www.cam.ac.uk/colleges-and-departments/department-a-z',
+      },
+      {
+        name: 'Faculty of Law',
+        specialization: 'law',
+        sourceUrl: 'https://www.cam.ac.uk/colleges-and-departments/department-a-z',
+      },
+      {
+        name: 'School of the Biological Sciences',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.cam.ac.uk/colleges-and-departments/department-a-z',
+      },
+      {
+        name: 'Faculty of Mathematics',
+        specialization: 'mathematics',
+        sourceUrl: 'https://www.cam.ac.uk/colleges-and-departments/department-a-z',
+      },
+      {
+        name: 'School of Clinical Medicine',
+        specialization: 'medicine-health',
+        sourceUrl: 'https://www.cam.ac.uk/colleges-and-departments/department-a-z',
+      },
+      {
+        name: 'Department of Engineering (School of Technology)',
+        specialization: 'engineering',
+        sourceUrl: 'https://www.cam.ac.uk/colleges-and-departments/department-a-z',
+      },
+      {
+        name: 'Department of Computer Science and Technology',
+        specialization: 'computing',
+        sourceUrl: 'https://www.cam.ac.uk/colleges-and-departments/department-a-z',
+      },
+      {
+        name: 'Cambridge Judge Business School',
+        specialization: 'business',
+        sourceUrl: 'https://www.cam.ac.uk/colleges-and-departments/department-a-z',
+      },
+    ],
+    applyLines: [
+      {
+        audience: 'domestic',
+        level: 'undergraduate',
+        text: 'UK undergraduate applicants submit a UCAS application by the October Cambridge deadline, complete the My Cambridge Application questionnaire, and sit any required admissions assessment before college interviews.',
+        sourceUrl: 'https://www.cst.cam.ac.uk/admissions/undergraduate',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'domestic',
+        level: 'postgraduate',
+        text: 'UK postgraduate taught and research applicants apply directly online to the University of Cambridge by the course and funding deadlines.',
+        sourceUrl: 'https://www.cst.cam.ac.uk/admissions/postgraduate',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'international',
+        level: 'undergraduate',
+        text: 'International undergraduate applicants apply through UCAS by the October deadline, submit the My Cambridge Application form, and meet course-specific admissions test and English requirements.',
+        sourceUrl: 'https://www.cst.cam.ac.uk/admissions/undergraduate',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'international',
+        level: 'postgraduate',
+        text: 'International postgraduate applicants apply directly through Cambridge’s online postgraduate application system, providing transcripts, references, and English proficiency evidence where required.',
+        sourceUrl: 'https://www.cst.cam.ac.uk/admissions/postgraduate',
+        readOn: '2026-11-29',
+      },
+    ],
+    sources: [
+      {
+        url: 'https://www.cam.ac.uk/about-the-university/history',
+        label: 'History (Established in 1209) — University of Cambridge',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.cam.ac.uk/colleges-and-departments/department-a-z',
+        label: 'Schools, Faculties and Departments A–Z — University of Cambridge',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.cst.cam.ac.uk/admissions/undergraduate',
+        label: 'Undergraduate admissions — Department of Computer Science and Technology, Cambridge',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.cst.cam.ac.uk/admissions/postgraduate',
+        label: 'Postgraduate admissions — Department of Computer Science and Technology, Cambridge',
+        readOn: '2026-11-29',
+      },
+    ],
+    lastVerified: '2026-11-29',
   },
   {
     id: 'imperial',
@@ -4515,14 +4629,13 @@ const LEGACY_COLLEGES: College[] = [
     city: 'London',
     state: 'England',
     established: 1826,
-    ranking: { qs: 9 },
     admissionExams: ['A-Levels / IB', 'IELTS', 'TOEFL'],
     applicationPlatform: 'UCAS',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
     englishTaught: true,
     websiteUrl: 'https://www.ucl.ac.uk',
     descriptionEn:
-      'UCL is the largest constituent college of the University of London by enrolment and was the first English university to admit students regardless of religion. Wide subject coverage and a central Bloomsbury location.',
+      'UCL is a multidisciplinary public research university in Bloomsbury, central London, and a constituent college of the University of London, offering undergraduate, master\'s, and doctoral programmes across the sciences, engineering, medicine, architecture, law, and the humanities.',
     courses: ['Computer Science', 'Architecture (Bartlett)', 'Economics', 'Medicine', 'Law'],
   },
   {
@@ -5402,20 +5515,133 @@ const LEGACY_COLLEGES: College[] = [
     id: 'university-college-dublin',
     slug: 'university-college-dublin',
     nameEn: 'University College Dublin',
-    type: 'research-university',
+    type: 'public-university',
+    category: 'public-research-university',
     region: 'uk-ireland',
     country: 'ireland',
     city: 'Dublin',
     established: 1854,
-    ranking: { qs: 126 },
-    admissionExams: ['A-Levels / IB / Leaving Cert', 'IELTS', 'TOEFL'],
-    applicationPlatform: 'CAO (Ireland) / direct (non-EU)',
+    admissionExams: ['Irish Leaving Certificate / A-Levels / IB', 'HPAT-Ireland (Medicine)', 'IELTS', 'TOEFL'],
+    applicationPlatform: 'CAO (Irish & EU undergraduate); UCD Online Applications (non-EU & graduate)',
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: true,
     websiteUrl: 'https://www.ucd.ie',
     descriptionEn:
-      'Ireland\'s largest university with strong programs in business (Smurfit School), engineering, and veterinary medicine. Located on a 133-hectare campus in Belfield, south Dublin.',
-    courses: ['Business (Smurfit)', 'Engineering', 'Veterinary Medicine', 'Computer Science'],
+      'University College Dublin is a public research university in Dublin, Ireland, established in 1854.',
+    courses: [],
+    organisation: [
+      {
+        name: 'UCD College of Arts and Humanities',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://www.ucd.ie/collegesandschools/',
+      },
+      {
+        name: 'UCD College of Business',
+        specialization: 'business',
+        sourceUrl: 'https://www.ucd.ie/collegesandschools/',
+      },
+      {
+        name: 'UCD College of Engineering and Architecture',
+        specialization: 'engineering',
+        sourceUrl: 'https://www.ucd.ie/collegesandschools/',
+      },
+      {
+        name: 'UCD School of Architecture, Planning and Environmental Policy',
+        specialization: 'architecture-design',
+        sourceUrl: 'https://www.ucd.ie/collegesandschools/',
+      },
+      {
+        name: 'UCD College of Health and Agricultural Sciences',
+        specialization: 'medicine-health',
+        sourceUrl: 'https://www.ucd.ie/collegesandschools/',
+      },
+      {
+        name: 'UCD School of Agriculture and Food Science',
+        specialization: 'agriculture-environment',
+        sourceUrl: 'https://www.ucd.ie/collegesandschools/',
+      },
+      {
+        name: 'UCD College of Science',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.ucd.ie/collegesandschools/',
+      },
+      {
+        name: 'UCD School of Computer Science',
+        specialization: 'computing',
+        sourceUrl: 'https://www.ucd.ie/collegesandschools/',
+      },
+      {
+        name: 'UCD School of Mathematics and Statistics',
+        specialization: 'mathematics',
+        sourceUrl: 'https://www.ucd.ie/collegesandschools/',
+      },
+      {
+        name: 'UCD College of Social Sciences and Law',
+        specialization: 'social-sciences',
+        sourceUrl: 'https://www.ucd.ie/collegesandschools/',
+      },
+      {
+        name: 'UCD Sutherland School of Law',
+        specialization: 'law',
+        sourceUrl: 'https://www.ucd.ie/collegesandschools/',
+      },
+      {
+        name: 'UCD School of Education',
+        specialization: 'education',
+        sourceUrl: 'https://www.ucd.ie/collegesandschools/',
+      },
+      {
+        name: 'UCD School of Information and Communication Studies',
+        specialization: 'media-communication',
+        sourceUrl: 'https://www.ucd.ie/collegesandschools/',
+      },
+    ],
+    applyLines: [
+      {
+        audience: 'domestic',
+        level: 'undergraduate',
+        text: 'Irish and EU school-leaver and FET/mature undergraduate applicants apply to University College Dublin through the Central Applications Office (CAO).',
+        sourceUrl: 'https://www.ucd.ie/registry/prospectivestudents/admissions/',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'domestic',
+        level: 'postgraduate',
+        text: 'Graduate taught and research applicants apply directly online through UCD Applications.',
+        sourceUrl: 'https://www.ucd.ie/registry/prospectivestudents/admissions/',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'international',
+        level: 'all',
+        text: 'Non-EU undergraduate and graduate applicants apply directly online through UCD Global / UCD Applications using country-specific entry and English proficiency criteria.',
+        sourceUrl: 'https://www.ucd.ie/global/study-at-ucd/',
+        readOn: '2026-11-29',
+      },
+    ],
+    sources: [
+      {
+        url: 'https://www.ucd.ie/about-ucd/',
+        label: 'About UCD (Founded in 1854) — University College Dublin',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.ucd.ie/collegesandschools/',
+        label: 'Colleges & Schools — University College Dublin',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.ucd.ie/registry/prospectivestudents/admissions/',
+        label: 'Prospective Students Admissions — UCD Registry',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.ucd.ie/global/study-at-ucd/',
+        label: 'Study at UCD (International) — UCD Global',
+        readOn: '2026-11-29',
+      },
+    ],
+    lastVerified: '2026-11-29',
   },
 
   // ─────────────────────────── Europe (25) ───────────────────────────
@@ -5773,7 +5999,7 @@ const LEGACY_COLLEGES: College[] = [
         sourceUrl: 'https://www.lmu.de/en/about-lmu/structure/faculties/',
       },
       {
-        name: 'Faculty of Philosophy, Philosophy of Science and Religious Studies',
+        name: 'Faculty of Philosophy and Philosophy of Science',
         specialization: 'arts-humanities',
         sourceUrl: 'https://www.lmu.de/en/about-lmu/structure/faculties/',
       },
@@ -5847,6 +6073,7 @@ const LEGACY_COLLEGES: College[] = [
       },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'heidelberg',
@@ -5893,11 +6120,6 @@ const LEGACY_COLLEGES: College[] = [
       },
       {
         name: 'Faculty of Philosophy and Faculty of Modern Languages',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.uni-heidelberg.de/en/institutions/faculties',
-      },
-      {
-        name: 'Faculty of Theology',
         specialization: 'arts-humanities',
         sourceUrl: 'https://www.uni-heidelberg.de/en/institutions/faculties',
       },
@@ -5956,6 +6178,7 @@ const LEGACY_COLLEGES: College[] = [
       },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'sorbonne',
@@ -6332,7 +6555,7 @@ const LEGACY_COLLEGES: College[] = [
     courses: [],
     organisation: [
       {
-        name: 'Humanities and Social Sciences Group (Law, Economics and Business, Social Sciences, Arts, Psychology and Educational Sciences, Philosophy, Theology)',
+        name: 'Humanities and Social Sciences Group',
         specialization: 'social-sciences',
         sourceUrl: 'https://www.kuleuven.be/english/faculties_schools',
       },
@@ -6411,6 +6634,7 @@ const LEGACY_COLLEGES: College[] = [
       },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'kth',
@@ -6650,14 +6874,13 @@ const LEGACY_COLLEGES: College[] = [
     country: 'spain',
     city: 'Madrid',
     established: 1293,
-    ranking: { qs: 191 },
     admissionExams: ['DELE (Spanish) / IELTS / TOEFL'],
     applicationPlatform: 'UNEDasiss / direct',
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: true,
     websiteUrl: 'https://www.ucm.es',
     descriptionEn:
-      'One of the oldest and largest universities in Spain. Most programs in Spanish but a growing number of master\'s programs in English. Public tuition is among the lowest in Western Europe.',
+      'Public research university in Madrid, Spain, with historical origins dating to 1293. Most programmes are taught in Spanish, alongside selected master\'s and bilingual tracks taught in English.',
     courses: ['Law', 'Medicine', 'Economics', 'Communication'],
   },
   {
@@ -6743,81 +6966,505 @@ const LEGACY_COLLEGES: College[] = [
     id: 'uio',
     slug: 'university-of-oslo',
     nameEn: 'University of Oslo',
-    type: 'research-university',
+    type: 'public-university',
+    category: 'public-research-university',
     region: 'europe',
     country: 'norway',
     city: 'Oslo',
     established: 1811,
     ranking: { qs: 131, qsYear: 2027, qsTied: true, the: 118, theYear: 2027, theTied: true },
-    admissionExams: ['The programme page states any language test and the documents it asks for'],
-    applicationPlatform: 'Direct via the university’s international admissions page',
+    admissionExams: ['Norwegian proficiency (Norwegian-taught degrees)', 'IELTS / TOEFL (English-taught Master’s)'],
+    applicationPlatform: 'Samordna opptak (Norwegian-taught undergraduate); Søknadsweb (international & Master’s)',
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: true,
     websiteUrl: 'https://www.uio.no/english/',
     descriptionEn:
-      'The University of Oslo is a public research university in Oslo, founded in 1811. Its facts page lists eight faculties, and it publishes master’s programmes taught entirely in English. QS World University Rankings 2027 places it joint 131st. Times Higher Education World University Rankings 2027 places it joint 118th. Its tuition table, last modified 16 September 2026, gives a separate yearly price for each programme for 2026/2027 and 2027/2028. Those prices apply to applicants with citizenship outside the EU/EEA and Switzerland, and the admission offer states the precise fee. For a single 10-credit course in 2026/2027 the same table lists 24,670–30,330 NOK at bachelor’s level and 34,000–49,170 NOK at master’s level. The master’s admissions page states that applicants outside the EU/EEA and Switzerland apply once a year: the portal opens on 15 October and the deadline is 1 December, for studies that start in August. The university’s 2025 master’s admission news reported 10,755 applicants and 5,363 offers. That count is not an admission chance for a later applicant.',
-    courses: ['Law', 'Economics', 'Dentistry', 'Pharmacy', 'Nutrition', 'Teacher education'],
-    lastVerified: '2026-10-04',
+      'University of Oslo is a public research university in Oslo, Norway, established in 1811.',
+    courses: [],
+    instructionNote: {
+      text: 'UiO offers Master’s programmes and one Bachelor’s programme taught in English; all other Bachelor’s programmes are taught in Norwegian and require documented Norwegian proficiency.',
+      sourceUrl: 'https://www.uio.no/english/studies/admission/',
+      readOn: '2026-11-29',
+    },
+    organisation: [
+      {
+        name: 'Faculty of Humanities',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://www.uio.no/english/about/organisation/',
+      },
+      {
+        name: 'Department of Media and Communication',
+        specialization: 'media-communication',
+        sourceUrl: 'https://www.uio.no/english/about/organisation/',
+      },
+      {
+        name: 'Faculty of Law',
+        specialization: 'law',
+        sourceUrl: 'https://www.uio.no/english/about/organisation/',
+      },
+      {
+        name: 'Faculty of Mathematics and Natural Sciences',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.uio.no/english/about/organisation/',
+      },
+      {
+        name: 'Department of Mathematics',
+        specialization: 'mathematics',
+        sourceUrl: 'https://www.uio.no/english/about/organisation/',
+      },
+      {
+        name: 'Department of Informatics',
+        specialization: 'computing',
+        sourceUrl: 'https://www.uio.no/english/about/organisation/',
+      },
+      {
+        name: 'Department of Technology Systems',
+        specialization: 'engineering',
+        sourceUrl: 'https://www.uio.no/english/about/organisation/',
+      },
+      {
+        name: 'Faculty of Medicine',
+        specialization: 'medicine-health',
+        sourceUrl: 'https://www.uio.no/english/about/organisation/',
+      },
+      {
+        name: 'Faculty of Dentistry',
+        specialization: 'medicine-health',
+        sourceUrl: 'https://www.uio.no/english/about/organisation/',
+      },
+      {
+        name: 'Faculty of Social Sciences',
+        specialization: 'social-sciences',
+        sourceUrl: 'https://www.uio.no/english/about/organisation/',
+      },
+      {
+        name: 'Faculty of Educational Sciences',
+        specialization: 'education',
+        sourceUrl: 'https://www.uio.no/english/about/organisation/',
+      },
+    ],
+    applyLines: [
+      {
+        audience: 'domestic',
+        level: 'all',
+        text: 'Norwegian and Nordic/EU/EEA applicants apply to Norwegian-taught Bachelor’s programmes with documented Norwegian proficiency and to Master’s programmes through Søknadsweb under their citizenship deadline group.',
+        sourceUrl: 'https://www.uio.no/english/studies/admission/',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'international',
+        level: 'all',
+        text: 'Applicants outside the EU/EEA and Switzerland apply online via Søknadsweb in the earlier international admission round and are liable for tuition fees unless exempt.',
+        sourceUrl: 'https://www.uio.no/english/studies/admission/',
+        readOn: '2026-11-29',
+      },
+    ],
+    sources: [
+      {
+        url: 'https://www.uio.no/english/about/facts/',
+        label: 'UiO in numbers and facts (Established 1811) — University of Oslo',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.uio.no/english/about/organisation/',
+        label: 'Units at the University of Oslo — Faculties and departments',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.uio.no/english/studies/admission/',
+        label: 'Admission to the University of Oslo',
+        readOn: '2026-11-29',
+      },
+    ],
+    lastVerified: '2026-11-29',
   },
   {
     id: 'helsinki',
     slug: 'university-of-helsinki',
     nameEn: 'University of Helsinki',
-    type: 'research-university',
+    type: 'public-university',
+    category: 'public-research-university',
     region: 'europe',
     country: 'finland',
     city: 'Helsinki',
     established: 1640,
     ranking: { qs: 123, qsYear: 2027, qsTied: true, the: 118, theYear: 2027, theTied: true },
-    admissionExams: ['The programme page states the language of instruction and the documents it asks for'],
-    applicationPlatform: 'Direct via the university admissions pages',
+    admissionExams: ['Finnish Matriculation / IB / EB or SAT / ACT (English-taught Bachelor’s)', 'IELTS / TOEFL (International Master’s)'],
+    applicationPlatform: 'Studyinfo.fi (Opintopolku)',
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: true,
     websiteUrl: 'https://www.helsinki.fi/en',
     descriptionEn:
-      'The University of Helsinki is a public research university in Helsinki, founded in 1640. The university states that it has 11 faculties on four campuses in Helsinki, and that it offers master’s programmes taught in English and bachelor’s programmes taught in English. QS World University Rankings 2027 places it joint 123rd. Times Higher Education World University Rankings 2027 places it joint 118th. Its tuition page states that fees for master’s programmes in English are 13,000, 15,000 or 18,000 EUR per academic year, depending on the programme, and that the fee for English-language bachelor’s programmes is 13,000 EUR per academic year. Joint programmes may differ. Doctoral students and exchange students are not charged that fee. The same page states a first-year tuition payment deadline of 31 August 2026. The Master’s Programme in English Studies page states a fee of 13,000 EUR per year for non-EU/EEA citizens and an application period of 5 to 19 January 2027 for studies starting in autumn 2027. Other programmes set their own dates. A university news item on the autumn 2026 international master’s round stated 3,739 applicants and that 44% were offered a place. That rate is for that round only.',
-    courses: ['Agricultural Sciences', 'Economics', 'Law', 'English Studies', 'Liberal Arts and Sciences', 'Science'],
-    lastVerified: '2026-10-04',
+      'University of Helsinki is a public research university in Helsinki, Finland, established in 1640.',
+    courses: [],
+    instructionNote: {
+      text: 'Degree programmes are taught in Finnish, Swedish, and English, including English-language Bachelor’s and International Master’s programmes.',
+      sourceUrl: 'https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes',
+      readOn: '2026-11-29',
+    },
+    organisation: [
+      {
+        name: 'Faculty of Agriculture and Forestry',
+        specialization: 'agriculture-environment',
+        sourceUrl: 'https://www.helsinki.fi/en/faculties-and-units',
+      },
+      {
+        name: 'Faculty of Biological and Environmental Sciences',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.helsinki.fi/en/faculties-and-units',
+      },
+      {
+        name: 'Faculty of Educational Sciences',
+        specialization: 'education',
+        sourceUrl: 'https://www.helsinki.fi/en/faculties-and-units',
+      },
+      {
+        name: 'Faculty of Humanities',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://www.helsinki.fi/en/faculties-and-units',
+      },
+      {
+        name: 'Faculty of Law',
+        specialization: 'law',
+        sourceUrl: 'https://www.helsinki.fi/en/faculties-and-units',
+      },
+      {
+        name: 'Faculty of Medicine',
+        specialization: 'medicine-health',
+        sourceUrl: 'https://www.helsinki.fi/en/faculties-and-units',
+      },
+      {
+        name: 'Faculty of Pharmacy',
+        specialization: 'medicine-health',
+        sourceUrl: 'https://www.helsinki.fi/en/faculties-and-units',
+      },
+      {
+        name: 'Faculty of Science',
+        specialization: 'computing',
+        sourceUrl: 'https://www.helsinki.fi/en/faculties-and-units',
+      },
+      {
+        name: 'Faculty of Social Sciences',
+        specialization: 'social-sciences',
+        sourceUrl: 'https://www.helsinki.fi/en/faculties-and-units',
+      },
+      {
+        name: 'Faculty of Veterinary Medicine',
+        specialization: 'medicine-health',
+        sourceUrl: 'https://www.helsinki.fi/en/faculties-and-units',
+      },
+    ],
+    applyLines: [
+      {
+        audience: 'domestic',
+        level: 'all',
+        text: 'Finnish and EU/EEA/Swiss applicants apply through Finland’s national Studyinfo portal for Finnish-, Swedish- or English-taught Bachelor’s (including Admission Group 2 via Finnish matriculation, IB or EB) and Master’s programmes.',
+        sourceUrl: 'https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'international',
+        level: 'all',
+        text: 'Non-EU/EEA applicants apply in January for English-language Bachelor’s (including the SAT/ACT Admission Group 1 route) and International Master’s programmes starting in autumn.',
+        sourceUrl: 'https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes',
+        readOn: '2026-11-29',
+      },
+    ],
+    sources: [
+      {
+        url: 'https://www.helsinki.fi/en/about-us',
+        label: 'About us (Founded in 1640) — University of Helsinki',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.helsinki.fi/en/faculties-and-units',
+        label: 'Faculties and units — University of Helsinki',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes',
+        label: 'Apply to bachelor’s and master’s programmes — University of Helsinki',
+        readOn: '2026-11-29',
+      },
+    ],
+    lastVerified: '2026-11-29',
   },
   {
     id: 'univie',
     slug: 'university-of-vienna',
     nameEn: 'University of Vienna',
-    type: 'research-university',
+    type: 'public-university',
+    category: 'public-research-university',
     region: 'europe',
     country: 'austria',
     city: 'Vienna',
     established: 1365,
     ranking: { qs: 140, qsYear: 2027, qsTied: true, the: 95, theYear: 2027 },
-    admissionExams: ['English B2 or C1 where that English-taught programme requires it', 'German where the programme is taught in German'],
-    applicationPlatform: 'Direct via the university (studieren.univie.ac.at)',
+    admissionExams: ['German proficiency (German-taught degrees)', 'English B2 / C1 (English-taught Master’s)', 'Programme aptitude / entrance test where applicable'],
+    applicationPlatform: 'u:space (studieren.univie.ac.at)',
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: true,
     websiteUrl: 'https://www.univie.ac.at/en/',
     descriptionEn:
-      'The University of Vienna is a public research university in Vienna, founded in 1365. Its about page lists 20 faculties and centres. It publishes master’s programmes taught entirely in English, and many other programmes are taught in German. QS World University Rankings 2027 places it joint 140th. Times Higher Education World University Rankings 2027 places it 95th. Its tuition-amount page states a Students’ Union fee of 26.20 EUR per semester. For EU/EEA and Swiss degree students the tuition on that page is 363.36 EUR per semester, 389.56 EUR with the union fee, and it is remitted during the stipulated programme length plus two tolerance semesters. For other non-EU/EEA degree students the tuition on that page is 726.72 EUR per semester, 752.92 EUR with the union fee, from the first semester, with exceptions that page lists. The master’s deadlines page gives different dates by citizenship and by whether the programme has a selection procedure. For winter semester 2026/27, programmes without a selection procedure list an application period of 22 June to 5 September 2026 for EU/EEA and Swiss citizens and 22 June to 3 August 2026 for other non-EU/EEA citizens, and an admission period of 13 July to 31 October 2026. The entrance-exam statistics page lists places and registrations by programme for 2025/26. It does not publish one admission chance for the university.',
-    courses: ['Data Science', 'Computer Science', 'Astronomy', 'Banking and Finance', 'Ecology and Ecosystems', 'Mathematics'],
-    lastVerified: '2026-10-04',
+      'University of Vienna is a public research university in Vienna, Austria, established in 1365.',
+    courses: [],
+    instructionNote: {
+      text: 'Many Bachelor’s and Diploma programmes are taught in German, alongside Master’s and Doctoral programmes taught in English.',
+      sourceUrl: 'https://studieren.univie.ac.at/en/applying-for-a-programme',
+      readOn: '2026-11-29',
+    },
+    organisation: [
+      {
+        name: 'Faculty of Law',
+        specialization: 'law',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Faculty of Business, Economics and Statistics',
+        specialization: 'business',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Faculty of Computer Science',
+        specialization: 'computing',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Faculty of Historical and Cultural Studies',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Faculty of Philological and Cultural Studies',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Faculty of Philosophy and Education',
+        specialization: 'education',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Faculty of Psychology',
+        specialization: 'medicine-health',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Faculty of Social Sciences',
+        specialization: 'social-sciences',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Department of Communication',
+        specialization: 'media-communication',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Faculty of Mathematics',
+        specialization: 'mathematics',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Faculty of Physics',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Faculty of Chemistry',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Faculty of Earth Sciences, Geography and Astronomy',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Faculty of Life Sciences',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Centre for Microbiology and Environmental Systems Science',
+        specialization: 'agriculture-environment',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+      {
+        name: 'Centre for Teacher Education',
+        specialization: 'education',
+        sourceUrl: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+      },
+    ],
+    applyLines: [
+      {
+        audience: 'domestic',
+        level: 'all',
+        text: 'Austrian and EU/EEA/Swiss applicants submit degree applications through u:space within the EU/EEA deadline window (and register earlier if the chosen programme conducts an entrance or aptitude procedure).',
+        sourceUrl: 'https://studieren.univie.ac.at/en/applying-for-a-programme',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'international',
+        level: 'all',
+        text: 'Non-EU/EEA applicants apply online via u:space by the non-EU/EEA deadline for their chosen programme, uploading required translations, legalisations and language certificates.',
+        sourceUrl: 'https://studieren.univie.ac.at/en/applying-for-a-programme',
+        readOn: '2026-11-29',
+      },
+    ],
+    sources: [
+      {
+        url: 'https://www.univie.ac.at/en/about-us/organisation-and-structure',
+        label: 'Organisation and structure — University of Vienna',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://studieren.univie.ac.at/en/applying-for-a-programme',
+        label: 'Applying for a programme — Studying at the University of Vienna',
+        readOn: '2026-11-29',
+      },
+    ],
+    lastVerified: '2026-11-29',
   },
   {
     id: 'uw',
     slug: 'university-of-warsaw',
     nameEn: 'University of Warsaw',
-    type: 'research-university',
+    type: 'public-university',
+    category: 'public-research-university',
     region: 'europe',
     country: 'poland',
     city: 'Warsaw',
     established: 1816,
     ranking: { qs: 289, qsYear: 2027, qsTied: true },
-    admissionExams: ['The admissions page for that programme states the documents and any test it asks for'],
-    applicationPlatform: 'University admissions (rekrutacja.uw.edu.pl)',
+    admissionExams: ['Polish Matura / recognised secondary diploma', 'English / Polish language proficiency by programme'],
+    applicationPlatform: 'Internet Registration of Candidates (irk.uw.edu.pl)',
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: true,
     websiteUrl: 'https://en.uw.edu.pl/',
     descriptionEn:
-      'The University of Warsaw is a public university in Warsaw. A decree of 19 November 1816 founded it, and it opened on 14 May 1818. Its degree-programme page says it offers programmes in the humanities, the social sciences, and the exact and natural sciences, including programmes taught in English. QS World University Rankings 2027 places it joint 289th. Times Higher Education World University Rankings 2027 places it in the 801–1000 band. That band is not a single rank, so no THE number is shown here. The Welcome Point states that tuition differs by the terms of admission, the language of studies and the year of admission, and it links the university’s table of fees for studies in English in 2026/2027. This profile does not copy one programme’s price as the university fee. The admissions office states that deadlines differ by programme and are listed on each programme in IRK. Its schedule for the June–July 2026 round of full-time first-cycle and long-cycle programmes ran from 9 June to 9 July 2026, and it says English-taught programmes may use other dates. A news item using figures from 22 July 2026 reported 38,800 applicants and 76,900 paid applications for 2026/2027, with 17,300 people admitted to first-cycle and integrated master’s programmes and 4,300 to second-cycle programmes. Those counts are not an admission chance.',
-    courses: ['Humanities', 'Social sciences', 'Exact and natural sciences', 'Interdisciplinary programmes'],
-    lastVerified: '2026-10-04',
+      'University of Warsaw is a public research university in Warsaw, Poland, established in 1816.',
+    courses: [],
+    instructionNote: {
+      text: 'Degree programmes are taught in Polish and in English across first-cycle, second-cycle, uniform master’s and doctoral schools.',
+      sourceUrl: 'https://irk.uw.edu.pl/en-gb/',
+      readOn: '2026-11-29',
+    },
+    organisation: [
+      {
+        name: 'Faculty of Applied Linguistics',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Biology',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Chemistry',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Economic Sciences',
+        specialization: 'social-sciences',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Education',
+        specialization: 'education',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Geology',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of History',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Journalism, Information and Book Studies',
+        specialization: 'media-communication',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Law and Administration',
+        specialization: 'law',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Management',
+        specialization: 'business',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Mathematics, Informatics and Mechanics',
+        specialization: 'computing',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Mathematics, Informatics and Mechanics (Mathematics)',
+        specialization: 'mathematics',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Medicine',
+        specialization: 'medicine-health',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Physics',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Political Science and International Studies',
+        specialization: 'social-sciences',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Psychology',
+        specialization: 'social-sciences',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+      {
+        name: 'Faculty of Sociology',
+        specialization: 'social-sciences',
+        sourceUrl: 'https://en.uw.edu.pl/about-university/faculties/',
+      },
+    ],
+    applyLines: [
+      {
+        audience: 'domestic',
+        level: 'all',
+        text: 'Polish and EU/EFTA applicants register and apply online through the University of Warsaw’s Internet Registration of Candidates (IRK) system by each programme’s recruitment schedule.',
+        sourceUrl: 'https://irk.uw.edu.pl/en-gb/',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'international',
+        level: 'all',
+        text: 'International candidates apply online through the IRK recruitment system for first-cycle, second-cycle, long-cycle and Doctoral School programmes, uploading required diploma recognition and language documents.',
+        sourceUrl: 'https://irk.uw.edu.pl/en-gb/',
+        readOn: '2026-11-29',
+      },
+    ],
+    sources: [
+      {
+        url: 'https://en.uw.edu.pl/about-university/faculties/',
+        label: 'Faculties and Doctoral Schools — University of Warsaw',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://irk.uw.edu.pl/en-gb/',
+        label: 'Internet Registration of Candidates (IRK) — University of Warsaw',
+        readOn: '2026-11-29',
+      },
+    ],
+    lastVerified: '2026-11-29',
   },
   {
     id: 'charles',
@@ -6834,28 +7481,110 @@ const LEGACY_COLLEGES: College[] = [
     englishTaught: true,
     websiteUrl: 'https://cuni.cz/UKEN-106.html',
     descriptionEn:
-      'Charles University is in Prague. Its history page states that it was founded in 1348 and became the first studium generale north of the Alps and east of Paris, and that it originally had four faculties: theology, liberal arts, law, and medicine. Its tuition page, last changed 16 February 2026, states that studies in English and in other foreign languages (German, French, or Russian) carry a fee, and that those fees range from 40 EUR to 30,620 EUR per year depending on the programme. That range is not one fee for the university. The same page states that studies in Czech are free of charge unless the student exceeds the standard length of study by more than one year. Its example is General Medicine: a standard length of 6 years, with one further year before a fee is charged.',
+      'Charles University is in Prague. Its history page states that it was founded in 1348 and became the first studium generale north of the Alps and east of Paris, and that its original faculties included liberal arts, law, and medicine. Its tuition page, last changed 16 February 2026, states that studies in English and in other foreign languages (German, French, or Russian) carry a fee, and that those fees range from 40 EUR to 30,620 EUR per year depending on the programme. That range is not one fee for the university. The same page states that studies in Czech are free of charge unless the student exceeds the standard length of study by more than one year. Its example is General Medicine: a standard length of 6 years, with one further year before a fee is charged.',
     courses: ['Programmes in Czech', 'Programmes in English and other foreign languages'],
     lastVerified: '2026-10-04',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'elte',
     slug: 'eotvos-lorand-university',
     nameEn: 'Eötvös Loránd University',
-    type: 'research-university',
+    type: 'public-university',
+    category: 'public-research-university',
     region: 'europe',
     country: 'hungary',
     city: 'Budapest',
     established: 1635,
-    admissionExams: ['English Studies MA: C1 English (TOEFL iBT 95–120 or IELTS 7.0) and an oral entrance exam, for that programme'],
-    applicationPlatform: 'apply.elte.hu',
-    programLevels: ['masters', 'phd'],
+    admissionExams: ['Hungarian Érettségi (Hungarian-taught degrees)', 'IELTS / TOEFL and programme entrance exam (English-taught degrees)'],
+    applicationPlatform: 'Felvi.hu (Hungarian domestic); ELTE Online Application / Stipendium Hungaricum (international)',
+    programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: true,
-    websiteUrl: 'https://www.elte.hu/en/history',
+    websiteUrl: 'https://www.elte.hu/en',
     descriptionEn:
-      'Eötvös Loránd University (ELTE) is in Budapest. Its history page dates the founding documents to 1635 in Nagyszombat (today Trnava). It states that the university moved to Buda in 1777 and from Buda to Pest in 1784, and that in 1950 it took its present name after the physicist Loránd Eötvös. The same page lists nine faculties: Economics, Education and Psychology, Humanities, Informatics, Law, Primary and Pre-School Education, Science, Social Sciences, and the Bárczi Gusztáv Faculty of Special Needs Education. It states that programmes are accredited by the Hungarian Accreditation Board, that course credits are transferable in the European Union, and that 33,000 students are enrolled yearly with 1,800 academic staff. The English Studies MA page states that the language of instruction is English, that the programme is a master’s degree of 4 semesters (2 years) and 120 ECTS in the Faculty of Humanities, and that the tuition fee is 3,500 EUR per semester for both EU/EEA and non-EU/EEA students. On that page, studies start on 1 September 2027 and the application deadline is 31 May 2027. The 3,500 EUR figure is that programme’s semester fee. It is not a yearly fee, and it is not the fee for every programme. The same page asks applicants to that programme for C1 English, listing TOEFL iBT 95–120 or IELTS 7.0, and an oral entrance exam.',
-    courses: ['Economics', 'Education and Psychology', 'Humanities', 'Informatics', 'Law', 'Primary and Pre-School Education', 'Science', 'Social Sciences', 'Special Needs Education'],
-    lastVerified: '2026-10-04',
+      'Eötvös Loránd University is a public research university in Budapest, Hungary, established in 1635.',
+    courses: [],
+    organisation: [
+      {
+        name: 'Faculty of Economics',
+        specialization: 'business',
+        sourceUrl: 'https://www.elte.hu/en/faculties',
+      },
+      {
+        name: 'Faculty of Education and Psychology',
+        specialization: 'education',
+        sourceUrl: 'https://www.elte.hu/en/faculties',
+      },
+      {
+        name: 'Faculty of Humanities',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://www.elte.hu/en/faculties',
+      },
+      {
+        name: 'Faculty of Informatics',
+        specialization: 'computing',
+        sourceUrl: 'https://www.elte.hu/en/faculties',
+      },
+      {
+        name: 'Faculty of Law',
+        specialization: 'law',
+        sourceUrl: 'https://www.elte.hu/en/faculties',
+      },
+      {
+        name: 'Faculty of Primary and Pre-School Education',
+        specialization: 'education',
+        sourceUrl: 'https://www.elte.hu/en/faculties',
+      },
+      {
+        name: 'Faculty of Science',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.elte.hu/en/faculties',
+      },
+      {
+        name: 'Faculty of Social Sciences',
+        specialization: 'social-sciences',
+        sourceUrl: 'https://www.elte.hu/en/faculties',
+      },
+      {
+        name: 'Bárczi Gusztáv Faculty of Special Needs Education',
+        specialization: 'education',
+        sourceUrl: 'https://www.elte.hu/en/faculties',
+      },
+    ],
+    applyLines: [
+      {
+        audience: 'domestic',
+        level: 'all',
+        text: 'Applicants for Hungarian-language state-funded and self-funded programmes apply through Hungary’s central higher-education admission system, while international English-language tracks accept direct online applications.',
+        sourceUrl: 'https://www.elte.hu/en/how-to-apply',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'international',
+        level: 'all',
+        text: 'Self-funded international applicants apply directly via ELTE’s online application system (typically November to April–July by programme), and Stipendium Hungaricum scholarship applicants apply earlier during the November–mid-January window.',
+        sourceUrl: 'https://www.elte.hu/en/how-to-apply',
+        readOn: '2026-11-29',
+      },
+    ],
+    sources: [
+      {
+        url: 'https://www.elte.hu/en/history',
+        label: 'History (Founded in 1635) — Eötvös Loránd University',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.elte.hu/en/faculties',
+        label: 'Faculties — Eötvös Loránd University',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.elte.hu/en/how-to-apply',
+        label: 'How to apply — Eötvös Loránd University',
+        readOn: '2026-11-29',
+      },
+    ],
+    lastVerified: '2026-11-29',
   },
   {
     id: 'ulisboa',
@@ -6899,39 +7628,234 @@ const LEGACY_COLLEGES: College[] = [
     id: 'sofia',
     slug: 'sofia-university',
     nameEn: 'Sofia University St. Kliment Ohridski',
-    type: 'research-university',
+    type: 'public-university',
+    category: 'public-research-university',
     region: 'europe',
     country: 'bulgaria',
     city: 'Sofia',
     established: 1888,
-    admissionExams: ['Each programme page states the documents and any test it asks for'],
-    applicationPlatform: 'Direct via the university',
+    admissionExams: ['Bulgarian Matura / Sofia University entrance exams', 'English / Bulgarian language certificate by programme'],
+    applicationPlatform: 'Direct via Sofia University admissions',
     programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: false,
-    websiteUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/history/academic_history',
+    englishTaught: true,
+    websiteUrl: 'https://www.uni-sofia.bg/index.php/eng',
     descriptionEn:
-      'Sofia University St. Kliment Ohridski is in Sofia. Its academic-history page, last modified 11 December 2012, calls 1 October 1888 the birthdate of Bulgarian university education and says the provisional statute recognised one faculty, History and Philology. The same page states that in 1904 the School was transformed into a University, and that in 1905 it received the name Sofia University St. Kliment Ohridski. The university’s English site lists bachelor’s degree programmes, master’s degree programmes, and PhD students. The history page does not state a current faculty list or a current student count, and it does not state a tuition fee.',
+      'Sofia University St. Kliment Ohridski is a public research university in Sofia, Bulgaria, established in 1888.',
     courses: [],
-    lastVerified: '2026-10-04',
+    instructionNote: {
+      text: 'Sofia University teaches in Bulgarian alongside Bachelor’s and Master’s degree programmes offered in English and other foreign languages.',
+      sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/admission/international_students',
+      readOn: '2026-11-29',
+    },
+    organisation: [
+      {
+        name: 'Faculty of History',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Philosophy',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Classical and Modern Philology',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Slavic Studies',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Law',
+        specialization: 'law',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Education',
+        specialization: 'education',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Educational Studies and the Arts',
+        specialization: 'education',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Journalism and Mass Communication',
+        specialization: 'media-communication',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Economics and Business Administration',
+        specialization: 'business',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Mathematics and Informatics',
+        specialization: 'computing',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Mathematics and Informatics (Mathematics)',
+        specialization: 'mathematics',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Physics',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Chemistry and Pharmacy',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Biology',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Geology and Geography',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+      {
+        name: 'Faculty of Medicine',
+        specialization: 'medicine-health',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+      },
+    ],
+    applyLines: [
+      {
+        audience: 'domestic',
+        level: 'all',
+        text: 'Bulgarian and EU/EEA applicants apply directly to Sofia University under the EU-member admission rules; graduates of non-Bulgarian secondary schools submit a NACID recognition certificate recalculating secondary grades.',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/admission/international_students',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'international',
+        level: 'all',
+        text: 'Non-EU applicants apply under Sofia University’s non-EU international student procedure, submitting legalised and translated diplomas, NACID secondary-education recognition (for first-cycle/integrated degrees), and language certificates.',
+        sourceUrl: 'https://www.uni-sofia.bg/index.php/eng/admission/international_students',
+        readOn: '2026-11-29',
+      },
+    ],
+    sources: [
+      {
+        url: 'https://www.uni-sofia.bg/index.php/eng/the_university/history/academic_history',
+        label: 'Academic History (Founded 1888) — Sofia University St. Kliment Ohridski',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.uni-sofia.bg/index.php/eng/the_university/faculties',
+        label: 'Faculties — Sofia University St. Kliment Ohridski',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.uni-sofia.bg/index.php/eng/admission/international_students',
+        label: 'International Students Admission — Sofia University St. Kliment Ohridski',
+        readOn: '2026-11-29',
+      },
+    ],
+    lastVerified: '2026-11-29',
   },
   {
     id: 'tsu',
     slug: 'tbilisi-state-university',
     nameEn: 'Ivane Javakhishvili Tbilisi State University',
-    type: 'research-university',
+    type: 'public-university',
+    category: 'public-research-university',
     region: 'europe',
     country: 'georgia',
     city: 'Tbilisi',
     established: 1918,
-    admissionExams: ['Each programme page states the documents and any test it asks for'],
-    applicationPlatform: 'Direct via the university',
-    programLevels: ['bachelors', 'masters', 'phd'],
+    admissionExams: [],
+    applicationPlatform: 'Unified National Examinations (NAEC) / TSU International Student Admission',
+    programLevels: ['bachelors', 'masters', 'phd', 'professional'],
     englishTaught: false,
-    websiteUrl: 'https://www.tsu.ge/en/page/%E1%83%A3%E1%83%9C%E1%83%98%E1%83%95%E1%83%94%E1%83%A0%E1%83%A1%E1%83%98%E1%83%A2%E1%83%94%E1%83%A2%E1%83%98%E1%83%A1-%E1%83%A8%E1%83%94%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%91',
+    websiteUrl: 'https://www.tsu.ge/en',
     descriptionEn:
-      'Ivane Javakhishvili Tbilisi State University is in Tbilisi. Its about page states that the first national university in the Caucasus opened in Georgia in 1918, that the university opened its doors on 26 January 1918, and that the commemoration of that opening was later set on 8 February. The same page states that in 1989 the university was renamed after Ivane Javakhishvili. It states that about 22,000 students study in seven faculties, and it names bachelor’s, master’s and doctoral programmes, plus higher vocational education and short- and long-term certification. It also states that it offers short-term courses in English. That is not a statement that its degrees are taught in English. The seven faculties linked on the page are Exact and Natural Sciences, Humanities, Social and Political Sciences, Psychology and Educational Sciences, Economics and Business, Medicine, and Law. The page does not state a tuition fee.',
-    courses: ['Exact and Natural Sciences', 'Humanities', 'Social and Political Sciences', 'Psychology and Educational Sciences', 'Economics and Business', 'Medicine', 'Law'],
-    lastVerified: '2026-10-04',
+      'Ivane Javakhishvili Tbilisi State University is a public research university in Tbilisi, Georgia, established in 1918.',
+    courses: [],
+    instructionNote: {
+      text: 'Delivers degree programmes primarily in Georgian alongside foreign-language (including English-taught) programmes requiring an English proficiency certificate, plus a Georgian language preparatory course.',
+      sourceUrl: 'https://www.tsu.ge/en/international-student/page/Study-at-TSU-1',
+      readOn: '2026-11-29',
+    },
+    organisation: [
+      {
+        name: 'Faculty of Exact and Natural Sciences',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.tsu.ge/en/faculty/%E1%83%96%E1%83%A3%E1%83%A1%E1%83%A2%20%E1%83%93%E1%83%90%20%E1%83%A1%E1%83%90%E1%83%91%E1%83%A3%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%E1%83%9B%E1%83%94%E1%83%A2%E1%83%A7%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%20%E1%83%9B%E1%83%94%E1%83%AA%E1%83%9C%E1%83%98%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%90%E1%83%97%E1%83%90%20%E1%83%A4%E1%83%90%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%94%E1%83%A2%E1%83%98/2',
+      },
+      {
+        name: 'Faculty of Humanities',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://www.tsu.ge/en/faculty/%E1%83%B0%E1%83%A3%E1%83%9B%E1%83%90%E1%83%9C%E1%83%98%E1%83%A2%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%20%E1%83%9B%E1%83%94%E1%83%AA%E1%83%9C%E1%83%98%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%90%E1%83%97%E1%83%90%20%E1%83%A4%E1%83%90%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%94%E1%83%A2%E1%83%98/4',
+      },
+      {
+        name: 'Faculty of Social and Political Sciences',
+        specialization: 'social-sciences',
+        sourceUrl: 'https://www.tsu.ge/en/faculty/%E1%83%A1%E1%83%9D%E1%83%AA%E1%83%98%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%20%E1%83%93%E1%83%90%20%E1%83%9E%E1%83%9D%E1%83%9A%E1%83%98%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%20%E1%83%9B%E1%83%94%E1%83%AA%E1%83%9C%E1%83%98%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%90%E1%83%97%E1%83%90%20%E1%83%A4%E1%83%90%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%94%E1%83%A2%E1%83%98/5',
+      },
+      {
+        name: 'Faculty of Psychology and Educational Sciences',
+        specialization: 'education',
+        sourceUrl: 'https://www.tsu.ge/en/faculty/%E1%83%A4%E1%83%A1%E1%83%98%E1%83%A5%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%98%E1%83%A1%E1%83%90%20%E1%83%93%E1%83%90%20%E1%83%92%E1%83%90%E1%83%9C%E1%83%90%E1%83%97%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%9B%E1%83%94%E1%83%AA%E1%83%9C%E1%83%98%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%90%E1%83%97%E1%83%90%20%E1%83%A4%E1%83%90%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%94%E1%83%A2%E1%83%98/6',
+      },
+      {
+        name: 'Faculty of Economics and Business',
+        specialization: 'business',
+        sourceUrl: 'https://www.tsu.ge/en/faculty/%E1%83%94%E1%83%99%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%9B%E1%83%98%E1%83%99%E1%83%98%E1%83%A1%20%E1%83%93%E1%83%90%20%E1%83%91%E1%83%98%E1%83%96%E1%83%9C%E1%83%94%E1%83%A1%E1%83%98%E1%83%A1%20%E1%83%A4%E1%83%90%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%94%E1%83%A2%E1%83%98/7',
+      },
+      {
+        name: 'Faculty of Medicine',
+        specialization: 'medicine-health',
+        sourceUrl: 'https://www.tsu.ge/en/faculty/%E1%83%9B%E1%83%94%E1%83%93%E1%83%98%E1%83%AA%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1%20%E1%83%A4%E1%83%90%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%94%E1%83%A2%E1%83%98/8',
+      },
+      {
+        name: 'Faculty of Law',
+        specialization: 'law',
+        sourceUrl: 'https://www.tsu.ge/en/faculty/%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98%E1%83%93%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98%20%E1%83%A4%E1%83%90%E1%83%99%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%94%E1%83%A2%E1%83%98/9',
+      },
+    ],
+    applyLines: [
+      {
+        audience: 'domestic',
+        level: 'all',
+        text: 'Georgian domestic applicants enter bachelor’s and master’s programmes through Georgia’s Unified National Examinations and Common Master’s Examination.',
+        sourceUrl: 'https://www.tsu.ge/en/international-student/page/Study-at-TSU-1',
+      },
+      {
+        audience: 'international',
+        level: 'all',
+        text: 'Foreign citizens (and eligible Georgian citizens educated abroad) apply without the Unified National or Common Master’s Examination by submitting documents to TSU, completing any faculty exam or interview (plus an English certificate for English-taught programmes), obtaining credential recognition from the National Center for Educational Quality Enhancement, and enrolling following the Ministry of Education, Science and Youth of Georgia decree.',
+        sourceUrl: 'https://www.tsu.ge/en/international-student/page/Study-at-TSU-1',
+      },
+    ],
+    sources: [
+      {
+        url: 'https://www.tsu.ge/en/page/%E1%83%A3%E1%83%9C%E1%83%98%E1%83%95%E1%83%94%E1%83%A0%E1%83%A1%E1%83%98%E1%83%A2%E1%83%94%E1%83%A2%E1%83%98%E1%83%A1-%E1%83%A8%E1%83%94%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%91',
+        label: 'About the University and History (founded 1918) — Ivane Javakhishvili Tbilisi State University',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.tsu.ge/en/page/university-structure',
+        label: 'University Structure and Faculties — Ivane Javakhishvili Tbilisi State University',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.tsu.ge/en/international-student/page/Study-at-TSU-1',
+        label: 'Study at TSU: Admission Procedures & Required Documents — Ivane Javakhishvili Tbilisi State University',
+        readOn: '2026-11-29',
+      },
+    ],
+    lastVerified: '2026-11-29',
   },
 
   // ─────────────────────────── Australia & NZ (6) ───────────────────────────
@@ -6945,14 +7869,13 @@ const LEGACY_COLLEGES: College[] = [
     city: 'Melbourne',
     state: 'Victoria',
     established: 1853,
-    ranking: { qs: 13 },
     admissionExams: ['IELTS / TOEFL / PTE'],
     applicationPlatform: 'Direct via Melbourne',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
     englishTaught: true,
     websiteUrl: 'https://www.unimelb.edu.au',
     descriptionEn:
-      'Australia\'s top-ranked university. Uses the "Melbourne Model": broad three-year undergraduate degrees followed by specialised graduate study (e.g. JD for law, MD for medicine). A member of the Group of Eight (Go8).',
+      'Public research university in Melbourne, Australia, established in 1853. Uses the "Melbourne Model": broad three-year undergraduate degrees followed by specialised graduate study (such as the JD for law and MD for medicine). A member of the Group of Eight (Go8).',
     courses: ['Commerce', 'Engineering', 'Medicine (Doctor of Medicine)', 'Law (JD)', 'Arts'],
   },
   {
@@ -7384,14 +8307,13 @@ const LEGACY_COLLEGES: College[] = [
     country: 'new-zealand',
     city: 'Dunedin',
     established: 1869,
-    ranking: { qs: 214 },
     admissionExams: ['IELTS / TOEFL / PTE'],
     applicationPlatform: 'Direct via Otago',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
     englishTaught: true,
     websiteUrl: 'https://www.otago.ac.nz',
     descriptionEn:
-      'New Zealand\'s oldest university and the country\'s flagship for medicine and dentistry. Located in Dunedin on the South Island with a strong residential college tradition.',
+      'New Zealand\'s oldest university, founded in 1869 and offering programmes across medicine, dentistry, health sciences, sciences, humanities, and business. Located in Dunedin on the South Island with a residential college system.',
     courses: ['Medicine', 'Dentistry', 'Health Sciences', 'Marine Science'],
   },
 
@@ -7405,7 +8327,6 @@ const LEGACY_COLLEGES: College[] = [
     country: 'russia',
     city: 'Moscow',
     established: 1755,
-    ranking: { qs: 87 },
     admissionExams: ['Russian language test (TORFL) / IELTS / TOEFL for English-taught'],
     // NOT Russia.Study — that is a private consultancy (UniBase), not an official
     // portal. Same correction as lib/regions.ts; see the 2026-06-14 audit-log row.
@@ -7414,7 +8335,7 @@ const LEGACY_COLLEGES: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.msu.ru',
     descriptionEn:
-      'Russia\'s oldest and most prestigious university, founded by Mikhail Lomonosov. Most programs in Russian; an increasing number of English-taught master\'s programs. Open Doors scholarship covers tuition for top international applicants.',
+      'Public research university in Moscow, founded in 1755 and named after Mikhail Lomonosov. Most programmes are taught in Russian, alongside English-taught master\'s tracks; the Open Doors scholarship covers tuition for selected international applicants.',
     courses: ['Mathematics', 'Physics', 'Computer Science', 'International Relations'],
   },
   {
@@ -7424,16 +8345,15 @@ const LEGACY_COLLEGES: College[] = [
     type: 'institute-of-technology',
     region: 'russia',
     country: 'russia',
-    city: 'Dolgoprudny (near Moscow)',
+    city: 'Dolgoprudny',
     established: 1946,
-    ranking: { qs: 350 },
     admissionExams: ['MIPT entrance exam / IELTS / TOEFL'],
     applicationPlatform: 'Direct via MIPT',
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: true,
     websiteUrl: 'https://mipt.ru',
     descriptionEn:
-      'Russia\'s leading institute for physics, mathematics, and theoretical computer science. The "Phystech" tradition combines deep theoretical training with research-lab integration. Several English-taught master\'s in CS, AI, and finance.',
+      'Public institute of technology in Dolgoprudny (Moscow Region) focused on physics, mathematics, and theoretical computer science. The "Phystech" model combines theoretical training with partner research-institute integration, alongside English-taught master\'s tracks.',
     courses: ['Physics', 'Mathematics', 'Computer Science', 'Applied Mathematics'],
   },
   {
@@ -7765,20 +8685,60 @@ const LEGACY_COLLEGES: College[] = [
     id: 'nuu',
     slug: 'national-university-of-uzbekistan',
     nameEn: 'National University of Uzbekistan named after Mirzo Ulugbek',
-    type: 'research-university',
+    type: 'public-university',
+    category: 'public-research-university',
     region: 'russia',
     country: 'uzbekistan',
     city: 'Tashkent',
     established: 1918,
-    admissionExams: ['Each programme page states the documents and any test it asks for'],
-    applicationPlatform: 'Direct via the university',
-    programLevels: [],
+    admissionExams: [],
+    applicationPlatform: 'Study in Uzbekistan portal / daraja.ilmiy.uz (doctoral) / National admissions',
+    programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: false,
-    websiteUrl: 'https://nuu.uz/en/universitet/universitet-tarixi/',
+    websiteUrl: 'https://nuu.uz/en/',
     descriptionEn:
-      'The National University of Uzbekistan named after Mirzo Ulugbek is a state university. Its English history page states that it was founded in 1918, and that the page’s own figure for specialists trained since then is about 200,000. Its props page gives the name in that form, writes the city as Toshkent, and gives the postal address as 100174, Tashkent city, Almazar district, University street, house 4. The history page writes the district as Almazor. This profile does not copy a ranking, a bank detail, or a tuition fee from those pages.',
+      'National University of Uzbekistan named after Mirzo Ulugbek is a public research university in Tashkent, Uzbekistan, established in 1918.',
     courses: [],
-    lastVerified: '2026-10-04',
+    organisation: [
+      { name: 'Mathematics', specialization: 'mathematics', sourceUrl: 'https://nuu.uz/en/fakultet-va-kafedralar/' },
+      { name: 'Applied Mathematics and Intelligent Technologies faculty', specialization: 'computing', sourceUrl: 'https://nuu.uz/en/fakultet-va-kafedralar/' },
+      { name: 'Physics', specialization: 'natural-sciences', sourceUrl: 'https://nuu.uz/en/fakultet-va-kafedralar/' },
+      { name: 'Chemistry', specialization: 'natural-sciences', sourceUrl: 'https://nuu.uz/en/fakultet-va-kafedralar/' },
+      { name: 'Biology and Ecology', specialization: 'agriculture-environment', sourceUrl: 'https://nuu.uz/en/fakultet-va-kafedralar/' },
+      { name: 'Geology and Engineering Geology', specialization: 'engineering', sourceUrl: 'https://nuu.uz/en/fakultet-va-kafedralar/' },
+      { name: 'Geography and geoinformation systems', specialization: 'natural-sciences', sourceUrl: 'https://nuu.uz/en/fakultet-va-kafedralar/' },
+      { name: 'Economy', specialization: 'business', sourceUrl: 'https://nuu.uz/en/fakultet-va-kafedralar/' },
+      { name: 'History', specialization: 'arts-humanities', sourceUrl: 'https://nuu.uz/en/fakultet-va-kafedralar/' },
+      { name: 'Social studies', specialization: 'social-sciences', sourceUrl: 'https://nuu.uz/en/fakultet-va-kafedralar/' },
+      { name: 'Foreign philology', specialization: 'arts-humanities', sourceUrl: 'https://nuu.uz/en/fakultet-va-kafedralar/' },
+      { name: 'Journalism and uzbek philology', specialization: 'media-communication', sourceUrl: 'https://nuu.uz/en/fakultet-va-kafedralar/' },
+    ],
+    applyLines: [
+      {
+        audience: 'international',
+        level: 'all',
+        text: 'Foreign citizens review degree programmes, contract tuition details, student housing, and visa rules via NUU’s profile on the official Study in Uzbekistan portal, and register for PhD or DSc doctoral admission through daraja.ilmiy.uz.',
+        sourceUrl: 'https://nuu.uz/en/study-in-uzbekistan/',
+      },
+    ],
+    sources: [
+      {
+        url: 'https://nuu.uz/en/universitet/universitet-tarixi/',
+        label: 'University history (founded 1918) — National University of Uzbekistan',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://nuu.uz/en/fakultet-va-kafedralar/',
+        label: 'Faculties and academic departments — National University of Uzbekistan',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://nuu.uz/en/study-in-uzbekistan/',
+        label: 'Study in Uzbekistan and foreign doctoral (daraja.ilmiy.uz) guidance — National University of Uzbekistan',
+        readOn: '2026-11-29',
+      },
+    ],
+    lastVerified: '2026-11-29',
   },
   {
     id: 'knu',
@@ -8123,7 +9083,6 @@ const LEGACY_COLLEGES: College[] = [
     country: 'qatar',
     city: 'Doha',
     established: 1973,
-    ranking: { qs: 173 },
     admissionExams: ['SAT / IELTS / TOEFL'],
     applicationPlatform: 'Direct via QU',
     programLevels: ['bachelors', 'masters', 'phd'],
@@ -9182,7 +10141,7 @@ const LEGACY_COLLEGES: College[] = [
         audience: 'domestic',
         level: 'undergraduate',
         text: 'Undergraduate admissions to B.Tech. and B.S. degree programmes are through the Joint Entrance Examination (JEE Advanced).',
-        sourceUrl: 'https://www.iitk.ac.in/oir/academics',
+        sourceUrl: 'https://www.iitk.ac.in/admissions',
       },
       {
         audience: 'domestic',
@@ -9209,6 +10168,11 @@ const LEGACY_COLLEGES: College[] = [
         readOn: '2026-11-21',
       },
       {
+        url: 'https://www.iitk.ac.in/admissions',
+        label: 'Admissions — IIT Kanpur',
+        readOn: '2026-11-28',
+      },
+      {
         url: 'https://www.iitk.ac.in/doaa/pgadmission/',
         label: 'Dean of Academic Affairs — PG Admissions',
         readOn: '2026-11-21',
@@ -9220,6 +10184,7 @@ const LEGACY_COLLEGES: College[] = [
       },
     ],
     lastVerified: '2026-11-21',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'iit-kharagpur',
@@ -10314,21 +11279,126 @@ const LEGACY_COLLEGES: College[] = [
     id: 'durham',
     slug: 'durham-university',
     nameEn: 'Durham University',
-    type: 'research-university',
+    type: 'public-university',
+    category: 'public-research-university',
     region: 'uk-ireland',
     country: 'uk',
     city: 'Durham',
     state: 'England',
     established: 1832,
-    ranking: { qs: 94 },
-    admissionExams: ['A-Levels / IB', 'IELTS / TOEFL (international applicants)', 'LNAT (law)'],
-    applicationPlatform: 'UCAS (undergraduate); direct via university (postgraduate)',
+    admissionExams: ['A-Levels / IB', 'LNAT (Law)', 'TMUA (selected Mathematics / Computer Science offers)', 'IELTS / TOEFL (international applicants)'],
+    applicationPlatform: 'UCAS (undergraduate); Durham Postgraduate Portal (postgraduate)',
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: true,
     websiteUrl: 'https://www.durham.ac.uk/',
     descriptionEn:
-      'Durham University is a collegiate public research university in Durham, England, established by Act of Parliament in 1832. A member of the Russell Group of research-intensive UK universities, it organises teaching and research across faculties spanning the sciences, social sciences and health, arts and humanities, and business, and includes Durham Law School and the School of Government and International Affairs. It offers undergraduate, taught and research master\'s, and doctoral programmes, with a collegiate system of residential colleges.',
-    courses: ['Law (LLB)', 'Natural Sciences', 'Business and Management', 'International Relations / Government', 'Engineering', 'History'],
+      'Durham University is a public research university in Durham, England, UK, established in 1832.',
+    courses: [],
+    organisation: [
+      {
+        name: 'Durham University Business School',
+        specialization: 'business',
+        sourceUrl: 'https://www.durham.ac.uk/departments/academic/',
+      },
+      {
+        name: 'Faculty of Arts and Humanities',
+        specialization: 'arts-humanities',
+        sourceUrl: 'https://www.durham.ac.uk/departments/academic/',
+      },
+      {
+        name: 'Faculty of Science',
+        specialization: 'natural-sciences',
+        sourceUrl: 'https://www.durham.ac.uk/departments/academic/',
+      },
+      {
+        name: 'Department of Computer Science',
+        specialization: 'computing',
+        sourceUrl: 'https://www.durham.ac.uk/departments/academic/',
+      },
+      {
+        name: 'Department of Engineering',
+        specialization: 'engineering',
+        sourceUrl: 'https://www.durham.ac.uk/departments/academic/',
+      },
+      {
+        name: 'Department of Mathematical Sciences',
+        specialization: 'mathematics',
+        sourceUrl: 'https://www.durham.ac.uk/departments/academic/',
+      },
+      {
+        name: 'Faculty of Social Sciences',
+        specialization: 'social-sciences',
+        sourceUrl: 'https://www.durham.ac.uk/departments/academic/',
+      },
+      {
+        name: 'Durham Law School',
+        specialization: 'law',
+        sourceUrl: 'https://www.durham.ac.uk/departments/academic/',
+      },
+      {
+        name: 'School of Education',
+        specialization: 'education',
+        sourceUrl: 'https://www.durham.ac.uk/departments/academic/',
+      },
+    ],
+    applyLines: [
+      {
+        audience: 'domestic',
+        level: 'undergraduate',
+        text: 'UK undergraduate applicants apply through UCAS (institution code D86) by the January UCAS Equal Consideration Date (or October for Oxford/Cambridge-deadline pathways where applicable).',
+        sourceUrl: 'https://www.durham.ac.uk/study/undergraduate/how-to-apply/',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'domestic',
+        level: 'postgraduate',
+        text: 'UK applicants for postgraduate taught and research degrees apply directly online through Durham University’s postgraduate application portal.',
+        sourceUrl: 'https://www.durham.ac.uk/study/postgraduate/',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'international',
+        level: 'undergraduate',
+        text: 'International undergraduate applicants apply via UCAS (code D86), checking Durham’s country-specific qualification tables and English language requirements.',
+        sourceUrl: 'https://www.durham.ac.uk/study/international/',
+        readOn: '2026-11-29',
+      },
+      {
+        audience: 'international',
+        level: 'postgraduate',
+        text: 'International postgraduate taught and research applicants apply directly via Durham’s online portal and submit academic transcripts and English proficiency evidence.',
+        sourceUrl: 'https://www.durham.ac.uk/study/postgraduate/',
+        readOn: '2026-11-29',
+      },
+    ],
+    sources: [
+      {
+        url: 'https://www.durham.ac.uk/about-us/',
+        label: 'About us — Durham University',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.durham.ac.uk/departments/academic/',
+        label: 'Our Faculties, Schools and Academic Departments — Durham University',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.durham.ac.uk/study/undergraduate/how-to-apply/',
+        label: 'Undergraduate: How to Apply — Durham University',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.durham.ac.uk/study/postgraduate/',
+        label: 'Postgraduate study — Durham University',
+        readOn: '2026-11-29',
+      },
+      {
+        url: 'https://www.durham.ac.uk/study/international/',
+        label: 'International study — Durham University',
+        readOn: '2026-11-29',
+      },
+    ],
+    lastVerified: '2026-11-29',
   },
   {
     id: 'birmingham',
@@ -10843,6 +11913,7 @@ export const COLLEGES: College[] = [
   ...LEGACY_COLLEGES,
   ...USA_BATCH,
   ...INDIA_BATCH,
+  ...INDIA_STATE_COVERAGE_BATCH,
   ...AUSTRALIA_NZ_BATCH,
   ...UK_IRELAND_BATCH,
   ...EUROPE_BATCH,

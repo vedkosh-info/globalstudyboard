@@ -502,3 +502,13 @@ hr {
 .gsb-src a:hover {
   color: #0F3F23;
 }
+
+/* Region flag wrapper (components/RegionFlag.tsx). One short class instead of
+   the same six utilities repeated on every flag — a page can carry 20+ flags,
+   and each class string is paid for in both the HTML and the RSC payload. In
+   `@layer components` so the size/spacing utilities a caller passes still win. */
+@layer components {
+  .gsb-flag {
+    @apply inline-flex shrink-0 overflow-hidden rounded-[3px] align-[-0.15em] shadow-[inset_0_0_0_1px_rgba(0,0,0,0.08)];
+  }
+}

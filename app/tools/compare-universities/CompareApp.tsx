@@ -2087,7 +2087,7 @@ function NoteCell({ entry, onSave }: { entry: CompareEntry; onSave: (note: strin
         onBlur={() => void save()}
         maxLength={COMPARE_LIMITS.note}
         className={`${INPUT} h-9 min-w-0 text-sm`}
-        placeholder="e.g. strong AI lab, far from family"
+        placeholder="e.g. strong research labs, far from family"
       />
       {dirty ? (
         <button type="submit" className={`${BTN_GHOST} h-8 text-xs`}>

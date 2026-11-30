@@ -2,6 +2,9 @@ import type { MetadataRoute } from 'next';
 import { REGIONS, REGION_SLUGS, matchesRegion, type RegionSlug } from '@/lib/regions';
 import { ENTRANCE_EXAMS, examModified } from '@/lib/admission-guides';
 import { COLLEGES, collegeModified } from '@/lib/colleges';
+import { SPECIALIZATIONS } from '@/lib/college-taxonomy';
+import { collegesForField, fieldsForRegion, fieldHref, regionFieldHref } from '@/lib/fields';
+import { calendarHref } from '@/lib/admissions-calendar';
 import { placeHref, publishedPlaces } from '@/lib/college-places';
 import { GUIDES, guideModified } from '@/lib/guides';
 import { TOPICS } from '@/lib/topics';
@@ -67,6 +70,9 @@ const STATIC_PATHS = [
   '/exams',
   '/guides',
   '/topics',
+  '/fields',
+  ...SPECIALIZATIONS.map((field) => fieldHref(field)),
+  '/calendar',
   '/scholarships',
   '/ask',
   '/tools',
@@ -95,6 +101,7 @@ export function sitemapEntries(id: SitemapId): MetadataRoute.Sitemap {
         const newest = regionGuides.reduce((acc, g) => later(acc, guideModified(g)), SITE_LASTMOD);
         return [
           { url: `${BASE}/regions/${r.slug}`, lastModified: newest },
+          { url: `${BASE}${calendarHref(r.slug)}`, lastModified: SITE_LASTMOD },
           ...REGION_CATEGORIES.map((cat) => ({
             url: `${BASE}${regionCategoryPath(r.slug, cat)}`,
             lastModified: newest,
@@ -115,6 +122,13 @@ export function sitemapEntries(id: SitemapId): MetadataRoute.Sitemap {
               url: `${BASE}/regions/${t.region}/track/${t.slug}`,
               lastModified: newest,
             })),
+          ...fieldsForRegion(r.slug).map((entry) => ({
+            url: `${BASE}${regionFieldHref(r.slug, entry.field)}`,
+            lastModified: collegesForField(entry.field, r.slug).reduce((acc, c) => {
+              const mod = collegeModified(c);
+              return mod ? later(acc, mod) : acc;
+            }, SITE_LASTMOD),
+          })),
         ];
       });
 

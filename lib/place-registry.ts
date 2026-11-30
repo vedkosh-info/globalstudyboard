@@ -303,3 +303,38 @@ export const USA_CENSUS_REGIONS: readonly { label: string; subdivisions: readonl
 
 /** Minimum university profiles before a place gets its own page. */
 export const MIN_PLACE_PROFILES = 3;
+
+/**
+ * Reviewed place-to-exam map (docs/GLOBAL_COLLEGE_DIRECTORY_ARCHITECTURE.md §5.4).
+ * Keys are either `${country}:${subdivisionSlug}` (for state/nation/province pages)
+ * or `${country}` (for country pages in multi-country destinations).
+ * Nothing is inferred; scripts/check-places.ts verifies every key and exam slug.
+ */
+export const PLACE_EXAM_SLUGS: Readonly<Record<string, readonly string[]>> = {
+  // Indian state-level common entrance examinations
+  'india:andhra-pradesh': ['ap-eapcet'],
+  'india:gujarat': ['gujcet'],
+  'india:karnataka': ['kcet', 'comedk-uget'],
+  'india:kerala': ['keam'],
+  'india:maharashtra': ['mht-cet'],
+  'india:telangana': ['ts-eamcet'],
+  'india:west-bengal': ['wbjee'],
+
+  // Canadian provincial admission & language tests
+  'canada:quebec': ['tef-canada', 'dat-canada', 'casper'],
+
+  // UK nation & country-level admission & proficiency tests in multi-country destinations
+  'uk:scotland': ['scottish-highers', 'ucat', 'lnat'],
+  uk: ['a-levels', 'scottish-highers', 'ucat', 'lnat', 'esat', 'tmua', 'tara', 'step'],
+  ireland: ['hpat', 'gamsat'],
+  germany: ['testas', 'testdaf'],
+  australia: ['ucat-anz', 'gamsat'],
+  'new-zealand': ['ucat-anz'],
+  russia: ['torfl'],
+  uae: ['emsat'],
+  'hong-kong': ['hkdse'],
+  japan: ['eju', 'jlpt'],
+  'south-korea': ['topik'],
+  china: ['hsk'],
+  philippines: ['nmat-philippines'],
+};

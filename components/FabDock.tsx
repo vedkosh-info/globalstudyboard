@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type MouseEvent as ReactMouseEvent } from 'react';
 import { usePathname } from 'next/navigation';
-import { Sparkles, X, ChevronUp, Clock, Smartphone, MessageSquarePlus, Bug, Wrench } from 'lucide-react';
+import { LayoutGrid, X, ChevronUp, Clock, Smartphone, MessageSquarePlus, Bug, Wrench } from 'lucide-react';
 import GetAppButton from '@/components/GetAppButton';
 import ToolsEntranceLink from '@/components/ToolsEntranceLink';
 import FeedbackButton from '@/components/FeedbackButton';
@@ -199,7 +199,7 @@ export default function FabDock() {
         aria-controls={open ? 'gsb-dock-actions' : undefined}
         {...{ [FEEDBACK_RETURN]: '' }}
       >
-        {open ? <X size={22} aria-hidden="true" /> : <Sparkles size={20} aria-hidden="true" />}
+        {open ? <X size={22} aria-hidden="true" /> : <LayoutGrid size={20} aria-hidden="true" />}
       </button>
     </div>
   );

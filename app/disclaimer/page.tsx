@@ -3,6 +3,7 @@ import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import { AlertTriangle } from 'lucide-react';
 import { IMAGE_COPY } from '@/lib/image-policy';
+import { readableParagraphs } from '@/lib/readable';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Disclaimer',
@@ -11,23 +12,12 @@ export const metadata: Metadata = pageMetadata({
   path: '/disclaimer',
 });
 
-const LAST_UPDATED = IMAGE_COPY.policyUpdated;
+const LAST_UPDATED = '29 November 2026';
 
-/** Splits a long paragraph at sentence boundaries only (wording unchanged). */
-function splitSentences(text: string): string[] {
-  const out: string[] = [];
-  for (const sentence of text.split(/(?<=[.!?])\s+/)) {
-    const last = out[out.length - 1];
-    if (last && last.length + sentence.length < 200) out[out.length - 1] = `${last} ${sentence}`;
-    else out.push(sentence);
-  }
-  return out;
-}
-
-function Section({ id, legacyId, title, children }: { id?: string; legacyId?: string; title: string; children: React.ReactNode }) {
+function Section({ id, title, children }: { id?: string; title: string; children: React.ReactNode }) {
   return (
     <section id={id} className="space-y-3 scroll-mt-2">
-      <h2 id={legacyId} className="font-display text-2xl font-bold tracking-editorial text-ink">{title}</h2>
+      <h2 className="font-display text-2xl font-bold tracking-editorial text-ink">{title}</h2>
       <div className="space-y-3 text-stone-700 leading-relaxed">{children}</div>
     </section>
   );
@@ -89,17 +79,10 @@ export default function DisclaimerPage() {
         </p>
       </Section>
 
-      <Section id={IMAGE_COPY.policyAnchor} legacyId="ai-generated-images" title={IMAGE_COPY.policyTitle}>
+      <Section id={IMAGE_COPY.policyAnchor} title={IMAGE_COPY.policyTitle}>
         {IMAGE_COPY.policyParagraphs
-          .flatMap(splitSentences)
+          .flatMap((p) => readableParagraphs(p))
           .map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-      </Section>
-
-      <Section title="Ask GSB">
-        <p>
-          Ask GSB writes answers automatically and may be inaccurate or out of date.
-          Use it as a starting point and confirm anything important with official sources.
-        </p>
       </Section>
 
       <Section title="External links &amp; advertising">

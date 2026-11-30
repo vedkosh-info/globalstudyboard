@@ -128,8 +128,12 @@ export function seoTitle(title: string, path = ''): Metadata['title'] {
     if (path.startsWith('/exams/')) {
       const exam = /^(.+) Exam (.+?): Pattern, Eligibility(, Fees)? & How to Prepare in (.+)$/.exec(title);
       if (exam) {
-        const [, name, cycle, fees, region] = exam;
-        const detailed = `${name} ${cycle}: Pattern, Eligibility${fees ? ' & Fees' : ''} (${region})`;
+        const [, name, cycle, fees, prose] = exam;
+        // A bracketed label reads "(UK & Ireland)", not "(the UK & Ireland)".
+        const region = prose.replace(/^the /, '');
+        const detailed = fees
+          ? `${name} ${cycle}: Pattern, Eligibility & Fees (${region})`
+          : `${name} ${cycle}: Pattern & Eligibility (${region})`;
         return {
           absolute: detailed.length <= SEARCH_TITLE_LIMIT
             ? detailed

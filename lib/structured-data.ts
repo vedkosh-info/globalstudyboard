@@ -40,18 +40,27 @@ export function pageHasParts(pageUrl: string, parts: JsonLdPart[]) {
   }));
 }
 
+/**
+ * Most entries an ItemList carries. A long directory (176 universities on one
+ * page) otherwise ships ~28 KB of JSON-LD twice — in the HTML and again in the
+ * RSC payload — for a list that is not a rich-result type. The page's links
+ * still cover every item.
+ */
+export const ITEM_LIST_MAX = 50;
+
 /** ItemList for hub / list pages so the curated set can surface as a list. */
 export function itemListLd(opts: {
   name: string;
   items: { name: string; url: string }[];
 }) {
+  const items = opts.items.slice(0, ITEM_LIST_MAX);
   return {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: opts.name,
     itemListOrder: 'https://schema.org/ItemListUnordered',
-    numberOfItems: opts.items.length,
-    itemListElement: opts.items.map((it, i) => ({
+    numberOfItems: items.length,
+    itemListElement: items.map((it, i) => ({
       '@type': 'ListItem',
       position: i + 1,
       name: it.name,

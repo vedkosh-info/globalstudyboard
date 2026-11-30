@@ -5,22 +5,20 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import {
   Search,
-  Sparkles,
   GraduationCap,
   FileText,
   Globe2,
   BookOpen,
-  ArrowRight,
+  CalendarDays,
+  Layers,
   X,
   Loader2,
 } from 'lucide-react';
 
-import type { ContentType } from '@/lib/cmi';
 import { useRegion } from '@/components/RegionProvider';
 import { DEFAULT_REGION, getRegionBySlug, type RegionSlug } from '@/lib/regions';
 import RegionFlag from '@/components/RegionFlag';
-import { gsbAiHref } from '@/lib/gsb-ai-links';
-import { isSearchCatalogue, type SearchEntry } from '@/lib/search-types';
+import { isSearchCatalogue, type SearchEntry, type SearchResultType } from '@/lib/search-types';
 import { SEARCH_UI } from '@/lib/search-ui';
 import { searchHref } from '@/lib/search-links';
 
@@ -31,24 +29,28 @@ interface Hit {
   href: string;
 }
 
-const TYPE_LABEL: Record<ContentType, string> = {
+const TYPE_LABEL: Record<SearchResultType, string> = {
   college: 'University',
+  field: 'Field of study',
   exam: 'Exam',
+  calendar: 'Calendar',
   region: 'Destination',
   place: 'University directory',
   guide: 'Guide',
 };
 
-const GROUP_HEADING: Record<ContentType, string> = {
+const GROUP_HEADING: Record<SearchResultType, string> = {
   college: 'Universities',
+  field: 'Fields of study',
   exam: 'Exams',
+  calendar: 'Admissions calendar',
   guide: 'Guides',
   region: 'Destinations',
   place: 'University directories',
 };
 
 /** Order the result groups appear in on the page. */
-const TYPE_ORDER: ContentType[] = ['college', 'place', 'exam', 'guide', 'region'];
+const TYPE_ORDER: SearchResultType[] = ['college', 'field', 'place', 'exam', 'calendar', 'guide', 'region'];
 
 /** Cap each group so a broad query can't render thousands of cards. */
 const MAX_PER_GROUP = 30;
@@ -65,10 +67,12 @@ type IndexState =
  */
 const AUTO_MIN = 5;
 
-function TypeIcon({ type, className }: { type: ContentType; className?: string }) {
+function TypeIcon({ type, className }: { type: SearchResultType; className?: string }) {
   const cls = `h-4 w-4 shrink-0 text-forest-600 ${className ?? ''}`;
   if (type === 'college') return <GraduationCap className={cls} aria-hidden="true" />;
+  if (type === 'field') return <Layers className={cls} aria-hidden="true" />;
   if (type === 'exam') return <FileText className={cls} aria-hidden="true" />;
+  if (type === 'calendar') return <CalendarDays className={cls} aria-hidden="true" />;
   if (type === 'guide') return <BookOpen className={cls} aria-hidden="true" />;
   return <Globe2 className={cls} aria-hidden="true" />;
 }
@@ -115,7 +119,12 @@ export default function SearchClient() {
         const data: unknown = await response.json();
         if (!isSearchCatalogue(data, searchRegion)) throw new Error('Invalid search response');
         if (controller.signal.aborted) return;
-        const items = [...data.items, ...(data.places ?? [])];
+        const items = [
+          ...data.items,
+          ...(data.places ?? []),
+          ...(data.fields ?? []),
+          ...(data.calendars ?? []),
+        ];
         catalogueCache.set(searchRegion, items);
         setIndexState({ region: searchRegion, status: 'ready', items });
       })
@@ -170,8 +179,8 @@ export default function SearchClient() {
   // (a section heading contains every term) — the latter deep-links to that
   // section's #anchor so the reader lands exactly where the answer is.
   const matchedGroups = useMemo(() => {
-    if (!indexReady || indexState.status !== 'ready') return [] as { type: ContentType; items: Hit[] }[];
-    if (q.length < 2) return [] as { type: ContentType; items: Hit[] }[];
+    if (!indexReady || indexState.status !== 'ready') return [] as { type: SearchResultType; items: Hit[] }[];
+    if (q.length < 2) return [] as { type: SearchResultType; items: Hit[] }[];
     const terms = q.split(/\s+/);
 
     const hits: Hit[] = [];
@@ -204,8 +213,6 @@ export default function SearchClient() {
   const grouped = matchedGroups.map((group) => ({ ...group, items: group.items.slice(0, visiblePerGroup) }));
   const visibleCount = grouped.reduce((n, group) => n + group.items.length, 0);
 
-  const askHref = gsbAiHref({ q: query.trim(), region: searchRegion });
-
   function submit() {
     if (query.trim()) setForced(true);
     else inputRef.current?.focus();
@@ -217,7 +224,7 @@ export default function SearchClient() {
           boundary; this header carries only the destination-aware lede. */}
       <header className="mb-6">
         <p className="m-0 text-stone-600">
-          Universities, exams, guides and scholarships
+          Universities, fields of study, exams, calendars, guides and scholarships
           {region && (
             <>
               {' '}for{' '}
@@ -248,7 +255,7 @@ export default function SearchClient() {
           inputMode="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search universities, exams, scholarships, guides…"
+          placeholder="Search universities, fields of study, exams, calendars, guides…"
           aria-label="Search GlobalStudyBoard"
           autoComplete="off"
           className="min-w-0 flex-1 appearance-none border-0 bg-transparent py-3.5 pl-3 pr-2 text-base text-stone-800 placeholder:text-stone-400 focus:outline-none focus:ring-0"
@@ -286,8 +293,6 @@ export default function SearchClient() {
         </p>
       )}
 
-      {/* Keep the fallback link below the initial viewport while a real query
-          loads. Otherwise that visible card jumps away when results arrive. */}
       <div className={showResults ? 'mt-8 min-h-[calc(100svh-24rem)]' : 'mt-8'} aria-live="polite">
         {!indexReady ? (
           indexState.region === searchRegion && indexState.status === 'error' ? (
@@ -365,28 +370,11 @@ export default function SearchClient() {
               <span className="font-semibold">“{query.trim()}”</span>.
             </p>
             <p className="mx-auto mt-1 mb-0 max-w-md text-sm text-stone-500">
-              Try a different term, change your destination, or ask GSB for guidance.
+              Try a shorter search or change your destination.
             </p>
           </div>
         )}
       </div>
-
-      {/* Ask GSB — always available as a fallback / deeper-help path */}
-      <Link
-        href={askHref}
-        className="mt-8 flex items-center gap-3 rounded-2xl border border-forest-200 bg-forest-50 px-5 py-4 no-underline transition-colors hover:border-forest-300 hover:bg-forest-100"
-      >
-        <Sparkles className="h-5 w-5 shrink-0 text-forest-600" aria-hidden="true" />
-        <span className="min-w-0 flex-1">
-          <span className="block font-semibold text-forest-800">
-            Ask GSB{query.trim() ? `: “${query.trim()}”` : ''}
-          </span>
-          <span className="block text-sm text-forest-700/80">
-            Get a personalised answer for {region?.displayName ?? 'your destination'}.
-          </span>
-        </span>
-        <ArrowRight className="h-4 w-4 shrink-0 text-forest-500" aria-hidden="true" />
-      </Link>
     </div>
   );
 }

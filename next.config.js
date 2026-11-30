@@ -73,6 +73,12 @@ const connectSrcParts = [
 ];
 if (supabaseOrigin) connectSrcParts.push(supabaseOrigin);
 
+// Allow GA4 collection only in builds with a valid measurement ID. The
+// analytics runtime still requires adult opt-in and a canonical public page.
+if (/^G-[A-Z0-9]{6,16}$/.test(process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? '')) {
+  connectSrcParts.push('https://*.google-analytics.com');
+}
+
 const cspDirectives = [
   "default-src 'self'",
   `script-src ${scriptSrcParts.join(' ')}`,
@@ -221,6 +227,14 @@ const nextConfig = {
       // touch the security headers/CSP above.
       {
         source: '/images/:path*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
+      },
+      // Region flag artwork (public/flags, rendered by components/RegionFlag.tsx).
+      // Same rule as /images: a flag file is never edited in place (new art = new
+      // file name), so browsers fetch each flag once instead of re-validating it on
+      // every page view. Cache-only — the security headers/CSP above are untouched.
+      {
+        source: '/flags/:path*',
         headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
       },
     ];

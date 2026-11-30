@@ -226,10 +226,8 @@ export default function TesterInviteModal() {
       // Layer stack, verified against the source: quick-actions dock z-1200
       // (.gsb-dock, styles/globals.css), recent-pages backdrop z-1300 and panel
       // z-1400 (RecentPages.tsx), this dialog z-1550, sign-in sheet z-1575
-      // (components/auth/SignInSheet.tsx), report-AI dialog z-1600 — the top
-      // layer. None of the three dialogs can open over another (each makes the
-      // others' triggers inert). (The destination picker that used to sit at
-      // z-1500 is deleted; no z-1500 layer remains.)
+      // (components/auth/SignInSheet.tsx). Dialog triggers are inert while
+      // another dialog is open.
       className="fixed inset-0 z-[1550] flex items-end sm:items-center justify-center bg-stone-900/50 p-0 sm:p-4"
       onMouseDown={(e) => {
         pressStartedOnBackdrop.current = e.target === e.currentTarget;

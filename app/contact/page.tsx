@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
 import { Mail, MessageCircleQuestion, FileWarning } from 'lucide-react';
-import { CONTACT_EMAIL } from '@/lib/site-meta';
+import { CONTACT_EMAIL, SITE_REVIEWED } from '@/lib/site-meta';
 import ContactFeedbackActions from '@/components/ContactFeedbackActions';
+import LastUpdated from '@/components/LastUpdated';
 import { CONTACT_UI } from '@/lib/contact-ui';
 
 export const metadata: Metadata = pageMetadata({
@@ -108,6 +109,8 @@ export default function ContactPage() {
         legal or immigration advice. For official decisions, always contact the university or
         examination body directly.
       </p>
+
+      <LastUpdated date={SITE_REVIEWED} />
     </div>
   );
 }

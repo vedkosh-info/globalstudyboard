@@ -64,10 +64,10 @@ export function newAnalyticsConsent(choice: AnalyticsChoice, now = Date.now()): 
 const PUBLIC_PAGES = new Set([
   '/', '/about', '/contact', '/privacy', '/cookies', '/terms', '/disclaimer',
   '/accessibility', '/editorial-policy', '/sources', '/topics', '/regions',
-  '/guides', '/colleges', '/exams', '/scholarships', '/tools',
+  '/guides', '/colleges', '/exams', '/scholarships', '/tools', '/fields', '/calendar',
 ]);
-const PUBLIC_DETAIL = /^\/(?:guides|colleges|exams|topics)\/[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const PUBLIC_REGION = /^\/regions\/(?:india|usa|uk-ireland|canada|europe|australia-nz|middle-east|russia|east-southeast-asia)(?:\/(?:guides|universities|exams|scholarships)|\/track\/[a-z0-9]+(?:-[a-z0-9]+)*)?$/;
+const PUBLIC_DETAIL = /^\/(?:guides|colleges|exams|topics|fields)\/[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const PUBLIC_REGION = /^\/regions\/(?:india|usa|uk-ireland|canada|europe|australia-nz|middle-east|russia|east-southeast-asia)(?:\/(?:guides|exams|scholarships|calendar)|\/universities(?:\/[a-z0-9]+(?:-[a-z0-9]+)*){0,3}|\/(?:track|fields)\/[a-z0-9]+(?:-[a-z0-9]+)*)?$/;
 
 export function isAnalyticsPublicPath(pathname: string): boolean {
   return pathname.length <= 200 && (PUBLIC_PAGES.has(pathname) || PUBLIC_DETAIL.test(pathname) || PUBLIC_REGION.test(pathname));

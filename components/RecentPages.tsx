@@ -2,9 +2,9 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import Link from 'next/link';
 import { Clock, BookOpen, GraduationCap, Map, Award, Globe, Home, Menu, X, Trash2 } from 'lucide-react';
 import { useHistory, type HistoryItem } from '@/hooks/useHistory';
+import IntentLink from '@/components/IntentLink';
 
 function PathIcon({ path }: { path: string }) {
   const cls = "text-[#1B3A6B]";
@@ -214,7 +214,7 @@ export default function RecentPages() {
             </span>
             <p style={{ margin: 0, fontWeight: 700, color: '#1e293b', fontSize: '0.75rem' }}>Menu</p>
           </button>
-          <Link
+          <IntentLink
             href="/"
             onClick={() => setIsOpen(false)}
             style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.375rem', padding: '0.75rem', borderRadius: '1rem', border: `1px solid ${pathname === '/' ? '#a5b4fc' : '#e2e8f0'}`, background: pathname === '/' ? '#eef2ff' : '#f8fafc', textDecoration: 'none', transition: 'all 0.15s' }}
@@ -225,7 +225,7 @@ export default function RecentPages() {
               <Home size={15} />
             </span>
             <p style={{ margin: 0, fontWeight: 700, color: '#1e293b', fontSize: '0.75rem' }}>Home</p>
-          </Link>
+          </IntentLink>
         </div>
 
         {/* Section label */}
@@ -236,7 +236,7 @@ export default function RecentPages() {
         {/* History cards */}
         <div style={{ flex: 1, overflowY: 'auto', padding: '0 1rem 1rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
           {hasRecent ? items.map((item: HistoryItem) => (
-            <Link
+            <IntentLink
               key={item.path}
               href={item.path}
               onClick={() => setIsOpen(false)}
@@ -267,7 +267,7 @@ export default function RecentPages() {
                   {item.visitedAt > 0 ? ` · ${relativeTime(item.visitedAt)}` : ''}
                 </p>
               </div>
-            </Link>
+            </IntentLink>
           )) : (
             <p style={{ margin: '0.5rem 0', fontSize: '0.8125rem', color: '#94a3b8', textAlign: 'center', padding: '2rem 0' }}>
               Pages you visit will appear here

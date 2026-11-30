@@ -1,12 +1,13 @@
 'use client';
 
-import Link from 'next/link';
-import { ArrowUpRight, Check } from 'lucide-react';
+import { Check } from 'lucide-react';
+import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
 import { REGIONS_ALPHABETICAL, type RegionSlug } from '@/lib/regions';
 import { HOME_SECTIONS_UI } from '@/lib/home-sections-ui';
 import { useRegion } from '@/components/RegionProvider';
 import RegionFlag from '@/components/RegionFlag';
+import IntentLink from '@/components/IntentLink';
 
 /** Crawlable destination browsing, using the header's shared preference engine. */
 export default function HomeRegionGrid() {
@@ -31,7 +32,7 @@ export default function HomeRegionGrid() {
         {REGIONS_ALPHABETICAL.map((r) => {
           const selected = r.slug === effectiveRegion;
           return (
-            <Link
+            <IntentLink
               key={r.slug}
               href={`/regions/${r.slug}`}
               onClick={() => choose(r.slug)}
@@ -54,7 +55,7 @@ export default function HomeRegionGrid() {
                 )}
               </div>
               <ArrowUpRight className="h-5 w-5 shrink-0 text-forest-700" aria-hidden="true" />
-            </Link>
+            </IntentLink>
           );
         })}
       </div>

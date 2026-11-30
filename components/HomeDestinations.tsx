@@ -1,5 +1,4 @@
-import Link from 'next/link';
-import { ArrowUpRight, Minus, Plus } from 'lucide-react';
+import { ArrowUpRight, Minus, Plus } from '@/components/icons/SpriteIcons';
 
 import { REGIONS_ALPHABETICAL } from '@/lib/regions';
 import { REGION_CATEGORIES, categoryLabel, regionCategoryPath } from '@/lib/region-nav';
@@ -7,6 +6,7 @@ import { tracksForRegion, trackHref } from '@/lib/tracks';
 import { getGuideBySlug } from '@/lib/guides';
 import { HOME_SECTIONS_UI } from '@/lib/home-sections-ui';
 import RegionFlag from '@/components/RegionFlag';
+import IntentLink from '@/components/IntentLink';
 
 /**
  * A destination-neutral server directory. Native details keep the lower page
@@ -55,15 +55,15 @@ export default function HomeDestinations() {
                   </summary>
 
                   <div className="pb-6">
-                    <Link href={`/regions/${r.slug}`} className="mb-4 inline-flex min-h-10 items-center gap-2 text-base font-semibold text-forest-800 no-underline hover:underline">
+                    <IntentLink href={`/regions/${r.slug}`} className="mb-4 inline-flex min-h-10 items-center gap-2 text-base font-semibold text-forest-800 no-underline hover:underline">
                       {HOME_SECTIONS_UI.destinationOverview}<ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                    </Link>
+                    </IntentLink>
                     <ul className="m-0 mb-5 flex list-none flex-wrap gap-2 p-0">
                       {REGION_CATEGORIES.map((cat) => (
                         <li key={cat}>
-                          <Link href={regionCategoryPath(r.slug, cat)} className="inline-flex min-h-10 items-center rounded-full border border-stone-200 bg-white px-3 text-sm font-medium text-stone-700 no-underline transition-colors hover:border-forest-400 hover:text-forest-800">
+                          <IntentLink href={regionCategoryPath(r.slug, cat)} className="inline-flex min-h-10 items-center rounded-full border border-stone-200 bg-white px-3 text-sm font-medium text-stone-700 no-underline transition-colors hover:border-forest-400 hover:text-forest-800">
                             {categoryLabel(cat, r.slug)}
-                          </Link>
+                          </IntentLink>
                         </li>
                       ))}
                     </ul>
@@ -71,9 +71,9 @@ export default function HomeDestinations() {
                       <ul className="m-0 mb-5 list-none space-y-3 p-0 text-base leading-relaxed">
                         {tracks.map((t) => (
                           <li key={t.slug}>
-                            <Link href={trackHref(t)} className="text-forest-800 no-underline underline-offset-4 hover:underline">
+                            <IntentLink href={trackHref(t)} className="text-forest-800 no-underline underline-offset-4 hover:underline">
                               {t.label}
-                            </Link>
+                            </IntentLink>
                           </li>
                         ))}
                       </ul>
@@ -82,10 +82,10 @@ export default function HomeDestinations() {
                       <ul className="m-0 list-none space-y-3 border-t border-stone-200 p-0 pt-4 text-base leading-relaxed">
                         {flagship.map((g) => (
                           <li key={g.slug}>
-                            <Link href={`/guides/${g.slug}`} className="flex items-start gap-2 text-stone-700 no-underline underline-offset-4 hover:text-forest-800 hover:underline">
+                            <IntentLink href={`/guides/${g.slug}`} className="flex items-start gap-2 text-stone-700 no-underline underline-offset-4 hover:text-forest-800 hover:underline">
                               <ArrowUpRight className="mt-1 h-4 w-4 shrink-0 text-forest-700" aria-hidden="true" />
                               <span>{g.titleEn}</span>
-                            </Link>
+                            </IntentLink>
                           </li>
                         ))}
                       </ul>

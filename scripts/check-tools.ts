@@ -56,6 +56,18 @@ import { NON_AFFILIATION_NOTICE, SITE_DISCLAIMER } from '../lib/site-meta';
 import { DATED_KINDS, EXAM_VALIDITY } from '../lib/test-validity';
 import { ENTRANCE_EXAMS } from '../lib/admission-guides';
 import { scholarshipCatalogue } from '../lib/scholarship-catalogue';
+import { PROGRAMME_FEES } from '../lib/programme-fees';
+import { COLLEGES } from '../lib/colleges';
+import { BUDGET_LIMITS } from '../lib/cost-planner';
+import {
+  LIMITS as PLANNER_LIMITS,
+  STARTER_CHECKLIST,
+  POST_OFFER_DOMESTIC_CHECKLIST,
+  POST_OFFER_INTERNATIONAL_CHECKLIST,
+  TASK_KINDS,
+} from '../lib/planner';
+import { ADMISSIONS_CALENDARS } from '../lib/admissions-calendar';
+import { DOMESTIC_REGION_GUIDANCE } from '../lib/domestic-routes';
 
 
 /** usWeightClass from a TrueType file's OS/2 table (table directory: numTables at byte 4, 16-byte records from byte 12). */
@@ -823,6 +835,73 @@ function finalState(name: string, table: string): void {
     const u = new URL(award.officialUrl);
     if (u.username || u.password) problems.push(`${where}: source URL contains credentials`);
     if (Object.keys(award).some((key) => !allowedKeys.has(key))) problems.push(`${where}: preset contains unreviewed extra fields`);
+  }
+}
+
+// Reviewed programme fees must stay exact yearly programme lines within the
+// Cost & Funding Planner database limits, linked to valid countries/colleges.
+{
+  const allCountries = new Set(REGION_SLUGS.flatMap((r) => getRegionBySlug(r)?.countries ?? []));
+  const collegeSlugs = new Set(COLLEGES.map((c) => c.slug));
+  const seenFeeKeys = new Set<string>();
+  for (const fee of PROGRAMME_FEES) {
+    const where = `programme-fees:${fee.university}/${fee.programme}/${fee.appliesTo}`;
+    const key = `${fee.sourceUrl}::${fee.programme}::${fee.year}::${fee.appliesTo}`;
+    if (seenFeeKeys.has(key)) problems.push(`${where}: duplicate programme fee key`);
+    seenFeeKeys.add(key);
+    if (fee.collegeSlug && !collegeSlugs.has(fee.collegeSlug)) problems.push(`${where}: unknown collegeSlug "${fee.collegeSlug}"`);
+    if (!allCountries.has(fee.country)) problems.push(`${where}: "${fee.country}" is not a country in lib/regions.ts`);
+    if (!isKnownCurrency(fee.currency)) problems.push(`${where}: unknown currency "${fee.currency}"`);
+    if (fee.period !== 'year') problems.push(`${where}: period must be 'year'`);
+    if (!(typeof fee.amount === 'number' && Number.isFinite(fee.amount) && fee.amount > 0)) problems.push(`${where}: amount must be positive`);
+    if (!fee.lineLabel.trim() || fee.lineLabel.length > BUDGET_LIMITS.itemLabel) problems.push(`${where}: lineLabel empty or exceeds ${BUDGET_LIMITS.itemLabel} chars (${fee.lineLabel.length})`);
+    if (!fee.note.trim() || fee.note.length > BUDGET_LIMITS.note) problems.push(`${where}: note empty or exceeds ${BUDGET_LIMITS.note} chars (${fee.note.length})`);
+    checkPublishingPage(where, fee.sourceUrl);
+  }
+}
+
+// Application Planner checklist templates must stay within DB taskTitle/kind CHECKs,
+// and Regional Admissions Calendars + Domestic Region Guidance must link valid slugs/HTTPS URLs.
+{
+  const validKinds = new Set<string>(TASK_KINDS);
+  const examSlugSet = new Set(ENTRANCE_EXAMS.map((e) => e.slug));
+  for (const [name, list] of [
+    ['STARTER_CHECKLIST', STARTER_CHECKLIST],
+    ['POST_OFFER_DOMESTIC_CHECKLIST', POST_OFFER_DOMESTIC_CHECKLIST],
+    ['POST_OFFER_INTERNATIONAL_CHECKLIST', POST_OFFER_INTERNATIONAL_CHECKLIST],
+  ] as const) {
+    const seen = new Set<string>();
+    for (const item of list) {
+      const where = `planner.${name}`;
+      if (!item.title.trim() || item.title.length > PLANNER_LIMITS.taskTitle) {
+        problems.push(`${where}: "${item.title}" empty or exceeds ${PLANNER_LIMITS.taskTitle} chars`);
+      }
+      if (!validKinds.has(item.kind)) problems.push(`${where}: invalid kind "${item.kind}"`);
+      const k = item.title.trim().toLowerCase();
+      if (seen.has(k)) problems.push(`${where}: duplicate item "${item.title}"`);
+      seen.add(k);
+    }
+  }
+  for (const r of REGION_SLUGS) {
+    const cal = ADMISSIONS_CALENDARS[r];
+    if (!cal || cal.milestones.length < 6) problems.push(`calendar.${r}: missing or fewer than 6 milestones`);
+    for (const m of cal?.milestones ?? []) {
+      const where = `calendar.${r}.${m.month}`;
+      if (!m.title.trim() || !m.detail.trim() || !m.sourceLabel.trim()) problems.push(`${where}: empty field`);
+      if (!validKinds.has(m.kind)) problems.push(`${where}: invalid kind "${m.kind}"`);
+      checkUrl(where, m.sourceUrl);
+      if (m.examSlug && !examSlugSet.has(m.examSlug)) problems.push(`${where}: unknown examSlug "${m.examSlug}"`);
+      if (m.guideSlug && !guideSlugs.has(m.guideSlug)) problems.push(`${where}: unknown guideSlug "${m.guideSlug}"`);
+    }
+    if (r !== 'india') {
+      const dom = DOMESTIC_REGION_GUIDANCE[r];
+      for (const gs of dom.guideSlugs) {
+        if (!guideSlugs.has(gs)) problems.push(`domestic-routes.${r}: unknown guideSlug "${gs}"`);
+      }
+      for (const lnk of dom.officialLinks) {
+        checkUrl(`domestic-routes.${r}`, lnk.url);
+      }
+    }
   }
 }
 

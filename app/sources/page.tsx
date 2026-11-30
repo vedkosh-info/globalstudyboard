@@ -10,8 +10,11 @@ import { DESTINATION_BUDGETS } from '@/lib/cost-planner';
 import { collegeRankings } from '@/lib/college-labels';
 import { PROGRAMMES } from '@/lib/application-check-catalogue';
 import { PROGRAMME_FEES } from '@/lib/programme-fees';
+import { scholarshipCatalogue } from '@/lib/scholarship-catalogue';
 import { REGION_COUNTRY_NAME } from '@/lib/study-country';
 import { REGIONS, type RegionSlug } from '@/lib/regions';
+import { DOMESTIC_REGION_GUIDANCE } from '@/lib/domestic-routes';
+import { ADMISSIONS_CALENDARS } from '@/lib/admissions-calendar';
 import LastUpdated from '@/components/LastUpdated';
 import { SITE_REVIEWED } from '@/lib/site-meta';
 
@@ -69,6 +72,7 @@ const STATUTORY_BODIES = new Set([
   'indiannursingcouncil.org',
   'aicte-india.org',
   'ncte.gov.in',
+  'aiu.ac.in',
 ]);
 
 const GOVERNMENT_HOST = (host: string) =>
@@ -152,10 +156,21 @@ function collect(): { byRegion: Map<RegionSlug, Entry[]>; exams: Entry[]; totals
   // otherwise be missing from an index that promises to be complete.
   for (const r of REGIONS) {
     for (const s of r.sources) add(bucketFor(r.slug), s.label, s.url);
+    if (r.slug !== 'india') {
+      for (const lnk of DOMESTIC_REGION_GUIDANCE[r.slug].officialLinks) {
+        add(bucketFor(r.slug), lnk.label, lnk.url);
+      }
+    }
+    for (const m of ADMISSIONS_CALENDARS[r.slug].milestones) {
+      add(bucketFor(r.slug), m.sourceLabel, m.sourceUrl);
+    }
   }
   for (const [slug, b] of Object.entries(DESTINATION_BUDGETS) as Array<[RegionSlug, (typeof DESTINATION_BUDGETS)[RegionSlug]]>) {
     for (const c of [...b.costs, ...b.funding]) if (c.source) add(bucketFor(slug), c.source.label, c.source.url);
     for (const s of b.fundsRule.sources) add(bucketFor(slug), s.label, s.url);
+  }
+  for (const award of scholarshipCatalogue().awards) {
+    add(bucketFor(award.region), award.name, award.officialUrl);
   }
 
   const examBucket = new Map<string, Entry>();

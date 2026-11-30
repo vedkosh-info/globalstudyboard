@@ -13,7 +13,7 @@ export const metadata: Metadata = pageMetadata({
   path: '/privacy',
 });
 
-const LAST_UPDATED = '19 November 2026';
+const LAST_UPDATED = '29 November 2026';
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -48,8 +48,7 @@ export default function PrivacyPage() {
         </p>
         <ul className="list-disc pl-5 space-y-2">
           <li>
-            <strong>Information you choose to send</strong> — for example, if you email us or use the
-            Ask GSB, your message is processed to answer you.
+            <strong>Information you choose to send</strong> — for example, if you email us or send feedback, we use your message to respond.
           </li>
           <li>
             <strong>Usage and performance data</strong> — measurements that help us understand
@@ -411,13 +410,6 @@ export default function PrivacyPage() {
             Cookie Policy
           </Link>
           .
-        </p>
-      </Section>
-
-      <Section title="Ask GSB">
-        <p>
-          Questions you send to Ask GSB are processed by a third-party service solely to generate
-          a response. Please don&rsquo;t share sensitive personal information in your queries.
         </p>
       </Section>
 

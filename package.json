@@ -5,13 +5,14 @@
   "description": "GlobalStudyBoard — World college admission guide and query platform",
   "scripts": {
     "dev": "next dev -p ${PORT:-5000}",
-    "prebuild": "tsx scripts/check-images.ts && tsx scripts/check-tools.ts && tsx scripts/check-application-check.ts && tsx scripts/check-colleges.ts && tsx scripts/check-places.ts",
+    "prebuild": "tsx scripts/check-images.ts && tsx scripts/check-tools.ts && tsx scripts/check-application-check.ts && tsx scripts/check-colleges.ts && tsx scripts/check-places.ts && tsx scripts/qa/analytics.spec.ts",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "colleges:check": "tsx scripts/check-colleges.ts",
     "places:check": "tsx scripts/check-places.ts",
+    "analytics:check": "tsx scripts/qa/analytics.spec.ts",
     "cmi:validate": "tsx scripts/cmi.ts",
     "cmi:build": "tsx scripts/cmi.ts --build",
     "dup:check": "tsx scripts/dupcheck.ts",
@@ -25,12 +26,10 @@
     "applications:check": "tsx scripts/check-application-check.ts && tsx scripts/qa/application-check.spec.ts && tsx scripts/qa/application-check-planner.spec.ts"
   },
   "dependencies": {
-    "@ai-sdk/google": "^3.0.79",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.116.0",
     "@vercel/analytics": "^1.6.1",
     "@vercel/speed-insights": "^1.3.1",
-    "ai": "^6.0.191",
     "country-flag-icons": "^1.6.19",
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.8",
@@ -40,7 +39,6 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@google/genai": "^2.18.0",
     "@types/node": "^20.0.0",
     "@types/react": "^18.2.0",
     "@types/react-dom": "^18.2.0",

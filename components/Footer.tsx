@@ -1,6 +1,5 @@
 'use client';
 
-import Link from 'next/link';
 import { Smartphone } from 'lucide-react';
 import { REGIONS, REGIONS_ALPHABETICAL, getRegionBySlug, type RegionSlug } from '@/lib/regions';
 import { ADMISSIONS_CYCLE } from '@/lib/site-meta';
@@ -11,6 +10,7 @@ import FeedbackButton from '@/components/FeedbackButton';
 import ToolLink from '@/components/tools/ToolLink';
 import AnalyticsPreferencesButton from '@/components/analytics/AnalyticsPreferencesButton';
 import { toolsIndexHref } from '@/lib/tool-hint';
+import IntentLink from '@/components/IntentLink';
 
 const REGION_LINKS = REGIONS_ALPHABETICAL.map((r) => ({
   label: r.displayName,
@@ -107,13 +107,17 @@ export default function Footer({
         { label: 'Entrance exams', href: `/regions/${r.slug}/exams` },
         { label: 'Admission guides', href: `/regions/${r.slug}/guides` },
         { label: 'Scholarships', href: `/regions/${r.slug}/scholarships` },
+        { label: 'Admissions calendar', href: `/regions/${r.slug}/calendar` },
+        { label: 'Fields of study', href: '/fields' },
         { label: 'Visa & costs', href: `/regions/${r.slug}` },
       ]
     : [
         { label: 'Universities worldwide', href: '/colleges' },
+        { label: 'Fields of study', href: '/fields' },
         { label: 'Entrance exams', href: '/exams' },
         { label: 'Admission guides', href: '/guides' },
         { label: 'Scholarships', href: '/scholarships' },
+        { label: 'Admissions calendar', href: '/calendar' },
         { label: 'All destinations', href: '/regions' },
       ];
 
@@ -123,11 +127,11 @@ export default function Footer({
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 mb-12">
           {/* Brand column */}
           <div className="col-span-2 md:col-span-1">
-            <Link href="/" className="no-underline">
+            <IntentLink href="/" className="no-underline">
               <span className="font-display text-xl font-bold block mb-3 text-cream-100 tracking-editorial">
                 GlobalStudyBoard
               </span>
-            </Link>
+            </IntentLink>
             <p className="text-cream-50/70 text-sm leading-relaxed mb-4">
               A complete guide to universities, entrance exams, and scholarships worldwide.
             </p>
@@ -143,12 +147,12 @@ export default function Footer({
             */}
             <p className="text-cream-50/50 text-[11px] leading-relaxed mt-4 font-medium tracking-wide">
               Updated for the {ADMISSIONS_CYCLE} admissions cycle · Independent ·{' '}
-              <Link
+              <IntentLink
                 href="/sources"
                 className="text-cream-50/70 underline underline-offset-2 hover:text-cream-50/90"
               >
                 Every fact linked to its official source
-              </Link>
+              </IntentLink>
               .
             </p>
 
@@ -221,9 +225,9 @@ export default function Footer({
             </strong>{' '}
             It is not affiliated with, endorsed by, or acting on behalf of any government,
             government agency, university, examination board or scholarship provider. See the{' '}
-            <Link href="/sources" className="text-cream-50/90 underline underline-offset-2">
+            <IntentLink href="/sources" className="text-cream-50/90 underline underline-offset-2">
               official sources we cite
-            </Link>
+            </IntentLink>
             .
           </p>
         </div>
@@ -244,13 +248,13 @@ export default function Footer({
               { label: 'Delete account', href: '/delete-account' },
               { label: 'Contact', href: '/contact' },
             ].map((link) => (
-              <Link
+              <IntentLink
                 key={link.href}
                 href={link.href}
                 className="text-cream-50/60 text-xs hover:text-cream-50/90 no-underline transition-colors"
               >
                 {link.label}
-              </Link>
+              </IntentLink>
             ))}
             <AnalyticsPreferencesButton className="min-h-11 border-0 bg-transparent px-0 text-cream-50/80 text-xs underline underline-offset-4 hover:text-cream-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream-50" />
           </nav>

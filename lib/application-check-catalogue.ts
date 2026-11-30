@@ -3,6 +3,7 @@
 import type { CheckProgramme, CheckRule } from './application-check';
 
 const reviewed = '2026-11-04';
+const freshReview = '2026-11-29';
 const melbourne = 'https://study.unimelb.edu.au/find/courses/graduate/master-of-data-science';
 const ubc = 'https://masterdatascience.ubc.ca/admissions';
 const nus = 'https://www.comp.nus.edu.sg/programmes/pg/mcs/application/';
@@ -12,6 +13,30 @@ const mbzuai = 'https://mbzuai.ac.ae/academics/msc-programs/masters-in-ai-machin
 const nu = 'https://nu.edu.kz/admissions/how-to-apply/masters/regular-admissions-masters/';
 const oxford = 'https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science';
 const stanford = 'https://www.cs.stanford.edu/admissions/graduate-application-checklists';
+
+const aucklandBsc = 'https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-science-bsc.html';
+const rmitBcs = 'https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-computer-science-bp094';
+const waterlooCs = 'https://uwaterloo.ca/future-students/programs/computer-science';
+const waterlooOntario = 'https://uwaterloo.ca/future-students/admissions/admission-requirements/computer-science/high-school/domestic/ontario';
+const waterlooEng = 'https://uwaterloo.ca/future-students/admissions/english-language-requirements';
+const hkustIntl = 'https://join.hkust.edu.hk/admissions/international-qualifications';
+const hkustJupas = 'https://join.hkust.edu.hk/admissions/jupas';
+const wasedaSils = 'https://www.waseda.jp/fire/sils/en/applicants/admission/';
+const aaltoDs = 'https://www.aalto.fi/en/study-options/data-science-bachelor-of-science-and-master-of-science-technology';
+const uioDs = 'https://www.uio.no/english/studies/programmes/datascience-master/';
+const uioDsAdm = 'https://www.uio.no/english/studies/programmes/datascience-master/admission/';
+const nlsiuBallb = 'https://www.nls.ac.in/programme/ba-llb-hons/';
+const iitmBs = 'https://study.iitm.ac.in/ds/academics.html';
+const ausReqs = 'https://www.aus.edu/admissions/bachelors-degrees/application-requirements';
+const hseDs = 'https://www.hse.ru/en/ba/data/';
+const hseDsReqs = 'https://www.hse.ru/en/ba/data/requirements';
+const durhamCs = 'https://www.durham.ac.uk/study/courses/computer-science-g400/';
+const durhamUgApply = 'https://www.durham.ac.uk/study/undergraduate/how-to-apply/';
+const imperialComp = 'https://www.imperial.ac.uk/study/courses/undergraduate/computing-beng/';
+const tcdCs = 'https://www.tcd.ie/courses/undergraduate/courses/computer-science/';
+const yaleApply = 'https://admissions.yale.edu/apply';
+const yaleTesting = 'https://admissions.yale.edu/standardized-testing';
+const princetonChecklist = 'https://admission.princeton.edu/apply/application-checklist';
 
 // Reuse the precise evidence URL for rules supported by the same source.
 function from(sourceUrl: string, rules: Omit<CheckRule, 'sourceUrl'>[]): CheckRule[] {
@@ -88,6 +113,73 @@ export const PROGRAMMES: CheckProgramme[] = [
         },
       ]),
     ],
+  },
+  {
+    id: 'auckland-bsc-science',
+    collegeSlug: 'university-of-auckland',
+    university: 'University of Auckland',
+    name: 'Bachelor of Science (BSc)',
+    region: 'australia-nz',
+    officialUrl: aucklandBsc,
+    scope: 'Semester One 2027 (1 March 2027) or Semester Two 2027 (19 July 2027). Semester Two is not available for health majors used as a Year 1 pathway into clinical programmes. Covers both New Zealand school-leaver/tertiary routes and overseas secondary qualifications.',
+    intake: 'Semester One 2027',
+    reviewed: freshReview,
+    rules: from(aucklandBsc, [
+      {
+        id: 'secondary-or-tertiary', kind: 'confirm', title: 'School-leaver or tertiary entry standard',
+        detail: 'For New Zealand secondary-school applicants, the page lists University Entrance plus a rank score of 165 in NCEA, 170 in CIE or 26 in IB for most majors (200 in NCEA, 200 in CIE or 28 in IB for Cell and Molecular Bioscience, Exercise Science, Medicinal Chemistry, Nutrition, Pharmacology and Physiology). For overseas secondary-school qualifications, the 2027 section lists IB 26 or GCE A-Level BCC for most majors (IB 28 or GCE A-Level BBC for those six majors). Selection criteria are subject to University Council approval, and meeting minimum grades on an overseas or tertiary route does not decide an offer.',
+        action: 'Check the 2027 rank score or overseas qualification requirement for your intended BSc major',
+        ways: [
+          {
+            id: 'domestic-pathways', title: 'UTAS, Special Admission or Discretionary Entrance (NZ/AU citizens & PRs)',
+            detail: 'For New Zealand or Australian citizens and permanent residents without formal University Entrance, the page lists the Undergraduate Targeted Admission Scheme (UTAS), Special Admission (if 20 or older on or before the first day of semester) and Discretionary Entrance (if under 20), plus foundation programmes.',
+            sourceUrl: aucklandBsc, checked: freshReview,
+            action: 'Read Auckland’s UTAS, Special Admission or Discretionary Entrance rules if you apply as a domestic student',
+          },
+          {
+            id: 'tertiary-transfer', title: 'Prior tertiary study in New Zealand',
+            detail: 'For applicants with at least one year of bachelor-degree or acceptable sub-degree study at a New Zealand tertiary institution, the 2027 section states a minimum GPA or GPE of 3.0 to be considered for most majors, or 3.5 for the six named health and bioscience majors.',
+            sourceUrl: aucklandBsc, checked: freshReview,
+            action: 'Compare your tertiary GPA or GPE with the 3.0 or 3.5 threshold on Auckland’s page',
+          },
+        ],
+      },
+      {
+        id: 'english', kind: 'ielts', title: 'IELTS Academic for overseas secondary-school entry',
+        detail: 'Under overseas secondary-school qualifications, the BSc page states IELTS Academic 6.0 overall with no band lower than 5.5, alongside a link to alternative English language requirements.',
+        action: 'Check your IELTS Academic bands or Auckland’s alternative English options',
+        ielts: { overall: 6, eachBand: 5.5 },
+        ways: [{
+          id: 'alternative-english', title: 'Alternative English language evidence',
+          detail: 'The course page links to Auckland’s undergraduate English language requirements for other accepted tests and school qualifications. Also note the separate Academic English Language Requirement after enrolment.',
+          sourceUrl: aucklandBsc, checked: freshReview,
+          action: 'Open Auckland’s alternative English language requirements if you are not using IELTS Academic',
+        }],
+      },
+    ]),
+  },
+  {
+    id: 'rmit-bachelor-computer-science',
+    collegeSlug: 'rmit-university',
+    university: 'RMIT University',
+    name: 'Bachelor of Computer Science (BP094)',
+    region: 'australia-nz',
+    officialUrl: rmitBcs,
+    scope: 'February or July 2027 at Melbourne City campus. Covers both local (Commonwealth Supported Places) and international student views on the BP094 course page.',
+    intake: 'February 2027',
+    reviewed: freshReview,
+    rules: from(rmitBcs, [
+      {
+        id: 'applicant-category', kind: 'confirm', title: 'Local (CSP) versus international applicant status',
+        detail: 'RMIT’s BP094 page distinguishes local applicants (Australian or New Zealand citizens, Australian permanent residents, and holders of specified humanitarian visas; Commonwealth Supported Places apply to eligible domestic students) from international applicants. Select the matching student-type toggle on the course page before reading entry scores and deadlines.',
+        action: 'Select Local or International on RMIT’s BP094 page and check the matching entry requirements',
+      },
+      {
+        id: 'transcripts-and-prerequisites', kind: 'prepare', title: 'Academic transcripts and prerequisite records',
+        detail: 'Prepare official secondary-school or post-secondary transcripts and any English proficiency documentation requested for your applicant category.',
+        action: 'Gather your academic transcripts and English evidence for RMIT BP094',
+      },
+    ]),
   },
   {
     id: 'ubc-data-science-vancouver',
@@ -184,6 +276,68 @@ export const PROGRAMMES: CheckProgramme[] = [
     ],
   },
   {
+    id: 'waterloo-bcs-computer-science',
+    collegeSlug: 'university-of-waterloo',
+    university: 'University of Waterloo',
+    name: 'Bachelor of Computer Science (Co-op or Regular)',
+    region: 'canada',
+    officialUrl: waterlooCs,
+    scope: 'September 2027 undergraduate entry via OUAC. Course checks below show the published Ontario high-school requirements alongside pathways for other Canadian provinces and international curricula.',
+    intake: 'September 2027',
+    reviewed: freshReview,
+    rules: [
+      ...from(waterlooOntario, [
+        {
+          id: 'aif', kind: 'prepare', title: 'Admission Information Form (AIF)',
+          detail: 'Waterloo states that the Admission Information Form is required for admission to Computer Science after you submit your OUAC application.',
+          action: 'Complete Waterloo’s Admission Information Form in your applicant portal by the deadline',
+        },
+        {
+          id: 'required-courses', kind: 'courses', title: 'Required senior mathematics and English courses (Ontario 4U basis)',
+          detail: 'On the Ontario high-school page, Computer Science requires Advanced Functions 4U, Calculus and Vectors 4U, any Grade 12 U English, and at least six Grade 12 U or M courses overall. Required courses completed more than three years ago may need updating.',
+          action: 'Verify the required mathematics and English courses for your province or curriculum on Waterloo’s selector',
+          courses: {
+            options: ['Advanced Functions (or equivalent)', 'Calculus and Vectors (or equivalent)', 'Senior-level English'],
+            groups: [['Advanced Functions (or equivalent)'], ['Calculus and Vectors (or equivalent)'], ['Senior-level English']],
+          },
+          ways: [
+            {
+              id: 'other-curricula', title: 'Other Canadian provinces and international curricula',
+              detail: 'Waterloo publishes separate course equivalents by Canadian province and international school system on its admission-requirements selector. Use that selector rather than assuming an Ontario 4U course match.',
+              sourceUrl: waterlooOntario, checked: freshReview,
+              action: 'Select your province or international curriculum on Waterloo’s admission-requirements page',
+            },
+            {
+              id: 'math-contests', title: 'Euclid or Canadian Senior Mathematics Contest (scholarships)',
+              detail: 'The page states that writing the Canadian Senior Mathematics Contest or Euclid Mathematics Contest is not required for admission, but is required for some Faculty of Mathematics scholarships.',
+              sourceUrl: waterlooOntario, checked: freshReview,
+              action: 'Register for Euclid or CSMC if you want to be considered for Faculty of Mathematics scholarships',
+            },
+          ],
+        },
+      ]),
+      ...from(waterlooEng, [{
+        id: 'english-proficiency', kind: 'confirm', title: 'Four-year English-system rule or language test',
+        detail: 'Waterloo requires an official English language test score if your four most recent years of full-time education have not been in an English-language school system (ESL study does not count). Match your name, email and date of birth on your score report to your OUAC record.',
+        action: 'Check Waterloo’s Declaration of Academic Experience and English test deadlines',
+        ways: [
+          {
+            id: 'studied-in-canada', title: 'Four years in Canada or qualifying Francophone Canadian study',
+            detail: 'Waterloo exempts applicants whose four most recent years of full-time education were in Canada, or bilingual Francophone Canadians / French-first-language applicants with four or more years of full-time high school in Canada.',
+            sourceUrl: waterlooEng, checked: freshReview,
+            action: 'Confirm whether your Canadian high-school study meets Waterloo’s exemption rule',
+          },
+          {
+            id: 'english-school-verification', title: 'Transcript or mailed principal’s letter for an English-medium school',
+            detail: 'For four years in an entirely English-language school outside Canada, Waterloo asks for official transcripts stating the language of instruction or an official hardcopy letter sent directly by the school principal (emailed letters are not accepted).',
+            sourceUrl: waterlooEng, checked: freshReview,
+            action: 'Arrange official language-of-instruction transcripts or a mailed principal’s letter by the document deadline',
+          },
+        ],
+      }]),
+    ],
+  },
+  {
     id: 'nus-computing-computer-science',
     collegeSlug: 'national-university-of-singapore',
     university: 'National University of Singapore',
@@ -212,6 +366,58 @@ export const PROGRAMMES: CheckProgramme[] = [
     ]),
   },
   {
+    id: 'hkust-undergraduate-admission',
+    collegeSlug: 'hong-kong-university-of-science-and-technology',
+    university: 'Hong Kong University of Science and Technology',
+    name: 'Undergraduate Programmes (International Qualifications & JUPAS)',
+    region: 'east-southeast-asia',
+    officialUrl: hkustIntl,
+    scope: '2027/28 undergraduate entry. Covers both the direct Online Application System for applicants with international qualifications (rolling until 30 June 2027) and the JUPAS route for local HKDSE students.',
+    intake: 'September 2027',
+    reviewed: freshReview, validThrough: '2027-06-30',
+    rules: [
+      ...from(hkustJupas, [{
+        id: 'scheme-and-status', kind: 'confirm', title: 'JUPAS (local HKDSE) versus International Qualifications scheme',
+        detail: 'Local students taking the HKDSE apply through JUPAS (general minimum attainment “332A33”: Level 3 English, Level 3 Chinese, Level 2 Compulsory Mathematics, “Attained” in Citizenship and Social Development, and Level 3 in two electives). Non-local HKDSE students and all applicants with international qualifications apply directly via HKUST’s Online Application System. Identity documents are required to verify local or non-local status.',
+        action: 'Confirm your local or non-local status and apply through the matching HKUST channel',
+        ways: [{
+          id: 'ncs-chinese-alternatives', title: 'Alternative Chinese subject for non-Chinese-speaking JUPAS students',
+          detail: 'HKUST’s JUPAS page notes that eligible non-Chinese-speaking (NCS) local students may use an alternative Chinese qualification, an HKDSE Other Language subject or Applied Learning Chinese to meet the Chinese language requirement.',
+          sourceUrl: hkustJupas, checked: freshReview,
+          action: 'Check HKUST’s NCS Chinese language options if you apply via JUPAS',
+        }],
+      }]),
+      ...from(hkustIntl, [{
+        id: 'qualifications-and-english', kind: 'prepare', title: 'High-school, school-specific and English requirements',
+        detail: 'Direct international-qualifications applicants must upload proof of high-school graduation (or expected graduation), school/programme-specific subject prerequisites, and English language evidence before applications close on 30 June 2027.',
+        action: 'Check your country qualification and school-specific prerequisites on HKUST’s selector',
+      }]),
+    ],
+  },
+  {
+    id: 'waseda-ba-sils',
+    collegeSlug: 'waseda-university',
+    university: 'Waseda University',
+    name: 'BA in International Liberal Studies (SILS — AO September Entry)',
+    region: 'east-southeast-asia',
+    officialUrl: wasedaSils,
+    scope: 'September 2027 AO Admission (150 places across Early and Regular rounds; applications open in January 2027).',
+    intake: 'September 2027',
+    reviewed: freshReview, validThrough: '2027-01-28',
+    rules: from(wasedaSils, [
+      {
+        id: 'twelve-year-curriculum', kind: 'confirm', title: '12-year school curriculum completion by 21 September 2027',
+        detail: 'Applicants for 2027 AO September Entry must have completed, or be scheduled to complete, a 12-year school education curriculum by 21 September 2027. Applicants uncertain about their curriculum’s eligibility must check whether an Individual Review Form is required in advance.',
+        action: 'Confirm your 12-year curriculum eligibility in the SILS AO Application Guide',
+      },
+      {
+        id: 'designated-forms', kind: 'prepare', title: 'Online application, essays and designated SILS templates',
+        detail: 'Prepare the online application, essay responses, Certificate of (Expected) Graduation template, and education-system-specific documents for Early Admission (7–12 January 2027) or Regular Admission (13–28 January 2027).',
+        action: 'Download the SILS designated templates and prepare your AO application package',
+      },
+    ]),
+  },
+  {
     id: 'kth-machine-learning',
     collegeSlug: 'kth-royal-institute',
     university: 'KTH Royal Institute of Technology',
@@ -236,6 +442,75 @@ export const PROGRAMMES: CheckProgramme[] = [
         id: 'references', kind: 'prepare', title: 'Two recommendation letters',
         detail: 'KTH prefers one academic and one professional referee. Include each referee’s contact details and provide an English translation for a letter written in another language.',
         action: 'Arrange two recommendation letters for KTH',
+      },
+    ]),
+  },
+  {
+    id: 'uio-msc-data-science',
+    collegeSlug: 'university-of-oslo',
+    university: 'University of Oslo',
+    name: 'Master’s in Data Science',
+    region: 'europe',
+    officialUrl: uioDs,
+    scope: 'Autumn 2027 two-year (120 ECTS) Master’s in Data Science at the Department of Mathematics. Deadlines and Søknadsweb access depend on citizenship category on UiO’s admission guide.',
+    intake: 'Autumn 2027',
+    reviewed: freshReview,
+    rules: from(uioDsAdm, [
+      {
+        id: 'degree-and-c-average', kind: 'confirm', title: 'Bachelor’s equivalence and Norwegian C minimum grade average',
+        detail: 'UiO requires a bachelor’s degree comparable to a Norwegian bachelor’s degree, at least 80 ECTS in the required specialisation, and a minimum grade average comparable to a Norwegian C. Foreign education is evaluated individually without conversion tables, and eligible applicants compete by grade average across the 80 ECTS specialisation.',
+        action: 'Run UiO’s three-question admission guide for your citizenship deadline and document rules',
+      },
+      {
+        id: 'eighty-ects-courses', kind: 'courses', title: '80 ECTS specialisation across mathematics, programming and statistics',
+        detail: 'The 80 ECTS specialisation must include courses equivalent to UiO’s Calculus, Calculus and Linear Algebra, Linear Algebra, two introductory/object-oriented or scientific programming courses, Probability and Statistical Modelling, Statistical Methods and Data Analysis, plus 10 ECTS of advanced bachelor-level (2000/3000-level) Mathematics and Natural Sciences courses.',
+        action: 'Map your bachelor’s courses against UiO’s listed Data Science prerequisites',
+        courses: {
+          options: [
+            'Calculus and multivariable calculus',
+            'Linear algebra',
+            'Two programming courses',
+            'Probability and statistical modelling',
+            'Statistical methods and data analysis',
+            '10 ECTS advanced bachelor-level science/math courses',
+          ],
+          groups: [
+            ['Calculus and multivariable calculus'],
+            ['Linear algebra'],
+            ['Two programming courses'],
+            ['Probability and statistical modelling'],
+            ['Statistical methods and data analysis'],
+            ['10 ECTS advanced bachelor-level science/math courses'],
+          ],
+        },
+      },
+      {
+        id: 'course-descriptions', kind: 'prepare', title: 'Matching official course descriptions',
+        detail: 'If your prerequisite courses were completed outside the University of Oslo, UiO requires uploaded course descriptions whose course names and codes match your transcript of records.',
+        action: 'Collect official syllabuses matching the course codes on your transcript',
+      },
+    ]),
+  },
+  {
+    id: 'aalto-bsc-data-science',
+    collegeSlug: 'aalto-university',
+    university: 'Aalto University',
+    name: 'Aalto Bachelor’s Programme in Science and Technology — Data Science',
+    region: 'europe',
+    officialUrl: aaltoDs,
+    scope: 'Autumn 2027 English-taught 3+2 BSc + MSc (Technology) study right. Application window 7–22 January 2027 across Admission Rounds A and B.',
+    intake: 'Autumn 2027',
+    reviewed: freshReview, validThrough: '2027-01-22',
+    rules: from(aaltoDs, [
+      {
+        id: 'application-window', kind: 'prepare', title: 'Studyinfo application between 7 and 22 January 2027',
+        detail: 'Applications for the English-taught Data Science major open on 7 January 2027 and close on 22 January 2027.',
+        action: 'Prepare your application for Aalto’s 7–22 January 2027 window',
+      },
+      {
+        id: 'admission-group', kind: 'confirm', title: 'General higher-education eligibility and Admission Round A or B',
+        detail: 'Applicants must hold general eligibility for higher education and compete via Admission Round A (SAT or ACT score route) or Admission Round B (Finnish matriculation examination, IB, EB, or DIA/RP diploma). EU/EEA and Swiss citizens pay no tuition fee; non-EU/EEA citizens are subject to annual tuition unless exempt.',
+        action: 'Confirm whether you qualify under Admission Round A (SAT/ACT) or Round B on Aalto’s page',
       },
     ]),
   },
@@ -290,6 +565,66 @@ export const PROGRAMMES: CheckProgramme[] = [
     ]),
   },
   {
+    id: 'nlsiu-ba-llb-hons',
+    collegeSlug: 'nlsiu-bengaluru',
+    university: 'National Law School of India University',
+    name: '5-Year B.A., LL.B. (Hons.)',
+    region: 'india',
+    officialUrl: nlsiuBallb,
+    scope: 'July intake at NLSIU Bengaluru. Covers both the domestic CLAT counselling route and the international-student category via NLSAT-International.',
+    intake: 'July 2027',
+    reviewed: freshReview,
+    rules: from(nlsiuBallb, [
+      {
+        id: 'higher-secondary', kind: 'confirm', title: '10+2 or equivalent qualifying examination',
+        detail: 'NLSIU requires a pass in 10+2 or an equivalent higher-secondary examination with at least 45% marks or equivalent grade for General/OBC/PWD and international-category candidates, or 40% for SC/ST candidates on the CLAT route. Final-year 10+2 candidates may sit the test provisionally and must submit qualifying transcripts at admission.',
+        action: 'Check your 10+2 percentage or equivalent grade against NLSIU’s published threshold',
+      },
+      {
+        id: 'entrance-test', kind: 'confirm', title: 'CLAT (domestic) or NLSAT-International (foreign nationals)',
+        detail: 'Admission to the 5-year B.A., LL.B. (Hons.) is through the Common Law Admission Test (CLAT) conducted by the Consortium of NLUs. Citizens of countries other than India applying for the international seats sit NLSAT-International (Parts A and B plus interview).',
+        action: 'Register for CLAT (domestic) or check the NLSAT-International portal if you are a non-Indian citizen',
+        ways: [
+          {
+            id: 'nlsat-international', title: 'NLSAT-International route for non-Indian citizens',
+            detail: 'For citizens of a country other than India, NLSIU conducts the online NLSAT-International examination (Part A multiple-choice, Part B subjective evaluated in a 1:5 ratio, and an interview in a 1:3 ratio, with a 70% cumulative threshold stated on the programme page for up to 15 seats).',
+            sourceUrl: nlsiuBallb, checked: freshReview,
+            action: 'Read the NLSAT-International rules and dates on NLSIU’s programme page',
+          },
+          {
+            id: 'karnataka-category', title: 'Karnataka Students horizontal category',
+            detail: 'Candidates claiming NLSIU’s Karnataka Students horizontal reservation must hold at least seven years of study in recognised institutions in Karnataka (or meet one of the four published defence/civil-service exemptions) and keep official Study Certificates ready for counselling.',
+            sourceUrl: nlsiuBallb, checked: freshReview,
+            action: 'Collect school Study Certificates if you claim the Karnataka Students category',
+          },
+        ],
+      },
+    ]),
+  },
+  {
+    id: 'iitm-bs-data-science',
+    collegeSlug: 'iit-madras',
+    university: 'Indian Institute of Technology Madras',
+    name: 'BS in Data Science and Applications',
+    region: 'india',
+    officialUrl: iitmBs,
+    scope: 'January, May or September term entry. Multi-level 142-credit BS structure with online coursework and in-person invigilated quizzes and end-term exams.',
+    intake: '2027 (Jan / May / Sep)',
+    reviewed: freshReview,
+    rules: from(iitmBs, [
+      {
+        id: 'foundation-qualifier', kind: 'confirm', title: 'Qualifier entry and 8-course Foundation Level progression',
+        detail: 'Learners complete all 8 Foundation Level courses (32 credits) before registering for Diploma Level courses, and all Diploma courses and projects before entering the BSc/BS Degree Levels. Course registration per four-month term (up to 4 courses) depends on Credit Clearing Capability (CCC) from the Qualifier Exam or prior End Term Exams.',
+        action: 'Review IIT Madras’s Qualifier process and Foundation Level progression rules',
+      },
+      {
+        id: 'invigilated-assessments', kind: 'prepare', title: 'In-person invigilated quizzes and end-term exams',
+        detail: 'Each 12-week term combines weekly online graded assignments with two monthly in-person invigilated quizzes and an in-person End Term Exam.',
+        action: 'Check available exam centres and term dates on the IIT Madras BS portal',
+      },
+    ]),
+  },
+  {
     id: 'mbzuai-ai-machine-learning',
     collegeSlug: 'mbzuai',
     university: 'Mohamed bin Zayed University of Artificial Intelligence',
@@ -315,6 +650,35 @@ export const PROGRAMMES: CheckProgramme[] = [
         detail: 'If you use IELTS Academic, MBZUAI specifies an overall 6.5 from an approved physical test centre. It requires valid evidence at application and lists a two-year period, alternative tests and waiver routes.',
         action: 'Confirm the test centre, date and English evidence MBZUAI accepts',
         ielts: { overall: 6.5 },
+      },
+    ]),
+  },
+  {
+    id: 'aus-bachelor-computer-science',
+    collegeSlug: 'american-university-of-sharjah',
+    university: 'American University of Sharjah',
+    name: 'Bachelor of Science in Computer Science (First-Year Admission)',
+    region: 'middle-east',
+    officialUrl: ausReqs,
+    scope: '2027 undergraduate first-year entry (New Student category on apply.aus.edu) for UAE nationals, residents and international applicants.',
+    intake: 'Fall 2027',
+    reviewed: freshReview,
+    rules: from(ausReqs, [
+      {
+        id: 'secondary-average-and-subjects', kind: 'confirm', title: 'Secondary average guideline (85%) and mandatory Math & Science',
+        detail: 'AUS states that applicants must have an average equivalent to 85% or higher (as calculated by AUS for their education system) in each of the last three years of secondary education, or in Grades 10 and 11 for early applicants. Science majors (including Computer Science) also require at least a B equivalent in Mathematics (within the final three years) and a Science subject (by at least Grade 11, preferably Grade 12). The 85% figure is a guideline in a competitive process, not an admission decision.',
+        action: 'Check how AUS calculates your secondary-school average and UAE equivalency requirements',
+        ways: [{
+          id: 'transfer-applicant', title: 'Transfer applicant route (12+ university credits)',
+          detail: 'Applicants who have enrolled at another university before applying must select Student Type: Transfer on apply.aus.edu and hold at least 12 completed credit hours with the required CGPA.',
+          sourceUrl: ausReqs, checked: freshReview,
+          action: 'Select Transfer on apply.aus.edu and check the Undergraduate Catalog if you have prior university study',
+        }],
+      },
+      {
+        id: 'statement-and-school-letters', kind: 'prepare', title: 'Personal statement, counselor letter, teacher letter and English test',
+        detail: 'All first-year applicants must submit a personal statement, two school recommendation letters (one from a school counselor and one from a teacher), and TOEFL or IELTS English proficiency scores.',
+        action: 'Prepare your AUS personal statement, counselor and teacher recommendations, and English test score',
       },
     ]),
   },
@@ -349,6 +713,35 @@ export const PROGRAMMES: CheckProgramme[] = [
           sourceUrl: nu, checked: '2026-11-06',
           action: 'If you have a valid GRE or GMAT certificate, ask NU about an ALEKS exemption',
         }],
+      },
+    ]),
+  },
+  {
+    id: 'hse-bsc-data-science-business-analytics',
+    collegeSlug: 'higher-school-of-economics',
+    university: 'Higher School of Economics',
+    name: 'Bachelor’s Programme in Data Science and Business Analytics',
+    region: 'russia',
+    officialUrl: hseDs,
+    scope: 'September 2027 full-time English-taught bachelor’s programme in Moscow. Covers both the international entrance-exam track and the Russian Unified State Exam (EGE) rule.',
+    intake: 'September 2027',
+    reviewed: freshReview,
+    rules: from(hseDsReqs, [
+      {
+        id: 'entry-exams', kind: 'confirm', title: 'HSE Mathematics (75+) and English (70+) exams, or EGE route',
+        detail: 'International applicants take two HSE entrance examinations held in English, with minimum scores of 75 in Mathematics and 70 in English language to be considered for admission. Applicants who hold Russian citizenship or apply with Unified State Exam (EGE) certificates follow the three-exam standard procedure (Mathematics in Russian, English and Russian).',
+        action: 'Confirm whether you apply through HSE’s two English-medium entrance exams or the Russian EGE track',
+        ways: [{
+          id: 'russian-citizenship-ege', title: 'Russian citizens and EGE certificate holders',
+          detail: 'The requirements page states that international applicants who possess Russian citizenship take three exams in Unified State Exam format (Mathematics in Russian, English and Russian), and EGE certificate holders apply under the standard domestic procedure.',
+          sourceUrl: hseDsReqs, checked: freshReview,
+          action: 'Follow HSE’s standard EGE admissions procedure if you hold Russian citizenship or EGE certificates',
+        }],
+      },
+      {
+        id: 'secondary-certificate', kind: 'prepare', title: 'Upper-secondary graduation certificate including Mathematics',
+        detail: 'Prepare a high-school graduation certificate equivalent to Russian, British or US upper-secondary completion showing completed high-school Mathematics.',
+        action: 'Gather your secondary-school diploma and transcripts showing completed Mathematics',
       },
     ]),
   },
@@ -416,6 +809,101 @@ export const PROGRAMMES: CheckProgramme[] = [
     ]),
   },
   {
+    id: 'imperial-beng-computing',
+    collegeSlug: 'imperial-college-london',
+    university: 'Imperial College London',
+    name: 'BEng Computing (G400)',
+    region: 'uk-ireland',
+    officialUrl: imperialComp,
+    scope: 'October 2027 full-time three-year BEng at South Kensington (UCAS code G400) for UK Home and Overseas applicants.',
+    intake: 'October 2027',
+    reviewed: freshReview,
+    rules: from(imperialComp, [
+      {
+        id: 'ucas-and-tmua', kind: 'prepare', title: 'UCAS application (G400) and TMUA booking',
+        detail: 'Submit your UCAS application for BEng Computing (G400) and register separately for the Test of Mathematics for University Admissions (TMUA). Shortlisted applicants may also be invited to interview.',
+        action: 'Prepare your UCAS G400 application and book a TMUA sitting',
+      },
+      {
+        id: 'mathematics-and-grades', kind: 'confirm', title: 'A* in A-level Mathematics (or 41+ IB / international equivalent)',
+        detail: 'Imperial states a minimum entry standard of A*A*A–A*AAA at A-level including A* in Mathematics (typical offer A*A*A* on three A-levels or A*A*AA on four; ICT, Business Studies, General Studies and Critical Thinking are not accepted), or 41 IB points including 7 in Higher Level Mathematics and 7 in another relevant HL subject (typical offer 42).',
+        action: 'Compare your predicted or achieved grades against Imperial’s Computing entry table',
+        ways: [
+          {
+            id: 'contextual-admissions', title: 'Contextual admissions for eligible UK applicants',
+            detail: 'Imperial’s course page notes a contextual admissions route for eligible UK widening-participation applicants, offering additional consideration within the selection process.',
+            sourceUrl: imperialComp, checked: freshReview,
+            action: 'Check Imperial’s contextual admissions eligibility criteria if you are a UK applicant',
+          },
+          {
+            id: 'international-qualifications', title: 'Country-by-country qualifications selector (AP, CBSE/ISC, European & more)',
+            detail: 'The Entry requirements section includes a country/qualification selector covering AP (including Calculus BC), Indian Class XII CBSE/ISC, Scottish Advanced Highers, Irish Leaving Certificate and dozens of national diplomas.',
+            sourceUrl: imperialComp, checked: freshReview,
+            action: 'Select your qualification on Imperial’s BEng Computing page to read the exact subject rule',
+          },
+        ],
+      },
+    ]),
+  },
+  {
+    id: 'durham-bsc-computer-science',
+    collegeSlug: 'durham-university',
+    university: 'Durham University',
+    name: 'BSc (Hons) Computer Science (G400)',
+    region: 'uk-ireland',
+    officialUrl: durhamCs,
+    scope: 'September 2027 full-time three-year BSc (Hons) at Durham (institution code D86, UCAS code G400) for UK Home and International applicants.',
+    intake: 'September 2027',
+    reviewed: freshReview,
+    rules: [
+      ...from(durhamUgApply, [{
+        id: 'ucas-application', kind: 'prepare', title: 'UCAS application by the Equal Consideration Date',
+        detail: 'Apply through UCAS (institution code D86, course code G400), including your personal statement and academic reference, by the January UCAS Equal Consideration Date.',
+        action: 'Prepare your UCAS application for Durham G400 before the January deadline',
+      }]),
+      ...from(durhamCs, [{
+        id: 'entry-qualifications', kind: 'confirm', title: 'UK standard and country-specific entry qualifications',
+        detail: 'Durham’s G400 page asks all applicants to check both the standard UK subject-specific entry requirements and the country/region qualification selector on the course page.',
+        action: 'Select your country or UK qualification on Durham’s G400 entry-requirements section',
+        ways: [{
+          id: 'year-abroad-or-placement', title: 'Optional Year 2 transfer to Placement or Year Abroad pathway',
+          detail: 'The course page notes that enrolled students may apply in Year 2 to transfer onto the four-year with Placement or with Year Abroad pathway, subject to competitive places.',
+          sourceUrl: durhamCs, checked: freshReview,
+          action: 'Note the Year 2 transfer rule if you want a four-year Placement or Year Abroad route',
+        }],
+      }]),
+    ],
+  },
+  {
+    id: 'tcd-ba-computer-science',
+    collegeSlug: 'trinity-college-dublin',
+    university: 'Trinity College Dublin',
+    name: 'B.A. (Moderatorship) in Computer Science (TR033)',
+    region: 'uk-ireland',
+    officialUrl: tcdCs,
+    scope: '2027 entry into Trinity’s four-year Honours Bachelor degree (with optional fifth-year M.C.S. pathway). Covers both EU CAO and Non-EU direct routes.',
+    intake: 'September 2027',
+    reviewed: freshReview, validThrough: '2027-05-31',
+    rules: from(tcdCs, [
+      {
+        id: 'eu-cao-vs-non-eu', kind: 'confirm', title: 'CAO (EU applicants) versus direct Trinity portal (Non-EU)',
+        detail: 'EU applicants apply through the Central Applications Office (CAO code TR033). Non-EU applicants apply directly to Trinity (closing date 31 May 2027 on the course page, with early application advised as places can fill earlier).',
+        action: 'Confirm your EU or Non-EU fee/application status and apply through CAO TR033 or Trinity directly',
+        ways: [{
+          id: 'fet-pathway', title: 'Further Education and Training (FET) pathway',
+          detail: 'The TR033 course page states that this programme accepts applications from FET students and links to Trinity’s FET entry details.',
+          sourceUrl: tcdCs, checked: freshReview,
+          action: 'Check Trinity’s FET entry requirements if you hold an Irish FET award',
+        }],
+      },
+      {
+        id: 'maths-and-band-b-english', kind: 'confirm', title: 'Mathematics requirement (H4 / A-Level C / IB HL 5) and Band B English',
+        detail: 'Trinity states Leaving Certificate H4 Mathematics, Advanced GCE (A-Level) Grade C Mathematics, or International Baccalaureate HL Grade 5 Mathematics, plus official evidence meeting Trinity’s Band B (Standard Entry) English language requirement.',
+        action: 'Verify your Mathematics grade and Band B English qualification on Trinity’s TR033 page',
+      },
+    ]),
+  },
+  {
     id: 'stanford-computer-science',
     collegeSlug: 'stanford-university',
     university: 'Stanford University',
@@ -424,7 +912,7 @@ export const PROGRAMMES: CheckProgramme[] = [
     officialUrl: 'https://www.cs.stanford.edu/admissions/masters-admissions',
     scope: 'Autumn 2027, standard MS application. Stanford undergraduates applying through the coterminal route have a separate checklist.',
     intake: 'Autumn 2027',
-    reviewed, validThrough: '2026-12-08',
+    reviewed: freshReview, validThrough: '2026-12-08',
     rules: from(stanford, [
       {
         id: 'references', kind: 'prepare', title: 'Three online recommendations',
@@ -440,6 +928,67 @@ export const PROGRAMMES: CheckProgramme[] = [
         id: 'transcripts', kind: 'prepare', title: 'Unofficial transcripts for review',
         detail: 'Upload a transcript from each institution where you studied full-time for at least a year. Include your Stanford Non-Degree Option transcript if you have one.',
         action: 'Gather the unofficial transcripts Stanford CS requests',
+      },
+    ]),
+  },
+  {
+    id: 'yale-first-year-undergraduate',
+    collegeSlug: 'yale-university',
+    university: 'Yale University',
+    name: 'Bachelor of Arts or Bachelor of Science (First-Year Admission)',
+    region: 'usa',
+    officialUrl: yaleApply,
+    scope: 'First-year undergraduate admission to Yale College (Single-Choice Early Action, QuestBridge National College Match, or Regular Decision) for domestic and international applicants.',
+    intake: 'Fall 2027',
+    reviewed: freshReview,
+    rules: [
+      ...from(yaleApply, [
+        {
+          id: 'single-platform', kind: 'prepare', title: 'One application platform plus school report and recommendations',
+          detail: 'Submit one application per cycle via the Common Application, the Coalition Application on SCOIR, or the QuestBridge Application, together with recommendation letters and an official school report with transcript.',
+          action: 'Choose one Yale application platform and request your school report and teacher recommendations',
+        },
+      ]),
+      ...from(yaleTesting, [
+        {
+          id: 'act-or-sat', kind: 'confirm', title: 'Required ACT or SAT score report',
+          detail: 'Yale requires all first-year and transfer applicants to include scores from either the ACT (English, Mathematics, Reading and Composite; Science and Writing optional) or the SAT. Self-reported scores may be used during application review, while matriculating students must provide official score reports that match.',
+          action: 'Plan your SAT or ACT sitting and self-report or send scores to Yale (SAT 3987 / ACT 0618)',
+          ways: [{
+            id: 'ap-or-ib-supplement', title: 'Optional AP or IB exam scores alongside ACT/SAT',
+            detail: 'Yale encourages students who have completed AP or IB coursework to include AP or IB exam scores of their choosing in the testing section alongside their required ACT or SAT score.',
+            sourceUrl: yaleTesting, checked: freshReview,
+            action: 'Decide which completed AP or IB scores to report alongside your ACT or SAT result',
+          }],
+        },
+      ]),
+    ],
+  },
+  {
+    id: 'princeton-first-year-undergraduate',
+    collegeSlug: 'princeton-university',
+    university: 'Princeton University',
+    name: 'A.B. or B.S.E. (First-Year Admission)',
+    region: 'usa',
+    officialUrl: princetonChecklist,
+    scope: 'Fall 2027 first-year undergraduate admission via the Common Application (or QuestBridge) for domestic and international applicants.',
+    intake: 'Fall 2027',
+    reviewed: freshReview,
+    rules: from(princetonChecklist, [
+      {
+        id: 'graded-paper', kind: 'prepare', title: 'Graded written paper',
+        detail: 'Princeton requires a graded written paper from secondary school, preferably in the subjects of English or history, alongside the Common Application and Princeton-specific Questions.',
+        action: 'Select a graded high-school written paper in English or history for Princeton',
+      },
+      {
+        id: 'counselor-and-teachers', kind: 'prepare', title: 'School Report, Counselor Recommendation, Midyear Report and two Teacher Letters',
+        detail: 'Invite your counselor to submit both the School Report (with official transcript) and the separate Counselor Recommendation (plus Midyear School Report when available), and ask two teachers in different core academic subjects for recommendations.',
+        action: 'Invite your counselor and two core-subject teachers on the Common Application',
+      },
+      {
+        id: 'testing-and-english', kind: 'confirm', title: 'Test-optional SAT/ACT for Fall 2027 and English proficiency rule',
+        detail: 'Princeton’s checklist states that its test-optional policy remains in place for Fall 2027 entry (SAT/ACT testing will be required again starting with Fall 2028 entry). Non-native English speakers attending a school where English is not the language of instruction must submit TOEFL, IELTS Academic, DET or PTE Academic.',
+        action: 'Check Princeton’s English proficiency requirement and decide whether to submit SAT/ACT for Fall 2027',
       },
     ]),
   },

@@ -6,6 +6,7 @@ node_modules
 .env.local
 .env*.local
 *.tsbuildinfo
+image-pipeline/
 
 # Android (TWA) wrapper — built by Gradle, never by Vercel.
 android-app

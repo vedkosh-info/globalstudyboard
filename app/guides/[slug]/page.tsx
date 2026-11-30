@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Clock } from 'lucide-react';
 
-import { GUIDES, getGuideBySlug, GUIDE_CATEGORY_LABELS, guideModified } from '@/lib/guides';
+import { GUIDES, getGuideBySlug, GUIDE_CATEGORY_LABELS, guideModified, type GuideSource } from '@/lib/guides';
 import { getExamBySlug } from '@/lib/admission-guides';
 import { getCollegeBySlug } from '@/lib/colleges';
 import { REGIONS } from '@/lib/regions';
@@ -28,7 +28,7 @@ import { defaultAudienceFor, isAudienceVisible } from '@/lib/audience';
 import { breadcrumbsFor } from '@/lib/cmi';
 import { formatReviewed } from '@/lib/site-meta';
 import { pageMetadata, ogImageFor, absoluteImageUrl, EDITORIAL_TEAM_LD, PUBLISHER_LD } from '@/lib/seo';
-import { gsbAiHref } from '@/lib/gsb-ai-links';
+import { askHref } from '@/lib/ask-links';
 import { scholarshipForGuide } from '@/lib/scholarship-catalogue';
 import TrackScholarshipLink from '@/components/TrackScholarshipLink';
 import IntentLink from '@/components/IntentLink';
@@ -36,6 +36,23 @@ import Prose from '@/components/Prose';
 
 interface Props {
   params: Promise<{ slug: string }>;
+}
+
+function GuideSourceLinks({ sources, urls }: { sources: GuideSource[]; urls?: string[] }) {
+  if (!urls?.length) return null;
+  const citations = sources.filter((source) => urls.includes(source.url));
+  if (!citations.length) return null;
+  return (
+    <ul aria-label="Official sources for this section" className="mt-3 list-none space-y-1 p-0 text-sm leading-relaxed">
+      {citations.map((source) => (
+        <li key={source.url}>
+          <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-forest-700 underline underline-offset-2">
+            {source.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
 }
 
 // generateStaticParams lists every valid URL (the lookup below is an exact match
@@ -240,18 +257,20 @@ export default async function GuideDetailPage({ params }: Props) {
               </span>
             </>
           )}
+          {guide.audience === 'domestic' && (
+            <>
+              <span className="text-stone-300">·</span>
+              <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-forest-700">
+                For domestic students
+              </span>
+            </>
+          )}
         </div>
         <h1 className="font-display text-4xl md:text-5xl font-bold tracking-editorial leading-[1.08] text-ink mb-3">
           {guide.titleEn}
         </h1>
 
-      <ContentImage
-        asset={guideImage({ slug: guide.slug, category: guide.category, region: guide.region })}
-        variant="hero"
-        layout="guide"
-        className="my-6"
-        priority
-      />
+        <ContentImage asset={guideImage(guide.slug)} layout="guide" className="my-6" />
         <p className="editorial-lede text-stone-800 text-lg leading-relaxed">
           {guide.descriptionEn}
         </p>
@@ -260,9 +279,9 @@ export default async function GuideDetailPage({ params }: Props) {
             described on /editorial-policy. */}
         <p className="mt-4 text-sm text-stone-600">
           By the{' '}
-          <Link href="/editorial-policy" className="text-forest-700 underline underline-offset-2">
+          <IntentLink href="/editorial-policy" className="text-forest-700 underline underline-offset-2">
             GlobalStudyBoard editorial team
-          </Link>
+          </IntentLink>
           {guide.sources.length > 0 && (
             <>
               {' '}
@@ -307,6 +326,7 @@ export default async function GuideDetailPage({ params }: Props) {
                   ))}
                 </ul>
               )}
+              <GuideSourceLinks sources={guide.sources} urls={section.sourceUrls} />
             </section>
           </AudienceGate>
         ))}
@@ -329,6 +349,7 @@ export default async function GuideDetailPage({ params }: Props) {
                   <div className="flex flex-col gap-2">
                     <Prose text={f.answerEn} className="text-stone-700 text-base leading-relaxed m-0" />
                   </div>
+                  <GuideSourceLinks sources={guide.sources} urls={f.sourceUrls} />
                 </div>
               </AudienceGate>
             ))}
@@ -534,13 +555,13 @@ export default async function GuideDetailPage({ params }: Props) {
         <h2 className="font-display text-2xl font-bold tracking-editorial mb-2">
           Still have questions?
         </h2>
-        <p className="text-cream-50/85 mb-5">Ask GSB for guidance tailored to your situation.</p>
-        <Link
-          href={gsbAiHref({ q: guide.titleEn })}
+        <p className="text-cream-50/85 mb-5">Find related guidance in the GlobalStudyBoard catalogue.</p>
+        <IntentLink
+          href={askHref({ q: guide.titleEn, region: guide.region })}
           className="inline-flex items-center justify-center bg-cream-50 hover:bg-cream-100 text-forest-900 font-semibold px-6 py-3 rounded-full no-underline transition-colors"
         >
           Ask GSB →
-        </Link>
+        </IntentLink>
       </section>
 
       <RegionExplore region={guide.region} />

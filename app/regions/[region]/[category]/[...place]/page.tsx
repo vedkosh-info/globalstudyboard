@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
 import { getRegionBySlug, type RegionSlug } from '@/lib/regions';
@@ -7,6 +6,7 @@ import { regionCategoryPath } from '@/lib/region-nav';
 import {
   getPlace,
   placeDescription,
+  placeExams,
   placeHref,
   placeNoun,
   placeKind,
@@ -19,8 +19,10 @@ import { itemListLd } from '@/lib/structured-data';
 import { breadcrumbsFor } from '@/lib/cmi';
 import { SITE_REVIEWED } from '@/lib/site-meta';
 import { pageMetadata, regionOgImage } from '@/lib/seo';
-import CollegeDirectoryFilter from '@/components/CollegeDirectoryFilter';
-import PlaceDirectory, { PlaceChips, type PlaceGroup } from '@/components/PlaceDirectory';
+import CollegeDirectory from '@/components/CollegeDirectory';
+import IntentLink from '@/components/IntentLink';
+import { PlaceChips } from '@/components/PlaceDirectory';
+import { directoryGroup, type DirectoryGroup } from '@/lib/college-directory';
 import RegionRail from '@/components/RegionRail';
 import PageRegion from '@/components/PageRegion';
 import RegionFlag from '@/components/RegionFlag';
@@ -74,19 +76,18 @@ export default async function PlacePage({ params }: Props) {
   const heading = `${noun} in ${node.prose}`;
   const description = placeDescription(node);
 
-  const groups: PlaceGroup[] =
+  const groups: DirectoryGroup[] =
     node.children.length > 1
-      ? node.children.map((child) => ({
-          key: child.segments.join('-'),
-          heading: child.label,
-          href: child.published ? placeHref(child) : undefined,
-          colleges: child.colleges,
-        }))
-      : [{ key: node.segments.join('-'), heading: node.label, colleges: node.colleges }];
+      ? node.children.map((child) =>
+          directoryGroup(child.segments.join('-'), child.label, child.colleges, child.published ? placeHref(child) : undefined),
+        )
+      : [directoryGroup(node.segments.join('-'), node.label, node.colleges)];
 
   const childLinks = node.children
     .filter((c) => c.published)
     .map((c) => ({ key: c.segments.join('-'), label: c.name, href: placeHref(c), count: c.colleges.length }));
+
+  const exams = placeExams(node);
 
   const siblings = (node.parent ? node.parent.children : placeRoots(node.region))
     .filter((s) => s !== node && s.published)
@@ -128,9 +129,9 @@ export default async function PlacePage({ params }: Props) {
         <header className="max-w-3xl">
           <p className="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em] text-stone-500">
             <RegionFlag slug={slug} className="h-4" />
-            <Link href={regionCategoryPath(slug, 'universities')} className="text-forest-700 no-underline hover:text-forest-800">
+            <IntentLink href={regionCategoryPath(slug, 'universities')} className="text-forest-700 no-underline hover:text-forest-800">
               {noun} in {r.displayName}
-            </Link>
+            </IntentLink>
           </p>
           <h1 className="mb-4 font-display text-4xl font-bold tracking-editorial text-ink md:text-5xl">{heading}</h1>
           <p className="text-lg leading-relaxed text-stone-700">
@@ -141,16 +142,36 @@ export default async function PlacePage({ params }: Props) {
 
         <PlaceChips title={`Browse by ${placeKind(node.children).one}`} places={childLinks} />
 
-        <CollegeDirectoryFilter key={path} totalCount={node.colleges.length}>
-          <PlaceDirectory groups={groups} label={heading} />
-        </CollegeDirectoryFilter>
+        {exams.length > 0 && (
+          <section aria-label={`Entrance exams in ${node.prose}`} className="rounded-2xl border border-stone-200 bg-white p-5">
+            <p className="m-0 mb-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-stone-500">
+              Entrance &amp; proficiency exams for {node.prose}
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {exams.map((exam) => (
+                <IntentLink
+                  key={exam.slug}
+                  href={`/exams/${exam.slug}`}
+                  className="inline-flex items-center gap-2 rounded-full border border-stone-200 bg-cream-50/70 px-3.5 py-1.5 text-xs font-semibold text-stone-800 no-underline transition-colors hover:border-forest-300 hover:text-forest-700"
+                >
+                  <span className="text-forest-800">{exam.shortName}</span>
+                  <span className="font-normal text-stone-500 line-clamp-1">{exam.fullName}</span>
+                </IntentLink>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* A filter is noise on a short list: show it only when there is
+            something to narrow. */}
+        <CollegeDirectory key={path} groups={groups} label={heading} filterable={node.colleges.length > 8} />
 
         <nav aria-label="Nearby places" className="space-y-6 border-t border-stone-200 pt-8">
           <PlaceChips title={`More ${placeKind([node]).many}`} places={siblings} />
           <p className="m-0 text-base">
-            <Link href={up.href} className="font-medium text-forest-700 no-underline hover:text-forest-800">
+            <IntentLink href={up.href} className="font-medium text-forest-700 no-underline hover:text-forest-800">
               ← All {noun.toLowerCase()} in {up.name}
-            </Link>
+            </IntentLink>
           </p>
         </nav>
       </div>

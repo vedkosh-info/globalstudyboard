@@ -1,10 +1,10 @@
 'use client';
 
-import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
 import { REGIONS_ALPHABETICAL } from '@/lib/regions';
 import RegionFlag from '@/components/RegionFlag';
+import IntentLink from '@/components/IntentLink';
 
 /**
  * The nine-destination grid on the 404 page, as a CLIENT component on purpose:
@@ -19,14 +19,14 @@ export default function NotFoundDestinations() {
     <ul className="m-0 grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
       {REGIONS_ALPHABETICAL.map((r) => (
         <li key={r.slug}>
-          <Link
+          <IntentLink
             href={`/regions/${r.slug}`}
             className="group flex items-center gap-3 rounded-2xl border border-stone-200 bg-white p-4 no-underline transition-colors hover:border-forest-300"
           >
             <RegionFlag slug={r.slug} className="h-5" />
             <span className="font-medium text-ink group-hover:text-forest-700">{r.displayName}</span>
             <ArrowUpRight className="ml-auto h-4 w-4 text-stone-300 group-hover:text-forest-600" aria-hidden="true" />
-          </Link>
+          </IntentLink>
         </li>
       ))}
     </ul>

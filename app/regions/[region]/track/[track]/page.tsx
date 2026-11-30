@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import IntentLink from '@/components/IntentLink';
 import { notFound } from 'next/navigation';
-import { ArrowUpRight, Clock } from 'lucide-react';
+import { Clock } from 'lucide-react';
+import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
 import { getRegionBySlug, type RegionSlug } from '@/lib/regions';
 import {
@@ -22,7 +22,7 @@ import BreadcrumbsView from '@/components/BreadcrumbsView';
 import { breadcrumbsFor } from '@/lib/cmi';
 import { pageMetadata, regionOgImage } from '@/lib/seo';
 import { SITE_REVIEWED } from '@/lib/site-meta';
-import { gsbAiHref } from '@/lib/gsb-ai-links';
+import { askHref } from '@/lib/ask-links';
 
 const BASE = 'https://www.globalstudyboard.com';
 
@@ -124,9 +124,9 @@ export default async function TrackPage({ params }: Props) {
         <header className="max-w-3xl">
           <p className="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em] text-stone-500">
             <RegionFlag slug={r.slug} className="h-4" />
-            <Link href={`/regions/${r.slug}`} className="text-forest-700 no-underline hover:text-forest-800">
+            <IntentLink href={`/regions/${r.slug}`} className="text-forest-700 no-underline hover:text-forest-800">
               {r.displayName}
-            </Link>
+            </IntentLink>
             <span className="text-stone-300">/</span>
             Track
           </p>
@@ -139,9 +139,9 @@ export default async function TrackPage({ params }: Props) {
 
         {/* Sibling tracks for this region */}
         <nav aria-label={`${r.displayName} tracks`} className="flex flex-wrap gap-2">
-          <Link href={`/regions/${r.slug}`} className={chip}>
+          <IntentLink href={`/regions/${r.slug}`} className={chip}>
             Overview
-          </Link>
+          </IntentLink>
           {siblings.map((s) => {
             const active = s.slug === t.slug;
             return (
@@ -192,21 +192,21 @@ export default async function TrackPage({ params }: Props) {
               Exploring {t.label.toLowerCase()} in {r.proseName}?
             </h2>
             <p className="m-0 mb-5 text-cream-50/85">
-              See the full overview for {r.proseName}, or ask GSB for tailored guidance on your path.
+              See the full overview for {r.proseName}, or search for related guides.
             </p>
             <div className="flex flex-col gap-3 sm:flex-row">
-              <Link
+              <IntentLink
                 href={`/regions/${r.slug}`}
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-cream-50 px-6 py-3 font-semibold text-forest-900 no-underline transition-colors hover:bg-cream-100"
               >
                 {r.displayName} overview
-              </Link>
-              <Link
-                href={gsbAiHref({ region: r.slug })}
+              </IntentLink>
+              <IntentLink
+                href={askHref({ region: r.slug })}
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-cream-50/30 bg-transparent px-6 py-3 font-semibold text-cream-50 no-underline transition-colors hover:bg-cream-50/10"
               >
                 Ask GSB about {r.proseName}
-              </Link>
+              </IntentLink>
             </div>
           </div>
         </section>

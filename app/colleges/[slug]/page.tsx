@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
 import {
   COLLEGES,
@@ -24,10 +24,14 @@ import {
 } from '@/lib/college-labels';
 import { ENTRANCE_EXAMS } from '@/lib/admission-guides';
 import { PROGRAMME_FEES } from '@/lib/programme-fees';
-import { REGIONS } from '@/lib/regions';
+import { REGIONS, matchesRegion, type RegionSlug } from '@/lib/regions';
+import { regionFieldHref } from '@/lib/fields';
+import { collegePlaceTrail, placeHref } from '@/lib/college-places';
+import { SINGLE_COUNTRY_REGIONS } from '@/lib/place-registry';
 import { regionCategoryPath } from '@/lib/region-nav';
 import { rankGuidesForCollege } from '@/lib/related-guides';
 import ContentActions from '@/components/ContentActions';
+import IntentLink from '@/components/IntentLink';
 import PageQuickLinks from '@/components/PageQuickLinks';
 import RegionExplore from '@/components/RegionExplore';
 import PageRegion from '@/components/PageRegion';
@@ -46,7 +50,7 @@ import { defaultAudienceFor } from '@/lib/audience';
 import { breadcrumbsFor } from '@/lib/cmi';
 import { SITE_REVIEWED, SITE_LASTMOD, metaDescription, formatReviewed } from '@/lib/site-meta';
 import { pageMetadata, ogImageFor } from '@/lib/seo';
-import { gsbAiHref } from '@/lib/gsb-ai-links';
+import { askHref } from '@/lib/ask-links';
 
 export const dynamicParams = false;
 
@@ -80,19 +84,30 @@ function recordAddsDetail(name: string, exam: { shortName: string; fullName: str
 }
 
 /** Map a free-text admission-exam name to a known exam record, when we cover it. */
-function findExam(name: string) {
+function findExam(name: string, collegeRegion: RegionSlug) {
   const target = norm(name);
-  return ENTRANCE_EXAMS.find((e) => {
+  const exact = ENTRANCE_EXAMS.filter((e) => {
     const sn = norm(e.shortName);
     const fn = norm(e.fullName);
-    return (
-      sn === target ||
-      fn === target ||
-      norm(e.slug) === target ||
-      sn.startsWith(target) ||
-      target.startsWith(sn)
-    );
+    return sn === target || fn === target || norm(e.slug) === target;
   });
+  if (exact.length > 0) {
+    return exact.find((e) => matchesRegion(collegeRegion, e.region, e.regions)) ?? exact[0];
+  }
+  const candidates = ENTRANCE_EXAMS.filter((e) => {
+    const sn = norm(e.shortName);
+    if (target.startsWith(sn)) return true;
+    // Allow shorter college tokens ("TOEFL" → "TOEFL iBT") only when the exam is
+    // relevant to this college's region, preventing cross-region false matches.
+    return sn.startsWith(target) && matchesRegion(collegeRegion, e.region, e.regions);
+  });
+  candidates.sort((a, b) => {
+    const ra = matchesRegion(collegeRegion, a.region, a.regions) ? 1 : 0;
+    const rb = matchesRegion(collegeRegion, b.region, b.regions) ? 1 : 0;
+    if (ra !== rb) return rb - ra;
+    return norm(b.shortName).length - norm(a.shortName).length;
+  });
+  return candidates[0];
 }
 
 export function generateStaticParams() {
@@ -151,7 +166,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: collegeTitle(college, hasGuide, hasAnyRanking(college)),
     description: college.category
       ? metaDescription(summary, 300)
-      : `${college.nameEn}, ${place}: admission requirements, courses, the entrance tests it accepts and how international students apply. ${summary}`,
+      : `${college.nameEn}, ${place}: admission requirements, courses, the entrance tests it accepts and how domestic and international students apply. ${summary}`,
     path: `/colleges/${college.slug}`,
     type: 'article',
     image: ogImageFor(college.region),
@@ -204,13 +219,47 @@ export default async function CollegeDetailPage({ params }: Props) {
   // Entrance tests the record names, resolved to the exam records we cover, so
   // the page can state conducting body / frequency / official site instead of a
   // bare chip — unique, Tier-1 data already in the catalogue.
-  const admissionTests = college.admissionExams.map((name) => ({ name, exam: findExam(name) }));
+  const admissionTests = college.admissionExams.map((name) => ({ name, exam: findExam(name, college.region) }));
   const testingSources = college.sources?.filter((source) => source.section === 'admission-tests') ?? [];
   const planningSources = college.sources?.filter((source) => source.section === 'admission-planning') ?? [];
 
   const pageUrl = `https://www.globalstudyboard.com/colleges/${college.slug}`;
   const countryInfo = COLLEGE_COUNTRY_INFO[college.country];
   const modified = collegeModified(college) ?? SITE_REVIEWED;
+
+  const trail = collegePlaceTrail(college);
+  const cityNode = trail.find((n) => n.level === 'city');
+  const subNode = trail.find((n) => n.level === 'subdivision');
+  const countryNode = trail.find((n) => n.level === 'country');
+  const cityHref = cityNode
+    ? placeHref(cityNode)
+    : countryInfo && college.city.toLowerCase() === countryInfo.label.toLowerCase() && countryNode
+      ? placeHref(countryNode)
+      : undefined;
+  const placeParts: { key: string; label: string; href?: string }[] = [
+    { key: 'city', label: college.city, href: cityHref },
+  ];
+  if (college.state && college.city.toLowerCase() !== college.state.toLowerCase()) {
+    placeParts.push({
+      key: 'state',
+      label: college.state,
+      href: subNode ? placeHref(subNode) : undefined,
+    });
+  }
+  if (
+    countryInfo &&
+    !placeParts.some((p) => p.label.toLowerCase() === countryInfo.label.toLowerCase())
+  ) {
+    placeParts.push({
+      key: 'country',
+      label: countryInfo.label,
+      href: countryNode
+        ? placeHref(countryNode)
+        : SINGLE_COUNTRY_REGIONS[college.region]
+          ? regionCategoryPath(college.region, 'universities')
+          : undefined,
+    });
+  }
 
   // NOTE: no FAQPage JSON-LD here. Google requires the marked-up Q&A to be
   // VISIBLE on the page, and this template renders no FAQ section; FAQ rich
@@ -269,12 +318,12 @@ export default async function CollegeDetailPage({ params }: Props) {
         </Link>
         <div className="flex items-center gap-2 mb-3 flex-wrap">
           {region && (
-            <Link
+            <IntentLink
               href={`/regions/${region.slug}`}
               className="text-[11px] font-semibold uppercase tracking-[0.14em] text-stone-500 hover:text-forest-700 no-underline"
             >
               <RegionFlag slug={region.slug} className="mr-1.5 h-3.5" />{region.displayName}
-            </Link>
+            </IntentLink>
           )}
           <span className="text-stone-300">·</span>
           <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-stone-500">
@@ -293,18 +342,29 @@ export default async function CollegeDetailPage({ params }: Props) {
           {college.nameEn}
         </h1>
         <p className="text-stone-700 text-xl">
-          {place}
-          {countryInfo && !place.includes(countryInfo.label) ? `, ${countryInfo.label}` : ''}
+          {placeParts.map((part, idx) => (
+            <span key={part.key}>
+              {idx > 0 ? ', ' : ''}
+              {part.href ? (
+                <IntentLink
+                  href={part.href}
+                  className="text-stone-700 underline decoration-stone-300 underline-offset-4 transition-colors hover:decoration-forest-600 hover:text-forest-700"
+                >
+                  {part.label}
+                </IntentLink>
+              ) : (
+                part.label
+              )}
+            </span>
+          ))}
         </p>
       </header>
 
-      {/* 3. Representative hero image */}
+      {/* 3. Campus photograph, when available */}
       <ContentImage
-        asset={collegeImage({ slug: college.slug, region: college.region })}
-        variant="hero"
+        asset={collegeImage(college.slug)}
         layout="profile"
         priority
-        representative
       />
 
       {/* 4. Identity sentence */}
@@ -328,7 +388,7 @@ export default async function CollegeDetailPage({ params }: Props) {
 
       {/* 6. Primary admissions guide banner */}
       {primaryGuide && (
-        <Link
+        <IntentLink
           href={`/guides/${primaryGuide.slug}`}
           className="group flex items-center justify-between gap-4 rounded-2xl border border-forest-200 bg-forest-50/70 px-5 py-4 no-underline transition-colors hover:border-forest-400 hover:bg-forest-50"
         >
@@ -344,7 +404,7 @@ export default async function CollegeDetailPage({ params }: Props) {
             </span>
           </span>
           <ArrowUpRight className="h-5 w-5 shrink-0 text-forest-700" />
-        </Link>
+        </IntentLink>
       )}
 
       {/* 7. At-a-glance <dl> */}
@@ -480,7 +540,7 @@ export default async function CollegeDetailPage({ params }: Props) {
           {specializations.map((spec) => (
             <Link
               key={spec}
-              href={`${regionCategoryPath(college.region, 'universities')}#field=${spec}`}
+              href={regionFieldHref(college.region, spec)}
               prefetch={false}
               className="rounded-full border border-stone-200 bg-white px-3 py-1 text-xs font-medium text-stone-700 no-underline hover:border-forest-300 hover:text-forest-700"
             >
@@ -581,7 +641,7 @@ export default async function CollegeDetailPage({ params }: Props) {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {admissionTests.map(({ name, exam }) =>
               exam ? (
-                <Link
+                <IntentLink
                   key={name}
                   href={`/exams/${exam.slug}`}
                   className="group bg-white border border-stone-200 rounded-2xl p-4 no-underline hover:border-forest-300 transition-colors"
@@ -600,7 +660,7 @@ export default async function CollegeDetailPage({ params }: Props) {
                   {/* The schedule can run to several sentences; the card links to the
                       exam page, which has it in full. */}
                   <p className="text-stone-600 text-sm m-0 mt-1 line-clamp-2">{exam.frequency}</p>
-                </Link>
+                </IntentLink>
               ) : (
                 <span
                   key={name}
@@ -677,7 +737,7 @@ export default async function CollegeDetailPage({ params }: Props) {
           </p>
           <div className="space-y-4">
             {programmeFees.map((fee) => (
-              <div key={`${fee.university}-${fee.programme}-${fee.year}`} className="text-sm text-stone-800">
+              <div key={`${fee.university}-${fee.programme}-${fee.year}-${fee.appliesTo}`} className="text-sm text-stone-800">
                 <p className="m-0 font-semibold text-ink">
                   {fee.programme} ({fee.year}): {fee.currency} {fee.amount.toLocaleString('en-US')}{' '}
                   <span className="font-normal text-stone-600">
@@ -820,7 +880,7 @@ export default async function CollegeDetailPage({ params }: Props) {
           {siblingColleges.length > 0 && (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
               {siblingColleges.map((c) => (
-                <Link
+                <IntentLink
                   key={c.slug}
                   href={`/colleges/${c.slug}`}
                   className="group bg-white border border-stone-200 rounded-2xl p-4 no-underline hover:border-forest-300 hover:bg-cream-50 transition-colors"
@@ -831,17 +891,17 @@ export default async function CollegeDetailPage({ params }: Props) {
                   <p className="text-stone-500 text-sm m-0 mt-1">
                     {c.city}{c.state ? `, ${c.state}` : ''}
                   </p>
-                </Link>
+                </IntentLink>
               ))}
             </div>
           )}
           {region && (
-            <Link
+            <IntentLink
               href={`/regions/${region.slug}/universities`}
               className="inline-flex items-center gap-1 text-forest-700 font-medium no-underline hover:text-forest-800"
             >
               Explore all universities in {region.proseName} →
-            </Link>
+            </IntentLink>
           )}
         </section>
       )}
@@ -853,7 +913,7 @@ export default async function CollegeDetailPage({ params }: Props) {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {relatedGuides.map((g) => (
-              <Link
+              <IntentLink
                 key={g.slug}
                 href={`/guides/${g.slug}`}
                 className="group bg-white border border-stone-200 rounded-2xl p-5 no-underline hover:border-forest-300 hover:bg-cream-50 transition-colors"
@@ -867,7 +927,7 @@ export default async function CollegeDetailPage({ params }: Props) {
                 <p className="text-stone-500 text-sm mt-2 mb-0 line-clamp-2">
                   {g.descriptionEn}
                 </p>
-              </Link>
+              </IntentLink>
             ))}
           </div>
         </section>
@@ -878,14 +938,14 @@ export default async function CollegeDetailPage({ params }: Props) {
           Thinking about {college.nameEn}?
         </h2>
         <p className="text-cream-50/85 mb-5">
-          Ask GSB how to build a competitive application for this university.
+          Find admission guides and related pages for this university.
         </p>
-        <Link
-          href={gsbAiHref({ q: `How do I apply to ${college.nameEn}?` })}
+        <IntentLink
+          href={askHref({ q: college.nameEn, region: college.region })}
           className="inline-flex items-center justify-center bg-cream-50 hover:bg-cream-100 text-forest-900 font-semibold px-6 py-3 rounded-full no-underline transition-colors"
         >
           Ask GSB →
-        </Link>
+        </IntentLink>
       </section>
 
       <RegionExplore region={college.region} />

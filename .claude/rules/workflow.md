@@ -39,7 +39,7 @@ globs: "**/*.{ts,tsx,js,jsx}"
 
 ## Navigation, Search & UX (BINDING — constitution §12)
 - **Breadcrumbs on every page**, rendered globally via the root layout (like the footer) so new routes inherit them: `Home > {group} > {sub-group} > {current page}`; current page is not a link; emit `BreadcrumbList` JSON-LD. Labels come from the content registry, not hard-coded.
-- **A search box at the top of every page**, mounted globally in the layout, searching the CMI index with fast client-side matching and handing complex queries to Ask GSB (`/ask`). Keyboard-accessible; identical on desktop + mobile. Do not brand that box as AI.
+- **A search box at the top of every page**, mounted globally in the layout, searching the CMI index with fast client-side matching. Ask GSB (`/ask`) searches the same catalogue. Keyboard-accessible; identical on desktop + mobile.
 - **Modern, content-first, fully responsive UI.** Test BOTH desktop and mobile (and tablet) before shipping any UI change. Accessible by default (semantic HTML, contrast, focus states, alt text, reduced-motion). Keep the consistent design language (Fraunces + Inter, forest/cream/stone, rounded cards) — no one-off styles.
 
 ## Premium UI, Readability & Always-Review (BINDING — constitution §15, §7.5–§7.6)
@@ -55,7 +55,7 @@ globs: "**/*.{ts,tsx,js,jsx}"
 
 ## Multi-Jurisdiction Legal Compliance (BINDING — constitution §14 — EVERY country, EVERY new unit)
 - **Legal compliance is NOT USA-only.** The laws of **each destination** we cover (USA, UK & Ireland, Canada, Europe, Australia & New Zealand, India, and any new region) apply to the content we publish about it, plus the laws protecting our audience there. Enforce this for ALL existing content and EVERY new content unit, in every language, on every page.
-- **Before adding/changing ANY unit** (college, exam, scholarship, region, guide, page, AI answer), the independent QA pass must: (1) identify the jurisdiction(s) it touches — destination country + audience country; (2) check it against those jurisdictions' applicable laws — privacy/data-protection, consumer/advertising, copyright/IP, visa/immigration, education-record, accessibility, defamation — applying the **strictest** standard on overlap; (3) confirm facts-and-guidance-only framing (no legal/immigration/medical/financial advice), Tier-1 sourcing, and the visa/policy verify-nudge; (4) log the jurisdiction(s) reviewed in the audit log. **Block on any fail.**
+- **Before adding/changing ANY unit** (college, exam, scholarship, region, guide, page), the independent QA pass must: (1) identify the jurisdiction(s) it touches — destination country + audience country; (2) check it against those jurisdictions' applicable laws — privacy/data-protection, consumer/advertising, copyright/IP, visa/immigration, education-record, accessibility, defamation — applying the **strictest** standard on overlap; (3) confirm facts-and-guidance-only framing (no legal/immigration/medical/financial advice), Tier-1 sourcing, and the visa/policy verify-nudge; (4) log the jurisdiction(s) reviewed in the audit log. **Block on any fail.**
 - **New destination:** confirm all §14.2 law areas are covered before publishing; if a rule cannot be met for some content, withhold that content and flag it to the user.
 - **Law changes:** correct/remove affected content immediately and log it; keep `/privacy`, `/terms`, `/disclaimer` current. **We are not lawyers** — if a genuine legal question exceeds these rules, STOP and flag it; never guess or work around it.
 

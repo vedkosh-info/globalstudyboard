@@ -18,6 +18,8 @@
 // Update SITE_REVIEWED whenever the catalogue is broadly re-reviewed — never
 // back-date it or fake a date you did not actually review.
 
+import { splitSentences } from './readable';
+
 /** Admissions cycle the site currently targets (shown in the global footer). */
 export const ADMISSIONS_CYCLE = '2026–2027';
 
@@ -47,11 +49,11 @@ export const DESTINATION_LINE =
 export const CONTACT_EMAIL = 'contact@globalstudyboard.com';
 
 /** Month the catalogue was last broadly reviewed (ISO 'YYYY-MM'). */
-// 2026-09: every one of the ~3,770 source URLs across guides, exams, colleges
-// and regions was liveness-checked and 59 dead ones replaced with verified
-// official pages (see scripts/linkcheck.ts and the audit log) — a genuine
-// catalogue-wide re-review, which is the bar this date is meant to reflect.
-export const SITE_REVIEWED = '2026-09';
+// 2026-11: whole-catalogue 9-region IQA and liveness pass across all ~7,400
+// cited URLs, 643 colleges, 61 exams, 2,703 guides, 9 regions and 6 tools,
+// replacing all 47 confirmed-dead official URLs with verified live pages (see
+// scripts/linkcheck.ts and the audit log).
+export const SITE_REVIEWED = '2026-11';
 
 /**
  * Sitemap <lastmod> for every URL that has no per-unit date (home, listings,
@@ -64,7 +66,7 @@ export const SITE_REVIEWED = '2026-09';
  * `contentUpdated` when their content changed without a full re-check
  * (`guideModified()` / `examModified()`).
  */
-export const SITE_LASTMOD = '2026-11-26';
+export const SITE_LASTMOD = '2026-12-01';
 
 /**
  * The publisher logo for Organization / Article structured data. Google's
@@ -93,7 +95,22 @@ const MONTHS = [
 export function metaDescription(text: string, max = 160): string {
   const t = (text ?? '').trim().replace(/\s+/g, ' ');
   if (t.length <= max) return t;
+  // 1. Whole sentences that fit: a complete thought reads better in a search
+  //    snippet than a cut one (Bing/Google review, November 2026: 2,146 pages
+  //    ended mid-sentence).
+  let whole = '';
+  for (const sentence of splitSentences(t)) {
+    const next = whole ? `${whole} ${sentence}` : sentence;
+    if (next.length > max) break;
+    whole = next;
+  }
+  if (whole.length >= 70) return whole;
+  // 2. Otherwise end at the last clause break (a comma, semicolon or dash),
+  //    so the snippet never stops inside a name or a phrase.
   const cut = t.slice(0, max - 1);
+  const clause = Math.max(cut.lastIndexOf(', '), cut.lastIndexOf('; '), cut.lastIndexOf(' — '), cut.lastIndexOf(' – '));
+  if (clause >= 90) return `${cut.slice(0, clause).replace(/[\s,.;:—–-]+$/, '')}…`;
+  // 3. Last resort: a word boundary.
   const lastSpace = cut.lastIndexOf(' ');
   return `${(lastSpace > 40 ? cut.slice(0, lastSpace) : cut).replace(/[\s,.;:—-]+$/, '')}…`;
 }

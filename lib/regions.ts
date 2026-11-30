@@ -88,7 +88,7 @@ export const REGIONS: Region[] = [
     primaryApplicationPlatform: 'OUAC (Ontario) or direct via university portal',
     educationSystemSummary:
       'Three- or four-year bachelor\'s programs, one- or two-year master\'s, three-to-five-year PhDs. Public universities dominate; the Group of Canadian Research Universities (U15) sets the research benchmark. Ontario applicants use OUAC; other provinces apply directly to each institution.',
-    keyExamSlugs: ['sat', 'gre', 'gmat', 'ielts', 'toefl', 'duolingo-english-test'],
+    keyExamSlugs: ['cael', 'tef-canada', 'dat-canada', 'casper', 'sat', 'gre', 'gmat', 'ielts', 'toefl', 'duolingo-english-test'],
     popularQueries: [
       'post-graduation-work-permit-pgwp-explained',
       'cost-of-living-in-canada-for-students',
@@ -115,7 +115,7 @@ export const REGIONS: Region[] = [
     primaryApplicationPlatform: 'UCAS (UK) / CAO (Ireland)',
     educationSystemSummary:
       'Three-year bachelor\'s (or four with placement year/Scotland), one-year master\'s, three-to-four-year PhDs. UK applications go through UCAS with up to five course choices; Ireland uses the CAO points system. Specialist degrees start day one — you apply to the subject, not the school.',
-    keyExamSlugs: ['ielts', 'toefl', 'pte-academic', 'gre', 'gmat', 'ucat'],
+    keyExamSlugs: ['esat', 'tmua', 'step', 'ucat', 'lnat', 'hpat', 'ielts', 'toefl', 'pte-academic'],
     popularQueries: [
       'how-to-study-in-the-uk-complete-guide',
       'ucas-application-process-explained',
@@ -127,9 +127,11 @@ export const REGIONS: Region[] = [
     intakes: ['Autumn (Sep/Oct)'],
     averageTuitionRangeUsd: { undergrad: [12000, 45000], grad: [15000, 55000] },
     visaName: 'Student Visa (UK) / Stamp 2 (Ireland)',
-    worksWhileStudying: 'UK: 20 hrs/week during term, full-time on breaks. Graduate Route: 2 years stay after degree.',
+    worksWhileStudying:
+      'UK: up to 20 hrs/week in term at degree level, full-time on breaks; Graduate Route grants 2 years if applied on or before 31 Dec 2026, 18 months from 1 Jan 2027 (3 years for a PhD). Ireland (Stamp 2): up to 20 hrs/week in term, 40 hrs/week in designated holiday periods; Stamp 1G post-study. Verify current rules on GOV.UK and irishimmigration.ie.',
     sources: [
       { label: 'GOV.UK — Student visa', url: 'https://www.gov.uk/student-visa' },
+      { label: 'GOV.UK — Graduate visa', url: 'https://www.gov.uk/graduate-visa' },
       { label: 'Irish Immigration Service', url: 'https://www.irishimmigration.ie/' },
     ],
   },
@@ -163,7 +165,7 @@ export const REGIONS: Region[] = [
     currency: { code: 'EUR', symbol: '€' },
     primaryApplicationPlatform: 'Uni-Assist (DE) / Campus France / Studielink (NL) / direct',
     educationSystemSummary:
-      'The Bologna Process aligns most EU degrees: 3-year bachelor\'s, 2-year master\'s, 3-4 year PhDs. Many programs are tuition-free or low-fee for international students, especially in Germany, Norway, and parts of Scandinavia. English-taught programs are widely available at the master\'s level; bachelor\'s programs increasingly so. Erasmus+ supports exchange across the EU.',
+      'The Bologna Process aligns most EU degrees: 3-year bachelor\'s, 2-year master\'s, 3-4 year PhDs. Public universities in most German states charge no tuition (semester fees apply; exceptions include Baden-Württemberg and specific non-EU fee schedules), whereas Nordic countries charge tuition to non-EU/EEA students. English-taught programs are widely available at the master\'s level and expanding at the bachelor\'s level. Erasmus+ supports exchange across Europe.',
     keyExamSlugs: ['ielts', 'toefl', 'testas', 'gre', 'gmat', 'duolingo-english-test'],
     popularQueries: [
       'free-tuition-universities-europe',
@@ -193,7 +195,7 @@ export const REGIONS: Region[] = [
     primaryApplicationPlatform: 'Direct via university / UAC (NSW) / VTAC (VIC)',
     educationSystemSummary:
       'Three- or four-year bachelor\'s (honours adds one year), one- or two-year master\'s by coursework or research, three-to-four-year PhDs. Australia\'s Group of Eight (Go8) leads research output. International students apply directly to most universities; New South Wales uses UAC for undergraduate.',
-    keyExamSlugs: ['ielts', 'toefl', 'pte-academic', 'gre', 'gmat', 'duolingo-english-test'],
+    keyExamSlugs: ['ucat-anz', 'gamsat', 'ielts', 'toefl', 'pte-academic', 'gre', 'gmat'],
     popularQueries: [
       'australia-student-visa-financial-requirements',
       'temporary-graduate-visa-485',
@@ -223,8 +225,8 @@ export const REGIONS: Region[] = [
     // here so no commercial brand is presented as the official platform.
     primaryApplicationPlatform: 'Direct via university / official government admission portal',
     educationSystemSummary:
-      'Four-year bachelor\'s, two-year master\'s, three-to-four-year aspirantura (PhD-equivalent). Specialist degrees (5-6 years, integrated) common in medicine and engineering. The Russian government offers a quota scholarship (Open Doors) for international students. English-medium programs available at top universities like HSE, MIPT, ITMO, and Skoltech.',
-    keyExamSlugs: ['ielts', 'toefl'],
+      'Four-year bachelor\'s, two-year master\'s, three-to-four-year aspirantura (PhD-equivalent). Specialist degrees (5-6 years, integrated) are common in medicine and engineering. The Russian government offers quota scholarships and the Open Doors competition for international students. English-medium programs are offered at research universities including HSE, MIPT, ITMO, and Skoltech.',
+    keyExamSlugs: ['torfl', 'ielts', 'toefl'],
     popularQueries: [
       'how-to-study-in-russia-complete-guide',
       'mbbs-in-russia-for-indian-students',
@@ -252,7 +254,7 @@ export const REGIONS: Region[] = [
     currency: { code: 'USD', symbol: '$' },
     primaryApplicationPlatform: 'Direct via university',
     educationSystemSummary:
-      'A growing destination with American-style universities (NYU Abu Dhabi, AUS, AUD), branch campuses (Texas A&M Qatar, Carnegie Mellon Qatar), and research institutions (KAUST, Khalifa, Technion). Most programs in English. Generous scholarships are common for top international applicants. Hub cities Dubai, Abu Dhabi, and Doha offer multicultural campuses.',
+      'A growing destination with American-style universities (NYU Abu Dhabi, AUS, AUD), branch campuses (Texas A&M Qatar, Carnegie Mellon Qatar), and research institutions (KAUST, Khalifa, Technion). Most programs are taught in English, and merit- or need-based scholarships are offered at several institutions. Hub cities Dubai, Abu Dhabi, and Doha host international campuses.',
     keyExamSlugs: ['sat', 'ielts', 'toefl', 'gre', 'gmat'],
     popularQueries: [
       'how-to-study-in-the-gulf-complete-guide',
@@ -281,7 +283,7 @@ export const REGIONS: Region[] = [
     currency: { code: 'INR', symbol: '₹' },
     primaryApplicationPlatform: 'JoSAA / CSAB (engineering), CAT/CAP (MBA), CLAT consortium (law), NEET counselling (medicine)',
     educationSystemSummary:
-      'Centralized entrance exams gate admission to top public institutions: JEE (engineering — IITs, NITs, IIITs), NEET (medicine — AIIMS, government colleges), CAT (MBA — IIMs), CLAT (law — NLUs). Bachelor\'s programs run three years (arts/sciences/commerce) or four years (engineering, B.Tech). The IITs, IIMs, AIIMS, NLUs, and IISc are India\'s elite institutions. Private universities (Ashoka, Manipal, BITS) admit via their own entrance tests.',
+      'Centralized entrance exams gate admission to public institutions: JEE (engineering — IITs, NITs, IIITs), NEET (medicine — AIIMS, government colleges), CAT (MBA — IIMs), CLAT (law — NLUs). Bachelor\'s programs run three years (arts/sciences/commerce) or four years (engineering, B.Tech). The IITs, IIMs, AIIMS, NLUs, and IISc are federally funded public institutions, while private universities (Ashoka, Manipal, BITS) admit via their own entrance tests.',
     keyExamSlugs: ['jee-main', 'jee-advanced', 'neet-ug', 'cat', 'clat', 'gate'],
     popularQueries: [
       'how-to-get-into-iit',
@@ -321,8 +323,8 @@ export const REGIONS: Region[] = [
     primaryApplicationPlatform:
       'Direct via each university (no single regional platform; Japan via university portals/JASSO, Hong Kong undergraduate via JUPAS for local students)',
     educationSystemSummary:
-      "A fast-growing, high-quality study region led by globally top-ranked universities in Singapore, Japan, Hong Kong and South Korea. Bachelor's degrees run three to four years, master's one to two, and PhDs three to five. English-taught programs are widely available in Singapore, Hong Kong and Malaysia and are expanding fast in Japan (MEXT/SGU), South Korea, Taiwan and mainland China. Most international applicants apply directly to each university; government scholarships (Japan MEXT, Korea GKS, Taiwan MOE/ICDF, China CSC, and Singapore awards) are a major draw. Malaysia hosts branch campuses of UK and Australian universities, and China and the Philippines are common, NEET-and-NMC-governed routes for Indian students seeking medicine abroad.",
-    keyExamSlugs: ['ielts', 'toefl', 'gre', 'gmat'],
+      "A study region spanning public and private research universities across Singapore, Japan, Hong Kong, South Korea, Taiwan, mainland China, Malaysia, Thailand, and the Philippines. Bachelor's degrees run three to four years, master's one to two, and PhDs three to five. English-taught programs are widely available in Singapore, Hong Kong, Malaysia, and the Philippines and are expanding in Japan (MEXT/SGU), South Korea, Taiwan, Thailand, and mainland China. Most international applicants apply directly to each university, and government scholarships (Japan MEXT, Korea GKS, Taiwan MOE/ICDF, China CSC, and Singapore awards) cover major study tracks. Malaysia hosts branch campuses of UK and Australian universities, while English-medium medical degrees in China and the Philippines draw international applicants (for Indian citizens, eligibility is governed by NEET and NMC rules).",
+    keyExamSlugs: ['eju', 'jlpt', 'topik', 'hsk', 'hkdse', 'nmat-philippines', 'ielts', 'toefl'],
     popularQueries: [
       'how-to-study-in-japan-from-india',
       'mext-scholarship-guide-for-indian-students',
@@ -422,7 +424,7 @@ export const REGION_TAGLINES: Record<RegionSlug, string> = {
   india: 'IITs, NITs, IIMs, AIIMS & NLUs — cracked exam by exam.',
   usa: 'Common App, the SAT, and need-blind aid — decoded.',
   canada: 'Study permits, co-op terms, and a 3-year work runway.',
-  'uk-ireland': 'UCAS, A-Levels, and the 2-year Graduate Route.',
+  'uk-ireland': 'UCAS, A-Levels, and UK & Irish post-study routes.',
   europe: 'Low-fee, English-taught degrees across the Bologna zone.',
   'australia-nz': 'Go8 universities and generous post-study work visas.',
   russia: 'Affordable English-medium degrees and the Open Doors quota.',

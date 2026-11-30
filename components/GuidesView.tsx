@@ -2,7 +2,7 @@
 
 import { useMemo } from 'react';
 import IntentLink from '@/components/IntentLink';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
 import { getRegionBySlug, type RegionSlug } from '@/lib/regions';
 import { useListingRegion } from '@/components/useListingRegion';

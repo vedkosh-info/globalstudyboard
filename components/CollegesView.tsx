@@ -1,12 +1,12 @@
 'use client';
 
 import { useMemo } from 'react';
-import Link from 'next/link';
 
 import { getRegionBySlug, type RegionSlug } from '@/lib/regions';
 import { useListingRegion } from '@/components/useListingRegion';
 import RegionFilterBar from '@/components/RegionFilterBar';
 import RegionFlag from '@/components/RegionFlag';
+import IntentLink from '@/components/IntentLink';
 
 export interface CollegeCard {
   id: string;
@@ -25,7 +25,7 @@ export interface CollegeCard {
 function CollegeLink({ c, hidden }: { c: CollegeCard; hidden: boolean }) {
   const meta = getRegionBySlug(c.region);
   return (
-    <Link
+    <IntentLink
       href={`/colleges/${c.slug}`}
       className={`bg-white border border-stone-200 rounded-2xl p-5 no-underline hover:border-forest-300 transition-colors group flex flex-col${hidden ? ' hidden' : ''}`}
     >
@@ -44,7 +44,7 @@ function CollegeLink({ c, hidden }: { c: CollegeCard; hidden: boolean }) {
         {c.established !== undefined ? ` · Est. ${c.established}` : ''}
       </p>
       <p className="text-stone-600 text-base leading-relaxed line-clamp-3 mt-auto">{c.descriptionEn}</p>
-    </Link>
+    </IntentLink>
   );
 }
 

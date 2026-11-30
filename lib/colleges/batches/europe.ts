@@ -885,11 +885,6 @@ export const EUROPE_BATCH: College[] = [
         specialization: 'arts-humanities',
         sourceUrl: 'https://uni-freiburg.de/en/university/faculties/',
       },
-      {
-        name: 'Faculty of Theology',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://uni-freiburg.de/en/university/faculties/',
-      },
     ],
     applyLines: [
       {
@@ -925,6 +920,7 @@ export const EUROPE_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'university-of-bonn',
@@ -955,11 +951,6 @@ export const EUROPE_BATCH: College[] = [
         sourceUrl: 'https://www.uni-bonn.de/en/university/organisation-and-institutions/faculties-research-centers-and-other-academic-units/faculties-and-research-institutes',
       },
       {
-        name: 'Faculty of Catholic Theology',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.uni-bonn.de/en/university/organisation-and-institutions/faculties-research-centers-and-other-academic-units/faculties-and-research-institutes',
-      },
-      {
         name: 'Faculty of Law and Economics',
         specialization: 'law',
         sourceUrl: 'https://www.uni-bonn.de/en/university/organisation-and-institutions/faculties-research-centers-and-other-academic-units/faculties-and-research-institutes',
@@ -972,11 +963,6 @@ export const EUROPE_BATCH: College[] = [
       {
         name: 'Faculty of Medicine',
         specialization: 'medicine-health',
-        sourceUrl: 'https://www.uni-bonn.de/en/university/organisation-and-institutions/faculties-research-centers-and-other-academic-units/faculties-and-research-institutes',
-      },
-      {
-        name: 'Faculty of Protestant Theology',
-        specialization: 'arts-humanities',
         sourceUrl: 'https://www.uni-bonn.de/en/university/organisation-and-institutions/faculties-research-centers-and-other-academic-units/faculties-and-research-institutes',
       },
     ],
@@ -1014,6 +1000,7 @@ export const EUROPE_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'utrecht-university',
@@ -1243,11 +1230,6 @@ export const EUROPE_BATCH: College[] = [
         sourceUrl: 'https://www.rug.nl/about-ug/organization/faculties/',
       },
       {
-        name: 'Faculty of Religion, Culture and Society',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.rug.nl/about-ug/organization/faculties/',
-      },
-      {
         name: 'Faculty of Arts',
         specialization: 'arts-humanities',
         sourceUrl: 'https://www.rug.nl/about-ug/organization/faculties/',
@@ -1322,6 +1304,7 @@ export const EUROPE_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'university-of-zurich',
@@ -1341,11 +1324,6 @@ export const EUROPE_BATCH: College[] = [
       'University of Zurich is a public research university in Zürich, Switzerland, established in 1833.',
     courses: [],
     organisation: [
-      {
-        name: 'Faculty of Theology and the Study of Religion',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.uzh.ch/en/explore/faculties.html',
-      },
       {
         name: 'Faculty of Law',
         specialization: 'law',
@@ -1411,6 +1389,7 @@ export const EUROPE_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'university-of-geneva',
@@ -1461,11 +1440,6 @@ export const EUROPE_BATCH: College[] = [
         sourceUrl: 'https://www.unige.ch/en/faculties',
       },
       {
-        name: 'Faculty of Theology',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.unige.ch/en/faculties',
-      },
-      {
         name: 'Faculty of Psychology and Educational Sciences',
         specialization: 'education',
         sourceUrl: 'https://www.unige.ch/en/faculties',
@@ -1510,6 +1484,7 @@ export const EUROPE_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'sapienza-university-of-rome',
@@ -1737,11 +1712,6 @@ export const EUROPE_BATCH: College[] = [
         specialization: 'social-sciences',
         sourceUrl: 'https://about.ku.dk/organisation/faculties/',
       },
-      {
-        name: 'Faculty of Theology',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://about.ku.dk/organisation/faculties/',
-      },
     ],
     applyLines: [
       {
@@ -1782,6 +1752,7 @@ export const EUROPE_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'technical-university-of-denmark',

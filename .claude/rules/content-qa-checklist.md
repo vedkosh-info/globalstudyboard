@@ -6,8 +6,8 @@ globs: "**/*"
 # Independent Content QA Checklist (BINDING)
 
 Run this checklist as a **separate, independent pass** from authoring, for every
-new or changed content unit (a college, an exam, a scholarship, a page, an AI
-answer). See `.claude/rules/content-policy.md` §7. Log the result in
+new or changed content unit (a college, an exam, a scholarship, a page).
+See `.claude/rules/content-policy.md` §7. Log the result in
 `.claude/rules/content-audit-log.md`.
 
 A unit **passes only if every applicable item is checked**. Any single failure
@@ -65,7 +65,7 @@ blocks the unit until fixed and re-audited.
 - [ ] Data minimization respected — feature collects only what it strictly needs
       (GDPR/CCPA/COPPA/India DPDP); strictest applicable standard applied.
 - [ ] No PII in analytics/logs; no new tracker without updating `/privacy`.
-- [ ] GSB-AI: no PII requested, stored, or echoed; no personal/health data persisted.
+- [ ] Site search text is excluded from analytics and is never attached to a user identity.
 - [ ] No secrets/API keys/personal data committed to the repo.
 
 ## H. Technical / Site Integrity
@@ -83,6 +83,7 @@ blocks the unit until fixed and re-audited.
       carry the mission/origin story but must not state a founding year. A
       university's real founding year is acceptable factual content.
 - [ ] `npm run lint` and `npm run typecheck` pass with 0 errors.
+- [ ] Editorial photos show the stated subject, have file-level CC0 or public-domain evidence, visible credits and descriptive alt text. Confirm the responsive crop and absence of empty media slots.
 
 ## I. Content Architecture, De-duplication & Continuity (Rule §11 — BINDING)
 - [ ] **No duplicate unit** — checked the CMI/data by normalized name + region +

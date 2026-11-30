@@ -1,4 +1,5 @@
 import type { College } from '@/lib/colleges';
+import { UK_IRELAND_METRO_EXPANSION } from './uk-ireland-metro-expansion';
 
 export const UK_IRELAND_BATCH: College[] = [
   {
@@ -2198,4 +2199,5 @@ export const UK_IRELAND_BATCH: College[] = [
     ],
     lastVerified: '2026-11-22',
   },
+  ...UK_IRELAND_METRO_EXPANSION,
 ];

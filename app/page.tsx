@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 
 import { ENTRANCE_EXAMS } from '@/lib/admission-guides';
 import { COLLEGES } from '@/lib/colleges';
@@ -9,14 +8,13 @@ import { SITE_DESCRIPTION, SITE_REVIEWED } from '@/lib/site-meta';
 import { HOME_SEARCH_TITLE, pageMetadata } from '@/lib/seo';
 import HomeHero, { type HomeHeroData } from '@/components/HomeHero';
 import LastUpdated from '@/components/LastUpdated';
-import ContentImage from '@/components/ContentImage';
-import { homeImage } from '@/lib/images';
 import HomeRegionGrid from '@/components/HomeRegionGrid';
 import HomeDestinations from '@/components/HomeDestinations';
 import HomeSpotlight, { type ExamLite, type CollegeLite } from '@/components/HomeSpotlight';
 import { HOME_UI } from '@/lib/home-ui';
 import ToolQuickLinks from '@/components/ToolQuickLinks';
-import { firstParagraph } from '@/lib/readable';
+import { firstParagraph, readableParagraphs } from '@/lib/readable';
+import IntentLink from '@/components/IntentLink';
 
 /**
  * The concise search title covers all three core topics and serves domestic
@@ -111,19 +109,7 @@ export default function HomePage() {
   return (
     <div className="space-y-14 sm:space-y-16 md:space-y-20">
 
-      <div className="space-y-4">
-        <HomeHero
-          data={HOME_HERO_DATA}
-          visual={
-            <ContentImage
-              asset={homeImage()}
-              variant="hero"
-              layout="feature"
-              priority
-            />
-          }
-        />
-      </div>
+      <HomeHero data={HOME_HERO_DATA} />
 
       <section aria-labelledby="home-tools-heading" className="border-y border-stone-200 py-6">
         <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
@@ -151,31 +137,31 @@ export default function HomePage() {
             {HOME_UI.whyHeading}
           </h2>
           <div className="mb-6 space-y-3 text-cream-50/85 text-base md:text-lg leading-relaxed">
-            {HOME_UI.whyDescription.split(/(?<=\.)\s+/).map((sentence) => (
+            {readableParagraphs(HOME_UI.whyDescription).map((sentence) => (
               <p key={sentence} className="m-0">
                 {sentence}
               </p>
             ))}
           </div>
           <div className="flex flex-col sm:flex-row gap-3">
-            <Link
+            <IntentLink
               href="/ask"
               className="inline-flex items-center justify-center bg-cream-50 hover:bg-cream-100 text-forest-900 font-semibold px-6 py-3 rounded-full no-underline transition-colors"
             >
               Ask GSB
-            </Link>
-            <Link
+            </IntentLink>
+            <IntentLink
               href="/tools"
               className="inline-flex items-center justify-center bg-transparent hover:bg-cream-50/10 text-cream-50 font-semibold px-6 py-3 rounded-full no-underline transition-colors border border-cream-50/30"
             >
               {HOME_UI.tools}
-            </Link>
-            <Link
+            </IntentLink>
+            <IntentLink
               href="/regions"
               className="inline-flex items-center justify-center bg-transparent hover:bg-cream-50/10 text-cream-50 font-semibold px-6 py-3 rounded-full no-underline transition-colors border border-cream-50/30"
             >
               {HOME_UI.regions}
-            </Link>
+            </IntentLink>
           </div>
         </div>
       </section>

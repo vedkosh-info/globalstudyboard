@@ -254,6 +254,20 @@ export const INDIA_BATCH: College[] = [
         text: 'Postgraduate admissions cover M.Tech., M.Arch. and M.U.R.P., M.Des., M.Sc. and MBA programmes through IIT Roorkee’s postgraduate admissions portal.',
         sourceUrl: 'https://iitr.ac.in/Academics/Admission%20To%20Postgraduate%20Programmes.html',
       },
+      {
+        audience: 'international',
+        level: 'undergraduate',
+        text: 'For the undergraduate JEE route, use the official JEE Advanced instructions for your applicant category. The 2027 foreign-candidate page had yet to publish its instructions when checked.',
+        sourceUrl: 'https://jeeadv.ac.in/foreign.html',
+        readOn: '2026-11-26',
+      },
+      {
+        audience: 'international',
+        level: 'postgraduate',
+        text: 'For postgraduate and doctoral admission, follow the application channel listed for your category on IIT Roorkee’s international admissions page.',
+        sourceUrl: 'https://iitr.ac.in/internationalrelations/HowToApply.html',
+        readOn: '2026-11-26',
+      },
     ],
     sources: [
       {
@@ -276,8 +290,15 @@ export const INDIA_BATCH: College[] = [
         label: 'Admission to Postgraduate Programmes — IIT Roorkee',
         readOn: '2026-11-21',
       },
+      {
+        url: 'https://iitr.ac.in/internationalrelations/HowToApply.html',
+        label: 'International undergraduate, postgraduate and doctoral applications',
+        readOn: '2026-11-26',
+      },
+      { url: 'https://jeeadv.ac.in/foreign.html', label: 'JEE (Advanced) foreign-candidate instructions', readOn: '2026-11-26' },
     ],
     lastVerified: '2026-11-21',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'iit-guwahati',
@@ -3422,7 +3443,7 @@ export const INDIA_BATCH: College[] = [
       {
         audience: 'domestic',
         level: 'undergraduate',
-        text: 'Admission to all BHU undergraduate programmes is based on CUET (UG) scores, with seats allocated online through the Combined Allotment Program for Undergraduates (CAP-UG) portal.',
+        text: 'For undergraduate programmes listed under CUET (UG), use BHU’s Combined Allotment Program for Undergraduates (CAP-UG). Check the university’s programme-specific instructions for other routes.',
         sourceUrl: 'https://admission.bhu.ac.in/en/faq',
         readOn: '2026-11-22',
       },
@@ -3433,6 +3454,20 @@ export const INDIA_BATCH: College[] = [
         sourceUrl: 'https://admission.bhu.ac.in/en',
         readOn: '2026-11-22',
       },
+      {
+        audience: 'international',
+        level: 'undergraduate',
+        text: 'BHU’s undergraduate admissions FAQ directs foreign nationals to its Foreign Students’ Registry.',
+        sourceUrl: 'https://admission.bhu.ac.in/en/faq',
+        readOn: '2026-11-26',
+      },
+      {
+        audience: 'international',
+        level: 'postgraduate',
+        text: 'BHU’s postgraduate admissions FAQ directs foreign nationals to apply directly to its International Student Centre.',
+        sourceUrl: 'https://admission.bhu.ac.in/en/faq',
+        readOn: '2026-11-26',
+      },
     ],
     sources: [
       {
@@ -3442,7 +3477,7 @@ export const INDIA_BATCH: College[] = [
       },
       {
         url: 'https://admission.bhu.ac.in/en/faq',
-        label: 'Frequently Asked Questions (CAP-UG) — Banaras Hindu University',
+        label: 'Undergraduate and postgraduate admissions FAQs — Banaras Hindu University',
         readOn: '2026-11-22',
       },
       {
@@ -3457,6 +3492,7 @@ export const INDIA_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'university-of-hyderabad',
@@ -3861,6 +3897,13 @@ export const INDIA_BATCH: College[] = [
         sourceUrl: 'https://www.bits-pilani.ac.in/academics/higher-degree/',
         readOn: '2026-11-22',
       },
+      {
+        audience: 'international',
+        level: 'undergraduate',
+        text: 'For 2026–27 integrated first-degree entry, BITS Pilani used its International Students’ Admission scheme for applicants with a non-Indian passport and a valid SAT score. Check the admissions portal for the next intake.',
+        sourceUrl: 'https://admissions.bits-pilani.ac.in/FD/downloads/Admission_Modality_FD.pdf',
+        readOn: '2026-11-26',
+      },
     ],
     sources: [
       {
@@ -3888,8 +3931,14 @@ export const INDIA_BATCH: College[] = [
         label: 'BITSAT Overview — BITS Pilani',
         readOn: '2026-11-22',
       },
+      {
+        url: 'https://admissions.bits-pilani.ac.in/FD/downloads/Admission_Modality_FD.pdf',
+        label: 'BITS Pilani integrated first-degree admission modalities for 2026–27',
+        readOn: '2026-11-26',
+      },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'vit-vellore',

@@ -1,7 +1,7 @@
 'use client';
 
 import IntentLink from '@/components/IntentLink';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
 import type { RegionSlug } from '@/lib/regions';
 import { getRegionBySlug } from '@/lib/regions';

@@ -1,4 +1,5 @@
 import type { College } from '@/lib/colleges';
+import { CANADA_PROVINCIAL_EXPANSION } from './canada-provincial-expansion';
 
 export const CANADA_BATCH: College[] = [
   // ─────────────────────────── Remaining U15 Research Universities (7) ───────────────────────────
@@ -2804,4 +2805,5 @@ export const CANADA_BATCH: College[] = [
     ],
     lastVerified: '2026-11-25',
   },
+  ...CANADA_PROVINCIAL_EXPANSION,
 ];

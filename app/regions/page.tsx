@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
-import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
 import { REGIONS_ALPHABETICAL } from '@/lib/regions';
 import { COLLEGES } from '@/lib/colleges';
@@ -9,6 +8,7 @@ import LastUpdated from '@/components/LastUpdated';
 import RegionFlag from '@/components/RegionFlag';
 import { SITE_REVIEWED } from '@/lib/site-meta';
 import { firstParagraph } from '@/lib/readable';
+import IntentLink from '@/components/IntentLink';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Study Destinations: USA, UK, Canada, Europe, Australia, Asia, the Gulf, Russia & India',
@@ -41,13 +41,13 @@ export default function RegionsIndexPage() {
           The university systems of {REGIONS_ALPHABETICAL.length} regions, side by side. Pick a destination to see top institutions, the application platform, key entrance exams, and what visa and post-study work options look like.
         </p>
         <p className="mt-4">
-          <Link
+          <IntentLink
             href="/colleges"
             className="inline-flex items-center gap-1.5 text-forest-700 font-semibold no-underline hover:text-forest-800 transition-colors"
           >
             Browse all {COLLEGES.length} university profiles
             <ArrowUpRight className="w-4 h-4" />
-          </Link>
+          </IntentLink>
         </p>
         <LastUpdated date={SITE_REVIEWED} className="mt-5" />
       </header>
@@ -56,7 +56,7 @@ export default function RegionsIndexPage() {
         {REGIONS_ALPHABETICAL.map((r) => {
           const universityCount = COLLEGES.filter((c) => c.region === r.slug).length;
           return (
-            <Link
+            <IntentLink
               key={r.slug}
               href={`/regions/${r.slug}`}
               className="bg-white border border-stone-200 rounded-2xl p-6 no-underline hover:border-forest-300 hover:shadow-sm transition-all group"
@@ -78,7 +78,7 @@ export default function RegionsIndexPage() {
                 <span><strong className="text-stone-700 font-semibold">{r.keyExamSlugs.length}</strong> key exams</span>
                 <span>Apply via <strong className="text-stone-700 font-semibold">{r.primaryApplicationPlatform}</strong></span>
               </div>
-            </Link>
+            </IntentLink>
           );
         })}
       </div>

@@ -1,6 +1,6 @@
-import Link from 'next/link';
 import { REGIONS_ALPHABETICAL, type RegionSlug } from '@/lib/regions';
 import RegionFlag from '@/components/RegionFlag';
+import IntentLink from '@/components/IntentLink';
 
 interface Props {
   activeSlug?: RegionSlug;
@@ -25,7 +25,7 @@ export default function RegionRail({ activeSlug, sticky = false }: Props) {
           {REGIONS_ALPHABETICAL.map((r) => {
             const active = r.slug === activeSlug;
             return (
-              <Link
+              <IntentLink
                 key={r.slug}
                 href={`/regions/${r.slug}`}
                 aria-current={active ? 'page' : undefined}
@@ -37,7 +37,7 @@ export default function RegionRail({ activeSlug, sticky = false }: Props) {
               >
                 <RegionFlag slug={r.slug} className="h-4" />
                 <span className="font-medium">{r.displayName}</span>
-              </Link>
+              </IntentLink>
             );
           })}
         </div>

@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
 import { GUIDES } from '@/lib/guides';
 import { REGIONS_ALPHABETICAL, matchesRegion } from '@/lib/regions';
@@ -10,6 +9,7 @@ import { pageMetadata, SITE_URL } from '@/lib/seo';
 import LastUpdated from '@/components/LastUpdated';
 import RegionFlag from '@/components/RegionFlag';
 import { SITE_REVIEWED, formatReviewed } from '@/lib/site-meta';
+import IntentLink from '@/components/IntentLink';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Study Guides — Admissions, Exams, Visas & Careers for Every Destination',
@@ -118,12 +118,12 @@ export default function GuidesIndexPage() {
                   Studying in {s.region.proseName}
                 </h2>
               </div>
-              <Link
+              <IntentLink
                 href={regionCategoryPath(s.region.slug, 'guides')}
                 className="inline-flex items-center gap-1 text-sm font-semibold text-forest-700 no-underline hover:text-forest-800"
               >
                 All {s.count} guides for {s.region.proseName} <ArrowUpRight className="h-4 w-4" />
-              </Link>
+              </IntentLink>
             </div>
 
             <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)]">
@@ -134,7 +134,7 @@ export default function GuidesIndexPage() {
                 <ul className="m-0 list-none p-0 space-y-1.5">
                   {s.tracks.map((t) => (
                     <li key={t.slug}>
-                      <Link
+                      <IntentLink
                         href={t.href}
                         className="inline-flex items-baseline gap-2 text-sm text-stone-800 no-underline hover:text-forest-700"
                       >
@@ -142,7 +142,7 @@ export default function GuidesIndexPage() {
                         <span className="text-xs text-stone-600">
                           {t.hubs} hub{t.hubs === 1 ? '' : 's'}
                         </span>
-                      </Link>
+                      </IntentLink>
                     </li>
                   ))}
                 </ul>
@@ -155,12 +155,12 @@ export default function GuidesIndexPage() {
                 <ul className="m-0 list-none p-0 divide-y divide-stone-100">
                   {s.newest.map((g) => (
                     <li key={g.slug} className="py-2 first:pt-0 last:pb-0">
-                      <Link
+                      <IntentLink
                         href={`/guides/${g.slug}`}
                         className="block text-sm font-medium text-ink no-underline hover:text-forest-700"
                       >
                         {g.titleEn}
-                      </Link>
+                      </IntentLink>
                       <span className="text-xs text-stone-500">
                         Verified {formatReviewed(g.lastVerified).display} · {g.readMinutes} min read
                       </span>

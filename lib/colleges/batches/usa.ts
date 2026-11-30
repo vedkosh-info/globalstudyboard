@@ -1,5 +1,6 @@
 import type { College } from '@/lib/colleges';
 import { USA_DIRECTORY_EXPANSION } from './usa-directory-expansion';
+import { USA_METRO_FLAGSHIPS } from './usa-metro-flagships';
 import { USA_STATE_ADDITIONS } from './usa-state-additions';
 import { USA_STATE_COVERAGE } from './usa-state-coverage';
 
@@ -4124,4 +4125,5 @@ export const USA_BATCH: College[] = [
   ...USA_STATE_COVERAGE,
   ...USA_DIRECTORY_EXPANSION,
   ...USA_STATE_ADDITIONS,
+  ...USA_METRO_FLAGSHIPS,
 ];

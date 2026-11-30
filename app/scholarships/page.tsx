@@ -1,13 +1,15 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
-import Link from 'next/link';
-import { ArrowUpRight, ShieldCheck, ExternalLink } from 'lucide-react';
+import { ShieldCheck, ExternalLink } from 'lucide-react';
+import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
 import { GUIDES } from '@/lib/guides';
 import { REGIONS_ALPHABETICAL } from '@/lib/regions';
 import LastUpdated from '@/components/LastUpdated';
 import RegionFlag from '@/components/RegionFlag';
 import { SITE_REVIEWED } from '@/lib/site-meta';
+import { regionCategoryPath } from '@/lib/region-nav';
+import IntentLink from '@/components/IntentLink';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Scholarships by Study Destination: Official Programmes & How to Apply',
@@ -41,11 +43,14 @@ const SCHOLARSHIP_SECTIONS = REGIONS_ALPHABETICAL.map((r) => ({
   }),
 })).filter((s) => s.guides.length > 0);
 
+/** Cards shown per destination; the destination's scholarships page lists the rest. */
+const PER_DESTINATION = 6;
+
 const RELATED = [
   { label: 'All study guides', href: '/guides', note: 'Exams, admissions, careers & study abroad' },
   { label: 'Destinations', href: '/regions', note: 'Costs, intakes and visas by destination' },
   { label: 'Entrance exams', href: '/exams', note: 'The tests that gate admission' },
-  { label: 'Ask GSB', href: '/ask', note: 'Get pointed to the right programme' },
+  { label: 'Ask GSB', href: '/ask', note: 'Search published scholarship guides' },
 ];
 
 export default function ScholarshipsIndexPage() {
@@ -73,15 +78,17 @@ export default function ScholarshipsIndexPage() {
       {/* Safety note — no guarantees, beware scams, official sources only */}
       <div className="flex items-start gap-3 rounded-2xl border border-forest-200 bg-forest-50/60 p-4 sm:p-5">
         <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-forest-700" aria-hidden="true" />
-        <p className="m-0 text-sm leading-relaxed text-stone-700">
-          <span className="font-semibold text-ink">Apply through official channels only.</span>{' '}
-          Legitimate scholarships never charge a fee to &ldquo;guarantee&rdquo; selection or ask you
-          to pay an agent for a result.
-        </p>
-        <p className="mt-2 mb-0 text-sm leading-relaxed text-stone-700">
-          No one can promise you an award — selection rests with the
-          awarding body. Verify every requirement and deadline on the programme&rsquo;s official site.
-        </p>
+        <div>
+          <p className="m-0 text-sm leading-relaxed text-stone-700">
+            <span className="font-semibold text-ink">Apply through official channels only.</span>{' '}
+            Legitimate scholarships never charge a fee to &ldquo;guarantee&rdquo; selection or ask you
+            to pay an agent for a result.
+          </p>
+          <p className="mt-2 mb-0 text-sm leading-relaxed text-stone-700">
+            No one can promise you an award — selection rests with the
+            awarding body. Verify every requirement and deadline on the programme&rsquo;s official site.
+          </p>
+        </div>
       </div>
 
       {/* Destination jump list */}
@@ -101,14 +108,12 @@ export default function ScholarshipsIndexPage() {
 
       {SCHOLARSHIP_SECTIONS.map((sec) => (
         <section key={sec.region.slug} id={`scholarships-${sec.region.slug}`} className="scroll-mt-2">
-          <div className="section-rule mb-5">
-            <span role="heading" aria-level={2}>
-              Scholarships for studying in {sec.region.proseName}
-            </span>
-          </div>
+          <h2 className="section-rule mb-5 font-sans">
+            <span>Scholarships for studying in {sec.region.proseName}</span>
+          </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {sec.guides.map((guide) => (
-              <Link
+            {sec.guides.slice(0, PER_DESTINATION).map((guide) => (
+              <IntentLink
                 key={guide.slug}
                 href={`/guides/${guide.slug}`}
                 className="bg-white border border-stone-200 rounded-2xl p-5 no-underline hover:border-forest-300 transition-colors group flex flex-col"
@@ -121,15 +126,26 @@ export default function ScholarshipsIndexPage() {
                 <h3 className="font-display text-lg font-bold tracking-editorial text-ink leading-snug mb-2 group-hover:text-forest-700">
                   {guide.titleEn}
                 </h3>
-                <p className="text-stone-600 text-sm leading-relaxed m-0 flex-1">
+                <p className="text-stone-600 text-sm leading-relaxed m-0 flex-1 line-clamp-3">
                   {guide.descriptionEn}
                 </p>
                 <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-forest-700">
                   Read guide <ArrowUpRight className="w-4 h-4" />
                 </span>
-              </Link>
+              </IntentLink>
             ))}
           </div>
+          {sec.guides.length > PER_DESTINATION ? (
+            <p className="mt-4 mb-0">
+              <IntentLink
+                href={regionCategoryPath(sec.region.slug, 'scholarships')}
+                className="inline-flex items-center gap-1 text-sm font-semibold text-forest-700 underline-offset-2 hover:underline"
+              >
+                See every scholarship guide for {sec.region.proseName}
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </IntentLink>
+            </p>
+          ) : null}
         </section>
       ))}
 
@@ -140,7 +156,7 @@ export default function ScholarshipsIndexPage() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {RELATED.map((item) => (
-            <Link
+            <IntentLink
               key={item.href}
               href={item.href}
               className="bg-white border border-stone-200 rounded-2xl p-5 no-underline hover:border-forest-300 transition-colors group flex flex-col"
@@ -150,7 +166,7 @@ export default function ScholarshipsIndexPage() {
               </span>
               <span className="mt-1 text-sm text-stone-600 flex-1">{item.note}</span>
               <ArrowUpRight className="mt-3 h-4 w-4 text-stone-400 group-hover:text-forest-700" />
-            </Link>
+            </IntentLink>
           ))}
         </div>
         <p className="mt-6 text-sm text-stone-500 flex items-center gap-1.5">

@@ -185,7 +185,7 @@ export const toolsIndexDescription = (): string =>
  * from all 53 exam pages would mint 53 crawlable URLs that all serve the same
  * document under one canonical — the "Alternate page with proper canonical tag"
  * bucket the September 2026 SEO audit spent 126 rows clearing. Same rule as
- * `gsbAiHref()` (lib/gsb-ai-links.ts).
+ * `askHref()` (lib/ask-links.ts).
  *
  * Pass the exam's own `region`: a destination's test (SAT → the United States)
  * also carries `&region=<slug>`, as `toolHref` does, so the tracker opens on

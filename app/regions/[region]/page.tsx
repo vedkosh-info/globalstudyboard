@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowUpRight, Calendar, DollarSign, GraduationCap, Briefcase } from 'lucide-react';
+import { Calendar, DollarSign, GraduationCap, Briefcase } from 'lucide-react';
+import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
 import {
   REGIONS_ALPHABETICAL,
@@ -16,9 +16,13 @@ import { COLLEGES } from '@/lib/colleges';
 import { qsChip } from '@/lib/college-labels';
 import { ENTRANCE_EXAMS } from '@/lib/admission-guides';
 import { GUIDES, getGuideBySlug } from '@/lib/guides';
-import { gsbAiHref } from '@/lib/gsb-ai-links';
+import { askHref } from '@/lib/ask-links';
 import { tracksForRegion, trackHref, isMultiHubTrack, topicsForTrack } from '@/lib/tracks';
+import { fieldsForRegion, regionFieldHref } from '@/lib/fields';
+import { DOMESTIC_REGION_GUIDANCE } from '@/lib/domestic-routes';
+import { calendarHref } from '@/lib/admissions-calendar';
 import AudienceGate from '@/components/AudienceGate';
+import IntentLink from '@/components/IntentLink';
 import { defaultAudienceFor, isAudienceVisible, type Audience } from '@/lib/audience';
 import { REGION_CATEGORIES, categoryLabel, categoryNoun, regionCategoryPath } from '@/lib/region-nav';
 import RegionRail from '@/components/RegionRail';
@@ -57,7 +61,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `Study in ${r.proseName}: Universities, Exams, Scholarships & Visas`,
     // Built from verified fields, not the degree-structure blurb that used to be
     // truncated into this snippet on the nine most-linked pages of the site.
-    description: `Study in ${r.proseName}: ${universities} university profiles, the entrance tests they accept, scholarships and official student-visa facts for international students — apply via ${r.primaryApplicationPlatform}. ${REGION_TAGLINES[r.slug]}`,
+    description: `Study in ${r.proseName}: ${universities} university profiles, entrance exams, domestic and international admissions, scholarships and student-visa facts — apply via ${r.primaryApplicationPlatform}. ${REGION_TAGLINES[r.slug]}`,
     path: `/regions/${r.slug}`,
     image: regionOgImage(r.slug),
     keywords: [
@@ -103,6 +107,7 @@ export default async function RegionHubPage({ params }: Props) {
     scholarships: guidesForRegion.filter((g) => g.category === 'scholarships').length,
   };
   const tracks = tracksForRegion(r.slug);
+  const regionFields = fieldsForRegion(r.slug);
   const pageDefault = defaultAudienceFor(r.slug);
 
   // Real Q&A from pre-audited region data (lib/regions.ts) — backs the visible FAQ
@@ -180,7 +185,7 @@ export default async function RegionHubPage({ params }: Props) {
           </h1>
           </div>
 
-        <ContentImage asset={regionImage(r.slug)} variant="hero" layout="section" priority className="my-6" />
+        <ContentImage asset={regionImage(r.slug)} layout="section" priority className="my-6" />
 
           <div className="max-w-4xl">
           <div className="flex flex-col gap-3">
@@ -240,18 +245,18 @@ export default async function RegionHubPage({ params }: Props) {
           />
         </section>
 
-        {/* How admission works for you — domestic vs international (India pilot) */}
-        {r.slug === 'india' && (
-          <section>
-            <div className="mb-5">
-              <h2 className="font-display text-3xl md:text-4xl font-bold tracking-editorial text-ink mb-1">
-                How admission works for you
-              </h2>
-              <p className="text-stone-600 text-sm">
-                Switch the <strong>Domestic / International</strong> toggle at the top of the page. Your
-                route, eligibility and fees differ — always verify on the official source.
-              </p>
-            </div>
+        {/* How admission works for you — domestic vs international across all 9 peer destinations */}
+        <section>
+          <div className="mb-5">
+            <h2 className="font-display text-3xl md:text-4xl font-bold tracking-editorial text-ink mb-1">
+              How admission works for you
+            </h2>
+            <p className="text-stone-600 text-sm">
+              Switch the <strong>Domestic / International</strong> toggle at the top of the page. Your
+              route, eligibility and fees differ — always verify on the official source.
+            </p>
+          </div>
+          {r.slug === 'india' ? (
             <div className="grid grid-cols-1 gap-4">
               <AudienceGate audience="domestic" pageDefault={pageDefault}>
                 <div className="rounded-2xl border border-stone-200 bg-white p-5">
@@ -285,38 +290,90 @@ export default async function RegionHubPage({ params }: Props) {
                 </div>
               </AudienceGate>
             </div>
-          </section>
-        )}
-
-        {/* Home-student pointer — abroad LIGHT form (shows when a domestic student toggles on a non-India region) */}
-        {r.slug !== 'india' && (
-          <AudienceGate audience="domestic" pageDefault={pageDefault}>
-            <section className="rounded-2xl border border-forest-200/70 bg-forest-50/60 p-5">
-              <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-forest-700">
-                Home student of {r.proseName}?
-              </p>
-              <p className="m-0 text-sm leading-relaxed text-stone-700">
-                This site is written for international students applying to {r.proseName}. Citizens and
-                residents usually apply as domestic students: tuition is often lower and no student visa
-                is needed.
-              </p>
-              <p className="m-0 mt-2 text-sm leading-relaxed text-stone-700">
-                For home-student fees, funding and applications, use the official {r.displayName}{' '}
-                government and university sources
-                {r.primaryApplicationPlatform
-                  ? ` (for example ${r.primaryApplicationPlatform.split('/')[0].split('(')[0].trim()})`
-                  : ''}
-                .
-              </p>
-            </section>
-          </AudienceGate>
-        )}
+          ) : (
+            <div className="grid grid-cols-1 gap-4">
+              <AudienceGate audience="domestic" pageDefault={pageDefault}>
+                {(() => {
+                  const dom = DOMESTIC_REGION_GUIDANCE[r.slug];
+                  const domGuides = dom.guideSlugs
+                    .map((gs) => getGuideBySlug(gs))
+                    .filter((g): g is NonNullable<typeof g> => Boolean(g));
+                  return (
+                    <div className="rounded-2xl border border-stone-200 bg-white p-5 space-y-4">
+                      <div>
+                        <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-forest-700">
+                          {dom.eyebrow}
+                        </p>
+                        <p className="m-0 text-sm leading-relaxed text-stone-700">{dom.summary}</p>
+                      </div>
+                      {domGuides.length > 0 && (
+                        <div>
+                          <p className="m-0 mb-2 text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">
+                            Domestic admission &amp; funding guides
+                          </p>
+                          <div className="flex flex-wrap gap-2">
+                            {domGuides.map((g) => (
+                              <IntentLink
+                                key={g.slug}
+                                href={`/guides/${g.slug}`}
+                                className="inline-flex items-center gap-1.5 rounded-full border border-stone-200 bg-cream-50/70 px-3.5 py-1.5 text-xs font-semibold text-stone-800 no-underline transition-colors hover:border-forest-300 hover:text-forest-700"
+                              >
+                                {g.titleEn}
+                                <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-forest-700" />
+                              </IntentLink>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                      {dom.officialLinks.length > 0 && (
+                        <div className="border-t border-stone-100 pt-3">
+                          <p className="m-0 mb-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">
+                            Official domestic portals
+                          </p>
+                          <ul className="m-0 flex list-none flex-wrap gap-x-4 gap-y-1 p-0 text-xs">
+                            {dom.officialLinks.map((lnk) => (
+                              <li key={lnk.url}>
+                                <a
+                                  href={lnk.url}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="text-forest-700 underline underline-offset-2 hover:text-forest-800"
+                                >
+                                  {lnk.label}
+                                </a>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
+                    </div>
+                  );
+                })()}
+              </AudienceGate>
+              <AudienceGate audience="international" pageDefault={pageDefault}>
+                <div className="rounded-2xl border border-stone-200 bg-white p-5">
+                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-forest-700">
+                    International students · applying to {r.proseName}
+                  </p>
+                  <p className="m-0 text-sm leading-relaxed text-stone-700">
+                    International applicants to {r.proseName} typically apply via{' '}
+                    {r.primaryApplicationPlatform}, meet qualification-equivalency and language
+                    requirements set by each institution, and apply for the required student visa (
+                    {r.visaName ?? 'check official government portal'}). Tuition schedules, funding
+                    eligibility and immigration rules change frequently — verify on the official
+                    university and government websites before acting.
+                  </p>
+                </div>
+              </AudienceGate>
+            </div>
+          )}
+        </section>
 
         {/* Explore sections — region-scoped category pages */}
         <section>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
             {REGION_CATEGORIES.map((cat) => (
-              <Link
+              <IntentLink
                 key={cat}
                 href={regionCategoryPath(r.slug, cat)}
                 className="group flex items-center justify-between gap-2 rounded-2xl border border-stone-200 bg-white p-4 no-underline transition-colors hover:border-forest-300"
@@ -330,8 +387,22 @@ export default async function RegionHubPage({ params }: Props) {
                   </span>
                 </span>
                 <ArrowUpRight className="h-4 w-4 shrink-0 text-stone-400 transition-colors group-hover:text-forest-700" />
-              </Link>
+              </IntentLink>
             ))}
+          </div>
+          <div className="mt-3">
+            <IntentLink
+              href={calendarHref(r.slug)}
+              className="group flex items-center justify-between gap-3 rounded-2xl border border-stone-200 bg-cream-50/70 px-4 py-3.5 no-underline transition-colors hover:border-forest-300"
+            >
+              <span className="flex items-center gap-2.5 min-w-0">
+                <Calendar className="h-4 w-4 shrink-0 text-forest-700" aria-hidden="true" />
+                <span className="text-sm font-semibold text-ink group-hover:text-forest-700">
+                  Month-by-month admissions &amp; exam calendar for {r.proseName}
+                </span>
+              </span>
+              <ArrowUpRight className="h-4 w-4 shrink-0 text-stone-400 transition-colors group-hover:text-forest-700" />
+            </IntentLink>
           </div>
         </section>
 
@@ -348,13 +419,13 @@ export default async function RegionHubPage({ params }: Props) {
                 </p>
               </div>
               {universities.length > 6 && (
-                <Link
+                <IntentLink
                   href={regionCategoryPath(r.slug, 'universities')}
                   className="hidden shrink-0 items-center gap-1 text-sm font-medium text-forest-700 no-underline hover:text-forest-800 sm:inline-flex"
                 >
                   See all {universities.length}
                   <ArrowUpRight className="h-4 w-4" />
-                </Link>
+                </IntentLink>
               )}
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -365,12 +436,12 @@ export default async function RegionHubPage({ params }: Props) {
                 >
                   <div className="flex items-start justify-between gap-3 mb-2">
                     <h3 className="font-display text-lg font-bold text-ink leading-snug m-0">
-                      <Link
+                      <IntentLink
                         href={`/colleges/${c.slug}`}
                         className="no-underline text-ink hover:text-forest-700 transition-colors"
                       >
                         {c.nameEn}
-                      </Link>
+                      </IntentLink>
                     </h3>
                     {qsChip(c.ranking) && (
                       <span className="text-[11px] font-semibold text-stone-500 shrink-0 mt-1">
@@ -413,6 +484,40 @@ export default async function RegionHubPage({ params }: Props) {
           </section>
         )}
 
+        {/* Browse by field of study */}
+        {regionFields.length > 0 && (
+          <section>
+            <div className="mb-6 flex items-end justify-between gap-4">
+              <div>
+                <h2 className="font-display text-3xl md:text-4xl font-bold tracking-editorial text-ink mb-1">
+                  Browse by field of study
+                </h2>
+                <p className="text-stone-600 text-sm">
+                  {r.slug === 'india' ? 'Colleges and institutes' : 'Universities'} in {r.proseName} grouped by official academic faculty or school.
+                </p>
+              </div>
+              <IntentLink
+                href="/fields"
+                className="hidden shrink-0 items-center gap-1 text-sm font-medium text-forest-700 no-underline hover:text-forest-800 sm:inline-flex"
+              >
+                All fields worldwide <ArrowUpRight className="h-4 w-4" />
+              </IntentLink>
+            </div>
+            <div className="flex flex-wrap gap-2.5">
+              {regionFields.map((entry) => (
+                <IntentLink
+                  key={entry.field}
+                  href={regionFieldHref(r.slug, entry.field)}
+                  className="inline-flex items-center gap-2 rounded-full border border-stone-200 bg-white px-4 py-2 text-sm font-medium text-stone-800 no-underline transition-colors hover:border-forest-300 hover:text-forest-700"
+                >
+                  <span>{entry.label}</span>
+                  <span className="text-xs font-semibold text-stone-500">({entry.count})</span>
+                </IntentLink>
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* Exams */}
         {examsForRegion.length > 0 && (
           <section>
@@ -426,18 +531,18 @@ export default async function RegionHubPage({ params }: Props) {
                 </p>
               </div>
               {examsForRegion.length > 6 && (
-                <Link
+                <IntentLink
                   href={regionCategoryPath(r.slug, 'exams')}
                   className="hidden shrink-0 items-center gap-1 text-sm font-medium text-forest-700 no-underline hover:text-forest-800 sm:inline-flex"
                 >
                   See all {examsForRegion.length}
                   <ArrowUpRight className="h-4 w-4" />
-                </Link>
+                </IntentLink>
               )}
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {examPreview.slice(0, 6).map((exam) => (
-                <Link
+                <IntentLink
                   key={exam.id}
                   href={`/exams/${exam.slug}`}
                   className="bg-white border border-stone-200 rounded-2xl p-5 no-underline hover:border-forest-300 transition-colors group flex flex-col"
@@ -456,7 +561,7 @@ export default async function RegionHubPage({ params }: Props) {
                   <div className="mt-auto pt-3 text-xs text-stone-500">
                     {exam.frequency.split('(')[0].trim()}
                   </div>
-                </Link>
+                </IntentLink>
               ))}
             </div>
           </section>
@@ -478,7 +583,7 @@ export default async function RegionHubPage({ params }: Props) {
                 const hubs = topicsForTrack(t);
                 const preview = hubs.slice(0, 4).map((h) => h.label).join(' · ');
                 return (
-                  <Link
+                  <IntentLink
                     key={t.slug}
                     href={trackHref(t)}
                     className="group flex flex-col rounded-2xl border border-stone-200 bg-white p-5 no-underline transition-colors hover:border-forest-300"
@@ -493,7 +598,7 @@ export default async function RegionHubPage({ params }: Props) {
                       {isMultiHubTrack(t) ? `${hubs.length} topic hubs` : 'Explore'}
                       <ArrowUpRight className="w-4 h-4" />
                     </span>
-                  </Link>
+                  </IntentLink>
                 );
               })}
             </div>
@@ -619,12 +724,12 @@ export default async function RegionHubPage({ params }: Props) {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {r.popularQueries.map((q) => {
                 const g = getGuideBySlug(q);
-                const href = g ? `/guides/${g.slug}` : gsbAiHref({ q: q.replace(/-/g, ' ') });
+                const href = g ? `/guides/${g.slug}` : askHref({ q: q.replace(/-/g, ' '), region: r.slug });
                 const label = g
                   ? g.titleEn
                   : q.replace(/-/g, ' ').replace(/\b\w/g, (l) => l.toUpperCase());
                 return (
-                  <Link
+                  <IntentLink
                     key={q}
                     href={href}
                     className="bg-cream-50 border border-stone-200 hover:border-terracotta-300 rounded-xl p-4 no-underline transition-colors group flex items-center justify-between gap-3"
@@ -633,7 +738,7 @@ export default async function RegionHubPage({ params }: Props) {
                       {label}
                     </span>
                     <ArrowUpRight className="w-4 h-4 text-stone-400 group-hover:text-forest-700 transition-colors shrink-0" />
-                  </Link>
+                  </IntentLink>
                 );
               })}
             </div>
@@ -647,14 +752,14 @@ export default async function RegionHubPage({ params }: Props) {
               Got a specific question about {r.proseName}?
             </h2>
             <p className="text-cream-50/85 mb-5 m-0">
-              Ask GSB for tailored guidance on applications, scholarships, visa, or course choice.
+              Find published guidance on applications, scholarships, visas and choosing a course.
             </p>
-            <Link
-              href={gsbAiHref({ region: r.slug })}
+            <IntentLink
+              href={askHref({ region: r.slug })}
               className="inline-flex items-center justify-center bg-cream-50 hover:bg-cream-100 text-forest-900 font-semibold px-6 py-3 rounded-full no-underline transition-colors"
             >
               Ask GSB →
-            </Link>
+            </IntentLink>
           </div>
         </section>
 
@@ -665,14 +770,14 @@ export default async function RegionHubPage({ params }: Props) {
           </p>
           <div className="flex flex-wrap gap-2">
             {REGIONS_ALPHABETICAL.filter((other) => other.slug !== r.slug).map((other) => (
-              <Link
+              <IntentLink
                 key={other.slug}
                 href={`/regions/${other.slug}`}
                 className="bg-white border border-stone-200 hover:border-forest-300 hover:text-forest-700 text-stone-700 text-sm px-3.5 py-1.5 rounded-full no-underline transition-colors inline-flex items-center gap-2"
               >
                 <RegionFlag slug={other.slug} className="h-3.5" />
                 {other.displayName}
-              </Link>
+              </IntentLink>
             ))}
           </div>
         </section>

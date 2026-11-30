@@ -7,7 +7,7 @@ globs: "**/*"
 
 This file governs **every piece of content** on GlobalStudyBoard — existing and
 future, in every language, on every page, in every data file (`lib/colleges.ts`,
-`lib/admission-guides.ts`, `lib/regions.ts`, page copy, metadata, AI answers).
+`lib/admission-guides.ts`, `lib/regions.ts`, page copy, metadata).
 
 If any task conflicts with a rule here, **STOP and flag it** — never work around it
 silently. These rules outrank convenience, speed, or design preferences.
@@ -24,7 +24,7 @@ cover — India, USA, UK & Ireland, Canada, Europe, Australia & New Zealand, the
 Middle East, Russia & CIS, and East & Southeast Asia. India is one destination
 among them (and, today, the default view a visitor gets before choosing — see
 §16.3), never the site's subject. The **site's own voice is global**: never write
-site-level copy, metadata, `/about`, home framing or an AI system prompt that
+site-level copy, metadata, `/about` or home framing that
 positions GlobalStudyBoard as "for Indian students". Destination- and
 audience-specific *content* is written for its own reader — that is what the §16
 personalisation axes exist for — but shared UI, shared copy and new features treat
@@ -129,6 +129,14 @@ number or rule.** Lower tiers may only add neutral colour, never override Tier 1
 ---
 
 ## 5. Required Safeguards on Every Page
+- **Editorial image standard.** Use only relevant, real photographs with
+  file-specific proof of a CC0 1.0 dedication or public-domain status across the
+  intended jurisdictions. AI-generated images are prohibited. Record the
+  original, photographer, subject, rights evidence and verification date in the
+  photo registry. Review the actual crop, applicable third-party rights and
+  any identifiable people. Show alt text and visible source and rights credits.
+  University profiles may show only the exact named institution. Use the
+  text layout without a media slot when no suitable photograph is verified.
 - **Site-wide disclaimer** (already global via `Footer` in `app/layout.tsx`) —
   never remove; never alter wording without explicit user approval.
 - **Source caption** next to every hard fact (fees, deadlines, visa rules).
@@ -221,7 +229,7 @@ Audit is **independent of** the author: never self-certify in the same pass.
 ## 9. Privacy, PII & PHI — Data-Protection Law Compliance (BINDING)
 GlobalStudyBoard must **respect and follow all applicable privacy and data-
 protection laws at all times**. This applies to content, code, data files,
-analytics, the GSB-AI feature, and any future form or integration.
+analytics, site search, and any future form or integration.
 
 ### 9.1 Core principle — data minimization
 - Collect the **least** data possible. If a feature does not strictly need
@@ -261,8 +269,8 @@ analytics, the GSB-AI feature, and any future form or integration.
 ### 9.4 Practical rules for this codebase
 - **No PII in analytics or logs.** Keep analytics anonymous/aggregate; never log
   IPs, emails, or identifiers with personal content.
-- **GSB-AI** (`app/api/gsb-ai/route.ts`): do not store user prompts tied to an
-  identity; do not request PII; never echo back or persist personal/health data.
+- **Site search** uses the first-party content catalogue. Exclude all search
+  text from analytics and never attach it to a user identity.
 - **No third-party trackers** beyond what privacy policy + `next.config.js` CSP
   already permit; never add a tracker without updating the privacy policy.
 - **Contact form / email** collects only what is needed to reply
@@ -447,8 +455,8 @@ enforce globally via the root layout so new routes inherit them automatically).
 ### 12.2 Persistent search at the top of every page
 - A search box is present at the top of every page (global, via the layout),
   searching the CMI index (universities, exams, scholarships, regions, guides)
-  with fast client-side matching, and gracefully handing complex/natural-language
-  queries to Ask GSB (`/ask`).
+  with fast client-side matching. Ask GSB (`/ask`) provides another entry point
+  to the same published catalogue.
 - Search is keyboard-accessible and works identically on desktop and mobile.
 
 ### 12.3 Modern, content-first, fully responsive UI
@@ -549,7 +557,7 @@ the footer disclaimer applies site-wide.
   "corrupt", "dangerous", etc. (§4.10), in any jurisdiction.
 
 ### 14.3 Required workflow for EVERY new or changed content unit
-Before any unit (college, exam, scholarship, region, guide, page, AI answer)
+Before any unit (college, exam, scholarship, region, guide, page)
 ships, the **independent QA pass** (§7) must confirm:
 1. **Identify the jurisdiction(s)** the unit touches (destination country +
    audience country).

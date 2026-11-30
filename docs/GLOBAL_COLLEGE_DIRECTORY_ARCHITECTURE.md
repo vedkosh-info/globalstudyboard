@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Date | 22 November 2026 |
-| Status | Place hierarchy built (local, not committed). Scale plan proposed. |
+| Date | 22 November 2026, updated 30 November 2026 |
+| Status | Place hierarchy live. URL scheme settled and list payload reduced on 30 November 2026 (§8). Scale plan in §5. |
 | Builds on | [COLLEGE_PROFILE_ARCHITECTURE.md](COLLEGE_PROFILE_ARCHITECTURE.md) (taxonomy, key-point profile, scannable rows) |
 | Read-only reference | `/Users/pratap88bhanu/Documents/gitprojects/bharatboard` (nothing there was changed) |
 
@@ -81,7 +81,8 @@ A place below the threshold still appears as a heading on its parent's page. The
 
 ### Pages
 
-- Place page: one H1 ("Universities in London, England"), a factual count, "listed alphabetically; the order is not a ranking", the last-updated date, links to child places that have pages, rows grouped by child place, the existing category and field filter, links to sibling places, a link up, and `CollectionPage` + `ItemList` JSON-LD. The title is capped at 70 characters; the "Profiles & How to Apply" tail is dropped before the place name is.
+- The university list on destination and place pages is one client component, `components/CollegeDirectory.tsx`. The server passes compact rows (`lib/college-directory.ts`); the first render shows every row, so the static HTML still holds the full list. See §8.3 for why.
+- Place page: one H1 ("Universities in London, England"), a factual count, "listed alphabetically; the order is not a ranking", the last-updated date, links to child places that have pages, rows grouped by child place, the category and field filter (only when the list has more than 8 rows), links to sibling places, a link up, and `CollectionPage` + `ItemList` JSON-LD. The title is capped at 70 characters, with the "Institution Profiles" suffix dropped first.
 - Destination universities page: now grouped by country or state, with "Browse by state or union territory" (or country) links above the list.
 - Breadcrumbs: a profile now reads Home › India › Colleges › Karnataka › IISc. The trail includes only places that have a page, and the `BreadcrumbList` JSON-LD changes with it.
 - Sitemap: every published place page, dated by the newest college on it.
@@ -129,26 +130,84 @@ Move records to `lib/colleges/<country>.ts`, one typed `College[]` per country, 
 ### 5.3 Listing limits
 
 - When a destination passes about 300 profiles, its universities page should show place groups with counts and the first rows of each, linking to the place pages, instead of every row.
-- The filter's data payload has an 80 KB budget. Past it, the filter reads `data-` attributes from the rendered rows (already specified in the earlier architecture document).
+- Rows are compact records rendered by a client list (§8.3). When a page passes about 400 rows, it should show each place's first rows and a link to that place's page, and the category and field filters should fetch the destination's rows as a cached JSON file on first use. Do not page lists as page 2, page 3; split them by child place.
 - `/colleges` worldwide switches to destination sections with counts at 800 profiles or 300 KB of HTML (already specified).
 
-### 5.4 Useful links on place pages
+### 5.4 Useful links on place pages (completed 29 November 2026)
 
-A state page can link the state's own entrance exams already on the site, for example Karnataka → KCET and COMEDK, or Maharashtra → MHT CET. This needs a reviewed state-to-exam map in the registry. Nothing is inferred.
+State and country place pages now link reviewed entrance and proficiency exams via `PLACE_EXAM_SLUGS` in `lib/place-registry.ts` (for example Karnataka → KCET and COMEDK UGET, Maharashtra → MHT CET, Germany → TestAS and TestDaF, Japan → EJU and JLPT, Ireland → HPAT and GAMSAT). Nothing is inferred; `scripts/check-places.ts` validates every key and exam slug at build time.
 
-### 5.5 The profile's place line
+### 5.5 The profile's place line (completed 29 November 2026)
 
-The place line under a profile's H1 ("Bengaluru, Karnataka, India") should link to the place pages. `app/colleges/[slug]/page.tsx` is part of the open India batch, so this is left for after that batch lands. The breadcrumb already carries the links.
+The place line under a profile's H1 ("Bengaluru, Karnataka, India") now links each published place level (`city`, `state`, `country`, or the single-country destination directory) via `collegePlaceTrail()` and `IntentLink` in `app/colleges/[slug]/page.tsx`.
 
 ## 6. Decisions for the owner
 
-1. **Directory entries without a page.** Should a place page also list universities that have no full profile yet, with name, city and official site, each read from that university's own site? This gives complete place pages early. It also adds a second record type and more pages to check. Recommendation: not yet. Grow profiles first.
+1. **Directory entries without a page.** Should a place page also list universities that have no full profile yet? Recommendation: not yet. Grow profiles first. The rules for when it is built are in §8.4.
 2. **The inclusion rule in §5.1**, including the rank cut-off per destination.
-3. **Subdivision levels for more countries** (Germany's states, China's provinces, Japan's prefectures), decided before their first city pages are published.
+3. **Subdivision levels for more countries.** Decided 30 November 2026: none (§8.2).
 4. **Technion on the Middle East pages.** This is still open from September. The Covers line lists six Gulf states, and the university list includes Israel (§4.D).
 
 ## 7. Status
 
-- Place hierarchy: built locally and not committed. The verification results are in the audit log row for 22 November 2026.
-- India batch (12 new, 10 upgraded records): open work from another session. Its gate failures (the IISc site-root source and two titles over 70 characters) were fixed on 22 November. Its independent QA and its own audit row are still owed.
+- Place hierarchy: built locally across **643 colleges (`626` categorized, `17` gated/non-English legacy)** and **165 published place pages** across all nine study destinations, including reviewed `PLACE_EXAM_SLUGS` place-to-exam links (§5.4) and clickable H1 place trails (§5.5).
+- Whole-project 9-region IQA + 4-Priority Expansion (including the India batch and 12 dedicated flagship Indian institution guides): completed and signed off by Independent QA in `.claude/rules/content-audit-log.md` on 29 November 2026.
 - BharatBoard: reviewed only, no changes.
+
+## 8. URL and directory decisions (30 November 2026)
+
+The owner proposed country and state codes in URLs, dropping `colleges` and `regions` from paths, and a region code before the country (`/in/in/mh`). The proposal was reviewed here and by a second AI (Grok). The owner accepted the result below.
+
+### 8.1 URLs
+
+| Decision | Reason |
+|---|---|
+| Readable names in paths, never codes | Two-letter country codes read as language folders on an English-only site (`de`, `fr`, `uk` is Ukrainian). The same codes mean different places at different levels: IN is India and Indiana, CA is Canada and California, GA is Gabon and Georgia, DE is Germany and Delaware. Subdivision codes follow no single format (GB-ENG, AU-NSW, JP-13), and `ma` is not Maharashtra (IN-MH). |
+| Keep `/colleges/{slug}` | A type folder keeps profiles apart from places and fixed pages. Renaming to `/universities/` would redirect about 700 URLs for a synonym. Headings can say "university". |
+| Keep `/regions/` | The menus already say "Destinations". The rename is cosmetic, and a rename gets dearer as URLs age, so it is not deferred to "later": it is not done. |
+| No place pages at the site root | A fixed page (`/about`, `/sitemap.xml`) takes priority over a place page with the same name, so a clash hides the place page with no error. One folder also keeps sitemaps, Search Console filters and the analytics allowlist simple. |
+| No region codes | They have no standard, and `me` (Montenegro) and `ru` (Russia) are real country codes. |
+
+A country's URL includes its destination, so moving a country to another destination changes its URL. That needs a one-step 301 for each moved page. Israel under the Middle East (§6, item 4) is the live case.
+
+### 8.2 Subdivision levels
+
+A country gets a state level only where the state changes how students apply or what they pay across the country:
+
+- India (state universities, state entrance tests and counselling)
+- The USA (public state systems, in-state tuition)
+- Canada (provincial application centres: OUAC, EducationPlannerBC, ApplyAlberta)
+- Australia (state admission centres: UAC, VTAC, QTAC, SATAC, TISC)
+- The UK nations (fees and funding differ by nation)
+
+No level for Germany, Japan, China or any other country. Cities sit directly under the country, as Munich and Berlin already do. A difference that applies in one state only (non-EU tuition in Baden-Württemberg) belongs in that country's content, not in its URLs.
+
+### 8.3 List weight
+
+The App Router puts every server-rendered element in the page twice: as HTML, and again in the React payload used for hydration and client navigation. A university row cost about 0.8 KB of HTML and 2 KB of payload. With 197 rows, `/regions/usa/universities` was 898 KB.
+
+The list is now a client component fed compact rows, so the payload carries the record (slug, name, place line, category, labels, fields, first three tests) rather than the rendered tree. The HTML, the links and the crawlable content are unchanged. Filters work on the records in memory, and the category and field chips show only values that occur in the list.
+
+Measured on the production build of 30 November 2026 (uncompressed HTML, which is what Vercel bills as origin transfer):
+
+| Page | Before | After |
+|---|---|---|
+| `/regions/usa/universities` (197 rows) | 898 KB | 507 KB |
+| `/regions/india/universities` (119 rows) | 627 KB | 360 KB |
+| `/regions/europe/universities` | 521 KB | 309 KB |
+| `/regions/uk-ireland/universities` | 401 KB | 249 KB |
+| `/regions/usa/universities/california` | 259 KB | 198 KB |
+
+Most of what remains on the USA page is the row HTML itself, which search engines need. The next step at about 400 rows is in §5.3.
+
+### 8.4 Directory entries (rules for when they are built)
+
+A directory entry is a university listed on a place page without a profile of its own. When this is built:
+
+- Each entry comes from an official register (for example the UGC list, IPEDS, the Office for Students register, the TEQSA register), with the register named and its read date stored.
+- Check each register's reuse terms before copying its data.
+- An entry shows name, place, type, public or private, and the official website. It never shows a fee, a rank or an admission route.
+- An entry has no URL of its own until someone has read the institution's own site and written a profile.
+- Entries are refreshed on a schedule and removed when the register drops them.
+- Whether India's affiliated colleges (about 40,000) belong on the site at all is a scope decision to make before any import.
+

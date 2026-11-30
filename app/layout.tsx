@@ -19,6 +19,7 @@ import TesterInviteModal from '@/components/TesterInviteModal';
 import { AuthProvider } from '@/components/auth/AuthProvider';
 import SignInHost from '@/components/auth/SignInHost';
 import FeedbackHost from '@/components/FeedbackHost';
+import { IconSprite } from '@/components/icons/SpriteIcons';
 import { REGIONS } from '@/lib/regions';
 import { ENTRANCE_EXAMS } from '@/lib/admission-guides';
 import { ADSENSE_CLIENT_ID } from '@/lib/adsense';
@@ -202,6 +203,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {CHROME_UI.skipToContent}
         </a>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: websiteJsonLd }} />
+        <IconSprite />
         <RegionProvider>
           <AudienceProvider>
           <AuthProvider>

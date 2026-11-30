@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import IntentLink from '@/components/IntentLink';
 import { notFound } from 'next/navigation';
-import { ArrowUpRight, Calendar, Clock, FileText, Award } from 'lucide-react';
+import { Calendar, Clock, FileText, Award } from 'lucide-react';
+import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
 import { ENTRANCE_EXAMS, getExamBySlug, examModified, type EntranceExam } from '@/lib/admission-guides';
 import { scoreTrackerHref } from '@/lib/tools';
@@ -17,13 +18,11 @@ import PageRegion from '@/components/PageRegion';
 import RegionFlag from '@/components/RegionFlag';
 import LastUpdated from '@/components/LastUpdated';
 import SaveButton from '@/components/SaveButton';
-import ContentImage from '@/components/ContentImage';
-import { examImage } from '@/lib/images';
 import BreadcrumbsView from '@/components/BreadcrumbsView';
 import { breadcrumbsFor } from '@/lib/cmi';
 import { SITE_REVIEWED, SITE_LASTMOD, formatReviewed } from '@/lib/site-meta';
 import { pageMetadata, ogImageFor, absoluteImageUrl, CYCLE_SHORT, EDITORIAL_TEAM_LD, PUBLISHER_LD } from '@/lib/seo';
-import { gsbAiHref } from '@/lib/gsb-ai-links';
+import { askHref } from '@/lib/ask-links';
 import Prose from '@/components/Prose';
 
 /**
@@ -114,10 +113,12 @@ function examLabel(exam: EntranceExam): string {
 
 /**
  * The score-tracker entrance's object. Singular: "Record your AP score", not
- * "your AP Exams score". A-Level results are grades, not one score.
+ * "your AP Exams score". A-Level and Scottish Highers results are grades, not one score.
  */
 function trackerLabel(exam: EntranceExam): string {
-  return exam.slug === 'a-levels' ? 'A-Level results' : `${singularName(exam)} score`;
+  if (exam.slug === 'a-levels') return 'A-Level results';
+  if (exam.slug === 'scottish-highers') return 'Scottish Highers results';
+  return `${singularName(exam)} score`;
 }
 
 /**
@@ -360,13 +361,6 @@ export default async function ExamDetailPage({ params }: Props) {
         <p className="text-stone-700 text-xl">{exam.fullName}</p>
       </header>
 
-      <ContentImage
-        asset={examImage({ slug: exam.slug, region: exam.region === 'global' ? undefined : exam.region })}
-        variant="hero"
-        layout="profile"
-        priority
-      />
-
       <div className="flex flex-col gap-3">
         <Prose
           text={exam.descriptionEn}
@@ -387,7 +381,6 @@ export default async function ExamDetailPage({ params }: Props) {
             which hid the header (G8-SK-5). */}
         <ToolLink
           href={scoreTrackerHref(exam.slug, exam.region)}
-          prefetch={false}
           className="inline-flex items-center gap-1.5 text-sm font-semibold text-forest-700 no-underline hover:underline"
         >
           <Award className="h-4 w-4" aria-hidden="true" /> Record your {trackerLabel(exam)}
@@ -397,7 +390,7 @@ export default async function ExamDetailPage({ params }: Props) {
 
       {/* Long-form twin — the dedicated guide for this exam, featured above the facts */}
       {primaryGuide && (
-        <Link
+        <IntentLink
           href={`/guides/${primaryGuide.slug}`}
           className="group flex items-center justify-between gap-4 rounded-2xl border border-forest-200 bg-forest-50/70 px-5 py-4 no-underline transition-colors hover:border-forest-400 hover:bg-forest-50"
         >
@@ -413,7 +406,7 @@ export default async function ExamDetailPage({ params }: Props) {
             </span>
           </span>
           <ArrowUpRight className="h-5 w-5 shrink-0 text-forest-700" />
-        </Link>
+        </IntentLink>
       )}
 
       {/* Facts grid */}
@@ -559,12 +552,12 @@ export default async function ExamDetailPage({ params }: Props) {
             </div>
           )}
           {region && (
-            <Link
+            <IntentLink
               href={`/regions/${region.slug}`}
               className="inline-flex items-center gap-1 text-forest-700 font-medium no-underline hover:text-forest-800"
             >
               Explore studying in {region.displayName} →
-            </Link>
+            </IntentLink>
           )}
         </section>
       )}
@@ -602,13 +595,13 @@ export default async function ExamDetailPage({ params }: Props) {
         <h2 className="font-display text-2xl font-bold tracking-editorial mb-2">
           Need prep advice for the {proseExamName(exam)}?
         </h2>
-        <p className="text-cream-50/85 mb-5">Ask GSB for a personalised study plan.</p>
-        <Link
-          href={gsbAiHref({ q: `How do I prepare for the ${proseExamName(exam)}?` })}
+        <p className="text-cream-50/85 mb-5">Find published guides to preparing for this exam.</p>
+        <IntentLink
+          href={askHref({ q: exam.slug.replace(/-/g, " "), region: exam.region === 'global' ? undefined : exam.region })}
           className="inline-flex items-center justify-center bg-cream-50 hover:bg-cream-100 text-forest-900 font-semibold px-6 py-3 rounded-full no-underline transition-colors"
         >
           Ask GSB →
-        </Link>
+        </IntentLink>
       </section>
 
       {exam.region !== 'global' && <RegionExplore region={exam.region} />}

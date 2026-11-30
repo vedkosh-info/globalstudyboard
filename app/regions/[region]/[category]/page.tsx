@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowUpRight, Clock } from 'lucide-react';
+import { Clock } from 'lucide-react';
+import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
 import { getRegionBySlug, matchesRegion, REGION_SLUGS, type RegionSlug } from '@/lib/regions';
 import {
@@ -18,9 +18,10 @@ import { GUIDES, type Guide } from '@/lib/guides';
 import { topicsForGuide } from '@/lib/topic-guides';
 import { tracksForRegion, trackForTopic, trackHref } from '@/lib/tracks';
 import { itemListLd } from '@/lib/structured-data';
-import CollegeDirectoryFilter from '@/components/CollegeDirectoryFilter';
+import CollegeDirectory from '@/components/CollegeDirectory';
 import IntentLink from '@/components/IntentLink';
-import PlaceDirectory, { PlaceChips, type PlaceGroup } from '@/components/PlaceDirectory';
+import { PlaceChips } from '@/components/PlaceDirectory';
+import { directoryGroup, type DirectoryGroup } from '@/lib/college-directory';
 import { placeHref, placeKind, placeRoots } from '@/lib/college-places';
 import { USA_CENSUS_REGIONS } from '@/lib/place-registry';
 import RegionRail from '@/components/RegionRail';
@@ -31,7 +32,7 @@ import BreadcrumbsView from '@/components/BreadcrumbsView';
 import { breadcrumbsFor } from '@/lib/cmi';
 import { SITE_REVIEWED } from '@/lib/site-meta';
 import { pageMetadata, regionOgImage, CYCLE_SHORT } from '@/lib/seo';
-import { gsbAiHref } from '@/lib/gsb-ai-links';
+import { askHref } from '@/lib/ask-links';
 import { DIRECTORY_UI } from '@/lib/directory-ui';
 
 const BASE = 'https://www.globalstudyboard.com';
@@ -125,16 +126,11 @@ export default async function RegionCategoryPage({ params }: Props) {
   const placeRootsHere = category === 'universities' ? placeRoots(slug) : [];
   const placedSlugs = new Set(placeRootsHere.flatMap((p) => p.colleges.map((c) => c.slug)));
   const unplaced = universities.filter((c) => !placedSlugs.has(c.slug));
-  const universityGroups: PlaceGroup[] = [
-    ...placeRootsHere.map((p) => ({
-      key: p.segments.join('-'),
-      heading: p.label,
-      href: p.published ? placeHref(p) : undefined,
-      colleges: p.colleges,
-    })),
-    ...(unplaced.length > 0
-      ? [{ key: 'more', heading: `Also listed for ${r.proseName}`, colleges: unplaced }]
-      : []),
+  const universityGroups: DirectoryGroup[] = [
+    ...placeRootsHere.map((p) =>
+      directoryGroup(p.segments.join('-'), p.label, p.colleges, p.published ? placeHref(p) : undefined),
+    ),
+    ...(unplaced.length > 0 ? [directoryGroup('more', `Also listed for ${r.proseName}`, unplaced)] : []),
   ];
   const placeChips = placeRootsHere
     .filter((p) => p.published || slug === 'usa')
@@ -236,12 +232,12 @@ export default async function RegionCategoryPage({ params }: Props) {
         <header className="max-w-3xl">
           <p className="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em] text-stone-500">
             <RegionFlag slug={r.slug} className="h-4" />
-            <Link
+            <IntentLink
               href={`/regions/${slug}`}
               className="text-forest-700 no-underline hover:text-forest-800"
             >
               {r.displayName}
-            </Link>
+            </IntentLink>
             <span className="text-stone-300">/</span>
             {label}
           </p>
@@ -254,20 +250,20 @@ export default async function RegionCategoryPage({ params }: Props) {
 
         {/* Sibling section nav */}
         <nav aria-label={`${r.displayName} sections`} className="flex flex-wrap gap-2">
-          <Link href={`/regions/${slug}`} className={chip}>
+          <IntentLink href={`/regions/${slug}`} className={chip}>
             Overview
-          </Link>
+          </IntentLink>
           {REGION_CATEGORIES.map((cat) => {
             const active = cat === category;
             return (
-              <Link
+              <IntentLink
                 key={cat}
                 href={regionCategoryPath(slug, cat)}
                 aria-current={active ? 'page' : undefined}
                 className={active ? activeChip : chip}
               >
                 {categoryLabel(cat, slug)}
-              </Link>
+              </IntentLink>
             );
           })}
         </nav>
@@ -305,11 +301,14 @@ export default async function RegionCategoryPage({ params }: Props) {
         )}
 
         {category === 'universities' && count > 0 && (
-          <CollegeDirectoryFilter key={slug} totalCount={universities.length}>
-            <div id={`universities-${slug}`}>
-              <PlaceDirectory groups={universityGroups} label={`${label} in ${r.displayName}`} />
-            </div>
-          </CollegeDirectoryFilter>
+          <div id={`universities-${slug}`}>
+            <CollegeDirectory
+              key={slug}
+              groups={universityGroups}
+              label={`${label} in ${r.displayName}`}
+              filterable
+            />
+          </div>
         )}
 
         {/* Exams */}
@@ -341,7 +340,7 @@ export default async function RegionCategoryPage({ params }: Props) {
                 <div className="section-rule mb-5">
                   <h2 id={`guide-track-heading-${grp.key}`} className="m-0 font-sans text-[length:inherit] font-semibold leading-[inherit] tracking-[inherit] text-inherit">
                     {grp.href ? (
-                      <Link href={grp.href} className="no-underline hover:text-forest-700">{grp.label}</Link>
+                      <IntentLink href={grp.href} className="no-underline hover:text-forest-700">{grp.label}</IntentLink>
                     ) : grp.label}
                   </h2>
                 </div>
@@ -372,9 +371,9 @@ export default async function RegionCategoryPage({ params }: Props) {
           <div className="rounded-2xl border border-dashed border-stone-300 bg-white p-8 text-center">
             <p className="m-0 text-stone-600">
               We don&rsquo;t cover {noun} for {r.proseName} yet.{' '}
-              <Link href={`/regions/${slug}`} className="font-semibold text-forest-700">
+              <IntentLink href={`/regions/${slug}`} className="font-semibold text-forest-700">
                 Back to the {r.displayName} overview
-              </Link>
+              </IntentLink>
               .
             </p>
           </div>
@@ -388,21 +387,21 @@ export default async function RegionCategoryPage({ params }: Props) {
             </h2>
             <p className="m-0 mb-5 text-cream-50/85">
               See the full {r.displayName} overview — application platform, intakes, costs and visa
-              facts — or ask GSB for tailored guidance.
+              facts, or search for related guides.
             </p>
             <div className="flex flex-col gap-3 sm:flex-row">
-              <Link
+              <IntentLink
                 href={`/regions/${slug}`}
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-cream-50 px-6 py-3 font-semibold text-forest-900 no-underline transition-colors hover:bg-cream-100"
               >
                 {r.displayName} overview
-              </Link>
-              <Link
-                href={gsbAiHref({ region: slug })}
+              </IntentLink>
+              <IntentLink
+                href={askHref({ region: slug })}
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-cream-50/30 bg-transparent px-6 py-3 font-semibold text-cream-50 no-underline transition-colors hover:bg-cream-50/10"
               >
                 Ask GSB about {r.proseName}
-              </Link>
+              </IntentLink>
             </div>
           </div>
         </section>
@@ -413,7 +412,7 @@ export default async function RegionCategoryPage({ params }: Props) {
 
 function ExamCard({ e }: { e: EntranceExam }) {
   return (
-    <Link
+    <IntentLink
       href={`/exams/${e.slug}`}
       className="group flex flex-col rounded-2xl border border-stone-200 bg-white p-5 no-underline transition-colors hover:border-forest-300"
     >
@@ -427,13 +426,13 @@ function ExamCard({ e }: { e: EntranceExam }) {
       </div>
       <p className="mb-3 line-clamp-3 text-base leading-relaxed text-stone-600">{e.fullName}</p>
       <div className="mt-auto pt-3 text-xs text-stone-500">{e.frequency.split('(')[0].trim()}</div>
-    </Link>
+    </IntentLink>
   );
 }
 
 function GuideCard({ g }: { g: Guide }) {
   return (
-    <Link
+    <IntentLink
       href={`/guides/${g.slug}`}
       className="group flex flex-col rounded-2xl border border-stone-200 bg-white p-5 no-underline transition-colors hover:border-forest-300"
     >
@@ -448,6 +447,6 @@ function GuideCard({ g }: { g: Guide }) {
       <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-forest-700">
         Read guide <ArrowUpRight className="h-4 w-4" />
       </span>
-    </Link>
+    </IntentLink>
   );
 }

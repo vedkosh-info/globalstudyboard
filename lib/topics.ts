@@ -5941,7 +5941,7 @@ export const TOPICS: Topic[] = [
     description:
       'Postgraduate and specialised entrance exams — CUET PG, NEET PG, NATA (architecture), IIT JAM (M.Sc) and NCHM JEE (hotel management).',
     intro:
-      'India\'s entrance-exam landscape goes well beyond JEE and NEET. CUET PG opens postgraduate programmes at central and participating universities; NEET PG is the route to MD/MS for MBBS graduates; NATA tests aptitude for B.Arch; IIT JAM admits science graduates to IIT and IISc M.Sc programmes; and NCHM JEE leads to the B.Sc in Hospitality and Hotel Administration at the IHMs.\n\nEach is run by a different authority (NTA, NBEMS, the Council of Architecture, or the IITs), with its own eligibility and pattern set afresh each cycle — so verify specifics on the official site.',
+      'India\'s entrance-exam landscape goes well beyond JEE and NEET. CUET PG opens postgraduate programmes at central and participating universities. NEET PG is the route to MD/MS for MBBS graduates. NATA tests aptitude for B.Arch. IIT JAM admits science graduates to IIT and IISc M.Sc programmes. NCHM JEE leads to the B.Sc in Hospitality and Hotel Administration at the IHMs.\n\nEach is run by a different authority (NTA, NBEMS, the Council of Architecture, or the IITs), with its own eligibility and pattern set afresh each cycle — so verify specifics on the official site.',
     group: 'exams',
     guideSlugs: [
       'cuet-pg-exam-guide',
@@ -6013,7 +6013,7 @@ export const TOPICS: Topic[] = [
     description:
       'The digital SAT, the enhanced ACT, AP credit, test-optional vs test-required policies, and how to prepare and superscore.',
     intro:
-      'Standardised testing is a central part of US college admissions for most applicants, but the landscape has changed significantly in recent years. The SAT is now fully digital and adaptive; the ACT has introduced a shorter format; and test-optional policies — once near-universal — have been reinstated as requirements at several highly selective universities. Understanding each test and the current policy at each school you are targeting helps you plan your testing timeline.\n\nThese guides explain the structure and scoring of the digital SAT and the enhanced ACT in plain language, walk through how to decide between them, interpret what a strong score means for your specific college list, and clarify how test-optional policies actually work in 2026. Every volatile detail — fees, test dates, score ranges, and individual college policies — is linked to the official source and should be verified there before you act.',
+      'Standardised testing is a central part of US college admissions for most applicants, but the landscape has changed significantly in recent years. The SAT is now fully digital and adaptive; the ACT has introduced a shorter format; and test-optional policies — once near-universal — have been reinstated as requirements at several highly selective universities. Understanding each test and the current policy at each school you are targeting helps you plan your testing timeline.\n\nThese guides explain the structure and scoring of the digital SAT and the enhanced ACT in plain language. They walk through how to decide between them. They show how to interpret what a strong score means for your specific college list. They also clarify how test-optional policies actually work in 2026. Every volatile detail — fees, test dates, score ranges, and individual college policies — is linked to the official source and should be verified there before you act.',
     group: 'study-in-usa',
     region: 'usa',
     guideSlugs: [
@@ -6170,7 +6170,7 @@ export const TOPICS: Topic[] = [
     description:
       'For international applicants — applying to US universities, the I-20 and SEVIS, the F-1 visa interview, proof of funds, and English-test requirements.',
     intro:
-      'Applying to US universities as an international student involves navigating both the academic admissions process and a set of legal and documentary requirements unique to studying abroad. From choosing and applying to SEVP-certified universities through centralised platforms, to receiving your I-20, paying the SEVIS fee, preparing for your F-1 visa interview, and demonstrating the financial resources to cover your cost of attendance — each step has official rules set by the university, the US Department of State, and the Department of Homeland Security.\n\nThis hub brings together the essential guides for international applicants: how the US application process works, what the I-20 and SEVIS system are and why they matter, how to prepare for the F-1 visa interview, what financial documentation is required, and how to find and meet the English proficiency requirements for the universities on your list. All information here reflects stable, official facts — always verify current requirements directly with your university and at the official US government sources before taking action.',
+      'Applying to US universities as an international student involves navigating both the academic admissions process and a set of legal and documentary requirements unique to studying abroad. From choosing and applying to SEVP-certified universities through centralised platforms, to receiving your I-20, paying the SEVIS fee, preparing for your F-1 visa interview, and demonstrating the financial resources to cover your cost of attendance — each step has official rules set by the university, the US Department of State, and the Department of Homeland Security.\n\nThis hub brings together the essential guides for international applicants. It covers how the US application process works and what the I-20 and SEVIS system are and why they matter. It covers how to prepare for the F-1 visa interview and what financial documentation is required. It also covers how to find and meet the English proficiency requirements for the universities on your list. All information here reflects stable, official facts — always verify current requirements directly with your university and at the official US government sources before taking action.',
     group: 'study-in-usa',
     region: 'usa',
     guideSlugs: [
@@ -6291,7 +6291,7 @@ export const TOPICS: Topic[] = [
     description:
       'Understand how university admissions work in Canada — province-run systems, direct and OUAC applications, application timelines, and the academic and language requirements you need.',
     intro:
-      'Applying to university in Canada works differently from many other countries: there is no single national application portal, education is run by each province and territory, and most decisions rest on your academic grades and required prerequisite subjects rather than US-style holistic review. These guides walk through how Canadian admissions work, the two main ways to apply (directly to each university, or through Ontario\'s centralized OUAC service), a general fall-intake timeline, and the academic and language requirements universities look for. Exact fees, deadlines, scores, and rules vary by university and province and change each year — always verify the current details on the official university or Government of Canada source before you apply.',
+      'Applying to university in Canada works differently from many other countries. There is no single national application portal, and education is run by each province and territory. Most decisions rest on your academic grades and required prerequisite subjects rather than US-style holistic review. These guides walk through how Canadian admissions work, the two main ways to apply (directly to each university, or through Ontario\'s centralized OUAC service), a general fall-intake timeline, and the academic and language requirements universities look for. Exact fees, deadlines, scores, and rules vary by university and province and change each year — always verify the current details on the official university or Government of Canada source before you apply.',
     group: 'study-in-canada',
     region: 'canada',
     guideSlugs: [
@@ -6380,7 +6380,7 @@ export const TOPICS: Topic[] = [
     description:
       'A neutral, official-source guide to the Canada study permit for international students — what it is, how to apply through IRCC, the Provincial Attestation Letter (PAL), proof of funds and the GIC option, and the documents you need.',
     intro:
-      'Most international students need a study permit issued by Immigration, Refugees and Citizenship Canada (IRCC) to study in Canada. These guides explain the study permit in plain language — what it is and how it differs from a visa, the step-by-step application, the Provincial Attestation Letter (PAL) introduced in January 2024, proof-of-funds and the Guaranteed Investment Certificate (GIC), and a high-level documents checklist. Everything here is general information, not immigration advice: rules change frequently and the Student Direct Stream (SDS) was ended on 8 November 2024, so always verify the current requirements on the official Government of Canada source before you act.',
+      'Most international students need a study permit issued by Immigration, Refugees and Citizenship Canada (IRCC) to study in Canada. These guides explain the study permit in plain language. They cover what it is and how it differs from a visa, and the step-by-step application. They also cover the Provincial Attestation Letter (PAL) introduced in January 2024, proof-of-funds and the Guaranteed Investment Certificate (GIC), and a high-level documents checklist. Everything here is general information, not immigration advice: rules change frequently and the Student Direct Stream (SDS) was ended on 8 November 2024, so always verify the current requirements on the official Government of Canada source before you act.',
     group: 'study-in-canada',
     region: 'canada',
     guideSlugs: [
@@ -6450,7 +6450,7 @@ export const TOPICS: Topic[] = [
     description:
       'Understand Canada\'s higher-education landscape — how to read attributed rankings, what the U15 research-university group means, the difference between colleges and universities, and how admission works at the University of Toronto and UBC.',
     intro:
-      'Choosing where to study in Canada means cutting through rankings, labels, and admission jargon. This hub explains how to read university rankings (and why QS, Times Higher Education, and Maclean\'s disagree), what the U15 group of research-intensive universities actually is, how Canadian colleges differ from universities, and how admission works at two of the country\'s best-known universities. Every guide defers volatile figures — fees, deadlines, cutoffs, and admit rates — to the official source with a verify-on-official nudge, and treats all study-permit information as general guidance, not immigration advice.',
+      'Choosing where to study in Canada means cutting through rankings, labels, and admission jargon. This hub explains how to read university rankings, and why QS, Times Higher Education, and Maclean\'s disagree. It explains what the U15 group of research-intensive universities actually is and how Canadian colleges differ from universities. It also explains how admission works at two of the country\'s best-known universities. Every guide defers volatile figures — fees, deadlines, cutoffs, and admit rates — to the official source with a verify-on-official nudge, and treats all study-permit information as general guidance, not immigration advice.',
     group: 'study-in-canada',
     region: 'canada',
     guideSlugs: [
@@ -6643,7 +6643,7 @@ export const TOPICS: Topic[] = [
     description:
       'Clear, neutral guides to the Australian Student visa (subclass 500): what it is, the financial and Genuine Student requirements, how to apply through ImmiAccount, and mandatory Overseas Student Health Cover (OSHC). Official facts only — verify on the Department of Home Affairs.',
     intro:
-      'Planning to study in Australia starts with understanding the Student visa (subclass 500). These guides explain the visa and its conditions, the financial-capacity (evidence-of-funds) requirement and the figure that was raised in 2024, the Genuine Student (GS) requirement that replaced the older Genuine Temporary Entrant (GTE) requirement on 23 March 2024, the step-by-step application process through ImmiAccount, and the mandatory Overseas Student Health Cover (OSHC). Everything here is general information drawn from official Australian Government sources, not immigration advice — rules and amounts change, so always confirm the current details on the official Department of Home Affairs website before you apply.',
+      'Planning to study in Australia starts with understanding the Student visa (subclass 500). These guides explain the visa and its conditions. They cover the financial-capacity (evidence-of-funds) requirement and the figure that was raised in 2024. They explain the Genuine Student (GS) requirement that replaced the older Genuine Temporary Entrant (GTE) requirement on 23 March 2024. They also cover the step-by-step application process through ImmiAccount and the mandatory Overseas Student Health Cover (OSHC). Everything here is general information drawn from official Australian Government sources, not immigration advice — rules and amounts change, so always confirm the current details on the official Department of Home Affairs website before you apply.',
     group: 'study-in-australia-nz',
     region: 'australia-nz',
     guideSlugs: [
@@ -6990,7 +6990,7 @@ export const TOPICS: Topic[] = [
     description:
       'How to choose and apply to leading universities across Europe — neutral overviews, official admission processes, and step-by-step guides for institutions in Germany, the Netherlands, and beyond.',
     intro:
-      'Europe has many strong, research-intensive universities across Germany, the Netherlands, France, Italy, Spain, Sweden, Switzerland and more — but no single \'best\' one. These guides describe well-known universities neutrally, explain how to read rankings (attributed to QS or THE) without treating any as fact, and walk through the official admission process for specific institutions such as the Technical University of Munich, LMU Munich, Heidelberg University, and TU Delft. Every fee, deadline, and requirement should be verified on the official source before you apply.',
+      'Europe has many strong, research-intensive universities across Germany, the Netherlands, France, Italy, Spain, Sweden, Switzerland and more — but no single \'best\' one. These guides describe well-known universities neutrally. They explain how to read rankings (attributed to QS or THE) without treating any as fact. They also walk through the official admission process for specific institutions. These include the Technical University of Munich, LMU Munich, Heidelberg University, and TU Delft. Every fee, deadline, and requirement should be verified on the official source before you apply.',
     group: 'study-in-europe',
     region: 'europe',
     guideSlugs: [
@@ -7068,7 +7068,7 @@ export const TOPICS: Topic[] = [
     description:
       'Costs and funding for studying in Europe — tuition at public universities, the cost of living, free and low-tuition options, and scholarships including DAAD and the Deutschlandstipendium.',
     intro:
-      'Studying in Europe can be affordable, but the details matter. This hub explains what tuition really costs at public universities (and where international students still pay), the main living-cost components, and the scholarships open to international students — from EU-wide and national schemes to Germany\'s DAAD and Deutschlandstipendium. All amounts and deadlines are deferred to official sources you should verify before applying; no scholarship or admission can be guaranteed.',
+      'Studying in Europe can be affordable, but the details matter. This hub explains what tuition really costs at public universities, and where international students still pay. It explains the main living-cost components. It also covers the scholarships open to international students, from EU-wide and national schemes to Germany\'s DAAD and Deutschlandstipendium. All amounts and deadlines are deferred to official sources you should verify before applying; no scholarship or admission can be guaranteed.',
     group: 'study-in-europe',
     region: 'europe',
     guideSlugs: [
@@ -7207,7 +7207,7 @@ export const TOPICS: Topic[] = [
     description:
       'Step-by-step guides to applying to universities in the Gulf (GCC) — the UAE, Saudi Arabia, Qatar, Oman, Bahrain, and Kuwait — covering how to apply, accreditation, requirements, and application timelines.',
     intro:
-      'There is no single Gulf-wide application portal — international students apply directly to each university, and each country has its own higher-education framework. These guides walk through choosing a country and university, applying, the typical requirements (transcripts, English proof, and sometimes an admission test), and a realistic application timeline, with every volatile detail pointed back to the official source so you can verify deadlines, fees, and visa rules yourself.',
+      'There is no single Gulf-wide application portal — international students apply directly to each university, and each country has its own higher-education framework. These guides walk through choosing a country and university and applying. They cover the typical requirements (transcripts, English proof, and sometimes an admission test) and a realistic application timeline. Every volatile detail is pointed back to the official source so you can verify deadlines, fees, and visa rules yourself.',
     group: 'study-in-middle-east',
     region: 'middle-east',
     guideSlugs: [
@@ -7442,9 +7442,9 @@ export const TOPICS: Topic[] = [
     label: 'Gulf Entrance & English Tests',
     title: 'Entrance & English Tests for Gulf Universities: SAT, ACT, EmSAT, IELTS & TOEFL',
     description:
-      'Guides to the entrance and English-language tests used by universities across the Gulf (GCC) — SAT and ACT at American-style and international universities, the UAE\'s EmSAT, and IELTS and TOEFL for English-taught programmes. Understand which test each university asks for, how requirements differ, and where to confirm every minimum score officially.',
+      'Compare SAT, ACT, IELTS and TOEFL policies across Gulf universities. Read the background to EmSAT and check the current requirements for your programme.',
     intro:
-      'There is no single Gulf-wide entrance exam — each university, and often each programme, sets its own requirements. American-style and international universities such as NYU Abu Dhabi and the American University of Sharjah commonly use the SAT or ACT, UAE public universities use the EmSAT run by the Ministry of Education, and English-taught programmes across the UAE, Saudi Arabia, Qatar, Oman, Bahrain and Kuwait usually ask for IELTS or TOEFL. These guides explain how each test fits into admission and how waivers can work, while pointing every minimum score and rule back to the official university and government sources so you can verify the current details. No test score by itself guarantees admission — always confirm requirements on the official source before you apply.',
+      'Use each university’s official admissions page to check which tests your programme requires or accepts for your intake. These guides explain how to read SAT, ACT, IELTS and TOEFL policies, where to look for waivers, and how EmSAT has been used in UAE admissions.',
     group: 'study-in-middle-east',
     region: 'middle-east',
     guideSlugs: [
@@ -7519,7 +7519,7 @@ export const TOPICS: Topic[] = [
     description:
       'How to choose a university and programme in Russia and key CIS countries, apply directly, secure a student visa, and plan your timeline — with all volatile details deferred to official sources.',
     intro:
-      'Russia and the key CIS destinations — Kazakhstan, Kyrgyzstan, Uzbekistan and Armenia — each have their own universities and admission rules, and you apply directly to each institution. These guides walk through choosing a programme, the official Russian government portals (studyinrussia.ru for information and education-in-russia.com for the Russian Government Scholarship), the application process, the invitation and student-visa steps, and a typical September-intake timeline. Fees, deadlines and visa procedures are set by each university and government and change each cycle, so always verify the current details on the official source before you act.',
+      'Russia and the key CIS destinations — Kazakhstan, Kyrgyzstan, Uzbekistan and Armenia — each have their own universities and admission rules, and you apply directly to each institution. These guides walk through choosing a programme and the official Russian government portals. These are studyinrussia.ru for information and education-in-russia.com for the Russian Government Scholarship. They also cover the application process, the invitation and student-visa steps, and a typical September-intake timeline. Fees, deadlines and visa procedures are set by each university and government and change each cycle, so always verify the current details on the official source before you act.',
     group: 'study-in-russia-cis',
     region: 'russia',
     guideSlugs: [
@@ -7599,7 +7599,7 @@ export const TOPICS: Topic[] = [
     description:
       'India-side guidance for studying MBBS in Russia and the CIS — the NEET requirement, National Medical Commission rules, the screening exam to practise in India, and how to choose a medical university abroad.',
     intro:
-      'Studying medicine in Russia or a CIS country is governed first by India\'s own rules. These guides explain the India-side essentials in plain English: why NEET-UG is mandatory for Indian students, what the National Medical Commission (NMC) requires of a foreign medical degree, and the screening exam (FMGE, transitioning to NExT) plus internship needed to register and practise in India. Every specific figure and rule is deferred to the official NMC, NEET, and NBEMS sources — always verify the current position there before you act. The guides are neutral and factual, do not rank universities or countries, and make no guarantees about admission, recognition, or licensing.',
+      'Studying medicine in Russia or a CIS country is governed first by India\'s own rules. These guides explain the India-side essentials in plain English. They cover why NEET-UG is mandatory for Indian students and what the National Medical Commission (NMC) requires of a foreign medical degree. They also cover the screening exam (FMGE, transitioning to NExT) plus internship needed to register and practise in India. Every specific figure and rule is deferred to the official NMC, NEET, and NBEMS sources — always verify the current position there before you act. The guides are neutral and factual, do not rank universities or countries, and make no guarantees about admission, recognition, or licensing.',
     group: 'study-in-russia-cis',
     region: 'russia',
     guideSlugs: [
@@ -7638,7 +7638,7 @@ export const TOPICS: Topic[] = [
     description:
       'Funding routes for international students across Russia and key CIS countries — the Russian Government Scholarship (quota), the Open Doors olympiad, and university and national scholarships — with secular eligibility and official sources.',
     intro:
-      'Looking to study in Russia or a CIS country on funding? This hub gathers neutral, official-facts guides to the main routes — the Russian Government Scholarship (the government quota, applied for on the official government admission portal), the Open Doors international olympiad for master\'s and PhD applicants, and scholarships or fee waivers offered by universities and national schemes across Kazakhstan, Kyrgyzstan, Uzbekistan, and Armenia. Eligibility is secular and merit-based, no route is guaranteed, and every amount and deadline should be verified on the official source before you act.',
+      'Looking to study in Russia or a CIS country on funding? This hub gathers neutral, official-facts guides to the main routes. One is the Russian Government Scholarship, the government quota, applied for on the official government admission portal. Another is the Open Doors international olympiad for master\'s and PhD applicants. The third is scholarships or fee waivers offered by universities and national schemes across Kazakhstan, Kyrgyzstan, Uzbekistan, and Armenia. Eligibility is secular and merit-based, no route is guaranteed, and every amount and deadline should be verified on the official source before you act.',
     group: 'study-in-russia-cis',
     region: 'russia',
     guideSlugs: [
@@ -7960,7 +7960,7 @@ export const TOPICS: Topic[] = [
     description:
       'Plain-English guides to funding study in the UK and Ireland — Chevening, Commonwealth, GREAT and university scholarships for the UK, plus Government of Ireland and institutional awards for Ireland. Secular eligibility only; amounts and deadlines change every cycle, so verify everything on the official source. No service can guarantee an award.',
     intro:
-      'Studying in the United Kingdom or Ireland is an investment, and scholarships can make it far more affordable. These guides explain the major funding routes in clear, neutral terms — for the UK: the government-funded Chevening and Commonwealth scholarships, the British Council GREAT Scholarships, and the awards individual universities run; for Ireland: the Government of Ireland International Education Scholarships and university-level support. Every award is described by its secular, official eligibility only — never by faith or background. Amounts, eligible countries and deadlines change each cycle, so each guide points you to the official programme page and reminds you to verify the current rules there. Be cautious of anyone asking you to pay for a \'guaranteed\' scholarship: legitimate awards never work that way, and no service can guarantee funding.',
+      'Studying in the United Kingdom or Ireland is an investment, and scholarships can make it far more affordable. These guides explain the major funding routes in clear, neutral terms. For the UK, they cover the government-funded Chevening and Commonwealth scholarships, the British Council GREAT Scholarships, and the awards individual universities run. For Ireland, they cover the Government of Ireland International Education Scholarships and university-level support. Every award is described by its secular, official eligibility only — never by faith or background. Amounts, eligible countries and deadlines change each cycle, so each guide points you to the official programme page and reminds you to verify the current rules there. Be cautious of anyone asking you to pay for a \'guaranteed\' scholarship: legitimate awards never work that way, and no service can guarantee funding.',
     group: 'study-in-uk-ireland',
     region: 'uk-ireland',
     guideSlugs: [
@@ -7994,7 +7994,7 @@ export const TOPICS: Topic[] = [
     description:
       'Understand UK and Ireland degree structures, course types and study routes — from degree classifications and one-year master\'s degrees to foundation years, International Year One and sandwich placements.',
     intro:
-      'Choosing where to study in the UK or Ireland starts with understanding how the degrees are built. This hub explains the common degree types and honours classifications, the difference between undergraduate and postgraduate study, the UK\'s one-year taught master\'s, the bridging routes (foundation year vs International Year One), and sandwich courses with a placement year. Every guide describes the routes neutrally and defers fees, entry requirements and visa rules to the official sources, with a reminder to verify the current details before you apply.',
+      'Choosing where to study in the UK or Ireland starts with understanding how the degrees are built. This hub explains the common degree types and honours classifications. It explains the difference between undergraduate and postgraduate study and the UK\'s one-year taught master\'s. It also covers the bridging routes (foundation year vs International Year One) and sandwich courses with a placement year. Every guide describes the routes neutrally and defers fees, entry requirements and visa rules to the official sources, with a reminder to verify the current details before you apply.',
     group: 'study-in-uk-ireland',
     region: 'uk-ireland',
     guideSlugs: [

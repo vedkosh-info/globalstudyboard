@@ -19,7 +19,10 @@
  *   - the server answered 404/410 (it exists and says the page does not);
  *   - the hostname resolves on NEITHER public resolver (8.8.8.8, 1.1.1.1);
  *   - the TLS certificate is expired, untrusted, or the handshake fails
- *     (a browser shows a full-page security error — worse than a 404);
+ *     (a browser shows a full-page security error — worse than a 404), and it
+ *     still fails when the host is resolved through public DNS. A network that
+ *     rewrites names to its own block page (an ISP filter) makes healthy sites
+ *     fail TLS on this machine only, so those are reported as unreachable;
  *   - the link is plain http:// (browsers now warn, and Play reviewers did).
  *
  * UNREACHABLE is everything else that failed from this machine — connection
@@ -37,7 +40,14 @@ import { REGIONS } from '../lib/regions';
 import { EXAM_VALIDITY } from '../lib/test-validity';
 import { DESTINATION_BUDGETS } from '../lib/cost-planner';
 import { collegeRankings } from '../lib/college-labels';
+import { scholarshipCatalogue } from '../lib/scholarship-catalogue';
+import { PROGRAMMES } from '../lib/application-check-catalogue';
+import { PROGRAMME_FEES } from '../lib/programme-fees';
+import { ADMISSIONS_CALENDARS } from '../lib/admissions-calendar';
+import { DOMESTIC_REGION_GUIDANCE } from '../lib/domestic-routes';
 import { promises as dns } from 'node:dns';
+import https from 'node:https';
+import type { LookupFunction } from 'node:net';
 
 const UA =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36';
@@ -89,6 +99,25 @@ function collect(): Map<string, string> {
     if (c.instructionNote) add(c.instructionNote.sourceUrl, `college:${c.slug}`);
     for (const a of c.applyLines ?? []) add(a.sourceUrl, `college:${c.slug}`);
   }
+  for (const award of scholarshipCatalogue().awards) {
+    add(award.officialUrl, `scholarship:${award.slug}`);
+  }
+  for (const p of PROGRAMMES) {
+    add(p.officialUrl, `programme:${p.id}`);
+    for (const rule of p.rules) {
+      add(rule.sourceUrl, `programme:${p.id}`);
+      for (const way of rule.ways ?? []) add(way.sourceUrl, `programme:${p.id}`);
+    }
+  }
+  for (const fee of PROGRAMME_FEES) {
+    add(fee.sourceUrl, `programme-fee:${fee.collegeSlug ?? fee.university}`);
+  }
+  for (const [slug, cal] of Object.entries(ADMISSIONS_CALENDARS)) {
+    for (const m of cal.milestones) add(m.sourceUrl, `calendar:${slug}`);
+  }
+  for (const [slug, dom] of Object.entries(DOMESTIC_REGION_GUIDANCE)) {
+    for (const l of dom.officialLinks) add(l.url, `domestic-routes:${slug}`);
+  }
   return out;
 }
 
@@ -119,6 +148,42 @@ async function resolves(host: string): Promise<'yes' | 'nxdomain' | 'servfail'> 
     }
   }
   return sawServfail ? 'servfail' : 'nxdomain';
+}
+
+/*
+ * Resolve through public DNS instead of this machine's resolver. On 30 Nov 2026
+ * the owner's ISP answered www.hbku.edu.qa, www.unlv.edu and
+ * www.undergraduate.study.cam.ac.uk with its own block page
+ * (domain.block.excitel.in), so all three failed TLS here while Google DNS sent
+ * them to their real host, whose certificates are valid.
+ */
+const publicResolver = new dns.Resolver();
+publicResolver.setServers(['8.8.8.8', '1.1.1.1']);
+const publicLookup: LookupFunction = (hostname, options, callback) => {
+  publicResolver.resolve4(hostname).then(
+    (addresses) => {
+      if (options.all) callback(null, addresses.map((address) => ({ address, family: 4 })));
+      else callback(null, addresses[0], 4);
+    },
+    (e: NodeJS.ErrnoException) => callback(e, '', 4),
+  );
+};
+
+/** True when the TLS handshake succeeds for the URL's own host resolved through public DNS. */
+function tlsOkViaPublicDns(url: string): Promise<boolean> {
+  return new Promise((resolve) => {
+    const req = https.request(
+      url,
+      { method: 'HEAD', headers: { 'User-Agent': UA }, timeout: 15_000, lookup: publicLookup },
+      (res) => {
+        res.resume();
+        resolve(true);
+      },
+    );
+    req.on('timeout', () => req.destroy());
+    req.on('error', () => resolve(false));
+    req.end();
+  });
 }
 
 type Verdict = { url: string; status: string; dead: boolean; unreachable: boolean };
@@ -206,7 +271,12 @@ async function check(url: string): Promise<Verdict> {
   } catch (err) {
     const cause = (err as { cause?: { code?: string } }).cause;
     const code = cause?.code ?? (err as { name?: string }).name ?? 'ERR';
-    if (TLS_CODES.has(code)) return { url, status: `tls:${code}`, dead: true, unreachable: false };
+    if (TLS_CODES.has(code)) {
+      if (await tlsOkViaPublicDns(url)) {
+        return { url, status: `unreachable:tls-local-dns(${code})`, dead: false, unreachable: true };
+      }
+      return { url, status: `tls:${code}`, dead: true, unreachable: false };
+    }
     // Other network failure proves nothing on its own — only a name that resolves nowhere does.
     const dnsState = host ? await resolves(host) : 'nxdomain';
     if (dnsState === 'nxdomain') return { url, status: 'NXDOMAIN', dead: true, unreachable: false };

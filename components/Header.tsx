@@ -1,10 +1,10 @@
-import Link from 'next/link';
 import MobileMenu from '@/components/MobileMenu';
 import RegionSwitcher from '@/components/RegionSwitcher';
 import RegionNav from '@/components/RegionNav';
 import TopicsMenu from '@/components/TopicsMenu';
 import ToolsEntranceLink from '@/components/ToolsEntranceLink';
 import NotificationCenter from '@/components/notifications/NotificationCenter';
+import IntentLink from '@/components/IntentLink';
 
 export default function Header() {
   // Pinned (sticky) only on viewports at least 30rem tall — every phone held
@@ -37,11 +37,11 @@ export default function Header() {
             menu button's on-screen RIGHT EDGE, not its width — before growing any of
             these four.
           */}
-          <Link href="/" className="flex items-baseline gap-2 no-underline shrink-0" aria-label="GlobalStudyBoard home">
+          <IntentLink href="/" className="flex items-baseline gap-2 no-underline shrink-0" aria-label="GlobalStudyBoard home">
             <span className="font-display text-base min-[390px]:text-lg sm:text-3xl lg:text-[26px] xl:text-[34px] font-bold tracking-editorial text-forest-700 leading-none">
               GlobalStudyBoard
             </span>
-          </Link>
+          </IntentLink>
 
           <div className="flex min-w-0 items-center gap-1.5">
             {/* Desktop nav */}
@@ -57,12 +57,12 @@ export default function Header() {
               <ToolsEntranceLink className="whitespace-nowrap rounded-md px-2 py-2 text-sm font-medium xl:px-3 text-stone-700 no-underline transition-colors hover:bg-forest-50 hover:text-forest-700">
                 Tools
               </ToolsEntranceLink>
-              <Link
+              <IntentLink
                 href="/ask"
                 className="ml-1 inline-flex h-9 items-center whitespace-nowrap text-sm font-semibold bg-forest-700 hover:bg-forest-800 text-cream-50 px-3 rounded-full transition-colors no-underline xl:ml-2 xl:px-4"
               >
                 Ask GSB
-              </Link>
+              </IntentLink>
             </nav>
 
             {/*

@@ -540,8 +540,7 @@ export default function FeedbackModal({
       // Layer stack (verified against the source): quick-actions dock z-1200,
       // recent-pages backdrop z-1300 / panel z-1400, this dialog and the
       // tester-invite dialog z-1550 (they never open together — each one's
-      // triggers sit inside the background this dialog makes inert), report-AI
-      // dialog z-1600 (inside <main>, so inert while this is open).
+      // triggers sit inside the background this dialog makes inert).
       className="fixed inset-0 z-[1550] flex items-end sm:items-center justify-center bg-stone-900/50 p-0 sm:p-4"
       onMouseDown={(e) => {
         pressStartedOnBackdrop.current = e.target === e.currentTarget;

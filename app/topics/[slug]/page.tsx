@@ -22,7 +22,7 @@ import { pageMetadata, ogImageFor } from '@/lib/seo';
 import { trackForTopic, trackHref } from '@/lib/tracks';
 import { sectionAnchors, RESERVED_GUIDE_ANCHORS } from '@/lib/section-anchors';
 import { defaultAudienceFor, isAudienceVisible } from '@/lib/audience';
-import { gsbAiHref } from '@/lib/gsb-ai-links';
+import { askHref } from '@/lib/ask-links';
 import Prose from '@/components/Prose';
 
 interface Props {
@@ -156,8 +156,7 @@ export default async function TopicHubPage({ params }: Props) {
         </div>
 
       <ContentImage
-        asset={topicImage({ slug: topic.slug, group: topic.group, region: topic.region })}
-        variant="hero"
+        asset={topicImage(topic.slug)}
         layout="section"
         className="my-6"
         priority
@@ -239,13 +238,13 @@ export default async function TopicHubPage({ params }: Props) {
         <h2 className="font-display text-2xl font-bold tracking-editorial mb-2">
           Not sure where to start?
         </h2>
-        <p className="text-cream-50/85 mb-5">Ask GSB for guidance tailored to your situation.</p>
-        <Link
-          href={gsbAiHref({ q: topic.title })}
+        <p className="text-cream-50/85 mb-5">Search the GlobalStudyBoard catalogue for related guides.</p>
+        <IntentLink
+          href={askHref({ q: topic.title, region: topic.region })}
           className="inline-flex items-center justify-center bg-cream-50 hover:bg-cream-100 text-forest-900 font-semibold px-6 py-3 rounded-full no-underline transition-colors"
         >
           Ask GSB →
-        </Link>
+        </IntentLink>
       </section>
     </div>
   );

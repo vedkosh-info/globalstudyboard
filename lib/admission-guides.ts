@@ -273,7 +273,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'College Board — AP Drawing (assessed by digital portfolio)', url: 'https://apstudents.collegeboard.org/courses/ap-drawing/assessment' },
       { label: 'College Board — AP Seminar assessment (two performance tasks plus an end-of-course exam)', url: 'https://apstudents.collegeboard.org/courses/ap-seminar/assessment' },
       { label: 'University of Oxford — international qualifications (USA: Advanced Placement)', url: 'https://www.ox.ac.uk/admissions/undergraduate/courses/admissions-requirements/international-qualifications' },
-      { label: 'University of Cambridge — accepted qualifications (Advanced Placement tests)', url: 'https://www.undergraduate.study.cam.ac.uk/apply/before/accepted-qualifications' },
+      { label: 'University of Cambridge — Undergraduate Study (entry requirements)', url: 'https://www.undergraduate.study.cam.ac.uk/applying/admission-assessments' },
       { label: 'Imperial College London — accepted qualifications (Advanced Placement)', url: 'https://www.imperial.ac.uk/study/apply/undergraduate/entry-requirements/accepted-qualifications/' },
       { label: 'MIT Admissions — tests and scores (self-report AP)', url: 'https://mitadmissions.org/apply/firstyear/tests-scores/' },
       { label: 'Harvard College — application requirements (AP scores)', url: 'https://college.harvard.edu/admissions/apply/application-requirements' },
@@ -285,6 +285,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'Cornell — does Cornell require AP exam scores?', url: 'https://faq.enrollment.cornell.edu/kb/article/412-does-cornell-university-require-advanced-placement-ap-exam-scores/' },
     ],
     lastVerified: '2026-09-30',
+    contentUpdated: '2026-11-28',
   },
 
   // ─────────────────────────── USA graduate ───────────────────────────
@@ -376,7 +377,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     // 20–22 Oct 2026 — re-verify the fees once the 2027 fees are posted.
     costUsd: 'US$355 (2026 testing year); testing outside the US, Canada or US territories adds a non-refundable US$130 international fee (US$485); US$145 for approved Fee Assistance Program awardees; any local sales tax, VAT or GST is added at scheduling',
     descriptionEn:
-      "Most U.S. medical schools, and many in Canada, require recent MCAT scores, and many other health-professions and graduate programmes also accept them. The computer-based exam is taken at Pearson test centres in the United States, Canada and select locations worldwide. Three of its four multiple-choice sections draw on biology, biochemistry, general and organic chemistry, physics, psychology and sociology; the fourth, Critical Analysis and Reasoning Skills, needs no specific content knowledge. The AAMC notes that MCAT scores and GPA are just one part of a medical school application; its Medical School Admission Requirements (MSAR) database shows the MCAT and GPA ranges of past applicants and matriculants at every MD-granting, LCME-accredited medical school in the U.S. and Canada. Medical schools generally accept scores from the past two or three years; each school sets its own policy.",
+      "Most U.S. medical schools, and many in Canada, require recent MCAT scores, and many other health-professions and graduate programmes also accept them. The computer-based exam is taken at Pearson test centres in the United States, Canada and select locations worldwide. Three of its four multiple-choice sections draw on biology, biochemistry, general and organic chemistry, physics, psychology and sociology; the fourth, Critical Analysis and Reasoning Skills, needs no specific content knowledge. The AAMC notes that MCAT scores and GPA are just one part of a medical school application. Its Medical School Admission Requirements (MSAR) database shows the MCAT and GPA ranges of past applicants and matriculants. It covers every MD-granting, LCME-accredited medical school in the U.S. and Canada. Medical schools generally accept scores from the past two or three years; each school sets its own policy.",
     collegesAccepting: ['harvard', 'stanford', 'upenn', 'duke', 'umich', 'ucla'],
     sources: [
       { label: 'AAMC — Take the MCAT® Exam (official MCAT hub)', url: 'https://students-residents.aamc.org/taking-mcat-exam/take-mcat-exam' },
@@ -392,6 +393,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'AAMC — Four tips for using the MSAR (school-specific MCAT ranges)', url: 'https://students-residents.aamc.org/medical-school-admission-requirements/four-tips-using-medical-school-admission-requirements-msar' },
     ],
     lastVerified: '2026-09-29',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'lsat',
@@ -417,7 +419,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://www.lsac.org',
     costUsd: 'US$253 LSAT registration for the 2026–27 testing year (includes LSAT Argumentative Writing); separately, the Credential Assembly Service (CAS) is US$219 and each law-school application needs a US$45 report (CAS or LSAT-only, as the school requires); outside the U.S., local taxes and the exchange rate may affect the charge',
     descriptionEn:
-      "LSAC says the LSAT is the only test accepted by all ABA-approved U.S. law schools, although some U.S. and Canadian law schools also accept other tests; McGill's Faculty of Law notes that almost all Canadian law faculties outside Quebec require it. From August 2026 the multiple-choice test is taken on computer at Prometric test centres, with remote testing only by approved exception. It has three scored sections (two Logical Reasoning, one Reading Comprehension) plus one unscored variable section, and an unscored Writing sample taken separately online, which must be on file before LSAC releases a score — a sample from an earlier LSAT still counts while it is within the reportable score period (for the 2026–27 testing year, LSAC counts samples from July 2021 onwards). LSAC's Official Guide to ABA-Approved JD Programs estimates each school's likelihood of admission from undergraduate GPA and LSAT score, using the previous year's admission data, and notes that law schools weigh many other factors. Scores are reportable for up to five testing years after the testing year in which they were earned.",
+      "LSAC says the LSAT is the only test accepted by all ABA-approved U.S. law schools, although some U.S. and Canadian law schools also accept other tests; McGill's Faculty of Law notes that almost all Canadian law faculties outside Quebec require it. From August 2026 the multiple-choice test is taken on computer at Prometric test centres, with remote testing only by approved exception. It has three scored sections (two Logical Reasoning, one Reading Comprehension) plus one unscored variable section. It also has an unscored Writing sample taken separately online. The sample must be on file before LSAC releases a score. A sample from an earlier LSAT still counts while it is within the reportable score period (for the 2026–27 testing year, LSAC counts samples from July 2021 onwards). LSAC's Official Guide to ABA-Approved JD Programs estimates each school's likelihood of admission from undergraduate GPA and LSAT score, using the previous year's admission data, and notes that law schools weigh many other factors. Scores are reportable for up to five testing years after the testing year in which they were earned.",
     collegesAccepting: ['harvard', 'yale', 'stanford', 'columbia', 'uchicago', 'nyu', 'u-toronto', 'mcgill'],
     sources: [
       { label: 'LSAC — LSAT & CAS fees', url: 'https://www.lsac.org/lsat/register-lsat/lsat-cas-fees' },
@@ -434,6 +436,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'McGill Faculty of Law — LSAT (law faculties outside Quebec)', url: 'https://www.mcgill.ca/law/bcl-jd/admissions-guide/lsat' },
     ],
     lastVerified: '2026-09-29',
+    contentUpdated: '2026-11-26',
   },
 
   // ─────────────────────────── UK undergraduate ───────────────────────────
@@ -463,7 +466,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'AQA — November 2026 exam timetable (GCSE and Level 3 Extended Project only)', url: 'https://www.aqa.org.uk/files/cec4fc90-997e-4da1-b3c2-e217c0e58fdb/7f9db72615b207c4a899032ba0c5c37e166fd5f8.pdf' },
       { label: 'Cambridge International — AS & A Level qualification (two-year course; June and November series; A*–E)', url: 'https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-advanced/cambridge-international-as-and-a-levels/qualification/' },
       { label: 'University of Oxford — international qualifications (International A-levels grade-for-grade)', url: 'https://www.ox.ac.uk/admissions/undergraduate/courses/admissions-requirements/international-qualifications' },
-      { label: 'University of Cambridge — accepted qualifications (A levels, International A levels)', url: 'https://www.undergraduate.study.cam.ac.uk/apply/before/accepted-qualifications' },
+      { label: 'University of Cambridge — Undergraduate Study (entry requirements and assessments)', url: 'https://www.undergraduate.study.cam.ac.uk/applying/admission-assessments' },
       { label: 'UCL — undergraduate entry requirements (based on three A levels)', url: 'https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply/entry-requirements' },
       { label: 'University of Manchester — entry requirements (three full A-levels)', url: 'https://www.manchester.ac.uk/study/undergraduate/applying/before-you-apply/entry-requirements/' },
       { label: 'University of Warwick — entry requirements (three full A-levels)', url: 'https://warwick.ac.uk/study/undergraduate/applying/entry-requirements/' },
@@ -474,6 +477,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'University of St Andrews — standard qualifications accepted (A-Level)', url: 'https://www.st-andrews.ac.uk/subjects/entry/' },
     ],
     lastVerified: '2026-09-30',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'ib',
@@ -501,7 +505,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'IB — assessment and exams (paper and digital exams from 2026)', url: 'https://www.ibo.org/programmes/diploma-programme/assessment-and-exams/' },
       { label: 'IB — university admissions (recognition policies do not guarantee admission)', url: 'https://www.ibo.org/programmes/diploma-programme/assessment-and-exams/university-admissions/' },
       { label: 'University of Oxford — international qualifications (International Baccalaureate)', url: 'https://www.ox.ac.uk/admissions/undergraduate/courses/admissions-requirements/international-qualifications' },
-      { label: 'University of Cambridge — accepted qualifications (IB Diploma, points out of 45)', url: 'https://www.undergraduate.study.cam.ac.uk/apply/before/accepted-qualifications' },
+      { label: 'University of Cambridge — Undergraduate Study (entry requirements and assessments)', url: 'https://www.undergraduate.study.cam.ac.uk/applying/admission-assessments' },
       { label: 'Imperial College London — accepted qualifications (International Baccalaureate)', url: 'https://www.imperial.ac.uk/study/apply/undergraduate/entry-requirements/accepted-qualifications/' },
       { label: 'UCL — entry requirements (full IB Diploma accepted)', url: 'https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply/entry-requirements' },
       { label: 'LSE — entry requirements (A-levels and IB)', url: 'https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/entry-requirements' },
@@ -519,6 +523,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'University of St Andrews — standard qualifications accepted (IB)', url: 'https://www.st-andrews.ac.uk/subjects/entry/' },
     ],
     lastVerified: '2026-09-30',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'ucat',
@@ -584,11 +589,10 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'UCAT Consortium — UCAT universities (UK and partner list)', url: 'https://www.ucat.ac.uk/about-ucat/universities/' },
       { label: 'UCAT Consortium — UCAT essentials (computer-based, Pearson test centres)', url: 'https://www.ucat.ac.uk/about-ucat/ucat-essentials/' },
       { label: 'UCAT Consortium — OnVUE online proctored testing', url: 'https://www.ucat.ac.uk/about-ucat/eligibility/onvue-testing/' },
-      { label: 'UCAT Consortium — UCAT 2025 (Abstract Reasoning withdrawn)', url: 'https://www.ucat.ac.uk/news/ucat-2025/' },
       { label: 'UCAT ANZ Consortium — universities', url: 'https://www.ucat.edu.au/about-ucat-anz/universities/' },
     ],
     lastVerified: '2026-09-29',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-28',
   },
 
   // ─────────────────────────── Europe ───────────────────────────
@@ -608,7 +612,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://www.testas.de',
     costUsd: 'Set by g.a.s.t. in three country price groups; the price for your country is shown when you register online (no worldwide figure is published)',
     descriptionEn:
-      'TestAS (Test for Academic Studies) is g.a.s.t.’s aptitude test for international applicants to undergraduate programmes at German universities. It combines a Core Module (digital) or Core Test (paper-based), which measures general study-related cognitive abilities, with one Subject Module: Humanities, Cultural Studies and Social Sciences; Engineering; Mathematics, Computer Science and Natural Sciences; or Economics. Life Sciences and Medicine are also offered in the digital format. You take it in German or English at a licensed test centre. Many German universities use TestAS in admission and some require it, but each decides whether and how the result counts, so check the university’s own admission page. In China it can only be taken within the APS procedure, and in Vietnam it is mandatory in the APS procedure for applicants without a university degree; in India it matters where a German university requires it. The certificate has no expiry date.',
+      'TestAS (Test for Academic Studies) is g.a.s.t.’s aptitude test for international applicants to undergraduate programmes at German universities. It combines a Core Module (digital) or Core Test (paper-based), which measures general study-related cognitive abilities. It adds one Subject Module: Humanities, Cultural Studies and Social Sciences; Engineering; Mathematics, Computer Science and Natural Sciences; or Economics. Life Sciences and Medicine are also offered in the digital format. You take it in German or English at a licensed test centre. Many German universities use TestAS in admission and some require it, but each decides whether and how the result counts, so check the university’s own admission page. In China it can only be taken within the APS procedure, and in Vietnam it is mandatory in the APS procedure for applicants without a university degree; in India it matters where a German university requires it. The certificate has no expiry date.',
     // Heidelberg's BSc Biosciences scores TestAS points for overseas applicants (30 Sep 2026).
     // No TUM or LMU page read that day shows TestAS used in admission — re-add only with one.
     collegesAccepting: ['heidelberg'],
@@ -629,6 +633,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'Heidelberg University, Faculty of Biosciences — BSc Biosciences application (TestAS points in selection)', url: 'https://www.bio.uni-heidelberg.de/en/study-and-teaching/study-programmes/bsc-biosciences/application' },
     ],
     lastVerified: '2026-09-30',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'testdaf',
@@ -646,7 +651,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://www.testdaf.de',
     costUsd: 'In Germany: €215 (paper-based) or €210 (digital). Elsewhere the price depends on which of three country price groups applies; the test centre or online registration shows it. In China the fee is paid to the NEEA.',
     descriptionEn:
-      'TestDaF (Test Deutsch als Fremdsprache) is the German-language test for international applicants to German universities, run by the TestDaF-Institut of g.a.s.t. It has four parts (Reading, Listening, Writing and Speaking), each rated separately at TDN 3, 4 or 5 (levels mapped to CEFR B2–C1) with no overall grade, and is taken on computer or on paper at licensed test centres. The TestDaF-Institut states that all German universities recognize the certificate. Under the German universities’ language-test framework (RO-DT), TDN 4 in all four parts counts as proof of German for unrestricted admission to all degree programmes. Some programmes accept lower levels, so check your course. Other accepted proofs include DSH-2, telc Deutsch C1 Hochschule and Goethe-Zertifikat C2. The certificate does not expire, though some universities accept only recent proof.',
+      'TestDaF (Test Deutsch als Fremdsprache) is the German-language test for international applicants to German universities, run by the TestDaF-Institut of g.a.s.t. It has four parts (Reading, Listening, Writing and Speaking). Each part is rated separately at TDN 3, 4 or 5 (levels mapped to CEFR B2–C1), with no overall grade. It is taken on computer or on paper at licensed test centres. The TestDaF-Institut states that all German universities recognize the certificate. Under the German universities’ language-test framework (RO-DT), TDN 4 in all four parts counts as proof of German for unrestricted admission to all degree programmes. Some programmes accept lower levels, so check your course. Other accepted proofs include DSH-2, telc Deutsch C1 Hochschule and Goethe-Zertifikat C2. The certificate does not expire, though some universities accept only recent proof.',
     collegesAccepting: ['tu-munich', 'lmu-munich', 'heidelberg'],
     sources: [
       // testdaf.de/en answered HTTP 500 on 30 Sep 2026, so the German pages are cited. The g.a.s.t. schedule lists the 2027 dates — re-check it each year.
@@ -667,6 +672,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'Heidelberg University — language requirements for international students (TestDaF TDN 4; DSH-2; Goethe C2)', url: 'https://www.uni-heidelberg.de/en/study/advisory-services/learning-languages/language-requirements-for-international-students' },
     ],
     lastVerified: '2026-09-30',
+    contentUpdated: '2026-11-26',
   },
 
   // ─────────────────────────── Global English tests ───────────────────────────
@@ -736,7 +742,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://www.ets.org/toefl',
     costUsd: 'US$170–US$475 by test location (e.g. USA US$270, UK US$260, Canada US$249, India US$173), as listed on ets.org in September 2026, during the 2026–27 testing year; local taxes may be added in some locations',
     descriptionEn:
-      'ETS says TOEFL iBT scores are accepted by more than 13,500 universities and other institutions in over 160 countries, including every university in the United States, Canada, the UK, Australia, New Zealand and Ireland. It is taken on computer at a test centre or as the TOEFL iBT Home Edition — the same test at home with a live human proctor; check availability for your location on ets.org. Each university sets its own score requirement: ETS notes that a school which asked for 100 on the old 0–120 scale may now ask for 5 on the 1–6 scale, and one that asked for 80 may ask for 4. Scores are valid for two years from the test date.',
+      'ETS says TOEFL iBT scores are accepted by more than 13,500 universities and other institutions in over 160 countries, including every university in the United States, Canada, the UK, Australia, New Zealand and Ireland. It is taken on computer at a test centre or as the TOEFL iBT Home Edition, the same test at home with a live human proctor. Check availability for your location on ets.org. Each university sets its own score requirement. ETS notes that a school which asked for 100 on the old 0–120 scale may now ask for 5 on the 1–6 scale. One that asked for 80 may ask for 4. Scores are valid for two years from the test date.',
     collegesAccepting: ['mit', 'harvard', 'stanford', 'u-toronto', 'mcgill', 'oxford', 'eth-zurich', 'uc-berkeley', 'ucla', 'uc-davis', 'uc-santa-barbara', 'uc-santa-cruz', 'uc-riverside', 'uc-merced', 'san-diego-state-university', 'cal-state-long-beach', 'cal-poly-san-luis-obispo'],
     sources: [
       { label: 'ETS — TOEFL iBT test content', url: 'https://www.ets.org/toefl/test-takers/ibt/about/content.html' },
@@ -751,7 +757,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     lastVerified: '2026-09-29',
     // uc-berkeley and ucla added to collegesAccepting on 30 Sep 2026 from the UC
     // Admissions source above; the rest of the record was not re-checked (§5).
-    contentUpdated: '2026-11-25',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'duolingo',
@@ -772,7 +778,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     // Duolingo publishes no fee page; the price is stated in its own posts and shown at checkout.
     costUsd: 'US$70 per test (stated by Duolingo, Sep 2026); confirm the final price at checkout',
     descriptionEn:
-      "A computer-adaptive English test taken online at home on a Windows or Mac computer, with results within two days (within 12 hours with the paid Faster Results option). You need the Duolingo English Test (DET) desktop app, a webcam, a microphone and speakers, and a smartphone as a second camera. Duolingo says the test is accepted by 6,500+ institutions worldwide; acceptance and minimum scores vary by university, programme and level — in Duolingo's own accepting-institutions search, for example, Georgia Tech and the University of Toronto list it for undergraduate admission only — so check each institution's own English-requirements page. The certificate is valid for two years from the test date.",
+      "A computer-adaptive English test taken online at home on a Windows or Mac computer, with results within two days (within 12 hours with the paid Faster Results option). You need the Duolingo English Test (DET) desktop app, a webcam, a microphone and speakers, and a smartphone as a second camera. Duolingo says the test is accepted by 6,500+ institutions worldwide. Acceptance and minimum scores vary by university, programme and level. For example, in Duolingo's own accepting-institutions search, Georgia Tech and the University of Toronto list it for undergraduate admission only. Check each institution's own English-requirements page. The certificate is valid for two years from the test date.",
     // tu-delft and kth list no Duolingo English Test among their accepted English tests.
     // Duolingo's institution search (29 Sep 2026): georgia-tech and u-toronto list it
     // for undergraduate admission only — the description says so; cmu's graduate CS
@@ -800,7 +806,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     lastVerified: '2026-09-29',
     // uc-berkeley and ucla added to collegesAccepting on 30 Sep 2026 from the UC
     // Admissions source above; the rest of the record was not re-checked (§5).
-    contentUpdated: '2026-11-25',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'pte',
@@ -821,7 +827,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     // Priced locally — a single US$ range would need invented exchange rates.
     costUsd: 'Set by country, e.g. USA US$265, UK £230, Canada CA$360, Australia AU$499, India ₹18,900, Germany €270 (Pearson list prices, Sep 2026)',
     descriptionEn:
-      "A computer-based English test taken only at an authorised PTE test centre — it cannot be taken at home — with results typically within two business days (sometimes up to five). According to Pearson, it is accepted by 4,000+ universities and colleges worldwide, including virtually all universities in Australia, Canada, New Zealand and the UK and widely across the US, and by Australia's Department of Home Affairs and Immigration New Zealand for visas that require an English test. For UK visas for study below degree level, or at places that are not Higher Education Institutions, Pearson points to the separate PTE Academic UKVI. Each university and visa authority sets its own minimum score. The Score Report is valid for two years from the test date.",
+      "A computer-based English test taken only at an authorised PTE test centre — it cannot be taken at home — with results typically within two business days (sometimes up to five). According to Pearson, it is accepted by 4,000+ universities and colleges worldwide. These include virtually all universities in Australia, Canada, New Zealand and the UK, and widely across the US. It is also accepted by Australia's Department of Home Affairs and Immigration New Zealand for visas that require an English test. For UK visas for study below degree level, or at places that are not Higher Education Institutions, Pearson points to the separate PTE Academic UKVI. Each university and visa authority sets its own minimum score. The Score Report is valid for two years from the test date.",
     collegesAccepting: ['u-melbourne', 'u-sydney', 'unsw', 'imperial', 'manchester'],
     sources: [
       { label: 'Pearson — PTE Academic', url: 'https://www.pearsonpte.com/pte-academic' },
@@ -834,6 +840,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'GOV.UK — Student visa: knowledge of English', url: 'https://www.gov.uk/student-visa/knowledge-of-english' },
     ],
     lastVerified: '2026-09-29',
+    contentUpdated: '2026-11-26',
   },
 
   // ─────────────────────────── India ───────────────────────────
@@ -853,7 +860,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://jeemain.nta.nic.in',
     costUsd: 'JEE (Main) 2026, per session, one paper, centres in India: ₹1,000 (General, male); ₹900 (Gen-EWS/OBC-NCL, male); ₹800 (female, General/Gen-EWS/OBC-NCL); ₹500 (SC, ST, PwD/PwBD, third gender). Centres outside India: ₹5,000 (General, male). Processing charges and GST are extra',
     descriptionEn:
-      'JEE (Main) is the NTA\'s entrance test for undergraduate engineering at the NITs, IIITs, other centrally funded technical institutions and institutions in participating states (Paper 1, B.E./B.Tech.); Paper 2 is for B.Arch. and B.Planning. It is also the eligibility test for JEE (Advanced), the route to the IITs. It runs in two sessions a year, and the better of a candidate\'s two total NTA scores counts for the rank. Paper 1 is a three-hour computer-based test in Physics, Chemistry and Mathematics — 75 questions for 300 marks — offered in 13 languages at centres in India and abroad; seats are then allocated through JoSAA and CSAB.',
+      'JEE (Main) is the NTA\'s entrance test for undergraduate engineering at the NITs, IIITs, other centrally funded technical institutions and institutions in participating states (Paper 1, B.E./B.Tech.). Paper 2 is for B.Arch. and B.Planning. It is also the eligibility test for JEE (Advanced), the route to the IITs. It runs in two sessions a year, and the better of a candidate\'s two total NTA scores counts for the rank. Paper 1 is a three-hour computer-based test in Physics, Chemistry and Mathematics — 75 questions for 300 marks — offered in 13 languages at centres in India and abroad; seats are then allocated through JoSAA and CSAB.',
     collegesAccepting: [
       'nit-trichy',
       'nit-surathkal',
@@ -877,7 +884,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'NTA — JEE (Main) 2026 Information Bulletin (dates at a glance, fee table, §2.4 pattern, §2.5 duration, §3 eligibility, §5.8.1 NIT+ admission criteria) (PDF)', url: 'https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/11/202511021649722475.pdf' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'jee-advanced',
@@ -918,13 +925,13 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     ],
     sources: [
       { label: 'JEE Advanced — official site (organising IIT)', url: 'https://jeeadv.ac.in/' },
-      // Per-cycle document: the 2027 brochure replaces it — re-check the fee, eligibility and schedule then.
-      { label: 'JEE (Advanced) 2026 Information Brochure (§1 IITs, §9 schedule, §11 eligibility, §13 registration fee, §17 papers) (PDF)', url: 'https://jeeadv.ac.in/documents/IBEnglish_2026.pdf' },
+      // Per-cycle document: the 2026 brochure moved to the official archive when the 2027 portal opened.
+      { label: 'JEE (Advanced) — Official Archive (2026 Information Brochure and question papers)', url: 'https://jeeadv.ac.in/archive.html' },
       { label: 'JEE (Advanced) 2026 — Paper 1 (section maximum marks) (PDF)', url: 'https://jeeadv.ac.in/documents/p1_english.pdf' },
       { label: 'JEE (Advanced) 2026 — Paper 2 (section maximum marks) (PDF)', url: 'https://jeeadv.ac.in/documents/p2_english.pdf' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'neet-ug',
@@ -942,7 +949,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://neet.nta.nic.in',
     costUsd: 'NEET (UG) 2026: ₹1,700 (General); ₹1,600 (General-EWS/OBC-NCL); ₹1,000 (SC, ST, PwBD/PwD, third gender) for centres in India; ₹9,500 for centres outside India. Processing charges and GST are extra',
     descriptionEn:
-      'NEET (UG) is the single uniform entrance test, required by law, for admission to MBBS, BDS, BAMS, BUMS, BSMS and BHMS courses at all medical institutions in India, including AIIMS and JIPMER; its results are also used for B.Sc. (Hons) Nursing and for veterinary (BVSc & AH) seats under the VCI\'s 15% quota. Indian citizens and OCI cardholders who intend to study undergraduate medicine or dentistry abroad must also qualify in it. It is a three-hour pen-and-paper test in a single shift: 180 multiple-choice questions (Physics 45, Chemistry 45, Biology 90) for 720 marks, in 13 languages. The NTA publishes ranks; the MCC counsels for MBBS and BDS seats in the All India quota, AIIMS, JIPMER and central and deemed universities, AACCC for the AYUSH All India quota, and state authorities for state-quota seats.',
+      'NEET (UG) is the single uniform entrance test, required by law, for admission to MBBS, BDS, BAMS, BUMS, BSMS and BHMS courses at all medical institutions in India. This includes AIIMS and JIPMER. Its results are also used for B.Sc. (Hons) Nursing and for veterinary (BVSc & AH) seats under the VCI\'s 15% quota. Indian citizens and OCI cardholders who intend to study undergraduate medicine or dentistry abroad must also qualify in it. It is a three-hour pen-and-paper test in a single shift: 180 multiple-choice questions (Physics 45, Chemistry 45, Biology 90) for 720 marks, in 13 languages. The NTA publishes ranks; the MCC counsels for MBBS and BDS seats in the All India quota, AIIMS, JIPMER and central and deemed universities, AACCC for the AYUSH All India quota, and state authorities for state-quota seats.',
     collegesAccepting: [
       'aiims-delhi',
       'aiims-jodhpur',
@@ -962,7 +969,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'NTA — press release, 16 July 2026: NEET (UG) 2026 result, examination held on 21 June 2026 (PDF)', url: 'https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/20260716477215762.pdf' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'cat',
@@ -1092,7 +1099,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://gate2027.iitm.ac.in',
     costUsd: 'GATE 2027, per test paper: ₹2,000 for all other candidates, including foreign nationals (₹2,500 in the extended period); ₹1,000 for female, SC, ST and PwD candidates (₹1,500 in the extended period). Two papers cost twice as much; bank charges are extra',
     descriptionEn:
-      'GATE tests undergraduate-level subjects in Engineering, Technology, Architecture, Science, Commerce, Arts and Humanities across 30 test papers. Qualified candidates can seek admission, with possible financial assistance, to master\'s and direct doctoral programmes in Engineering, Technology and Architecture and to doctoral programmes at institutions supported by the Ministry of Education; some institutions also use GATE scores for admission without that assistance, and several public sector undertakings — BHEL, NTPC and ONGC among them — have used them for recruitment. Admission and hiring follow each institution\'s and employer\'s own criteria. It is a three-hour computer-based test held only at centres in India (GATE 2027 has no international centres), and a score is valid for three years from the date the results are announced.',
+      'GATE tests undergraduate-level subjects in Engineering, Technology, Architecture, Science, Commerce, Arts and Humanities across 30 test papers. Qualified candidates can seek admission, with possible financial assistance, to master\'s and direct doctoral programmes in Engineering, Technology and Architecture. They can also seek admission to doctoral programmes at institutions supported by the Ministry of Education. Some institutions also use GATE scores for admission without that assistance. Several public sector undertakings, BHEL, NTPC and ONGC among them, have used them for recruitment. Admission and hiring follow each institution\'s and employer\'s own criteria. It is a three-hour computer-based test held only at centres in India (GATE 2027 has no international centres), and a score is valid for three years from the date the results are announced.',
     collegesAccepting: [
       'iit-bombay',
       'iit-delhi',
@@ -1141,7 +1148,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'GATE 2027 — important dates', url: 'https://gate2027.iitm.ac.in/important_dates' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'cuet-ug',
@@ -1228,7 +1235,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'Government seats are open only to citizens of India who have passed or are appearing in 2nd PUC/Class 12 (or equivalent). For engineering, English must be one of the languages, with at least 45% aggregate in Physics and Mathematics plus one of Chemistry, Biotechnology, Biology, Electronics or Computer (40% for Karnataka SC, ST and Category-1, 2A, 2B, 3A and 3B candidates). Government seats are for candidates who meet a \'Karnataka candidate\' clause of the CET-2006 Admission Rules — for example, at least seven academic years of study in Karnataka between 1st standard and 2nd PUC/12th — and for wards of Jammu & Kashmir migrants.',
     websiteUrl: 'https://cetonline.karnataka.gov.in/kea',
     descriptionEn:
-      'KCET (the Karnataka Common Entrance Test, listed by KEA as UGCET) is conducted by the Karnataka Examinations Authority (KEA) to determine eligibility and merit for government-quota seats in first-year engineering and technology, farm science (agriculture and allied), veterinary science, B.Sc. Nursing, naturopathy & yoga, B.Pharm and Pharm.D courses at government, university, aided and private institutions in Karnataka. It is a pen-and-paper (OMR) test of four 60-mark papers — Physics, Chemistry, Mathematics and Biology — held over two days, with no negative marking and questions based on Karnataka\'s first- and second-year PUC syllabi. The engineering rank gives equal weight to CET and Class 12 marks in Physics, Chemistry and Mathematics. Architecture seats use NATA scores and medical, dental and AYUSH seats use NEET (UG), but those applicants also register with KEA for its online counselling, through which seats are allotted. Pattern, dates and fees are set in KEA\'s information bulletin each year.',
+      'KCET (the Karnataka Common Entrance Test, listed by KEA as UGCET) is conducted by the Karnataka Examinations Authority (KEA). It determines eligibility and merit for government-quota seats in first-year engineering and technology, farm science (agriculture and allied), veterinary science, B.Sc. Nursing, naturopathy & yoga, B.Pharm and Pharm.D courses. These are at government, university, aided and private institutions in Karnataka. It is a pen-and-paper (OMR) test of four 60-mark papers — Physics, Chemistry, Mathematics and Biology — held over two days, with no negative marking and questions based on Karnataka\'s first- and second-year PUC syllabi. The engineering rank gives equal weight to CET and Class 12 marks in Physics, Chemistry and Mathematics. Architecture seats use NATA scores and medical, dental and AYUSH seats use NEET (UG), but those applicants also register with KEA for its online counselling, through which seats are allotted. Pattern, dates and fees are set in KEA\'s information bulletin each year.',
     collegesAccepting: ['bmsce-bengaluru'],
     sources: [
       // Per-cycle document: the CET-2027 bulletin replaces it. The bulletin states no application-fee amount, so no fee is given.
@@ -1236,7 +1243,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'KEA — CET-2026 E-Information Bulletin-1 (English, 16 Jan 2026)', url: 'https://cetonline.karnataka.gov.in/keawebentry456/ugcet2026/information_bulletin_1_ugcet_2026_17012026english.pdf' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'wbjee',
@@ -1284,7 +1291,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://cets.apsche.ap.gov.in',
     costUsd: '₹800 (open category), ₹750 (BC), ₹700 (SC/ST) registration fee for AP EAPCET 2026; late fees apply after 24 March 2026',
     descriptionEn:
-      'AP EAPCET (earlier held as AP EAMCET) is the Andhra Pradesh state entrance test conducted by JNTU Kakinada on behalf of the Andhra Pradesh State Council of Higher Education (APSCHE). It is used for first-year admission in the state to engineering, biotechnology and allied B.Tech courses, to B.Sc. Agriculture and Horticulture, veterinary (B.V.Sc. & A.H.) and fisheries (B.F.Sc.) courses, and to B.Pharm and Pharm.D. It is a computer-based test in English and Telugu, with two streams: engineering, and agriculture & pharmacy. The rank combines normalised test marks (75%) with Intermediate marks in the group subjects (25%), and is valid for admission in that academic year only. Seats are allotted through admission counselling convened by the Commissioner of Technical Education, Andhra Pradesh. Undergraduate medical admission is through NEET (UG), not this test.',
+      'AP EAPCET (earlier held as AP EAMCET) is the Andhra Pradesh state entrance test conducted by JNTU Kakinada on behalf of the Andhra Pradesh State Council of Higher Education (APSCHE). It is used for first-year admission in the state to engineering, biotechnology and allied B.Tech courses. It is also used for B.Sc. Agriculture and Horticulture, veterinary (B.V.Sc. & A.H.) and fisheries (B.F.Sc.) courses, and for B.Pharm and Pharm.D. It is a computer-based test in English and Telugu, with two streams: engineering, and agriculture & pharmacy. The rank combines normalised test marks (75%) with Intermediate marks in the group subjects (25%), and is valid for admission in that academic year only. Seats are allotted through admission counselling convened by the Commissioner of Technical Education, Andhra Pradesh. Undergraduate medical admission is through NEET (UG), not this test.',
     collegesAccepting: [],
     sources: [
       // Per-cycle documents: the AP EAPCET 2027 instruction booklets replace them.
@@ -1295,6 +1302,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'NTA — NEET (UG) official site', url: 'https://neet.nta.nic.in' },
     ],
     lastVerified: '2026-09-30',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'ts-eamcet',
@@ -1313,7 +1321,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://eapcet.tgche.ac.in',
     costUsd: '₹900 per stream (₹500 for SC/ST and PH candidates); ₹1,800 to sit both the Engineering and the Agriculture & Pharmacy streams (₹1,000 for SC/ST and PH candidates) — TG EAPCET 2026 registration fee; late fees apply after the normal deadline',
     descriptionEn:
-      'TS EAMCET — renamed TG EAPCET from 2024 — is the Telangana state entrance test conducted once a year by Jawaharlal Nehru Technological University Hyderabad (JNTUH) on behalf of the Telangana Council of Higher Education (TGCHE) for admission to undergraduate engineering, agriculture and pharmacy courses in Telangana (including B.Tech, B.Pharm, Pharm-D and B.Sc. Nursing). It is a computer-based test held in several sessions, on a syllabus in line with the Telangana Board of Intermediate Education syllabus. Questions are shown bilingually (English with Telugu, or English with Urdu), and marks are normalised across sessions. Seats are allotted through separate online counselling linked from the official site. MBBS and BDS are not among the courses it covers, and B.Arch applicants are directed to NATA. Pattern, marking and dates are set in the official notification and instruction booklet each year.',
+      'TS EAMCET, renamed TG EAPCET from 2024, is the Telangana state entrance test. It is conducted once a year by Jawaharlal Nehru Technological University Hyderabad (JNTUH) on behalf of the Telangana Council of Higher Education (TGCHE). It is for admission to undergraduate engineering, agriculture and pharmacy courses in Telangana (including B.Tech, B.Pharm, Pharm-D and B.Sc. Nursing). It is a computer-based test held in several sessions, on a syllabus in line with the Telangana Board of Intermediate Education syllabus. Questions are shown bilingually (English with Telugu, or English with Urdu), and marks are normalised across sessions. Seats are allotted through separate online counselling linked from the official site. MBBS and BDS are not among the courses it covers, and B.Arch applicants are directed to NATA. Pattern, marking and dates are set in the official notification and instruction booklet each year.',
     collegesAccepting: ['jntu-hyderabad'],
     sources: [
       // Per-cycle documents (Doc2026): re-check them for TG EAPCET 2027.
@@ -1325,7 +1333,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'TG EAPCET — admission and counselling links', url: 'https://eapcet.tgche.ac.in/TGEAPCET/Admission.aspx' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'keam',
@@ -1371,7 +1379,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://www.gsebeservice.com/',
     costUsd: '₹350 — GUJCET 2026 examination fee, as stated in the GSEB information booklet',
     descriptionEn:
-      'GUJCET (Gujarat Common Entrance Test) is conducted by the Gujarat Secondary and Higher Secondary Education Board (GSEB) for admission to degree engineering and degree/diploma pharmacy courses in Gujarat. It is an offline, OMR-based multiple-choice test with a combined Physics and Chemistry paper plus a Mathematics and/or Biology paper. It follows the NCERT-based syllabus GSEB adopts for Class 12 Science, and papers are offered in Gujarati, Hindi and English. The Admission Committee for Professional Courses (ACPC), Gujarat, prepares the merit list from Class 12 theory percentile in Physics, Chemistry and Mathematics/Biology together with the GUJCET percentile, with weightages set in its admission rules; ACPC also publishes a separate JEE Main (All India) seat matrix. Pattern, marking and dates are set by GSEB each year.',
+      'GUJCET (Gujarat Common Entrance Test) is conducted by the Gujarat Secondary and Higher Secondary Education Board (GSEB) for admission to degree engineering and degree/diploma pharmacy courses in Gujarat. It is an offline, OMR-based multiple-choice test with a combined Physics and Chemistry paper plus a Mathematics and/or Biology paper. It follows the NCERT-based syllabus GSEB adopts for Class 12 Science, and papers are offered in Gujarati, Hindi and English. The Admission Committee for Professional Courses (ACPC), Gujarat, prepares the merit list. It uses Class 12 theory percentile in Physics, Chemistry and Mathematics/Biology together with the GUJCET percentile. The weightages are set in its admission rules. ACPC also publishes a separate JEE Main (All India) seat matrix. Pattern, marking and dates are set by GSEB each year.',
     collegesAccepting: ['daiict-gandhinagar'],
     sources: [
       // Per-cycle document: the GUJCET 2027 booklet replaces it.
@@ -1381,7 +1389,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'Admission Committee for Professional Courses (ACPC), Gujarat — BE/B.Tech admissions', url: 'https://gujacpc.admissions.nic.in/be-b-tech/' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'bitsat',
@@ -1428,7 +1436,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://viteee.vit.ac.in',
     costUsd: '₹1,350 application cost (VITEEE 2026, non-refundable); for test centres abroad, the equivalent of USD 90 in INR',
     descriptionEn:
-      'VITEEE is the computer-based entrance test Vellore Institute of Technology (VIT) conducts for admission to its B.Tech programmes at VIT Vellore and VIT Chennai (a deemed-to-be university) and at VIT-AP and VIT Bhopal (state private universities), with test centres in India and abroad. The test is in English only and covers Mathematics or Biology, Physics, Chemistry, aptitude and English, on a subject syllabus VIT publishes. Selection is by VITEEE rank through VIT\'s online counselling, where candidates choose a campus and programme. VIT states that Class 12, JEE Main and SAT scores are not considered for B.Tech admission, and that there is no management quota. Pattern and dates are set in the prospectus each year.',
+      'VITEEE is the computer-based entrance test that Vellore Institute of Technology (VIT) conducts for admission to its B.Tech programmes. These are at VIT Vellore and VIT Chennai (a deemed-to-be university) and at VIT-AP and VIT Bhopal (state private universities). It has test centres in India and abroad. The test is in English only and covers Mathematics or Biology, Physics, Chemistry, aptitude and English, on a subject syllabus VIT publishes. Selection is by VITEEE rank through VIT\'s online counselling, where candidates choose a campus and programme. VIT states that Class 12, JEE Main and SAT scores are not considered for B.Tech admission, and that there is no management quota. Pattern and dates are set in the prospectus each year.',
     collegesAccepting: ['vit-vellore'],
     sources: [
       // Per-cycle document: the VITEEE 2027 prospectus replaces it.
@@ -1436,7 +1444,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'VITEEE 2026 prospectus (VIT)', url: 'https://vit.ac.in/files/VITEEE/VITEEE_Prospectus.pdf' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'comedk-uget',
@@ -1455,7 +1463,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://www.comedk.org',
     costUsd: '₹1,950 for COMEDK UGET 2026 (₹3,200 if also taking Uni-GAUGE E 2026, held as one combined exam), plus transaction/internet-handling charges; non-refundable. COMEDK lists no category-wise reduction.',
     descriptionEn:
-      'COMEDK UGET is the entrance test that COMEDK (the Consortium of Medical, Engineering and Dental Colleges of Karnataka) conducts for first-year B.E./B.Tech admission to the unaided private engineering colleges of KUPECA (the Karnataka Unaided Private Engineering Colleges Association) that take part in its process — around 150 colleges, per the 2026 brochure. It is open to eligible candidates from across India. The computer-based test is in English only. It has 180 multiple-choice questions — 60 each in Physics, Chemistry and Mathematics — based on the CBSE Class 11 and 12 syllabus, with no negative marking. The test may run in several sessions, so ranks use percentile scores normalised across sessions. Seats are allotted through COMEDK\'s centralised single-window counselling. Despite the consortium\'s name, medical and dental admission is through NEET, and B.Arch seats in COMEDK counselling use NATA or JEE scores. A UGET score counts only for that year\'s admissions.',
+      'COMEDK UGET is the entrance test that COMEDK (the Consortium of Medical, Engineering and Dental Colleges of Karnataka) conducts. It is for first-year B.E./B.Tech admission to the unaided private engineering colleges of KUPECA (the Karnataka Unaided Private Engineering Colleges Association) that take part in its process. That is around 150 colleges, per the 2026 brochure. It is open to eligible candidates from across India. The computer-based test is in English only. It has 180 multiple-choice questions — 60 each in Physics, Chemistry and Mathematics — based on the CBSE Class 11 and 12 syllabus, with no negative marking. The test may run in several sessions, so ranks use percentile scores normalised across sessions. Seats are allotted through COMEDK\'s centralised single-window counselling. Despite the consortium\'s name, medical and dental admission is through NEET, and B.Arch seats in COMEDK counselling use NATA or JEE scores. A UGET score counts only for that year\'s admissions.',
     collegesAccepting: ['bmsce-bengaluru'],
     sources: [
       // Per-cycle documents: the UGET 2027 brochure replaces them — re-check the date, fee, eligibility and pattern then.
@@ -1464,7 +1472,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'COMEDK UGET 2026 Information Brochure, notified 3 Feb 2026 (§2 about COMEDK, §3 eligibility, §7 scope and score validity, §12 fee, §16 test pattern, §18.2 normalisation) (PDF)', url: 'https://www.comedk.org/uploads/Information-brochure-2026-version-1.0.pdf' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'ssc-chsl',
@@ -1685,13 +1693,12 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'The Combined Defence Services Examination is conducted by UPSC twice a year. It is for admission to officer-training courses at the Indian Military Academy and the Officers\' Training Academy (Army), the Indian Naval Academy and the Air Force Academy. Women are considered only for the Short Service Commission course at OTA. Selection is an offline objective written examination, marked on an OMR sheet with negative marking. It is followed by an intelligence and personality test at a Services Selection Board and a medical examination. Eligibility, pattern, vacancies and dates are set in each UPSC notice.',
     collegesAccepting: [],
     sources: [
-      // Per-cycle document: the CDS (I) 2027 notice (due 2 Dec 2026) replaces it — re-check age, fee and vacancies then.
-      { label: 'UPSC — Combined Defence Services Examination (II), 2026 notice No. 11/2026-CDS-II (PDF)', url: 'https://www.upsc.gov.in/sites/default/files/Notif-CDS-II-2026-Engl-200526.pdf' },
-      { label: 'UPSC — Combined Defence Services Examination (II), 2026 examination page', url: 'https://www.upsc.gov.in/examinations/Combined%20Defence%20Services%20Examination%20%28II%29%2C%202026' },
-      { label: 'UPSC — Programme of examinations 2027 (annual calendar, PDF)', url: 'https://www.upsc.gov.in/sites/default/files/Calendar-Year-2027-Engl-200526.pdf' },
-      { label: 'Union Public Service Commission (UPSC) — official site', url: 'https://upsc.gov.in' },
+      { label: 'UPSC — Active Examinations and Combined Defence Services notices', url: 'https://www.upsc.gov.in/active-examinations/' },
+      { label: 'UPSC — Programme of Examinations (Annual Calendar)', url: 'https://www.upsc.gov.in/examination-calendar/' },
+      { label: 'Union Public Service Commission (UPSC) — official site', url: 'https://www.upsc.gov.in/' },
     ],
     lastVerified: '2026-09-30',
+    contentUpdated: '2026-11-28',
   },
   {
     id: 'afcat',
@@ -1737,16 +1744,15 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://upsc.gov.in',
     costUsd: '₹200 (CAPF (ACs) Examination 2026); female, SC and ST candidates are exempt; OBC and EWS candidates pay the full fee',
     descriptionEn:
-      'The CAPF (ACs) Examination is conducted by UPSC to recruit Assistant Commandants (Group A) for the Border Security Force (BSF), Central Reserve Police Force (CRPF), Central Industrial Security Force (CISF), Indo-Tibetan Border Police (ITBP) and Sashastra Seema Bal (SSB). Selection has four stages: a written examination of two papers (Paper II is evaluated only for candidates who reach the minimum qualifying marks in Paper I), Physical Standards and Physical Efficiency Tests, an Interview/Personality Test, and Medical Standards Tests. The final merit list is drawn from the written and interview marks. Vacancies, dates and eligibility are set in each year\'s UPSC notice.',
+      'The CAPF (ACs) Examination is conducted by UPSC to recruit Assistant Commandants (Group A). The forces are the Border Security Force (BSF), Central Reserve Police Force (CRPF), Central Industrial Security Force (CISF), Indo-Tibetan Border Police (ITBP) and Sashastra Seema Bal (SSB). Selection has four stages: a written examination of two papers (Paper II is evaluated only for candidates who reach the minimum qualifying marks in Paper I), Physical Standards and Physical Efficiency Tests, an Interview/Personality Test, and Medical Standards Tests. The final merit list is drawn from the written and interview marks. Vacancies, dates and eligibility are set in each year\'s UPSC notice.',
     collegesAccepting: [],
     sources: [
-      // Per-cycle documents: the 2027 notice (scheduled for 17 Feb 2027) replaces them.
-      { label: 'UPSC — CAPF (ACs) Examination 2026 notice (No. 08/2026-CAPF, 20 Feb 2026)', url: 'https://www.upsc.gov.in/sites/default/files/ExamNotifi_CAPF_AC_Exam_2026_Eng_20022026.pdf' },
-      { label: 'UPSC — CAPF (ACs) Examination 2026 written result press note (25 Aug 2026)', url: 'https://www.upsc.gov.in/sites/default/files/WR-NameList-CAPF-26-Engl-080926.pdf' },
-      { label: 'UPSC — Programme of Examinations 2027 (as on 20 May 2026)', url: 'https://www.upsc.gov.in/sites/default/files/Calendar-Year-2027-Engl-200526_0.pdf' },
-      { label: 'Union Public Service Commission (UPSC) — official site', url: 'https://upsc.gov.in' },
+      { label: 'UPSC — Active Examinations and CAPF (ACs) notifications', url: 'https://www.upsc.gov.in/active-examinations/' },
+      { label: 'UPSC — Programme of Examinations (Annual Calendar)', url: 'https://www.upsc.gov.in/examination-calendar/' },
+      { label: 'Union Public Service Commission (UPSC) — official site', url: 'https://www.upsc.gov.in/' },
     ],
     lastVerified: '2026-09-30',
+    contentUpdated: '2026-11-28',
   },
 // ─────────────────────────── Set 9 — Teaching / research exams ─────────────
   {
@@ -1766,7 +1772,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://ctet.nic.in',
     costUsd: 'CTET September 2026 (22nd edition): General/OBC (NCL) ₹1,000 for one paper or ₹1,200 for both; SC/ST/differently-abled ₹500 for one paper or ₹600 for both; GST extra',
     descriptionEn:
-      'CTET is the Central Government\'s teacher eligibility test, conducted by CBSE in pen-and-paper mode on OMR answer sheets. Paper I is for those who intend to teach Classes I–V and Paper II for Classes VI–VIII; anyone who wants to teach both levels takes both papers. It applies to Central Government schools (KVS, NVS, Central Tibetan Schools and others) and to schools under the administrative control of certain Union Territories, including Delhi; unaided private schools may also consider it, a state may consider it if it does not conduct its own TET, and CBSE-affiliated schools require teachers of Classes I–VIII to have passed CTET or a TET. A CTET pass is one of the eligibility criteria for appointment, not a right to a job — recruitment is carried out separately by the school or recruiting authority. The qualifying certificate is valid for life for appointment unless the appropriate government notifies otherwise, and there is no limit on attempts.',
+      'CTET is the Central Government\'s teacher eligibility test, conducted by CBSE in pen-and-paper mode on OMR answer sheets. Paper I is for those who intend to teach Classes I–V and Paper II for Classes VI–VIII; anyone who wants to teach both levels takes both papers. It applies to Central Government schools (KVS, NVS, Central Tibetan Schools and others). It also applies to schools under the administrative control of certain Union Territories, including Delhi. Unaided private schools may also consider it, and a state may consider it if it does not conduct its own TET. CBSE-affiliated schools require teachers of Classes I–VIII to have passed CTET or a TET. A CTET pass is one of the eligibility criteria for appointment, not a right to a job — recruitment is carried out separately by the school or recruiting authority. The qualifying certificate is valid for life for appointment unless the appropriate government notifies otherwise, and there is no limit on attempts.',
     collegesAccepting: [],
     sources: [
       // Per-edition documents: re-check them when the 23rd edition's bulletin is published. ctet.nic.in drops some TLS connections from scripts; it is live in a browser.
@@ -1778,6 +1784,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'CBSE — CTET frequently asked questions (certificate validity)', url: 'https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2025/08/2025080565.pdf' },
     ],
     lastVerified: '2026-09-30',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'ugc-net',
@@ -1832,7 +1839,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://csirnet.nta.nic.in',
     costUsd: 'Joint CSIR-UGC NET June 2026: ₹1,150 General; ₹600 Gen-EWS/OBC-NCL; ₹325 SC/ST/PwD/PwBD/third gender; bank or payment-gateway service charges extra',
     descriptionEn:
-      'Joint CSIR-UGC NET is conducted by NTA for the Council of Scientific and Industrial Research in Computer-Based Test (CBT) mode in five subjects: Chemical Sciences; Earth, Atmospheric, Ocean and Planetary Sciences; Life Sciences; Mathematical Sciences; and Physical Sciences. Results fall into three categories: JRF with eligibility for Assistant Professor and PhD admission; eligibility for Assistant Professor and PhD admission; and eligibility for PhD admission only. Each paper has three parts: Part A (general aptitude, common to all subjects), Part B (subject-related conventional multiple-choice questions) and Part C (higher-value analytical questions that apply scientific concepts). For PhD admission under categories 2 and 3, NET marks carry 70% weight and the university\'s interview 30%, and they count for one year from the result; the Assistant Professor certificate has no end date.',
+      'Joint CSIR-UGC NET is conducted by NTA for the Council of Scientific and Industrial Research in Computer-Based Test (CBT) mode. It covers five subjects: Chemical Sciences; Earth, Atmospheric, Ocean and Planetary Sciences; Life Sciences; Mathematical Sciences; and Physical Sciences. Results fall into three categories: JRF with eligibility for Assistant Professor and PhD admission; eligibility for Assistant Professor and PhD admission; and eligibility for PhD admission only. Each paper has three parts: Part A (general aptitude, common to all subjects), Part B (subject-related conventional multiple-choice questions) and Part C (higher-value analytical questions that apply scientific concepts). For PhD admission under categories 2 and 3, NET marks carry 70% weight and the university\'s interview 30%, and they count for one year from the result; the Assistant Professor certificate has no end date.',
     collegesAccepting: [
       'iiser-pune',
       'iiser-kolkata',
@@ -1849,7 +1856,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'NTA — press release: scores of Joint CSIR-UGC NET June 2026 (29 Aug 2026)', url: 'https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/08/20260829458652006.pdf' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-26',
   },
 // Set 10 — no new exam records. This file is intentionally empty.
 // Set 11 creates no new exam records.
@@ -1940,7 +1947,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://www.nata.in/',
     costUsd: '₹1,750 per test for General and OBC (NCL) candidates; ₹1,250 for SC, ST, EWS and PwD; ₹1,000 for transgender candidates; ₹15,000 for a test outside India (NATA 2026, non-refundable)',
     descriptionEn:
-      'NATA (National Aptitude Test in Architecture) is the Council of Architecture\'s aptitude test for admission to the five-year B.Arch. degree in India, held since 2006. CoA regulations require B.Arch. applicants to qualify an aptitude test in architecture — NATA or the NTA\'s JEE — and the admissions themselves are made by state, UT and institutional admission authorities. NATA 2026 had two parts: Part A, an offline drawing and composition test (three questions, 80 marks), and Part B, a computer-based adaptive test (42 multiple-choice and 8 no-choice questions, 120 marks) covering visual reasoning, logical derivation, general knowledge of architecture and design, language interpretation, design sensitivity and numerical ability. The test is set in English and Hindi, and a NATA 2026 score is valid for the 2026–27 academic session.',
+      'NATA (National Aptitude Test in Architecture) is the Council of Architecture\'s aptitude test for admission to the five-year B.Arch. degree in India, held since 2006. CoA regulations require B.Arch. applicants to qualify an aptitude test in architecture — NATA or the NTA\'s JEE — and the admissions themselves are made by state, UT and institutional admission authorities. NATA 2026 had two parts. Part A was an offline drawing and composition test (three questions, 80 marks). Part B was a computer-based adaptive test (42 multiple-choice and 8 no-choice questions, 120 marks). It covered visual reasoning, logical derivation, general knowledge of architecture and design, language interpretation, design sensitivity and numerical ability. The test is set in English and Hindi, and a NATA 2026 score is valid for the 2026–27 academic session.',
     collegesAccepting: [
       'nsut-delhi',
       'anna-university-chennai',
@@ -1954,7 +1961,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'NATA 2026 — schedule of dates', url: 'https://www.nata.in/schedule.html' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'iit-jam',
@@ -1972,7 +1979,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://jam.iitkgp.ac.in/',
     costUsd: 'JAM 2027: ₹2,000 for one test paper or ₹2,700 for two; ₹1,000 or ₹1,350 for female, SC, ST and PwD candidates (non-refundable; bank or payment-gateway charges extra)',
     descriptionEn:
-      'JAM is the computer-based entrance test for postgraduate science programmes at the IITs: M.Sc., M.Sc. (Tech.), MS (Research), M.Sc.–M.Tech. dual degree, Joint M.Sc.–Ph.D., M.Sc.–Ph.D. dual degree and Integrated Ph.D. It has seven test papers — Biotechnology, Chemistry, Economics, Geology, Mathematics, Mathematical Statistics and Physics — and a candidate may take one or two. The organising institute coordinates admission to the IITs on the basis of All India Rank in each paper; result-sharing institutes such as IISc, the NITs, IIEST Shibpur and IISER Pune and Bhopal also use JAM scores, and candidates apply to them directly or through the Centralized Counselling for M.Sc./M.Sc. (Tech) Admission (CCMN). JAM 2027 test centres are in India only.',
+      'JAM is the computer-based entrance test for postgraduate science programmes at the IITs. These are M.Sc., M.Sc. (Tech.), MS (Research), M.Sc.–M.Tech. dual degree, Joint M.Sc.–Ph.D., M.Sc.–Ph.D. dual degree and Integrated Ph.D. It has seven test papers: Biotechnology, Chemistry, Economics, Geology, Mathematics, Mathematical Statistics and Physics. A candidate may take one or two. The organising institute coordinates admission to the IITs on the basis of All India Rank in each paper. Result-sharing institutes such as IISc, the NITs, IIEST Shibpur and IISER Pune and Bhopal also use JAM scores. Candidates apply to them directly or through the Centralized Counselling for M.Sc./M.Sc. (Tech) Admission (CCMN). JAM 2027 test centres are in India only.',
     collegesAccepting: [
       'iit-bombay',
       'iit-delhi',
@@ -2010,7 +2017,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'NIT Tiruchirappalli — M.Sc. admission (CCMN, JAM score)', url: 'https://www.nitt.edu/home/admissions/msc/' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-26',
   },
   {
     id: 'nchm-jee',
@@ -2028,7 +2035,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://exams.nta.nic.in/nchm-jee/',
     costUsd: '₹1,000 for General (UR) and OBC-NCL candidates; ₹700 for General-EWS; ₹450 for SC, ST, PwD and third-gender candidates (NCHM JEE 2026; bank/payment-gateway charges and GST extra)',
     descriptionEn:
-      'NCHM JEE is the entrance test for the three-year B.Sc. in Hospitality and Hotel Administration (B.Sc. HHA), offered by the National Council for Hotel Management and Catering Technology (NCHMCT, an autonomous body under the Ministry of Tourism) at its affiliated Institutes of Hotel Management and recognised by JNU; every affiliated institute accepts the score for B.Sc. HHA admission. The National Testing Agency has conducted it for NCHMCT since 2019. NCHM JEE 2026 was a computer-based test of 120 multiple-choice questions in English or Hindi — numerical ability and analytical aptitude, reasoning and logical deduction, general knowledge and current affairs, English language, and aptitude for the service sector — with 4 marks for a correct answer and 1 deducted for a wrong one.',
+      'NCHM JEE is the entrance test for the three-year B.Sc. in Hospitality and Hotel Administration (B.Sc. HHA). It is offered by the National Council for Hotel Management and Catering Technology (NCHMCT, an autonomous body under the Ministry of Tourism) at its affiliated Institutes of Hotel Management and recognised by JNU. Every affiliated institute accepts the score for B.Sc. HHA admission. The National Testing Agency has conducted it for NCHMCT since 2019. NCHM JEE 2026 was a computer-based test of 120 multiple-choice questions in English or Hindi. The topics were numerical ability and analytical aptitude, reasoning and logical deduction, general knowledge and current affairs, English language, and aptitude for the service sector. It gave 4 marks for a correct answer and deducted 1 for a wrong one.',
     collegesAccepting: [],
     sources: [
       // Per-cycle documents: the NCHM JEE 2027 bulletin replaces them.
@@ -2038,6 +2045,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'NCHMCT — official site (Ministry of Tourism)', url: 'https://nchm.gov.in/' },
     ],
     lastVerified: '2026-09-30',
+    contentUpdated: '2026-11-26',
   },
 {
     id: 'ipmat',
@@ -2053,7 +2061,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     duration: '120 minutes for each institute\'s IPM AT 2026 (IIM Indore: three sections of 40 minutes each); IIM Rohtak adds a 20-minute legal-reasoning section for Integrated Programme in Law applicants',
     totalMarks: '4 marks per question, 1 mark deducted for a wrong answer (no negative marking in IIM Indore\'s Quantitative Ability short-answer section); IIM Rohtak\'s test has 120 multiple-choice questions — IPM AT 2026',
     descriptionEn:
-      'The IPM Aptitude Test (IPM AT, also written IPMAT) is the entrance test for the five-year Integrated Programme in Management (IPM), which students join after Class XII. IIM Indore and IIM Rohtak each run their own test, with separate applications, dates, eligibility rules and patterns. IIM Indore\'s IPM AT 2026 had three 40-minute sections — Quantitative Ability (multiple choice), Quantitative Ability (short answer) and Verbal Ability — and its graduates are awarded a Bachelor of Arts (Foundations of Management) and an MBA under a dual-degree programme. IIM Rohtak\'s IPM AT 2026 was an online test at test centres, with 40 multiple-choice questions each in Quantitative Ability, Logical Reasoning and Verbal Ability (plus a legal-reasoning section for applicants to its Integrated Programme in Law), and its programme leads to a BBA + MBA. Both institutes combine the test score with a personal interview, and IIM Rohtak also weighs Class X and XII marks. IIM Indore\'s admissions page lists other institutions that use its IPM AT 2026 scores, including IIM Amritsar, IIM Ranchi, IIM Sambalpur, IIM Shillong, IIM Sirmaur and the Indian Institute of Foreign Trade.',
+      'The IPM Aptitude Test (IPM AT, also written IPMAT) is the entrance test for the five-year Integrated Programme in Management (IPM), which students join after Class XII. IIM Indore and IIM Rohtak each run their own test, with separate applications, dates, eligibility rules and patterns. IIM Indore\'s IPM AT 2026 had three 40-minute sections. They were Quantitative Ability (multiple choice), Quantitative Ability (short answer) and Verbal Ability. Its graduates are awarded a Bachelor of Arts (Foundations of Management) and an MBA under a dual-degree programme. IIM Rohtak\'s IPM AT 2026 was an online test at test centres. It had 40 multiple-choice questions each in Quantitative Ability, Logical Reasoning and Verbal Ability. There was also a legal-reasoning section for applicants to its Integrated Programme in Law. Its programme leads to a BBA + MBA. Both institutes combine the test score with a personal interview, and IIM Rohtak also weighs Class X and XII marks. IIM Indore\'s admissions page lists other institutions that use its IPM AT 2026 scores, including IIM Amritsar, IIM Ranchi, IIM Sambalpur, IIM Shillong, IIM Sirmaur and the Indian Institute of Foreign Trade.',
     eligibility: 'IIM Indore (2026–31 batch): born on or after 1 August 2006 (1 August 2001 for SC, ST and PwD candidates), Class XII or equivalent passed in 2024 or 2025 or appearing in 2026, and Class X passed. IIM Rohtak (2026–31 batch): at least 60% (55% for SC, ST and DAP candidates) in Class X and in Class XII or equivalent, and no older than 20 (25 for SC and ST) on 30 June 2026; candidates finishing Class XII by June 2026 may apply.',
     websiteUrl: 'https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details/',
     costUsd: 'IPM AT 2026 application fee — IIM Indore: ₹4,130 (₹2,065 for SC, ST and PwD candidates), inclusive of 18% GST; IIM Rohtak: ₹4,937',
@@ -2072,7 +2080,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     // Re-verified on 30 Sep 2026 against both institutes' 2026–31 documents except the delivery
     // mode (IIM Indore's official pages do not say whether its IPM AT is computer-based),
     // so lastVerified stays (Content Policy §5).
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-11-26',
   },
 
   // Abroad tests the guides already name. Each record is the test body's own page,
@@ -2323,6 +2331,1131 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     ],
     lastVerified: '2026-11-06',
     contentUpdated: '2026-11-25',
+  },
+
+  // ── Regional undergraduate, medical and language tests added 29 Nov 2026 ──
+  {
+    id: 'esat',
+    slug: 'esat',
+    shortName: 'ESAT',
+    fullName: 'Engineering and Science Admissions Test',
+    region: 'uk-ireland',
+    domain: 'engineering',
+    conductingBody:
+      'University Admissions Tests UK (UAT-UK — Imperial College London and University of Cambridge), delivered by Pearson VUE',
+    frequency:
+      'Two test windows per admissions cycle. For 2027 entry: 12–16 October 2026 and 4–8 January 2027. Candidates may sit ESAT only once per cycle; standard Cambridge and Oxford applicants must sit in October.',
+    mode: 'online',
+    duration:
+      '120 minutes for most candidates: three 40-minute modules of 27 multiple-choice questions each (compulsory Mathematics 1 plus two further course-specified modules).',
+    totalMarks:
+      'Each module taken is reported separately on a unified scale from 1.0 (low) to 9.0 (high) to one decimal place. There is no negative marking and no fixed pass or fail mark.',
+    eligibility:
+      'Applicants to undergraduate Engineering and Science degree courses that require ESAT at participating UAT-UK universities. Candidates may sit ESAT once per admissions cycle; mature Cambridge college applicants and Oxford Astrophoria Foundation Year applicants with January deadlines may use the January sitting.',
+    websiteUrl: 'https://esat-tmua.ac.uk/about-the-tests/esat-test/',
+    costUsd:
+      '£78 in the UK and Republic of Ireland; £133 elsewhere (as listed for 2027 entry). UAT-UK offers a full-fee bursary scheme for eligible UK candidates who apply before booking.',
+    descriptionEn:
+      'The Engineering and Science Admissions Test (ESAT) is UAT-UK’s computer-based test at Pearson VUE test centres for undergraduate engineering and science admissions. All candidates sit Mathematics 1 (27 multiple-choice questions, 40 minutes), and most courses require two further 40-minute modules chosen from Biology, Chemistry, Physics and Mathematics 2 according to the university’s published course rules. No calculator or dictionary is permitted, and wrong answers carry no penalty. Candidates create a UAT-UK account and book through Pearson VUE; access arrangements and UK bursaries must be requested before booking. Check each target course page to confirm required modules and sitting deadlines.',
+    collegesAccepting: ['cambridge', 'imperial', 'oxford', 'ucl'],
+    sources: [
+      { label: 'UAT-UK — About the ESAT (modules, timing and scoring)', url: 'https://esat-tmua.ac.uk/about-the-tests/esat-test/' },
+      { label: 'UAT-UK — Key dates, deadlines and fees for 2027 entry', url: 'https://esat-tmua.ac.uk/deadlines/' },
+      { label: 'UAT-UK — Registering and booking a test', url: 'https://esat-tmua.ac.uk/register/' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'tmua',
+    slug: 'tmua',
+    shortName: 'TMUA',
+    fullName: 'Test of Mathematics for University Admission',
+    region: 'uk-ireland',
+    domain: 'undergraduate-admission',
+    conductingBody:
+      'University Admissions Tests UK (UAT-UK — Imperial College London and University of Cambridge), delivered by Pearson VUE',
+    frequency:
+      'Two test windows per admissions cycle. For 2027 entry: 12–16 October 2026 and 4–8 January 2027. Candidates may sit TMUA only once per cycle; standard Cambridge and Oxford applicants must sit in October.',
+    mode: 'online',
+    duration:
+      '2 hours 30 minutes total across two consecutive 75-minute papers of 20 multiple-choice questions each.',
+    totalMarks:
+      'One overall score reported on a scale from 1.0 (low) to 9.0 (high) to one decimal place. No negative marking and no fixed pass or fail score.',
+    eligibility:
+      'Applicants to undergraduate Mathematics and mathematics-related degrees such as Economics and Computer Science at participating UAT-UK universities. Candidates may sit TMUA only once within an admissions cycle.',
+    websiteUrl: 'https://esat-tmua.ac.uk/about-the-tests/tmua-test/',
+    costUsd:
+      '£78 in the UK and Republic of Ireland; £133 elsewhere (as listed for 2027 entry). UAT-UK offers a full-fee bursary scheme for eligible UK candidates who apply before booking.',
+    descriptionEn:
+      'The Test of Mathematics for University Admission (TMUA) is UAT-UK’s computer-based admissions test delivered at Pearson VUE centres for mathematics, economics and computer science degree applicants. Paper 1 (Applications of Mathematical Knowledge, 20 multiple-choice questions, 75 minutes) tests applying school mathematics in unfamiliar problems; Paper 2 (Mathematical Reasoning, 20 multiple-choice questions, 75 minutes) tests mathematical reasoning and elementary logic, drawing on Higher Level GCSE and AS-level mathematics content. Calculators and dictionaries are not allowed, and there is no penalty for incorrect answers. Confirm on each university’s course webpage whether TMUA is mandatory, optional or offer-reducing, and which sitting applies.',
+    collegesAccepting: ['cambridge', 'imperial', 'oxford', 'lse', 'warwick', 'durham'],
+    sources: [
+      { label: 'UAT-UK — About the TMUA (format, papers and scoring)', url: 'https://esat-tmua.ac.uk/about-the-tests/tmua-test/' },
+      { label: 'UAT-UK — Key dates, deadlines and fees for 2027 entry', url: 'https://esat-tmua.ac.uk/deadlines/' },
+      { label: 'UAT-UK — Registering and booking a test', url: 'https://esat-tmua.ac.uk/register/' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'step',
+    slug: 'step',
+    shortName: 'STEP Mathematics',
+    fullName: 'Sixth Term Examination Paper in Mathematics',
+    region: 'uk-ireland',
+    domain: 'undergraduate-admission',
+    conductingBody: 'Cambridge OCR',
+    frequency:
+      'Once a year in June. For 2027: STEP Paper 2 on 14 June 2027 and STEP Paper 3 on 21 June 2027 (registration 1 March – 4 May 2027; results released 12 August 2027).',
+    mode: 'offline',
+    duration: '3 hours per written paper (candidates take STEP 2, STEP 3, or both depending on university requirements).',
+    totalMarks:
+      '12 questions per paper (Section A: 8 pure; Section B: 2 mechanics; Section C: 2 probability/statistics), each marked out of 20. Graded S (Outstanding), 1 (Very Good), 2 (Good), 3 (Satisfactory) or U (Unclassified) from the candidate’s six highest-scoring solutions.',
+    eligibility:
+      'Used primarily as part of conditional undergraduate offers in Mathematics and related degrees; candidates enter through their school, college or an authorised examination centre before the centre’s registration deadline.',
+    websiteUrl: 'https://www.ocr.org.uk/students/step-mathematics/',
+    costUsd:
+      '2027 registration fee per paper: £105.80 in the UK; £146.90 / US$198 / €167.60 outside the UK. Test centres may charge additional administration, invigilation and room-hire fees.',
+    descriptionEn:
+      'STEP (Sixth Term Examination Paper) Mathematics is Cambridge OCR’s three-hour written paper examination testing extended undergraduate-style mathematical problem solving. Cambridge OCR states that STEP is used by the University of Cambridge, the University of Warwick and Imperial College London, and that other universities sometimes ask candidates to sit it. STEP 2 is based on A Level Mathematics and AS Level Further Mathematics; STEP 3 is based on A Level Mathematics and full A Level Further Mathematics. Every attempted question is marked and partial progress is rewarded, with the final grade determined from the six best responses. Results are passed to universities via UCAS, and Cambridge receives copies of candidates’ answer booklets directly.',
+    collegesAccepting: ['cambridge', 'warwick', 'imperial'],
+    sources: [
+      { label: 'Cambridge OCR — STEP Mathematics overview', url: 'https://www.ocr.org.uk/students/step-mathematics/' },
+      { label: 'Cambridge OCR — STEP 2027 key dates and fees', url: 'https://www.ocr.org.uk/students/step-mathematics/key-dates-and-fees/' },
+      { label: 'Cambridge OCR — STEP scoring and results', url: 'https://www.ocr.org.uk/students/step-mathematics/scoring-and-results/' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'ucat-anz',
+    slug: 'ucat-anz',
+    shortName: 'UCAT ANZ',
+    fullName: 'University Clinical Aptitude Test for Australia and New Zealand',
+    region: 'australia-nz',
+    regions: ['australia-nz', 'uk-ireland'],
+    domain: 'medicine',
+    conductingBody: 'UCAT ANZ Consortium, delivered by Pearson VUE',
+    frequency:
+      'Once a year in July–August. For 2026 (2027 university entry): testing window 1 July – 5 August 2026; standard bookings 3 March – 15 May 2026 (final late deadline 5 June 2026).',
+    mode: 'online',
+    duration:
+      'Just under 2 hours at a Pearson VUE test centre across four separately timed subtests (Verbal Reasoning 22 min, Decision Making 37 min, Quantitative Reasoning 26 min, Situational Judgement 26 min, plus short instruction screens).',
+    totalMarks:
+      'Total cognitive scaled score 900–2700 (Verbal Reasoning, Decision Making and Quantitative Reasoning each 300–900), plus a separate Situational Judgement scaled score of 300–900. No negative marking.',
+    eligibility:
+      'Restricted to candidates undertaking or having completed their final year of secondary schooling (such as Australian Year 12 or New Zealand Year 13) or higher; Year 11 AU / Year 12 NZ students are ineligible. Candidates may sit UCAT ANZ once per cycle and must not sit both UCAT ANZ and UCAT (UK) in the same year.',
+    websiteUrl: 'https://www.ucat.edu.au/',
+    costUsd:
+      '2026 fees (charged in AUD): AUD $335 in Australia or New Zealand (AUD $240 Australian concession scheme); AUD $405 overseas. Late fee +AUD $85; final late fee +AUD $185.',
+    descriptionEn:
+      'UCAT ANZ is the computer-based admissions test used by UCAT ANZ Consortium universities across Australia and New Zealand for medical, dental and clinical science degree selection. It comprises four multiple-choice subtests sat in test centres: Verbal Reasoning (44 questions), Decision Making (35 questions), Quantitative Reasoning (36 questions) and Situational Judgement (69 questions), with an on-screen calculator in Decision Making and Quantitative Reasoning. UCAT ANZ 2026 results are valid only for the 2026 admissions cycle (2027 university entry). Applicants applying to both Australian/New Zealand Consortium universities and UK UCAT universities for 2027 entry must sit UCAT ANZ rather than sitting both tests in the same year.',
+    collegesAccepting: [
+      'u-sydney',
+      'unsw',
+      'u-auckland',
+      'otago',
+      'university-of-queensland',
+      'university-of-western-australia',
+      'university-of-adelaide',
+      'curtin-university',
+      'flinders-university',
+      'western-sydney-university',
+      'university-of-southern-queensland',
+    ],
+    sources: [
+      { label: 'UCAT ANZ — 2026 test cycle, dates and fees', url: 'https://www.ucat.edu.au/about-ucat-anz/ucat-anz-test-cycle/' },
+      { label: 'UCAT ANZ — Eligibility and UK consortium dual-application rules', url: 'https://www.ucat.edu.au/about-ucat-anz/eligibility/' },
+      { label: 'UCAT ANZ — Test format and subtest timings', url: 'https://www.ucat.edu.au/about-ucat-anz/test-format/' },
+      { label: 'UCAT ANZ — Scoring', url: 'https://www.ucat.edu.au/about-ucat-anz/scoring/' },
+      { label: 'UCAT ANZ — Consortium universities', url: 'https://www.ucat.edu.au/about-ucat-anz/universities/' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'casper',
+    slug: 'casper',
+    shortName: 'Casper',
+    fullName: 'Casper Situational Judgment Test',
+    region: 'canada',
+    regions: ['canada', 'usa', 'australia-nz', 'middle-east'],
+    domain: 'medicine',
+    conductingBody: 'Acuity Insights',
+    frequency:
+      'Multiple online test dates per admissions cycle, published by programme and country inside the Acuity Insights reservation portal.',
+    mode: 'online',
+    duration:
+      'Approximately 65–85 minutes including two optional breaks (a shorter format with fewer scenarios is used for Australian teacher-education programmes).',
+    totalMarks:
+      'Two sections covering 11 scenarios: 4 video-response scenarios (two open-ended questions per scenario, 1 minute per response) and 7 typed-response scenarios (two open-ended questions per page, 3.5 minutes per pair). Scored by certified human raters and sent directly to selected programmes.',
+    eligibility:
+      'Applicants to medicine, health-professions, teacher-education and other university programmes that specify Casper in their admissions requirements. Check each target programme’s official admissions page and your Acuity Insights account for test type, fees and deadlines.',
+    websiteUrl: 'https://acuityinsights.app/casper/',
+    descriptionEn:
+      'Casper is Acuity Insights’ open-response online situational judgment test (SJT) assessing social intelligence and professionalism — including collaboration, communication, empathy, ethics, fairness, motivation, problem solving, resilience and self-awareness. Candidates respond to realistic scenarios through recorded video answers and timed written responses. Acuity Insights states that Casper is scored by certified human raters rather than AI, that scores are distributed automatically to the programmes a candidate selects, and that each programme decides how to weight Casper in its admissions process. The overview page does not publish a single fee table or numeric score scale; confirm programme-specific test dates and fees when reserving in Acuity Insights.',
+    collegesAccepting: [
+      'rcsi-medical-university-of-bahrain',
+      'mohammed-bin-rashid-university-of-medicine-and-health-sciences',
+    ],
+    sources: [
+      { label: 'Acuity Insights — About Casper (sections, scenarios and human rating)', url: 'https://acuityinsights.app/casper/' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'nmat-philippines',
+    slug: 'nmat-philippines',
+    shortName: 'NMAT (Philippines)',
+    fullName: 'National Medical Admission Test (Philippines)',
+    region: 'east-southeast-asia',
+    domain: 'medicine',
+    conductingBody: 'Center for Educational Measurement (CEM)',
+    frequency:
+      'Scheduled online testing periods each academic year announced in the CEM NMAT Online Registration System.',
+    mode: 'online',
+    duration:
+      '3 hours 45 minutes of actual test time (Part 1: 120 items in 2 hours 15 minutes; Part 2: 120 items in 1 hour 30 minutes), plus 12 minutes of reminders, a 10-minute break and a 1-minute end screen.',
+    totalMarks:
+      '240 multiple-choice items across Part 1 (Verbal, Inductive Reasoning, Quantitative, Perceptual Acuity) and Part 2 (Biology, Physics, Social Science, Chemistry), reported with a percentile score compared against CHED and medical-school cut-offs.',
+    eligibility:
+      'Required for admission to Philippine medical degree programmes: college graduates, graduating college seniors, or second-year students in five named accelerated medical pathways (UP INTARMED, UST LEAPMed, CIM APMed, DMSF APMed, UERMMMC ACCEL MED). Under CHED Memorandum Order No. 18 s. 2016, the NMAT must be taken not more than two years before admission to medical school.',
+    websiteUrl: 'https://www.cem-inc.org.ph/nmat/',
+    costUsd:
+      'PHP 1,900 total (PHP 500 non-refundable registration fee + PHP 1,400 test fee); US$60 total for NMAT-International applicants (US$15 registration fee + US$45 test fee).',
+    descriptionEn:
+      'The National Medical Admission Test (NMAT) administered by the Center for Educational Measurement (CEM) is the nationwide entrance examination required for Doctor of Medicine programmes in the Philippines under Commission on Higher Education (CHED) rules. Part 1 tests mental ability across Verbal, Inductive Reasoning, Quantitative and Perceptual Acuity subtests; Part 2 tests academic proficiency in introductory college Biology, Physics, Social Science (psychology, sociology and anthropology) and Chemistry. Results are included on the NMAT Masterlist sent to Philippine medical schools and CHED, and physical result copies are mailed only to Philippine addresses. Indian citizens planning medical study in the Philippines must also verify current NEET-UG and National Medical Commission (FMGL) rules on nmc.org.in before applying.',
+    collegesAccepting: ['up', 'silliman-university'],
+    sources: [
+      { label: 'CEM — NMAT brief description of the test', url: 'https://www.cem-inc.org.ph/nmat/brief-description-test' },
+      { label: 'CEM — NMAT eligibility, registration and two-year validity rule', url: 'https://www.cem-inc.org.ph/nmat/eligibility-registration-requirements' },
+      { label: 'CEM — NMAT registration and test fees', url: 'https://www.cem-inc.org.ph/nmat/payment-refund-policy' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'hkdse',
+    slug: 'hkdse',
+    shortName: 'HKDSE',
+    fullName: 'Hong Kong Diploma of Secondary Education Examination',
+    region: 'east-southeast-asia',
+    domain: 'undergraduate-admission',
+    conductingBody: 'Hong Kong Examinations and Assessment Authority (HKEAA)',
+    frequency: 'Once a year (Hong Kong’s annual public senior-secondary examination).',
+    mode: 'offline',
+    duration: 'Multi-day public examination timetable; paper lengths and components vary by subject across Categories A, B and C.',
+    totalMarks:
+      'Category A senior-secondary subjects report levels 1 to 5 (with 5* and 5** for top performers), except Citizenship and Social Development which reports Attained (HUCOM general university entrance baseline: 332A from 2024/25). Category B Applied Learning reports Attained and Attained with Distinction (I)/(II); Category C uses stipulated official language exams from 2025.',
+    eligibility:
+      'Secondary 6 school candidates and eligible private candidates under HKEAA examination regulations; serves as the primary qualification for JUPAS admission to Hong Kong universities and is recognised internationally.',
+    websiteUrl: 'https://www.hkeaa.edu.hk/en/hkdse/',
+    descriptionEn:
+      'The Hong Kong Diploma of Secondary Education Examination (HKDSE), administered by the HKEAA, is Hong Kong’s public senior-secondary qualification and the standard basis for local JUPAS undergraduate admissions. Under the optimised core curriculum effective from the 2024 HKDSE, the four core subjects are Chinese Language, English Language, Mathematics Compulsory Part, and Citizenship and Social Development, for which the Heads of Universities Committee (HUCOM) general entrance baseline is 332A from the 2024/25 intake alongside university-specific elective requirements. Starting from the 2025 HKDSE, Category C (Other Languages) candidates sit stipulated official provider language examinations in Hong Kong. Check HKEAA and JUPAS or target university websites for current subject weightings and fees.',
+    collegesAccepting: [
+      'hku',
+      'hkust',
+      'chinese-university-of-hong-kong',
+      'hong-kong-polytechnic-university',
+      'hong-kong-baptist-university',
+    ],
+    sources: [
+      { label: 'HKEAA — HKDSE introduction (Categories A, B and C)', url: 'https://www.hkeaa.edu.hk/en/hkdse/introduction/' },
+      { label: 'HKEAA — HKDSE reporting system and 332A university entrance baseline', url: 'https://www.hkeaa.edu.hk/en/hkdse/assessment/the_reporting_system/' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'torfl',
+    slug: 'torfl',
+    shortName: 'TORFL',
+    fullName: 'Test of Russian as a Foreign Language (TRKI)',
+    region: 'russia',
+    domain: 'language',
+    conductingBody:
+      'State-authorised Russian educational organisations, including St Petersburg University Language Testing Centre (Ministry of Science and Higher Education Order No. 471)',
+    frequency:
+      'Administered throughout the year by authorised Russian university testing centres and partner centres; the St Petersburg University overview does not list one fixed calendar.',
+    mode: 'both',
+    duration:
+      'Varies by proficiency level across A1 to C2; the St Petersburg University English overview does not state one sitting length for all levels.',
+    totalMarks:
+      'Six CEFR-aligned certification levels: A1 (Elementary), A2 (Basic), B1 (TORFL-I), B2 (TORFL-II), C1 (TORFL-III) and C2 (TORFL-IV). Passing yields a state-approved certificate.',
+    eligibility:
+      'Open to non-native speakers of Russian. St Petersburg University states that B1 (TORFL-I) is required for admission to undergraduate programmes at Russian universities, and B2 (TORFL-II) is required to obtain a bachelor’s or master’s degree at Russian universities.',
+    websiteUrl: 'https://testingcenter.spbu.ru/en/exams/russian/torfl.html',
+    descriptionEn:
+      'The Test of Russian as a Foreign Language (TORFL / TRKI) is the Russian Federation’s unified state certification system for Russian language proficiency aligned with the six CEFR levels from A1 to C2. St Petersburg University’s Language Testing Centre — authorised under Order No. 471 of the Ministry of Science and Higher Education of the Russian Federation — states that the state-approved TORFL certificate is the official document certifying Russian proficiency for university admission in Russia: B1 (TORFL-I) is required for undergraduate entry to Russian-medium programmes, B2 (TORFL-II) for graduating with a bachelor’s or master’s degree, and C1/C2 for specialist linguistic and academic fields. The overview we read does not state one fee, delivery mode per centre, or certificate expiry; confirm current sitting options and requirements with the authorised testing centre or target university.',
+    collegesAccepting: ['msu', 'saint-petersburg-state-university'],
+    sources: [
+      { label: 'St Petersburg University Language Testing Centre — TORFL levels and university requirements', url: 'https://testingcenter.spbu.ru/en/exams/russian/torfl.html' },
+      { label: 'St Petersburg University Language Testing Centre — State authorisation (Order No. 471)', url: 'https://testingcenter.spbu.ru/en/' },
+      { label: 'St Petersburg University Language Testing Centre — International TORFL recognition', url: 'https://testingcenter.spbu.ru/en/torfl-recognition.html' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+
+  // ── India national design, management, science & postgraduate AYUSH tests ──
+  {
+    id: 'uceed',
+    slug: 'uceed',
+    shortName: 'UCEED',
+    fullName: 'Undergraduate Common Entrance Examination for Design',
+    region: 'india',
+    domain: 'undergraduate-admission',
+    conductingBody: 'IIT Bombay (under the UCEED-CEED Implementation Committee)',
+    frequency: 'Once a year (January)',
+    mode: 'both',
+    duration: '3 hours (Part-A computer-based: 2 hours; Part-B sketching and design aptitude on answer booklet: 1 hour)',
+    totalMarks:
+      '300 marks — Part-A (200 marks across 57 computer-based questions: 14 NAT, 15 MSQ and 28 MCQ) + Part-B (100 marks across 2 drawing and design aptitude questions evaluated for candidates shortlisted on Part-A)',
+    eligibility:
+      'Open to Indian and foreign nationals from any Class XII stream (Science, Commerce, or Arts & Humanities) who passed Class XII (or equivalent) for the first time in the preceding year or are appearing in the exam year, within the published age criteria; maximum two attempts in consecutive years. Individual participating institutes may set additional stream rules for specific B.Des. seats.',
+    websiteUrl: 'https://www.uceed.iitb.ac.in/2027/',
+    costUsd:
+      '₹4,000 for Indian male/other OPEN/EWS/OBC-NCL candidates; ₹2,000 for Indian female (all categories) and SC/ST/PwD candidates (same INR slabs for OCI/PIO cards issued before 4 March 2021); US$200 (SAARC) or US$250 (Non-SAARC) for foreign nationals and OCI/PIO cards issued on or after 4 March 2021, plus ₹500 / US$50 late fee if applicable (UCEED 2027)',
+    descriptionEn:
+      'The Undergraduate Common Entrance Examination for Design (UCEED), conducted annually by IIT Bombay under the UCEED-CEED Implementation Committee, is the joint national entrance examination for four-year Bachelor of Design (B.Des.) programmes at IIT Bombay, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Roorkee and IIITDM Jabalpur, and its scores are also used independently by listed result-sharing universities. Part-A is a two-hour computer-based test assessing visualization and spatial reasoning, observation and design sensitivity, environment and society, analytical and logical reasoning, language, creativity, and practical scientific knowledge across Numerical Answer Type (NAT), Multiple Select (MSQ) and Multiple Choice (MCQ) sections. Part-B is a mandatory one-hour paper-booklet test comprising two questions on drawing and design aptitude. Qualified candidates apply separately for joint B.Des. seat allocation; UCEED scores are valid for one year and only for admissions in the corresponding academic year.',
+    collegesAccepting: [
+      'iit-bombay',
+      'iit-delhi',
+      'iit-guwahati',
+      'iit-hyderabad',
+      'iit-indore',
+      'iit-roorkee',
+      'iiitdm-jabalpur',
+      'bits-pilani',
+      'vit-vellore',
+      'iiit-delhi',
+      'nsut-delhi',
+      'pec-chandigarh',
+      'manipal-academy-of-higher-education',
+      'tezpur-university',
+    ],
+    sources: [
+      { label: 'IIT Bombay — UCEED 2027 Information Brochure (pattern, institutes and B.Des. allocation)', url: 'https://www.uceed.iitb.ac.in/2027/assets/downloads/docs/UCEED2027_Information_Brochure.pdf' },
+      { label: 'IIT Bombay — UCEED 2027 Eligibility Criteria and one-year score validity', url: 'https://www.uceed.iitb.ac.in/2027/eligibility-exam.html' },
+      { label: 'IIT Bombay — UCEED 2027 Registration and Fee Structure', url: 'https://www.uceed.iitb.ac.in/2027/registration.html' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'ceed',
+    slug: 'ceed',
+    shortName: 'CEED',
+    fullName: 'Common Entrance Examination for Design',
+    region: 'india',
+    domain: 'graduate-admission',
+    conductingBody: 'IIT Bombay (under the UCEED-CEED Implementation Committee)',
+    frequency: 'Once a year (January)',
+    mode: 'both',
+    duration: '3 hours (Part-A computer-based: 1 hour; Part-B design, drawing and writing on answer book: 2 hours)',
+    totalMarks:
+      'Final CEED score = 0.25 × Part-A marks + 0.75 × Part-B marks. Part-A carries 150 marks across 44 questions (8 NAT, 10 MSQ, 26 MCQ) used for shortlisting; Part-B carries 100 marks across 5 mandatory design, drawing and writing questions (20 marks each).',
+    eligibility:
+      'Candidates must have completed (or be appearing in final examinations by July of the admission year for) a degree, diploma or postgraduate degree programme of minimum 3 years after 10+2, or passed the 5-year Government Diploma in Art (G.D. Art) after Class 10. There is no age limit and no cap on the number of attempts; admitting institutes set programme-specific criteria.',
+    websiteUrl: 'https://www.ceed.iitb.ac.in/2027/',
+    costUsd:
+      '₹4,000 for OPEN/EWS/OBC-NCL male/other candidates; ₹2,000 for all women candidates and SC/ST/PwD candidates (bank/processing charges extra; ₹500 late fee after the regular deadline, CEED 2027)',
+    descriptionEn:
+      'The Common Entrance Examination for Design (CEED), conducted by IIT Bombay, assesses aptitude for admission to Master of Design (M.Des.) and Ph.D. programmes in design at IISc Bangalore, IIT Bombay, IIT Delhi, IIT Gandhinagar, IIT Guwahati, IIT Hyderabad, IIT Jodhpur, IIT Kanpur, IIT Roorkee, IIITDM Jabalpur, IIITDM Kancheepuram and participating result-sharing universities. Part-A is a one-hour computer-based test covering visual and spatial ability, environmental and social awareness, analytical and logical reasoning, language, observation and design sensitivity; only candidates meeting the category Part-A cutoff have their two-hour Part-B answer books evaluated across sketching, creativity, form sensitivity, visual sensitivity and problem identification. Qualifying CEED does not itself guarantee admission — candidates apply separately to each institute for studio tests and/or interviews. A CEED score is valid for one year from the date of result declaration.',
+    collegesAccepting: [
+      'iit-bombay',
+      'iit-delhi',
+      'iit-guwahati',
+      'iit-hyderabad',
+      'iit-kanpur',
+      'iit-roorkee',
+      'iisc-bangalore',
+      'iiitdm-jabalpur',
+      'vit-vellore',
+      'nsut-delhi',
+      'spa-vijayawada',
+      'tezpur-university',
+      'upes-dehradun',
+    ],
+    sources: [
+      { label: 'IIT Bombay — CEED 2027 Information Brochure (pattern, eligibility, fees and validity)', url: 'https://www.ceed.iitb.ac.in/2027/downloads/CEED2027_Brochure.pdf' },
+      { label: 'IIT Bombay — CEED 2027 Official Portal (dates, participating institutes and result validity)', url: 'https://www.ceed.iitb.ac.in/2027/' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'xat',
+    slug: 'xat',
+    shortName: 'XAT',
+    fullName: 'Xavier Aptitude Test',
+    region: 'india',
+    domain: 'management',
+    conductingBody: 'XLRI Jamshedpur (on behalf of XAMI)',
+    frequency: 'Once a year (first Sunday of January)',
+    mode: 'online',
+    duration: '3 hours (180 minutes: Part 1 — 170 minutes with flexible navigation across sections; Part 2 General Knowledge — 10 minutes)',
+    totalMarks:
+      '95 five-option MCQs (+1 mark per correct answer; -0.25 per wrong answer in Part 1; -0.10 per unattempted question beyond the allowed unanswered limit — raised from 8 to 12 questions in Part 1 for XAT 2027; no negative marking in Part 2 General Knowledge)',
+    eligibility:
+      'Recognised bachelor’s degree of minimum three years’ duration (or equivalent) in any discipline, or final-year bachelor’s students completing examinations by the June deadline specified in the prospectus (no minimum percentage prerequisite to sit XAT, though participating B-schools set their own shortlisting rules). Indian applicants to XLRI two-year programmes must take XAT; NRI, Foreign, OCI and PIO candidates may apply via GMAT.',
+    websiteUrl: 'https://xatonline.in/',
+    costUsd:
+      '₹2,300 XAT registration fee, plus ₹200 per XLRI programme selected (GMAT/GRE route at XLRI: ₹2,600 for Indian PGDM-GM applicants; ₹5,000 for NRI/Foreign/PIO/OCI applicants, XAT 2027)',
+    descriptionEn:
+      'The Xavier Aptitude Test (XAT), conducted in English at test centres across 100+ Indian cities by XLRI Jamshedpur on behalf of Xavier Association of Management Institutes (XAMI), is one of India’s oldest national MBA/PGDM entrance examinations and is accepted by XLRI (Jamshedpur and Delhi-NCR campuses) and 250+ associate business schools. Unlike section-timed tests, XAT’s Part 1 lets candidates navigate freely across Verbal Ability & Logical Reasoning, Decision Making (a signature caselet section testing managerial judgment), and Quantitative Aptitude & Data Interpretation (with an on-screen scientific calculator), followed by a 10-minute General Knowledge Part 2 used by XLRI during post-shortlist evaluation. Registering for XAT is separate from applying to associate institutes other than XLRI; verify each target B-school’s separate application deadline.',
+    collegesAccepting: [
+      'xlri-jamshedpur',
+      'tezpur-university',
+      'bit-mesra',
+      'christ-university-bengaluru',
+    ],
+    sources: [
+      { label: 'XLRI — XAT 2027 Bulletin (cities, registration and fees)', url: 'https://xatonline.in/assets/pdf/xat-bulletin-2027.pdf' },
+      { label: 'XLRI — XAT 2027 FAQs (duration, calculator, eligibility and GMAT rules)', url: 'https://xatonline.in/faq' },
+      { label: 'XLRI — XAT Question Paper Structure & Instructions', url: 'https://xatonline.in/assets/pdf/Important_Instructions_XAT_2026.pdf' },
+      { label: 'XLRI — XAT 2027 Official Portal (12-unanswered-question update)', url: 'https://xatonline.in/' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'snap',
+    slug: 'snap',
+    shortName: 'SNAP',
+    fullName: 'Symbiosis National Aptitude Test',
+    region: 'india',
+    domain: 'management',
+    conductingBody: 'Symbiosis International (Deemed University) (SIU)',
+    frequency: 'Three test dates in December each cycle (candidates may sit up to all 3 attempts)',
+    mode: 'online',
+    duration: '60 minutes per test sitting (computer-based test at centres across ~79 cities; no sectional time limits)',
+    totalMarks:
+      '60 marks across 60 four-option MCQs (+1 mark per correct response, -0.25 negative marking): General English (10 Qs), Analytical & Logical Reasoning (20 Qs), Quantitative, Data Interpretation & Data Sufficiency (20 Qs), and Ethics, Morality and Values (10 Qs)',
+    eligibility:
+      'Graduate from any recognised university or Institution of National Importance with at least 50% marks or equivalent grade (45% for SC/ST candidates), or final-year bachelor’s students subject to meeting the minimum marks; certain specialised/dual-degree SIU MBA tracks require engineering backgrounds, 65% marks or work experience. Foreign university graduates require an AIU equivalence certificate.',
+    websiteUrl: 'https://www.snaptest.org/',
+    costUsd:
+      '₹2,550 per SNAP test attempt (non-refundable) plus ₹1,000 programme registration fee for each SIU institute MBA programme applied to, plus applicable government taxes (SNAP 2026)',
+    descriptionEn:
+      'The Symbiosis National Aptitude Test (SNAP) is the mandatory 60-minute computer-based entrance examination for admission to MBA programmes across constituent institutes of Symbiosis International (Deemed University) in Pune, Bengaluru, Hyderabad, Nagpur, Nashik and NOIDA (including SIBM Pune and SCMHRD). Candidates can register on snaptest.org to take up to three SNAP sittings in December; if a candidate takes multiple sittings, the highest raw score is counted for percentile calculation with no score normalization across attempts. Paying the SNAP test fee alone does not enter a candidate into shortlisting — applicants must also pay the ₹1,000 registration fee for each desired SIU MBA programme before its closing date, followed by Group Exercise and Personal Interaction (GE-PI) for shortlisted candidates. SNAP 2026 scores are valid only for admission to selected SIU programmes for the 2027–28 academic year.',
+    collegesAccepting: ['symbiosis-international-pune'],
+    sources: [
+      { label: 'SIU — SNAP 2026 Bulletin (dates, test structure, fees and score validity)', url: 'https://www.snaptest.org/documents/SNAP-2026-Bulletin.pdf' },
+      { label: 'SNAP 2026 — Official Exam Structure and Marking Scheme', url: 'https://www.snaptest.org/snap-exam-syllabus' },
+      { label: 'SNAP 2026 — Registration Process, Fees and Validity Instructions', url: 'https://www.snaptest.org/how-to-register-for-snaptest' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'niftee',
+    slug: 'niftee',
+    shortName: 'NIFTEE',
+    fullName: 'National Institute of Fashion Technology Entrance Examination',
+    region: 'india',
+    domain: 'undergraduate-admission',
+    conductingBody: 'National Testing Agency (NTA) on behalf of NIFT (Ministry of Textiles)',
+    frequency: 'Once a year (written Stage-1 examination in January, followed by Stage-2 Situation Test / Personal Interview in March–April)',
+    mode: 'both',
+    duration:
+      'B.Des.: 2-hour CBT General Ability Test (GAT) + 3-hour paper-based Creative Ability Test (CAT); B.F.Tech. / M.F.M. / M.F.Tech.: 3-hour CBT GAT; M.Des.: 2-hour CBT GAT + 3-hour paper-based CAT',
+    totalMarks:
+      'GAT (CBT, +1 mark correct, -0.25 wrong): 100 MCQs (B.Des.), 120 MCQs (M.Des.), or 150 MCQs (B.F.Tech., M.F.M., M.F.Tech.). Final merit weights combine GAT (30% for B.Des./M.Des.; 70% for M.F.M./M.F.Tech.; 100% for regular B.F.Tech.), paper-based CAT (50% for B.Des.; 40% for M.Des.), and Stage-2 Situation Test (20% for B.Des.) or Personal Interview (30% for PG)',
+    eligibility:
+      'B.Des.: 10+2 pass from any recognised board (B.F.Tech. requires Physics and Mathematics in 10+2), age below 24 years as on 1 August of the admission year (5-year relaxation for SC/ST/PwD). M.Des./M.F.M.: undergraduate degree in any discipline or 3-year NIFT/NID diploma (M.F.Tech. requires B.F.Tech. or B.E./B.Tech.); no upper age limit for PG. NRI/Foreign/OCI/PIO/SAARC candidates apply via SAT (UG) or GMAT/GRE (PG).',
+    websiteUrl: 'https://exams.nta.nic.in/niftee/',
+    costUsd:
+      '₹2,000 for Open/Open-EWS/OBC-NCL (₹3,000 for two programmes); ₹500 for SC/ST/PwBD (₹750 for two programmes); ₹11,100 for NRI/Foreign National/OCI/PIO/SAARC applicants (NIFTEE 2027)',
+    descriptionEn:
+      'The National Institute of Fashion Technology Entrance Examination (NIFTEE), conducted across India in English and Hindi by the National Testing Agency (NTA) for NIFT, governs admission to four-year Bachelor of Design (B.Des. across Fashion, Accessory, Fashion Communication, Fashion Interiors, Knitwear, Leather and Textile Design), Bachelor of Fashion Technology (B.F.Tech.), NIFT Lateral Entry Admission (NLEA), Artisans seats, two-year Master’s programmes (M.Des., M.F.M., M.F.Tech.) and Ph.D. across NIFT’s campuses nationwide. Stage 1 pairs a computer-based General Ability Test (GAT) with a paper-based Creative Ability Test (CAT) for B.Des. and M.Des.; shortlisted B.Des. candidates then take a hands-on 3D model-making Situation Test (evaluated in English), while PG candidates attend Personal Interviews. Per NIFT’s Prospectus, merit rankings are valid only for the Admissions cycle and programme/category applied for.',
+    collegesAccepting: ['nift-delhi'],
+    sources: [
+      { label: 'NTA — NIFTEE 2027 Information Bulletin (eligibility, exam structure, weights and fees)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/10/202610161124929715.pdf' },
+      { label: 'NIFT — Admissions 2027 Prospectus (merit ranking validity and NRI/Foreign SAT/GMAT/GRE route)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/10/20261021961583779.pdf' },
+      { label: 'NTA — Official NIFTEE Portal', url: 'https://exams.nta.nic.in/niftee/' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'jipmat',
+    slug: 'jipmat',
+    shortName: 'JIPMAT',
+    fullName: 'Joint Integrated Programme in Management Admission Test',
+    region: 'india',
+    domain: 'management',
+    conductingBody: 'National Testing Agency (NTA) for IIM Bodh Gaya and IIM Jammu',
+    frequency: 'Once a year',
+    mode: 'online',
+    duration: '150 minutes (2 hours 30 minutes, computer-based test in English)',
+    totalMarks:
+      '400 marks across 100 four-option MCQs (+4 marks per correct response, -1 mark per incorrect response): Quantitative Aptitude (33 Qs, 132 marks), Data Interpretation & Logical Reasoning (33 Qs, 132 marks), and Verbal Ability & Reading Comprehension (34 Qs, 136 marks)',
+    eligibility:
+      'Passed 10+2/XII/HSC in Arts, Commerce or Science stream (or equivalent) within the qualifying years specified in the annual bulletin (for JIPMAT 2026: Class XII in 2024, 2025 or appearing in 2026, and Class X passed not before 2022). Check IIM Bodh Gaya and IIM Jammu websites for institute-specific minimum percentage and category reservation policies.',
+    websiteUrl: 'https://exams.nta.nic.in/jipmat/',
+    costUsd:
+      '₹2,200 for General/OBC-NCL and ₹1,100 for SC/ST/PwBD/Gen-EWS/Transgender candidates in India; ₹11,000 for test centres outside India, plus bank processing charges and GST (JIPMAT 2026)',
+    descriptionEn:
+      'The Joint Integrated Programme in Management Admission Test (JIPMAT), conducted by the National Testing Agency (NTA), is the national computer-based entrance examination for the five-year Integrated Programme in Management (IPM — combining undergraduate foundations with MBA-level management studies after Class 12) at Indian Institute of Management Bodh Gaya and Indian Institute of Management Jammu. Unlike IPMAT Indore or IPMAT Rohtak, JIPMAT uses a single 150-minute multiple-choice paper testing Class-10-level Quantitative Aptitude, Data Interpretation & Logical Reasoning, and Verbal Ability & Reading Comprehension. NTA provides raw JIPMAT scores to IIM Bodh Gaya and IIM Jammu, which publish their own merit list weightings and admission offers. JIPMAT results are valid strictly for the current admission year and cannot be carried forward.',
+    collegesAccepting: ['iim-bodh-gaya'],
+    sources: [
+      { label: 'NTA — JIPMAT 2026 Information Bulletin (pattern, marking scheme, fees and result validity)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/04/20260416666062493.pdf' },
+      { label: 'NTA — Official JIPMAT Portal', url: 'https://exams.nta.nic.in/jipmat/' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'aiapget',
+    slug: 'aiapget',
+    shortName: 'AIAPGET',
+    fullName: 'All India Ayush Post Graduate Entrance Test',
+    region: 'india',
+    domain: 'medicine',
+    conductingBody: 'National Testing Agency (NTA) on behalf of Ministry of Ayush, NCISM and NCH',
+    frequency: 'Once a year',
+    mode: 'online',
+    duration: '120 minutes (2 hours, computer-based test)',
+    totalMarks:
+      '480 marks across 120 single-correct MCQs (+4 marks per correct response, -1 mark per incorrect response, 0 for unattempted)',
+    eligibility:
+      'Holders of a recognised BAMS, BUMS, BSMS, BHMS or Graded BHMS degree (or provisional pass certificate) under NCISM/NCH regulations with a permanent or provisional registration certificate issued by NCISM/NCH/CCIM/CCH/State Board, having completed (or completing by the notified cutoff date) the compulsory one-year rotating internship.',
+    websiteUrl: 'https://exams.nta.nic.in/aiapget/',
+    costUsd:
+      '₹2,700 for General (UR), ₹2,450 for General-EWS/OBC-NCL, and ₹1,800 for SC/ST/PwBD/Third Gender candidates, plus bank processing charges and GST (AIAPGET 2026)',
+    descriptionEn:
+      'The All India Ayush Post Graduate Entrance Test (AIAPGET), conducted by the National Testing Agency (NTA) on behalf of the Ministry of Ayush, the National Commission for Indian System of Medicine (NCISM) and the National Commission for Homoeopathy (NCH), is the statutory single national entrance examination for All India Quota (AIQ) and State/UT Quota admissions to postgraduate MD/MS courses in Ayurveda, Siddha, Unani and Homoeopathy across India (no separate institutional entrance test is permitted). Question papers are offered in English and Hindi for Ayurveda, English and Tamil for Siddha, English and Urdu for Unani, and English only for Homoeopathy. Post-result seat counselling is conducted by the Ayush Admissions Central Counseling Committee (AACCC) for AIQ/Central/Deemed seats and by State/UT authorities for State Quota seats. AIAPGET scores are valid only for the corresponding academic session.',
+    collegesAccepting: ['banaras-hindu-university'],
+    sources: [
+      { label: 'NTA — AIAPGET 2026 Information Bulletin (scheme, languages, fees, AACCC counselling and §9.4 validity)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/07/202607111067394464.pdf' },
+      { label: 'NTA — Official AIAPGET Portal', url: 'https://exams.nta.nic.in/aiapget/' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'jest',
+    slug: 'jest',
+    shortName: 'JEST',
+    fullName: 'Joint Entrance Screening Test',
+    region: 'india',
+    domain: 'science',
+    conductingBody: 'JEST Consortium of participating research institutes (2026 organizing institute: IISER Tirupati)',
+    frequency: 'Once a year',
+    mode: 'online',
+    duration: '3 hours (180 minutes; candidates may appear in either Physics or Theoretical Computer Science in a given year, not both)',
+    totalMarks:
+      'Physics (CBT, 100 marks across 40 Qs): Part A (10 MCQs, +1 / -1/3), Part B (20 MCQs, +3 / -1), Part C (10 numerical Qs, +3 / 0). Theoretical Computer Science: Part A (25 MCQs, +3 / -1) + Part B (9 subjective problems — best 3 of 5 eight-mark Qs and best 2 of 4 thirteen-mark Qs; Part B closes at 105 minutes).',
+    eligibility:
+      'No age limit, no attempt cap, and no restrictive eligibility bar to sit JEST itself; however, each participating institute enforces degree prerequisites for admission (typically B.Sc./B.E./B.Tech. for Integrated Ph.D. or M.Sc., and M.Sc./M.E./M.Tech. for Ph.D. in Physics, Theoretical Computer Science or Computational Biology). Recognised by ANRF (formerly SERB) as a National Eligibility Test (NET).',
+    websiteUrl: 'https://www.jest.org.in/',
+    costUsd:
+      '₹1,200 for General/EWS/OBC applicants; ₹600 for SC/ST and PwD applicants (non-refundable, JEST 2026)',
+    descriptionEn:
+      'The Joint Entrance Screening Test (JEST) is an annual national screening examination recognised as a National Eligibility Test (NET) by the Anusandhan National Research Foundation (ANRF / SERB) and used by over 30 premier Indian scientific institutions — including IISc Bangalore, all IISERs, NISER Bhubaneswar, TIFR, IMSc Chennai, HRI Prayagraj, IUCAA, RRI, Bose Institute and HBNI — to shortlist candidates for Ph.D., Integrated Ph.D. and M.Sc. programmes in Physics, Theoretical Computer Science (at IMSc) and Computational Biology. Conducted across ~42 Indian cities, JEST tests advanced B.Sc. and M.Sc.-level conceptual mastery, after which shortlisted applicants complete institute-specific interviews. Uniquely among Indian science screening tests, JEST 2026 scores remain valid until the declaration of JEST 2028 results.',
+    collegesAccepting: [
+      'iisc-bangalore',
+      'iiser-pune',
+      'iiser-kolkata',
+      'iiser-bhopal',
+      'iiser-mohali',
+      'iiser-tirupati',
+      'niser-bhubaneswar',
+    ],
+    sources: [
+      { label: 'JEST 2026 — Official Portal (ANRF/SERB NET recognition, fees and participating institutes)', url: 'https://www.jest.org.in/' },
+      { label: 'JEST 2026 — Frequently Asked Questions (Physics & TCS question pattern and score validity)', url: 'https://www.jest.org.in/faq' },
+      { label: 'JEST 2026 — Eligibility Criteria by Participating Institute', url: 'https://www.jest.org.in/eligibility' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  // ─────────── USA dental, optometry, medical licensure, engineering & credit ───────────
+  {
+    id: 'dat',
+    slug: 'dat',
+    shortName: 'DAT',
+    fullName: 'Dental Admission Test',
+    region: 'usa',
+    regions: ['usa', 'canada'],
+    domain: 'medicine',
+    conductingBody: 'American Dental Association (ADA) — Department of Testing Services',
+    frequency: 'Year-round at Prometric test centers in the U.S., U.S. territories and select Canadian locations outside Quebec (60-day minimum wait between attempts; up to 4 attempts without special appeal)',
+    mode: 'online',
+    duration: '5 hours 15 minutes total appointment: Survey of the Natural Sciences (90 min), Perceptual Ability (60 min), optional break (30 min), Reading Comprehension (60 min), Quantitative Reasoning (45 min), plus optional 15-min tutorial & 15-min post-test survey',
+    totalMarks:
+      '200–600 scale in 10-point increments (implemented March 1, 2025, replacing the legacy 1–30 scale), reporting Biology, General Chemistry, Organic Chemistry, Perceptual Ability, Reading Comprehension, Quantitative Reasoning, Total Science and Academic Average; no penalty for guessing',
+    eligibility:
+      'Applicants to D.D.S./D.M.D. dental education programmes; candidates typically complete at least one year of college coursework in biology, general chemistry and organic chemistry before sitting the DAT (often in junior spring or the summer before senior year).',
+    websiteUrl: 'https://www.ada.org/education/testing/exams/dental-admission-test-dat',
+    costUsd:
+      'US$580 (2026 DAT Candidate Guide — includes score reporting to dental schools selected on the application; US$55 per additional score report requested afterward; partial fee waivers available)',
+    descriptionEn:
+      'The Dental Admission Test (DAT), developed and administered by the American Dental Association (ADA) Department of Testing Services at Prometric centers across the United States, U.S. territories and Canada, is required by all U.S. dental schools (typically alongside the ADEA AADSAS centralized application) and accepted by select Canadian dental faculties. Across four timed computer-based sections — Survey of the Natural Sciences (100 items: Biology 40, General Chemistry 30, Organic Chemistry 30), Perceptual Ability, Reading Comprehension and Quantitative Reasoning — the DAT evaluates scientific and spatial readiness for dental training. Since March 1, 2025, official DAT results are reported on a three-digit 200–600 scale in 10-point increments within three to four weeks of testing. The ADA sets no universal score expiration and transmits the candidate’s full attempt history; individual dental schools set maximum DAT score age.',
+    collegesAccepting: [
+      'upenn',
+      'columbia',
+      'harvard',
+      'ucla',
+      'tufts-university',
+      'university-of-pittsburgh',
+      'umich',
+      'university-of-washington',
+      'u-toronto',
+      'mcgill',
+    ],
+    sources: [
+      { label: 'ADA — Dental Admission Test (DAT) Overview', url: 'https://www.ada.org/education/testing/exams/dental-admission-test-dat' },
+      { label: 'ADA — 2026 DAT Candidate Guide (schedule, 200–600 scale, US$580 fee & retesting rules)', url: 'https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/education/dat_candidate_guide.pdf' },
+      { label: 'ADA — DAT Scores & March 2025 Three-Digit Reporting Scale', url: 'https://www.ada.org/education/testing/exams/dental-admission-test-dat/dat-scores' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'oat',
+    slug: 'oat',
+    shortName: 'OAT',
+    fullName: 'Optometry Admission Test',
+    region: 'usa',
+    regions: ['usa', 'canada'],
+    domain: 'medicine',
+    conductingBody: 'Association of Schools and Colleges of Optometry (ASCO), administered by ADA Department of Testing Services',
+    frequency: 'Year-round at Prometric test centers in the United States and select Canadian locations (outside Quebec)',
+    mode: 'online',
+    duration: '5 hours 5 minutes total appointment: Survey of the Natural Sciences (90 min), Reading Comprehension (60 min), optional break (30 min), Physics (50 min), Quantitative Reasoning (45 min), plus optional 15-min tutorial & 15-min post-test survey',
+    totalMarks:
+      '200–400 scale in 10-point increments across Survey of the Natural Sciences (100 items: Biology 40, General Chemistry 30, Organic Chemistry 30), Reading Comprehension, Physics and Quantitative Reasoning; no penalty for guessing',
+    eligibility:
+      'Prospective Doctor of Optometry (O.D.) applicants; candidates typically complete at least one to two years of undergraduate coursework in biology, general chemistry, organic chemistry and college physics prior to testing.',
+    websiteUrl: 'https://oat.ada.org/',
+    costUsd:
+      'US$520 (listed for July 1, 2025–June 30, 2026 in the 2026 OAT Candidate Guide, including score reporting to schools selected at application; US$55 per later score report — check oat.ada.org for July 2026–June 2027 fee updates)',
+    descriptionEn:
+      'The Optometry Admission Test (OAT), governed by the Association of Schools and Colleges of Optometry (ASCO) and delivered year-round at Prometric centers through the American Dental Association’s Department of Testing Services, is the standardized entrance examination accepted by all U.S. schools and colleges of optometry (alongside OptomCAS) and English-speaking optometry admission in Canada. Unlike the DAT, which includes a Perceptual Ability section, the OAT replaces Perceptual Ability with a dedicated 50-minute Physics test alongside Natural Sciences, Reading Comprehension and Quantitative Reasoning, reporting scaled scores from 200 to 400 in 10-point increments. Official score reports include the candidate’s full testing history, and each optometry school sets its own acceptable score recency and minimum benchmarks.',
+    collegesAccepting: [
+      'uc-berkeley',
+      'ohio-state-university',
+      'indiana-university-bloomington',
+      'university-of-houston',
+      'university-of-alabama-at-birmingham',
+      'waterloo',
+    ],
+    sources: [
+      { label: 'ASCO / ADA — Optometry Admission Test (OAT) Official Portal', url: 'https://oat.ada.org/' },
+      { label: 'ASCO / ADA — 2026 OAT Candidate Guide (schedule, 200–400 scale, fees & rules)', url: 'https://oat.ada.org/-/media/project/ada-organization/ada/oat/files/2026_oat_candidate_guide.pdf' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'fe-exam',
+    slug: 'fe-exam',
+    shortName: 'FE Exam',
+    fullName: 'Fundamentals of Engineering Examination',
+    region: 'usa',
+    regions: ['usa', 'canada'],
+    domain: 'engineering',
+    conductingBody: 'National Council of Examiners for Engineering and Surveying (NCEES)',
+    frequency: 'Year-round computer-based testing windows at NCEES-approved Pearson VUE test centers',
+    mode: 'online',
+    duration: '6 hours total appointment: 5 hours 20 minutes exam time across 110 questions, plus 2-minute nondisclosure agreement, 8-minute tutorial and 25-minute scheduled break',
+    totalMarks:
+      'Pass / Fail (psychometrically scaled against a minimum competency standard across 7 discipline exams: Chemical, Civil, Electrical & Computer, Environmental, Industrial & Systems, Mechanical, and Other Disciplines; no deductions for wrong answers)',
+    eligibility:
+      'Designed for graduating seniors and recent graduates of EAC/ABET-accredited (or Canadian CEAB / board-approved) undergraduate engineering programmes; exact registration prerequisites are set by each U.S. state, territory or participating Canadian provincial licensing board.',
+    websiteUrl: 'https://ncees.org/exams/fe-exam/',
+    costUsd:
+      'US$225 exam fee payable directly to NCEES (state or provincial engineering boards may charge separate Engineer-in-Training / Engineering Intern certification fees)',
+    descriptionEn:
+      'The Fundamentals of Engineering (FE) examination, developed and scored by the National Council of Examiners for Engineering and Surveying (NCEES), is the national first-step licensure examination toward becoming a licensed Professional Engineer (P.E.) in the United States and is also used by several Canadian provincial engineering regulators (including APEGA, EGBC, Engineers Nova Scotia and APEGS) for Engineering Intern / syllabus-equivalency pathways. Offered year-round as a six-hour, 110-question computer-based exam at Pearson VUE centers using the supplied NCEES Reference Handbook, the FE exam is taken in one of seven engineering disciplines and reported as Pass or Fail within 7–10 days (with a diagnostic subject breakdown provided on unsuccessful attempts). Passing the FE exam qualifies graduates to apply to their state board for Engineer-in-Training (E.I.T.) or Engineering Intern (E.I.) certification before accruing the work experience required for the Principles and Practice of Engineering (PE) exam.',
+    collegesAccepting: [
+      'georgia-tech',
+      'purdue-university',
+      'university-of-texas-at-austin',
+      'virginia-tech',
+      'north-carolina-state-university',
+      'colorado-school-of-mines',
+      'u-alberta',
+      'ubc',
+    ],
+    sources: [
+      { label: 'NCEES — Fundamentals of Engineering (FE) Exam Overview, Format & US$225 Fee', url: 'https://ncees.org/exams/fe-exam/' },
+      { label: 'NCEES — Exam Scoring Process (Pass/Fail & 7–10 Day Reporting)', url: 'https://ncees.org/exams/exam-scoring/' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'usmle',
+    slug: 'usmle',
+    shortName: 'USMLE',
+    fullName: 'United States Medical Licensing Examination',
+    region: 'usa',
+    domain: 'medicine',
+    conductingBody: 'Federation of State Medical Boards (FSMB) and National Board of Medical Examiners (NBME)',
+    frequency: 'Year-round by scheduling permit at Prometric centers (limit of 4 total attempts per Step, and at most 3 attempts at the same Step in 12 months)',
+    mode: 'online',
+    duration: 'Step 1: one 8-hour day (up to seven 60-min / fourteen 30-min blocks). Step 2 CK: one 9-hour day (eight 60-min / sixteen 30-min blocks). Step 3: two testing days (multiple-choice blocks plus CCS computer-based case simulations).',
+    totalMarks:
+      'Step 1: Pass / Fail only (since January 26, 2022). Step 2 CK & Step 3: 3-digit scale (minimum passing score 218 on Step 2 CK effective July 1, 2025; 200 on Step 3 effective January 1, 2024).',
+    eligibility:
+      'Step 1 & Step 2 CK: students or graduates of LCME-accredited U.S./Canadian MD schools, COCA-accredited U.S. DO schools, or non-U.S. medical schools listed in the World Directory of Medical Schools as meeting ECFMG eligibility requirements. Step 3 requires an MD/DO (or equivalent degree plus ECFMG Certification for IMGs) and passing scores on Step 1 and Step 2 CK.',
+    websiteUrl: 'https://www.usmle.org/step-exams',
+    costUsd:
+      '2026 & 2027 USMLE fees: US$695 for Step 1, US$695 for Step 2 CK, and US$995 for Step 3 (international testing outside the U.S./Canada adds a US$210 Step 1 or US$235 Step 2 CK region fee)',
+    descriptionEn:
+      'The United States Medical Licensing Examination (USMLE), jointly sponsored by the Federation of State Medical Boards (FSMB) and the National Board of Medical Examiners (NBME), is the three-step national examination sequence required for M.D. physician licensure in the United States and for International Medical Graduates (IMGs) seeking ECFMG Certification and U.S. residency training through ERAS/NRMP. Step 1 evaluates foundational biomedical sciences on a pass/fail basis; Step 2 Clinical Knowledge (CK) evaluates supervised clinical science on a three-digit numeric scale heavily weighed in residency selection; and Step 3 evaluates independent generalist patient management across a two-day exam including interactive patient-case simulations (CCS). Candidates with four or more unsuccessful/incomplete attempts at any Step become ineligible for the USMLE sequence, and most U.S. state medical boards require completing all three Steps within seven years (with extended windows in many states for dual MD/PhD trainees).',
+    collegesAccepting: [
+      'johns-hopkins-university',
+      'harvard',
+      'upenn',
+      'duke',
+      'stanford',
+      'washington-university-in-st-louis',
+      'emory-university',
+      'morehouse-school-of-medicine',
+    ],
+    sources: [
+      { label: 'USMLE — Step 1, Step 2 CK & Step 3 Overview and 2026/2027 Fees', url: 'https://www.usmle.org/step-exams' },
+      { label: 'USMLE — Examination Results & Minimum Passing Scores', url: 'https://www.usmle.org/scores-transcripts/examination-results-and-scoring' },
+      { label: 'USMLE — 2027 Bulletin of Information (Eligibility, 4-Attempt Cap & Time Limits)', url: 'https://www.usmle.org/sites/default/files/2026-08/2027Bulletin.pdf' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'clep',
+    slug: 'clep',
+    shortName: 'CLEP',
+    fullName: 'College-Level Examination Program',
+    region: 'usa',
+    domain: 'undergraduate-admission',
+    conductingBody: 'College Board',
+    frequency: 'Year-round at CLEP test centers and via online remote proctoring',
+    mode: 'online',
+    duration: 'Approximately 90–120 minutes per exam across 34 subject exams (History & Social Sciences, Composition & Literature, Science & Mathematics, Business, and World Languages)',
+    totalMarks:
+      '20–80 scaled score per subject exam (American Council on Education ACE credit-granting recommendation is typically 50, though each college sets its own credit policy and qualifying score)',
+    eligibility:
+      'Open to high school students, enrolled college students, transfer/adult learners, international students and U.S. military personnel seeking undergraduate credit-by-examination; no academic prerequisite to register.',
+    websiteUrl: 'https://clep.collegeboard.org/clep-exams',
+    costUsd:
+      'US$97 per CLEP exam (2026 College Board exam fee, including 2 free score recipients selected at registration; US$20 per later transcript; test-center administration or remote-proctoring fees apply; free on first attempt for eligible U.S. military via DANTES)',
+    descriptionEn:
+      'The College-Level Examination Program (CLEP), administered by the College Board, lets students earn undergraduate college credit for prior introductory-level mastery across 34 subject exams — spanning Composition, Calculus, College Algebra, Biology, Chemistry, U.S. History, Psychology, Macroeconomics, Financial Accounting and World Languages — at roughly 2,900 U.S. colleges and universities. Unlike AP Exams, which are tied to high school courses and offered once each May, CLEP exams are computer-based tests offered year-round at college test centers and through remote proctoring. College Board retains CLEP scores for 10 years from the test date for exams taken on or after July 1, 2022 (and 20 years for exams taken on or before June 30, 2022); always verify a target university’s CLEP equivalency table because many highly selective private universities do not grant CLEP credit while public state universities and community colleges award generous credit.',
+    collegesAccepting: [
+      'arizona-state-university',
+      'penn-state-university',
+      'michigan-state-university',
+      'university-of-florida',
+      'purdue-university',
+      'umass-boston',
+      'cal-state-los-angeles',
+    ],
+    sources: [
+      { label: 'College Board — CLEP Exam Topics & US$97 Per-Exam Fee', url: 'https://clep.collegeboard.org/clep-exams' },
+      { label: 'College Board — Send CLEP Scores and Transcripts (10-Year / 20-Year Retention)', url: 'https://clep.collegeboard.org/scores/send-scores-transcripts' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  {
+    id: 'praxis',
+    slug: 'praxis',
+    shortName: 'Praxis',
+    fullName: 'ETS Praxis Educator Licensure Assessments',
+    region: 'usa',
+    domain: 'general',
+    conductingBody: 'Educational Testing Service (ETS)',
+    frequency: 'Year-round computer-delivered appointments at test centers and Praxis at Home',
+    mode: 'online',
+    duration: 'Varies by assessment: Praxis Core Combined (Reading, Writing & Mathematics, code 5752) runs ~4 hours 30 minutes; individual Praxis Subject Assessments typically run 90–150 minutes',
+    totalMarks:
+      '100–200 scaled score on most Praxis Core and Praxis Subject Assessments (ETS sets no national pass mark; each participating U.S. state education agency or professional association sets its own qualifying score)',
+    eligibility:
+      'Candidates entering university teacher-preparation programmes (Praxis Core) or applying for initial K–12 teaching, school psychology, audiology or speech-language pathology licensure in over 40 participating U.S. states and territories.',
+    websiteUrl: 'https://praxis.ets.org/state-requirements.html',
+    costUsd:
+      'US$90 per single Praxis Core test or US$150 for Core Combined (5752); US$130 for selected-response Subject Assessments and US$156 for constructed-response tests, plus a 3% online service fee (includes up to 4 free score recipients at registration; US$50 per additional report — 2026–27 Praxis Bulletin)',
+    descriptionEn:
+      'The ETS Praxis series is the primary standardized educator-preparation and teacher-certification assessment suite used by over 40 U.S. states, U.S. territories, the Department of Defense Education Activity (DoDEA) and national clinical associations (including ASHA for Speech-Language Pathology and Audiology, and NASP for School Psychology). The suite comprises Praxis Core Academic Skills for Educators (Reading, Writing and Mathematics — often used for B.Ed./M.A.T. teacher-education programme entry) and over 90 Praxis Subject Assessments measuring content knowledge and pedagogy for state K–12 licensure. ETS sets no national passing score; each state education department publishes its own required test codes and qualifying cutoffs, and ETS retains and reports valid Praxis scores for ten years from the test date.',
+    collegesAccepting: [
+      'vanderbilt-university',
+      'michigan-state-university',
+      'penn-state-university',
+      'ohio-state-university',
+      'rhode-island-college',
+      'lesley-university',
+    ],
+    sources: [
+      { label: 'ETS Praxis — State Teacher Certification Requirements', url: 'https://praxis.ets.org/state-requirements.html' },
+      { label: 'ETS Praxis — Sending Your Praxis Scores (10-Year Validity & US$50 ASR)', url: 'https://praxis.ets.org/test-takers/sending-your-scores.html' },
+      { label: 'ETS — 2026–27 The Praxis Tests Information Bulletin (Fees & Policies)', url: 'https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/dwce037ad4/pdfs/praxis-information-bulletin.pdf' },
+    ],
+    lastVerified: '2026-11-29',
+  },
+  // ── UK & Ireland admissions, secondary & regulatory exams — verified 30 Nov 2026 ──
+  {
+    id: 'tara',
+    slug: 'tara',
+    shortName: 'TARA',
+    fullName: 'Test of Academic Reasoning for Admissions',
+    region: 'uk-ireland',
+    domain: 'undergraduate-admission',
+    conductingBody:
+      'University Admissions Tests UK (UAT-UK — Imperial College London and University of Cambridge), delivered by Pearson VUE',
+    frequency:
+      'Two test windows per admissions cycle. For 2027 entry: 12–16 October 2026 and 4–8 January 2027. Candidates may sit TARA only once per cycle; standard University of Oxford applicants sit in October, while UCL and Oxford Astrophoria Foundation Year January-deadline applicants may choose either sitting.',
+    mode: 'online',
+    duration:
+      '120 minutes across three compulsory 40-minute modules: Critical Thinking (22 MCQs), Problem Solving (22 MCQs), and The Writing Task (1 essay of up to 750 words chosen from 3 prompts).',
+    totalMarks:
+      'Critical Thinking and Problem Solving are each reported on a 1.0 (low) to 9.0 (high) scale to one decimal place (no negative marking and no pass/fail cutoff); the Writing Task is unscored by UAT-UK and sent directly to requiring universities.',
+    eligibility:
+      'Applicants to undergraduate degree courses requiring TARA at the University of Oxford and University College London (UCL); standard Oxford applicants must sit in October, whereas UCL and Oxford Astrophoria Foundation Year January-deadline applicants may use either the October or January sitting.',
+    websiteUrl: 'https://esat-tmua.ac.uk/about-the-tests/tara/',
+    costUsd:
+      '£78 in the UK and Republic of Ireland; £133 elsewhere (2027 entry cycle). UAT-UK provides full-fee bursaries for eligible UK candidates who apply before booking.',
+    descriptionEn:
+      'The Test of Academic Reasoning for Admissions (TARA) is UAT-UK’s non-subject-specific computer-based admissions test delivered at Pearson VUE test centres for undergraduate courses at the University of Oxford and University College London (UCL) — spanning UCL Computer Science, Computer Science and Mathematics, Mechanical Engineering, Robotics and Artificial Intelligence, Management and Social Sciences as well as Oxford courses including PPE, Economics and Management, Experimental Psychology, Human Sciences, History and Economics, History and Politics, and Psychology, Philosophy and Linguistics. Every candidate completes three consecutive 40-minute modules without a calculator or dictionary: Critical Thinking (22 multiple-choice questions), Problem Solving (22 multiple-choice questions), and The Writing Task (one 750-word essay chosen from three questions). Critical Thinking and Problem Solving are scored separately on UAT-UK’s 1.0–9.0 scale with no penalty for wrong answers, while the Writing Task response is forwarded directly to the universities on the candidate’s UCAS application that require TARA.',
+    collegesAccepting: ['oxford', 'ucl'],
+    sources: [
+      { label: 'UAT-UK — About the Test of Academic Reasoning for Admissions (TARA)', url: 'https://esat-tmua.ac.uk/about-the-tests/tara/' },
+      { label: 'UAT-UK — Key Dates, Fees (£78 / £133) & Deadlines for 2027 Entry', url: 'https://esat-tmua.ac.uk/deadlines/' },
+      { label: 'UAT-UK — Test Results & 1.0–9.0 Scoring Scale', url: 'https://esat-tmua.ac.uk/test-results/' },
+    ],
+    lastVerified: '2026-11-30',
+  },
+  {
+    id: 'scottish-highers',
+    slug: 'scottish-highers',
+    shortName: 'Scottish Highers',
+    fullName: 'Scottish Highers & Advanced Highers (Qualifications Scotland)',
+    region: 'uk-ireland',
+    domain: 'undergraduate-admission',
+    conductingBody:
+      'Qualifications Scotland (Scotland’s national awarding body, which replaced the Scottish Qualifications Authority — SQA — on 1 February 2026)',
+    frequency: 'Annual May–June national examination diet across Scottish secondary schools and colleges, with August Results Day',
+    mode: 'offline',
+    duration: 'Subject-specific written examination papers in the spring diet combined with coursework, projects or practical assessments across the academic year',
+    totalMarks:
+      'Graded A to D (Bands 1–7, with A = Bands 1–2, B = Bands 3–4, C = Bands 5–6, D = Band 7) at SCQF Level 6 (Higher) and SCQF Level 7 (Advanced Higher), carrying official UCAS Tariff points',
+    eligibility:
+      'Senior-phase school pupils (typically S5 and S6) and college learners in Scotland preparing for Scottish four-year honours degrees, Rest-of-UK three-year degrees, or international university admission.',
+    websiteUrl: 'https://www.sqa.org.uk/sqa/58062.html',
+    costUsd:
+      'No exam entry fee for pupils enrolled at state secondary schools in Scotland; private/external candidates pay centre administration and per-subject entry fees set by approved presenting centres',
+    descriptionEn:
+      'Scottish Highers (SCQF Level 6) and Advanced Highers (SCQF Level 7), awarded by Qualifications Scotland (which replaced the Scottish Qualifications Authority on 1 February 2026), form the standard senior-phase university entrance qualification across Scotland and are recognised throughout the UK via UCAS and internationally. Because Scottish undergraduate honours degrees normally run for four years, Scottish universities set their primary Home entry offers around four or five Highers (often achieved across S5 and S6), while S6 Advanced Highers support competitive entry (such as Medicine, Law and St Andrews/Edinburgh courses), direct second-year entry at Scottish universities, and three-year degree admission in England, Wales, Northern Ireland and Ireland (via CAO).',
+    collegesAccepting: [
+      'edinburgh',
+      'st-andrews',
+      'glasgow',
+      'university-of-strathclyde',
+      'university-of-aberdeen',
+      'heriot-watt-university',
+      'edinburgh-napier-university',
+      'glasgow-school-of-art',
+      'royal-conservatoire-of-scotland',
+    ],
+    sources: [
+      { label: 'Qualifications Scotland — National Qualifications (Higher & Advanced Higher Overview)', url: 'https://www.sqa.org.uk/sqa/58062.html' },
+      { label: 'Qualifications Scotland — A to Z of National Qualification Subjects', url: 'https://www.sqa.org.uk/sqa/45625.html' },
+      { label: 'Qualifications Scotland — My Qualifications Scotland & Results Day', url: 'https://www.sqa.org.uk/sqa/41324.html' },
+    ],
+    lastVerified: '2026-11-30',
+  },
+  {
+    id: 'fe-1',
+    slug: 'fe-1',
+    shortName: 'FE-1',
+    fullName: 'Law Society of Ireland Final Examination – First Part (FE-1)',
+    region: 'uk-ireland',
+    domain: 'law',
+    conductingBody: 'Law Society of Ireland',
+    frequency: 'Normally held twice a year in Spring and Autumn (online with remote invigilation or in person in Dublin)',
+    mode: 'online',
+    duration:
+      'Eight separate papers: 3 hours per paper at Dublin examination centres (10:00–13:00) or 3 hours 30 minutes per paper when sat online (10:00–13:30)',
+    totalMarks:
+      'Eight core Irish law subjects (Company, Constitutional, Contract, Criminal, Equity, European Union, Property and Torts), assessed individually per paper with permitted unannotated legislation allowed where specified',
+    eligibility:
+      'Graduates holding (or undergraduates who have completed Year 1 of) an NFQ Level 7+ degree in any discipline from Ireland, the EEA or the UK; Law Society/King’s Inns Diploma in Law holders; listed qualified accountants; or candidates who pass/hold exemption from the Law Society Preliminary Examination.',
+    websiteUrl: 'https://www.lawsociety.ie/becoming-a-solicitor/final-examination---first-part-fe-1/',
+    costUsd: '€128 application fee per subject (€154 per subject for an examination script recheck request within 14 days of results)',
+    descriptionEn:
+      'The Final Examination – First Part (FE-1), conducted by the Law Society of Ireland, is the statutory eight-subject entrance examination required to enter the Professional Practice Course (PPC) at Blackhall Place and qualify as a solicitor in the Republic of Ireland. Open to both law and non-law degree holders (as well as eligible university undergraduates whose passed FE-1 results remain provisional until their NFQ Level 7 or Level 8 degree is conferred), the FE-1 tests Company Law, Constitutional Law, Law of Contract, Criminal Law, Equity, Law of the European Union, Law of Property, and Law of Torts across Spring and Autumn sittings offered both online and at Dublin test venues.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'Law Society of Ireland — Final Examination - First Part (FE-1) Eligibility, Subjects & €128 Fee', url: 'https://www.lawsociety.ie/becoming-a-solicitor/final-examination---first-part-fe-1/' },
+      { label: 'Law Society of Ireland — FE-1 Syllabus and Recommended Reading', url: 'https://www.lawsociety.ie/becoming-a-solicitor/fe-1-syllabus/' },
+    ],
+    lastVerified: '2026-11-30',
+  },
+  {
+    id: 'nmc-toc',
+    slug: 'nmc-toc',
+    shortName: 'NMC ToC',
+    fullName: 'NMC Test of Competence (CBT & OSCE for Nurses and Midwives)',
+    region: 'uk-ireland',
+    domain: 'medicine',
+    conductingBody: 'Nursing and Midwifery Council (NMC), United Kingdom',
+    frequency:
+      'Year-round CBT sittings globally via Pearson VUE; 10-station OSCE appointments in the UK at approved centres (up to 3 attempts per application, minimum 10 days between OSCE resits)',
+    mode: 'online',
+    duration:
+      'Part 1 CBT: 3 hours total — Part A Numeracy (15 questions, 30 minutes) and Part B Clinical (100 multiple-choice questions, 2 hours 30 minutes). Part 2 OSCE: 10 practical clinical stations in person in the UK.',
+    totalMarks:
+      'Pass required on both CBT (Part A Numeracy and Part B Clinical) and all 10 OSCE stations (4 linked APIE scenario stations, 4 clinical skills stations, and 2 values/behaviours & evidence-based practice stations)',
+    eligibility:
+      'Internationally educated nurses, midwives and nursing associates trained outside the UK (who do not hold an automatically recognised European qualification) or UK practitioners applying for readmission to the NMC register without sufficient recent practice hours.',
+    websiteUrl: 'https://www.nmc.org.uk/registration/joining-the-register/toc/toc-nursing-and-midwifery/',
+    costUsd:
+      'CBT: £83 for Part A and Part B combined. OSCE: £794 full 10-station fee (£397 reduced resit fee when resitting 7 or fewer stations). Separate NMC evaluation and registration fees apply.',
+    descriptionEn:
+      'The Nursing and Midwifery Council (NMC) Test of Competence (ToC) is the statutory UK clinical registration assessment for internationally educated nurses (Adult, Children’s, Learning Disabilities and Mental Health), midwives and nursing associates, as well as domestic returners lacking practice hours. Candidates sit a field-specific two-part examination in either order: a global Pearson VUE Computer-Based Test (CBT, comprising a 30-minute Numeracy test and a 150-minute Clinical test) and an in-person 10-station Objective Structured Clinical Examination (OSCE) delivered in the UK at NMC-approved partner centres (University of Northampton, Ulster University and Leeds Teaching Hospitals NHS Trust). Both parts must be passed within two years of each other, after which the completed ToC remains valid for five years.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'NMC — Test of Competence for All Nursing Fields and Midwives (2-Year & 5-Year Validity)', url: 'https://www.nmc.org.uk/registration/joining-the-register/toc/toc-nursing-and-midwifery/' },
+      { label: 'NMC — CBT Structure, Timing & £83 Fee', url: 'https://www.nmc.org.uk/registration/joining-the-register/toc/toc-nursing-and-midwifery/cbt/' },
+      { label: 'NMC — OSCE 10-Station Format, Approved UK Centres & £794 / £397 Fees', url: 'https://www.nmc.org.uk/registration/joining-the-register/toc/toc-nursing-and-midwifery/osce/' },
+    ],
+    lastVerified: '2026-11-30',
+  },
+  {
+    id: 'gdc-ore',
+    slug: 'gdc-ore',
+    shortName: 'GDC ORE',
+    fullName: 'GDC Overseas Registration Examination (Dentistry)',
+    region: 'uk-ireland',
+    domain: 'medicine',
+    conductingBody: 'General Dental Council (GDC), United Kingdom',
+    frequency:
+      'Multiple scheduled sittings per year in London (limit of 4 attempts at Part 1 and 4 attempts at Part 2; Part 2 must be passed within 5 years of first attempting Part 1)',
+    mode: 'offline',
+    duration:
+      'ORE Part 1: two 3-hour in-person computer-based papers in London (Paper A & Paper B). ORE Part 2: four-day in-person practical clinical examination at UCL Eastman Dental Institute, London.',
+    totalMarks:
+      'Pass required on both Paper A and Paper B of Part 1 before progressing to Part 2, followed by passing all four Part 2 clinical components (3-hour Dental Manikin operative test, OSCE, Diagnostic & Treatment Planning, and Medical Emergencies)',
+    eligibility:
+      'Dentists whose primary dental degree was obtained outside the UK/recognised EEA routes and who have been approved onto the GDC ORE candidate list with verified clinical experience, English proficiency and character references.',
+    websiteUrl: 'https://www.gdc-uk.org/registration/overseas-registration-exam/about-the-ore',
+    costUsd:
+      'ORE Part 1: £485 per sitting. ORE Part 2: £6,967 per sitting (held in London; non-refundable once booked under GDC ORE policy).',
+    descriptionEn:
+      'The Overseas Registration Examination (ORE), administered for the General Dental Council (GDC), is the statutory two-part licensing examination allowing dentists qualified outside the UK and recognised EEA pathways to register and practise dentistry in the United Kingdom. Held in person in London, ORE Part 1 comprises two three-hour computer-based papers testing clinically applied dental science and human disease (Paper A) and clinical dentistry, law, ethics and health and safety (Paper B). Candidates who pass Part 1 advance to ORE Part 2 at UCL Eastman Dental Institute — a four-component practical assessment covering operative procedures on a dental manikin, OSCE clinical stations, diagnostic and treatment planning, and medical emergencies. Candidates have up to four attempts at each part and must pass Part 2 within five years of their first Part 1 attempt.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'General Dental Council — About the Overseas Registration Examination (5-Year & 4-Attempt Rules)', url: 'https://www.gdc-uk.org/registration/overseas-registration-exam/about-the-ore' },
+      { label: 'General Dental Council — ORE Part 1 Format, Dates & £485 Fee', url: 'https://www.gdc-uk.org/registration/overseas-registration-exam/ore-part-1' },
+      { label: 'General Dental Council — ORE Part 2 Components, UCL Eastman Venue & £6,967 Fee', url: 'https://www.gdc-uk.org/registration/overseas-registration-exam/ore-part-2' },
+    ],
+    lastVerified: '2026-11-30',
+  },
+  // ─────────── Canada language, dental admission & statutory clinical licensing ───────────
+  {
+    id: 'cael',
+    slug: 'cael',
+    shortName: 'CAEL',
+    fullName: 'Canadian Academic English Language Assessment (CAEL)',
+    region: 'canada',
+    domain: 'language',
+    conductingBody: 'Paragon Testing Enterprises',
+    frequency: 'Year-round sittings online at home (CAEL Online) and at 40+ test centres across Canada and select international cities',
+    mode: 'online',
+    duration:
+      'Approximately 3.5 hours in a single sitting across five test sections: Speaking (7–10 min), Integrated Reading (35–50 min), Integrated Listening (25–35 min), Academic Unit A (60–70 min) and Academic Unit B (40–45 min)',
+    totalMarks:
+      '10–90 scale in 10-point band intervals across Speaking, Reading, Listening and Writing (80–90 Expert, 70 Adept, 60 Advanced, 50 High Intermediate, 40 Intermediate, 30 High Beginner, 10–20 Low Beginner); Overall Band Score is the equally weighted average rounded to the nearest 10',
+    eligibility:
+      'Applicants seeking proof of academic English proficiency for undergraduate or graduate admission at Canadian universities, polytechnics and colleges, or registration with participating Canadian professional regulators.',
+    websiteUrl: 'https://cael.ca/take-cael/overview/',
+    costUsd:
+      'C$295 + applicable taxes in Canada (international pricing varies by test location); includes official score reporting to up to 5 institutions at no extra charge',
+    descriptionEn:
+      'The Canadian Academic English Language Assessment (CAEL), developed and administered by Paragon Testing Enterprises, is a fully computer-delivered academic English test built around first-year Canadian university and college classroom tasks. Offered both at 40+ test centres and remotely at home as CAEL Online, the ~3.5-hour examination integrates topic-linked academic reading passages and recorded lectures with comprehension questions, spoken responses and two written responses (one extended essay in Academic Unit A and one short response in Academic Unit B). Scores are released online within eight business days on a 10–90 band scale (typically with 60 or 70 set as direct-entry benchmarks by Canadian universities, alongside per-component floors) and can be sent free to five chosen institutions.',
+    collegesAccepting: [
+      'u-toronto',
+      'ubc',
+      'mcgill',
+      'waterloo',
+      'mcmaster',
+      'queens',
+      'u-alberta',
+      'western-university',
+      'university-of-ottawa',
+      'university-of-calgary',
+      'dalhousie-university',
+      'university-of-manitoba',
+      'university-of-saskatchewan',
+      'simon-fraser-university',
+      'university-of-victoria',
+      'york-university',
+      'concordia-university',
+      'carleton-university',
+      'british-columbia-institute-of-technology',
+      'sait',
+    ],
+    sources: [
+      { label: 'CAEL — Test Overview & CAEL Online Features', url: 'https://cael.ca/take-cael/overview/' },
+      { label: 'CAEL — Test Format, Timing & C$295 Fee', url: 'https://cael.ca/take-cael/test-format/' },
+      { label: 'CAEL — Test Results, 8-Business-Day Reporting & 10–90 Band Scale', url: 'https://cael.ca/take-cael/test-results-scoring/' },
+      { label: 'CAEL — Participating Canadian Universities, Colleges & Regulators', url: 'https://cael.ca/take-cael/score-users/' },
+    ],
+    lastVerified: '2026-11-30',
+  },
+  {
+    id: 'tef-canada',
+    slug: 'tef-canada',
+    shortName: 'TEF Canada',
+    fullName: 'Test d’évaluation de français — TEF Canada',
+    region: 'canada',
+    domain: 'language',
+    conductingBody: 'CCI Paris Île-de-France (Le français des affaires)',
+    frequency: 'Year-round sittings at 500+ approved test centres across 110+ countries (mandatory 20-day waiting period between consecutive attempts)',
+    mode: 'online',
+    duration:
+      'Four compulsory tests: Reading Comprehension, Listening Comprehension, Written Expression and Oral Expression (see the official TEF Canada page for the timing of each test)',
+    totalMarks:
+      '0–699 points per skill mapped to CEFR levels (A1–C2) and Canadian NCLC / CLB levels (1–12), with old-scale equivalences printed on the digital certificate; no negative marking on comprehension MCQs (+1 correct, 0 incorrect/unanswered)',
+    eligibility:
+      'Open to candidates certifying French proficiency for Canadian federal immigration or citizenship (IRCC), Quebec immigration, Canadian professional orders, or Francophone/bilingual university programmes that accept TEF variants (confirm whether TEF, TEF Études or TEF Canada is required by your programme).',
+    websiteUrl: 'https://www.lefrancaisdesaffaires.fr/en/candidate/test-evaluation-francais/tef-canada/',
+    descriptionEn:
+      'TEF Canada (Test d’évaluation de français pour le Canada), created by the Paris Île-de-France Chamber of Commerce and Industry (Le français des affaires) and recognised by Immigration, Refugees and Citizenship Canada (IRCC) since 2002 as well as Canadian professional orders, assesses general French proficiency across four compulsory modules: Reading Comprehension, Listening Comprehension, Written Expression and face-to-face Oral Expression. Delivered through more than 500 accredited test centres worldwide (each setting its own local registration fee), TEF Canada issues a digital results certificate within roughly 1 to 10 business days showing 0–699 scores, CEFR levels (A1–C2) and NCLC levels (1–12), valid for two years. Francophone and bilingual Canadian universities also accept TEF assessments for French-medium admission — always verify whether your faculty asks for TEF, TEF Études or TEF Canada.',
+    collegesAccepting: [
+      'u-montreal',
+      'university-of-ottawa',
+      'hec-montreal',
+      'laurentian-university',
+    ],
+    sources: [
+      { label: 'Le français des affaires — TEF Canada Overview & 500+ Test Centres', url: 'https://www.lefrancaisdesaffaires.fr/en/candidate/test-evaluation-francais/tef-canada/' },
+      { label: 'Le français des affaires — TEF Canada Compulsory Tests, Timing & Scoring', url: 'https://www.lefrancaisdesaffaires.fr/en/candidate/test-evaluation-francais/tef-canada/presentation/' },
+      { label: 'Le français des affaires — Understanding TEF Canada Scores (0–699, CEFR & NCLC 1–12)', url: 'https://www.lefrancaisdesaffaires.fr/en/candidate/test-evaluation-francais/tef-canada/results/' },
+      { label: 'Le français des affaires — TEF Canada Digital Certificate, 2-Year Validity & 20-Day Retake Rule', url: 'https://www.lefrancaisdesaffaires.fr/en/candidate/test-evaluation-francais/tef-canada/certificate/' },
+    ],
+    lastVerified: '2026-11-30',
+  },
+  {
+    id: 'dat-canada',
+    slug: 'dat-canada',
+    shortName: 'Canadian DAT',
+    fullName: 'Canadian Dental Aptitude Test (CDA DAT)',
+    region: 'canada',
+    domain: 'medicine',
+    conductingBody: 'Canadian Dental Association (CDA)',
+    frequency:
+      'Year-round computer-based appointments at Prometric test centres across Canada (6-month testing window; maximum 3 attempts in 12 months, and 1 attempt per 12 months after 3+ lifetime attempts)',
+    mode: 'online',
+    duration:
+      'English DAT: 210 multiple-choice questions across Survey of the Natural Sciences (40 Biology + 30 General Chemistry), Perceptual Ability Test (90 questions) and Reading Comprehension (50 questions). French DAT: 160 questions (no Reading Comprehension). Manual Dexterity Test currently suspended.',
+    totalMarks:
+      'Standardized 1–30 scale scores reported per active component alongside Academic Average (unlike the U.S. ADA DAT, the Canadian DAT includes neither Organic Chemistry nor Quantitative Reasoning); no penalty for guessing',
+    eligibility:
+      'Applicants preparing for first-year Doctor of Dental Surgery (DDS) or Doctor of Dental Medicine (DMD) entry at Canada’s 10 CDAC-accredited dental schools (scores are also accepted by many U.S. dental schools).',
+    websiteUrl: 'https://www.cda-adc.ca/for-prospective-dentists/dat',
+    costUsd:
+      'C$585 registration fee (2026 CDA DAT Candidate Guide; includes an official personal score copy and transcripts sent to up to five selected dental schools at registration, plus C$20 per additional school)',
+    descriptionEn:
+      'The Canadian Dental Aptitude Test (DAT), administered by the Canadian Dental Association (CDA) at Prometric test centres across Canada, is the national entrance test used by Canadian faculties of dentistry alongside university GPAs, prerequisite science coursework and interviews to select first-year DDS and DMD students. Distinct in content from the American Dental Association’s DAT, the English Canadian DAT comprises 210 multiple-choice questions across Survey of the Natural Sciences (40 Biology and 30 General Chemistry items — with no Organic Chemistry or Quantitative Reasoning section), a 90-question Perceptual Ability Test, and a 50-question Reading Comprehension Test (omitted on the 160-question French DAT), while the historic soap-carving Manual Dexterity Test remains suspended. Official transcripts report the candidate’s most recent attempt and total attempt count unless an earlier sitting is specifically ordered online, and each dental faculty sets its own score-recency window.',
+    collegesAccepting: [
+      'u-toronto',
+      'ubc',
+      'mcgill',
+      'western-university',
+      'u-alberta',
+      'dalhousie-university',
+      'university-of-manitoba',
+      'university-of-saskatchewan',
+      'u-montreal',
+      'universite-laval',
+    ],
+    sources: [
+      { label: 'Canadian Dental Association — Dental Aptitude Test (DAT) Overview & Dental Schools', url: 'https://www.cda-adc.ca/for-prospective-dentists/dat' },
+      { label: 'Canadian Dental Association — DAT Candidate Guide PDF (Manual Dexterity suspension, 1–30 scale & C$585 2026 fee)', url: 'https://media.cda-adc.ca/sitefinity-blobs/docs/default-source/pdfs/for-prospective-dentists/dental-aptitude-test/dat-guide-en.pdf?sfvrsn=1109dda9_12' },
+      { label: 'Canadian Dental Association — DAT FAQs (210-Question English / 160-Question French Format & Retest Limits)', url: 'https://www.cda-adc.ca/for-prospective-dentists/dat/faqs' },
+      { label: 'Canadian Dental Association — DAT Test Day Information (Prometric Procedures & ID Rules)', url: 'https://www.cda-adc.ca/for-prospective-dentists/dat/test-day-information' },
+    ],
+    lastVerified: '2026-11-30',
+  },
+  {
+    id: 'mccqe',
+    slug: 'mccqe',
+    shortName: 'MCCQE',
+    fullName: 'Medical Council of Canada Qualifying Examination (MCCQE)',
+    region: 'canada',
+    domain: 'medicine',
+    conductingBody: 'Medical Council of Canada (MCC)',
+    frequency:
+      'Several computer-based testing sessions per year (check the MCC exam dates page); a maximum of 4 attempts, with a 1-year wait after the result of a third attempt before applying for a fourth',
+    mode: 'online',
+    duration:
+      '6.5 hours total appointment: check-in, tutorial, two 2-hour-40-minute MCQ sections (230 multiple-choice questions in total, including pilot items), an optional 45-minute break, and an optional post-exam survey',
+    totalMarks:
+      'Criterion-referenced scaled score with a pass score set by the MCC (see the MCC score-interpretation page for the current scale and pass score)',
+    eligibility:
+      'Students expected to graduate from, or graduates of, a CACMS-accredited Canadian medical school, a U.S. AOA-accredited osteopathic medical school, or an international medical school listed in the World Directory of Medical Schools with a Canada Sponsor Note (verified via physiciansapply.ca).',
+    websiteUrl: 'https://mcc.ca/examinations-assessments/mccqe/',
+    costUsd:
+      'C$1,500 MCCQE application fee (plus C$150 one-time physiciansapply.ca account setup fee and C$232 per credential source verification request; automatic free LMCC issuance for MCCQE applications submitted after 26 January 2026)',
+    descriptionEn:
+      'The Medical Council of Canada Qualifying Examination (MCCQE, formerly MCCQE Part I) is Canada’s national summative medical licensing examination assessing critical medical knowledge and clinical decision-making against the CanMEDS objectives expected of a graduating Canadian medical student. Candidates answer 230 multiple-choice questions across two sections of 2 hours and 40 minutes within a 6.5-hour exam appointment. Passing the MCCQE is a core step toward the Licentiate of the Medical Council of Canada (LMCC) and provincial/territorial medical registration, while international medical graduates also pair it with the NAC Examination to compete in the CaRMS residency match.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'Medical Council of Canada — MCCQE Overview', url: 'https://mcc.ca/examinations-assessments/mccqe/' },
+      { label: 'Medical Council of Canada — MCCQE Eligibility & 4-Attempt Policy', url: 'https://mcc.ca/examinations-assessments/mccqe/eligibility-and-application/' },
+      { label: 'Medical Council of Canada — MCCQE Exam Day & 6.5-Hour Timing', url: 'https://mcc.ca/examinations-assessments/mccqe/exam-day/' },
+      { label: 'Medical Council of Canada — Score Interpretation (230 MCQs, 300–600 Scale & 439 Pass Score)', url: 'https://mcc.ca/examinations-assessments/exam-inquiries/score-interpretation/' },
+      { label: 'Medical Council of Canada — Examination and Service Fees (C$1,500 MCCQE & LMCC Policy)', url: 'https://mcc.ca/fees/' },
+    ],
+    lastVerified: '2026-11-30',
+  },
+  {
+    id: 'nac-osce',
+    slug: 'nac-osce',
+    shortName: 'NAC OSCE',
+    fullName: 'National Assessment Collaboration (NAC) Examination',
+    region: 'canada',
+    domain: 'medicine',
+    conductingBody: 'Medical Council of Canada (MCC)',
+    frequency:
+      'Held twice a year (Spring and Fall) in person across Canadian examination centres (plus designated Dublin sitting); maximum 3 lifetime attempts, and cannot be taken in consecutive sessions',
+    mode: 'offline',
+    duration:
+      'Half-day in-person Objective Structured Clinical Examination (OSCE): 12 clinical stations (10 operational scored stations + 2 unscored pilot stations), each 11 minutes long with 2 minutes between stations, plus 2–3 unscored wait stations',
+    totalMarks:
+      'Criterion-referenced scaled score with a pass score set by the MCC (see the MCC results pages for the current scale, pass score and result release dates)',
+    eligibility:
+      'Graduates (or final-year students within 15 months of completing degree requirements) of a medical school outside Canada listed in the World Directory of Medical Schools with a Canada Sponsor Note, a U.S. osteopathic medical school, or a U.S. allopathic medical school (graduating on or after 1 July 2025).',
+    websiteUrl: 'https://mcc.ca/examinations-assessments/nac-examination/',
+    costUsd:
+      'C$3,320 NAC Examination application fee (plus C$1,500 non-refundable surcharge if assigned to Dublin, Ireland, and C$150 one-time physiciansapply.ca account setup fee)',
+    descriptionEn:
+      'The National Assessment Collaboration (NAC) Examination, administered by the Medical Council of Canada (MCC), is the mandatory national Objective Structured Clinical Examination (OSCE) assessing the clinical readiness of international medical graduates (IMGs) to enter accredited Canadian postgraduate residency training through the Canadian Resident Matching Service (CaRMS). Conducted in person twice yearly across Canada, the half-day OSCE rotates candidates through 10 operational 11-minute patient-encounter stations (plus two pilot stations) covering history-taking, physical examination, diagnosis, management and communication under CanMEDS roles. A candidate’s most recent NAC Examination result remains valid indefinitely, with at most three attempts permitted overall (whether pass or fail) and never in back-to-back sittings.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'Medical Council of Canada — NAC Examination Overview & 12-Station OSCE Format', url: 'https://mcc.ca/examinations-assessments/nac-examination/' },
+      { label: 'Medical Council of Canada — NAC Examination Eligibility, 3-Attempt Cap & Indefinite Validity', url: 'https://mcc.ca/examinations-assessments/nac-examination/eligibility-and-application/' },
+      { label: 'Medical Council of Canada — NAC Examination Results (8-Week Release)', url: 'https://mcc.ca/examinations-assessments/nac-examination/results/' },
+      { label: 'Medical Council of Canada — Score Interpretation (500–700 Scale & 577 Pass Score)', url: 'https://mcc.ca/examinations-assessments/exam-inquiries/score-interpretation/' },
+      { label: 'Medical Council of Canada — Examination and Service Fees (C$3,320 NAC Fee)', url: 'https://mcc.ca/fees/' },
+    ],
+    lastVerified: '2026-11-30',
+  },
+  {
+    id: 'pebc-qe',
+    slug: 'pebc-qe',
+    shortName: 'PEBC QE',
+    fullName: 'PEBC Pharmacist Qualifying Examination (Part I MCQ & Part II OSCE)',
+    region: 'canada',
+    domain: 'medicine',
+    conductingBody: 'Pharmacy Examining Board of Canada (PEBC)',
+    frequency:
+      'Part I (MCQ): four Prometric testing windows per year (February, May, July and November in 2027). Part II (OSCE): three in-person sittings per year across Canadian cities (February, May and November in 2027). Both parts must be passed within 3 years of each other.',
+    mode: 'both',
+    duration:
+      'Two separate examination days: Part I is a single-day computer-based multiple-choice examination at Prometric centres; Part II is a multi-station in-person Objective Structured Clinical Examination (OSCE) with simulated patients and health professionals',
+    totalMarks:
+      'Criterion-referenced Pass / Fail required on both Part I (MCQ) and Part II (OSCE), aligned to NAPRA entry-to-practice pharmacist competencies, to earn the PEBC Certificate of Qualification',
+    eligibility:
+      'Graduates of CCAPP-accredited Canadian or ACPE-accredited U.S. PharmD programmes, or international pharmacy graduates who have completed PEBC Document Evaluation and either passed the Pharmacist Evaluating Examination or qualified for PEBC’s streamlined Evaluating-Exam exemption.',
+    websiteUrl: 'https://pebc.ca/pharmacists/qualifying-examination/',
+    costUsd:
+      'Part I (MCQ): C$870 (2027 fee). Part II (OSCE): C$1,950 (2027 fee). Separate PEBC Document Evaluation fees apply beforehand (C$715 international; C$250 U.S. graduates).',
+    descriptionEn:
+      'The Pharmacist Qualifying Examination, conducted by the Pharmacy Examining Board of Canada (PEBC), is the national two-part entry-to-practice certification assessment required by provincial and territorial pharmacy regulatory authorities across Canada (except Quebec, which regulates licensure separately through the Ordre des pharmaciens du Québec). Part I (MCQ) is a computer-based examination at Prometric test centres testing applied pharmaceutical and therapeutic judgment, while Part II (OSCE) is an in-person clinical station exam assessing patient-care communication and drug-therapy problem solving across major Canadian cities. Under PEBC’s Three-Year Rule, candidates must pass both Part I and Part II within three years of one another to receive the PEBC Certificate of Qualification before completing provincial jurisprudence, practical training and language steps.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'PEBC — Pharmacist Qualifying Examination Overview', url: 'https://pebc.ca/pharmacists/qualifying-examination/' },
+      { label: 'PEBC — Qualifying Examination General Information (Part I MCQ, Part II OSCE & NAPRA 2024 Competencies)', url: 'https://pebc.ca/pharmacists/qualifying-examination/general-information/' },
+      { label: 'PEBC — 2026/2027 Examination Dates and Fees (C$870 Part I & C$1,950 Part II)', url: 'https://pebc.ca/general-informations/examination-dates-and-fees/' },
+      { label: 'PEBC — Policies & Procedures (Three-Year Rule for Completing Part I & Part II)', url: 'https://pebc.ca/general-informations/policies-procedures/' },
+    ],
+    lastVerified: '2026-11-30',
   },
 ];
 

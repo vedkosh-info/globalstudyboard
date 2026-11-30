@@ -1211,7 +1211,7 @@ const profiles: StateProfile[] = [
         audience: 'domestic',
         level: 'undergraduate',
         text: 'Start with the undergraduate admissions page and choose the application route that fits your studies.',
-        sourceUrl: 'https://www.unlv.edu/admissions/undergraduate/first-year',
+        sourceUrl: 'https://catalog.unlv.edu/index.php?catoid=53',
       },
       {
         audience: 'international',
@@ -1221,13 +1221,14 @@ const profiles: StateProfile[] = [
       },
     ],
     sources: [
-      source('https://www.unlv.edu/admissions/undergraduate/first-year', 'Undergraduate application instructions'),
+      source('https://catalog.unlv.edu/index.php?catoid=53', 'UNLV Undergraduate Catalog and admission policies'),
       source('https://www.unlv.edu/admissions/international/undergraduate', 'International undergraduate admissions'),
       source('https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx?gotoReportId=7&rtid=1&year=2024', 'NCES institutional and degree records (2024 IPEDS ID 182281)'),
       source('https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-115.138462&y=36.106047&benchmark=Public_AR_Current&vintage=Current_Current&format=json&layers=All', 'U.S. Census Bureau main campus locality'),
       source('https://nces.ed.gov/collegenavigator/?id=182281', 'NCES college profile and reported data', 'admission-planning'),
     ],
     lastVerified: '2026-11-26',
+    contentUpdated: '2026-11-28',
   },
   {
     slug: 'nevada-state-university',

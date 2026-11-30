@@ -110,7 +110,12 @@ alter table public.test_scores add constraint test_scores_exam_slug_check check 
     'ssc-chsl', 'ssc-mts', 'ibps-po', 'ibps-clerk', 'sbi-po', 'rbi-grade-b',
     'ssc-cgl', 'cds', 'afcat', 'capf-ac', 'ctet', 'ugc-net', 'csir-net', 'cuet-pg',
     'neet-pg', 'nata', 'iit-jam', 'nchm-jee', 'ipmat',
-    'jlpt', 'topik', 'eju', 'hsk', 'lnat', 'gamsat', 'hpat', 'emsat'
+    'jlpt', 'topik', 'eju', 'hsk', 'lnat', 'gamsat', 'hpat', 'emsat',
+    'esat', 'tmua', 'step', 'ucat-anz', 'casper', 'nmat-philippines', 'hkdse', 'torfl',
+    'uceed', 'ceed', 'xat', 'snap', 'niftee', 'jipmat', 'aiapget', 'jest',
+    'dat', 'oat', 'fe-exam', 'usmle', 'clep', 'praxis',
+    'tara', 'scottish-highers', 'fe-1', 'nmc-toc', 'gdc-ore',
+    'cael', 'tef-canada', 'dat-canada', 'mccqe', 'nac-osce', 'pebc-qe'
   ));
 
 alter table public.test_scores enable row level security;

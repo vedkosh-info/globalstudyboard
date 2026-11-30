@@ -22,6 +22,8 @@ const GROUP_LABELS: Record<string, string> = {
   regions: 'Destinations',
   guides: 'Guides',
   topics: 'Topics',
+  fields: 'Fields of study',
+  calendar: 'Admissions calendar',
   scholarships: 'Scholarships',
   ask: 'Ask GSB',
   'gsb-ai': 'Ask GSB',

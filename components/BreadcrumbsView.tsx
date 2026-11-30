@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ChevronRight } from 'lucide-react';
+import { ChevronRight } from '@/components/icons/SpriteIcons';
 
 /**
  * A single breadcrumb. Structurally identical to `Crumb` in `lib/cmi.ts`, but
