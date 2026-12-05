@@ -1,6 +1,8 @@
 // Server-side programme evidence. Each entry points back to the existing university
 // profile. A review covers only the listed checks, for the route in scope.
 import type { CheckProgramme, CheckRule } from './application-check';
+import { WAVE5A_PROGRAMMES } from './application-check-wave5a-catalogue';
+import { WAVE7A_PROGRAMMES } from './application-check-wave7a-catalogue';
 
 const reviewed = '2026-11-04';
 const freshReview = '2026-11-29';
@@ -992,4 +994,6 @@ export const PROGRAMMES: CheckProgramme[] = [
       },
     ]),
   },
+  ...WAVE5A_PROGRAMMES,
+  ...WAVE7A_PROGRAMMES,
 ];

@@ -127,7 +127,7 @@ export const SCHOLARSHIP_UI = {
     { title: 'Know what comes next', text: 'Keep your own checklist and dates beside each scholarship. Open steps also appear in your Application Planner.' },
     { title: 'Keep funding honest', text: 'Track applications and decisions separately. Add a confirmed award to a budget only when you choose to.' },
   ],
-  privacyText: 'Your tracking details sync privately to your account and are included in your account data download and deletion. Keep documents with the official provider; this tracker stores checklist details, not uploaded documents. Accounts are for people aged 18 or over.',
+  privacyText: 'Your tracking details sync privately to your account and are included in your account data download and deletion, and are deleted after 12 months with no account activity. Keep documents with the official provider; this tracker stores checklist details, not uploaded documents. Accounts are for people aged 18 or over.',
   trustText: 'GSB does not determine eligibility, submit applications or predict awards. Official programme links are starting points; always check the current rules and dates with the provider.',
   plannerHeading: 'Scholarship next steps',
   plannerHint: 'From your Scholarship Tracker. Open an item to update its original checklist.',

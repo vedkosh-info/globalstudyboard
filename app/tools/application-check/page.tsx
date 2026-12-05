@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import BreadcrumbsView from '@/components/BreadcrumbsView';
+import IntentLink from '@/components/IntentLink';
 import LastUpdated from '@/components/LastUpdated';
 import { pageMetadata, PUBLISHER_LD, SITE_URL } from '@/lib/seo';
 import { getToolBySlug } from '@/lib/tools';
@@ -36,9 +36,9 @@ export default function ApplicationCheckPage() {
           Your answers stay in this tab. Only steps you add to the planner are saved to your account.
         </p>
         <nav aria-label="Related tools and information" className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm text-forest-700 underline underline-offset-2">
-          <Link href="/tools/application-planner">Application Planner</Link>
-          <Link href="/tools/test-score-tracker">Test Score Tracker</Link>
-          <Link href="/privacy">Privacy</Link>
+          <IntentLink href="/tools/application-planner">Application Planner</IntentLink>
+          <IntentLink href="/tools/test-score-tracker">Test Score Tracker</IntentLink>
+          <IntentLink href="/privacy">Privacy</IntentLink>
         </nav>
         <LastUpdated date="2026-11-05" className="mt-5" />
       </footer>

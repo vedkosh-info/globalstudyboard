@@ -135,10 +135,18 @@ From `.claude/rules/content-policy.md` and the project `Agents.md` / `Claude.md`
 New module `lib/college-taxonomy.ts`. It holds the closed unions, labels, and the legacy-type fallback. It must **not** import `COLLEGES` (it would cycle). `lib/college-labels.ts` may re-export labels so the profile page and Compare keep one label source. `college-labels.ts` already imports `College` as a type only, which the bundle guard allows.
 
 ```ts
-/** What kind of institution this is. Five values, all nine regions. */
+/**
+ * What kind of institution this is, across all nine regions.
+ * Live union in `lib/college-taxonomy.ts` (8 values: expanded from the initial
+ * 5-value proposal to add `public-university`, `private-university`, and
+ * `community-college` for non-doctoral universities, polytechnics, and 2-year colleges).
+ */
 export type CollegeCategory =
   | 'public-research-university'
   | 'private-research-university'
+  | 'public-university'
+  | 'private-university'
+  | 'community-college'
   | 'institute-of-technology'
   | 'liberal-arts-college'
   | 'specialist-school';
@@ -264,6 +272,9 @@ export interface College {
 |---|---|
 | `public-research-university` | `public-university` |
 | `private-research-university` | `private-university` |
+| `public-university` | `public-university` *(added in live `lib/college-taxonomy.ts`)* |
+| `private-university` | `private-university` *(added in live `lib/college-taxonomy.ts`)* |
+| `community-college` | `community-college` *(added in live `lib/college-taxonomy.ts`)* |
 | `institute-of-technology` | `institute-of-technology`, or `iit` / `nit` / `iisc` when `system` is one of those |
 | `liberal-arts-college` | `liberal-arts` |
 | `specialist-school` + `system: 'iim'` | `iim` |
@@ -291,7 +302,7 @@ Batch files import the type only (`import type { College } from '@/lib/colleges'
 
 ### 3. Identity line (replaces the essay)
 
-`CATEGORY_LABELS` are lowercase noun phrases with no article: “public research university”, “private research university”, “institute of technology”, “liberal arts college”, “specialist school”. `TYPE_LABELS` stay title case for legacy eyebrows only. The identity line is not used for a record that has no `category`.
+`CATEGORY_LABELS` are lowercase noun phrases with no article across all eight live values: “public research university”, “private research university”, “public university”, “private university”, “community college”, “institute of technology”, “liberal arts college”, “specialist school”. `TYPE_LABELS` stay title case for legacy eyebrows only. The identity line is not used for a record that has no `category`.
 
 ```ts
 function identityPlace(c: College): string {

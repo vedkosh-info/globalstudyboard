@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { CONTACT_EMAIL } from '@/lib/site-meta';
 
 export const metadata: Metadata = pageMetadata({
@@ -61,9 +61,9 @@ export default function TermsPage() {
         <p>
           Always verify the current details with the official university, the examination website, or the official representative of that country before
           making any decision or application. See our full{' '}
-          <Link href="/disclaimer" className="text-forest-700 hover:text-forest-800 underline">
+          <IntentLink href="/disclaimer" className="text-forest-700 hover:text-forest-800 underline">
             disclaimer
-          </Link>
+          </IntentLink>
           .
         </p>
       </Section>
@@ -94,17 +94,17 @@ export default function TermsPage() {
           </li>
           <li>
             You can delete your account at any time from{' '}
-            <Link href="/account" className="text-forest-700 hover:text-forest-800 underline">
+            <IntentLink href="/account" className="text-forest-700 hover:text-forest-800 underline">
               Your account
-            </Link>{' '}
+            </IntentLink>{' '}
             or as described on the{' '}
-            <Link href="/delete-account" className="text-forest-700 hover:text-forest-800 underline">
+            <IntentLink href="/delete-account" className="text-forest-700 hover:text-forest-800 underline">
               Delete your account
-            </Link>{' '}
+            </IntentLink>{' '}
             page. How we handle account data is set out in our{' '}
-            <Link href="/privacy" className="text-forest-700 hover:text-forest-800 underline">
+            <IntentLink href="/privacy" className="text-forest-700 hover:text-forest-800 underline">
               Privacy Policy
-            </Link>
+            </IntentLink>
             .
           </li>
         </ul>
@@ -167,9 +167,9 @@ export default function TermsPage() {
         </p>
         <p>
           Questions? Use the{' '}
-          <Link href="/contact" className="text-forest-700 hover:text-forest-800 underline">
+          <IntentLink href="/contact" className="text-forest-700 hover:text-forest-800 underline">
             contact page
-          </Link>
+          </IntentLink>
           .
         </p>
       </Section>

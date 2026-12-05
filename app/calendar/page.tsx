@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { CalendarDays } from 'lucide-react';
 import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
@@ -129,12 +128,12 @@ export default function GlobalCalendarIndexPage() {
           >
             Open Application Planner <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </ToolLink>
-          <Link
+          <IntentLink
             href="/exams"
             className="inline-flex items-center gap-1.5 rounded-full border border-stone-300 bg-white px-5 py-2.5 text-sm font-semibold text-stone-800 no-underline hover:border-forest-300 hover:text-forest-700"
           >
             Browse all entrance exams
-          </Link>
+          </IntentLink>
         </div>
       </section>
     </div>

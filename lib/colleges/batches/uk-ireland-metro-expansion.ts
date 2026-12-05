@@ -69,10 +69,10 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.rcs.ac.uk',
     organisation: [
-      { name: 'School of Music (Composition, Jazz, Performance & Traditional Music)', specialization: 'arts-humanities', sourceUrl: 'https://www.rcs.ac.uk/study/' },
-      { name: 'Stage and Screen (Acting, Filmmaking, Musical Theatre & Production)', specialization: 'media-communication', sourceUrl: 'https://www.rcs.ac.uk/study/' },
-      { name: 'Dance (Modern Ballet & Dance Artist)', specialization: 'arts-humanities', sourceUrl: 'https://www.rcs.ac.uk/study/' },
-      { name: 'Education (BEd Music with Honours)', specialization: 'education', sourceUrl: 'https://www.rcs.ac.uk/study/' },
+      { name: 'Music', specialization: 'arts-humanities', sourceUrl: 'https://www.rcs.ac.uk/study/' },
+      { name: 'BA Musical Theatre', specialization: 'media-communication', sourceUrl: 'https://www.rcs.ac.uk/study/' },
+      { name: 'BA Production Arts and Design', specialization: 'architecture-design', sourceUrl: 'https://www.rcs.ac.uk/study/' },
+      { name: 'Bachelor of Education (Music) with Honours', specialization: 'education', sourceUrl: 'https://www.rcs.ac.uk/study/' },
     ],
     applyLines: [
       {
@@ -97,6 +97,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.rcs.ac.uk/study/international-students/', label: 'International Students — Royal Conservatoire of Scotland', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
 
   // ── Scotland: Edinburgh (unlocks /regions/uk-ireland/universities/uk/scotland/edinburgh) ──
@@ -115,9 +116,9 @@ const SEEDS: UkIeSeed[] = [
     organisation: [
       { name: 'School of Engineering and Physical Sciences', specialization: 'engineering', sourceUrl: 'https://www.hw.ac.uk/about' },
       { name: 'School of Mathematical and Computer Sciences', specialization: 'computing', sourceUrl: 'https://www.hw.ac.uk/about' },
-      { name: 'School of Mathematical and Computer Sciences (Actuarial & Mathematical Sciences)', specialization: 'mathematics', sourceUrl: 'https://www.hw.ac.uk/about' },
       { name: 'School of Energy, Geoscience, Infrastructure and Society', specialization: 'agriculture-environment', sourceUrl: 'https://www.hw.ac.uk/about' },
-      { name: 'School of Social Sciences & Edinburgh Business School', specialization: 'business', sourceUrl: 'https://www.hw.ac.uk/about' },
+      { name: 'School of Social Sciences', specialization: 'social-sciences', sourceUrl: 'https://www.hw.ac.uk/about' },
+      { name: 'Edinburgh Business School', specialization: 'business', sourceUrl: 'https://www.hw.ac.uk/about' },
       { name: 'School of Textiles and Design', specialization: 'architecture-design', sourceUrl: 'https://www.hw.ac.uk/about' },
     ],
     applyLines: [
@@ -150,6 +151,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.hw.ac.uk/study/international-students', label: 'International Students — Heriot-Watt University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'edinburgh-napier-university',
@@ -167,7 +169,6 @@ const SEEDS: UkIeSeed[] = [
       { name: 'School of Arts & Creative Industries', specialization: 'arts-humanities', sourceUrl: 'https://www.napier.ac.uk/about-us/our-schools' },
       { name: 'School of Applied Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.napier.ac.uk/about-us/our-schools' },
       { name: 'School of Computing, Engineering and the Built Environment', specialization: 'computing', sourceUrl: 'https://www.napier.ac.uk/about-us/our-schools' },
-      { name: 'School of Computing, Engineering and the Built Environment (Engineering)', specialization: 'engineering', sourceUrl: 'https://www.napier.ac.uk/about-us/our-schools' },
       { name: 'School of Health & Social Care', specialization: 'medicine-health', sourceUrl: 'https://www.napier.ac.uk/about-us/our-schools' },
     ],
     applyLines: [
@@ -200,6 +201,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.napier.ac.uk/study-with-us/international-students', label: 'International Students — Edinburgh Napier University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
 
   // ── England: Manchester (unlocks /regions/uk-ireland/universities/uk/england/manchester) ──
@@ -215,11 +217,11 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.mmu.ac.uk',
     organisation: [
-      { name: 'Faculty of Arts and Humanities (including Manchester School of Art & School of Digital Arts)', specialization: 'arts-humanities', sourceUrl: 'https://www.mmu.ac.uk/about-us/faculties-institutes-services' },
+      { name: 'Faculty of Arts and Humanities', specialization: 'arts-humanities', sourceUrl: 'https://www.mmu.ac.uk/about-us/faculties-institutes-services' },
       { name: 'Manchester School of Architecture', specialization: 'architecture-design', sourceUrl: 'https://www.mmu.ac.uk/about-us/faculties-institutes-services' },
-      { name: 'Faculty of Business and Law (Business School & Manchester Law School)', specialization: 'business', sourceUrl: 'https://www.mmu.ac.uk/about-us/faculties-institutes-services' },
+      { name: 'Faculty of Business and Law', specialization: 'business', sourceUrl: 'https://www.mmu.ac.uk/about-us/faculties-institutes-services' },
       { name: 'Manchester Law School', specialization: 'law', sourceUrl: 'https://www.mmu.ac.uk/about-us/faculties-institutes-services' },
-      { name: 'Faculty of Health and Education (Nursing, Health Professions, Psychology & Education)', specialization: 'medicine-health', sourceUrl: 'https://www.mmu.ac.uk/about-us/faculties-institutes-services' },
+      { name: 'Faculty of Health and Education', specialization: 'medicine-health', sourceUrl: 'https://www.mmu.ac.uk/about-us/faculties-institutes-services' },
       { name: 'School of Education', specialization: 'education', sourceUrl: 'https://www.mmu.ac.uk/about-us/faculties-institutes-services' },
       { name: 'Faculty of Science and Engineering', specialization: 'engineering', sourceUrl: 'https://www.mmu.ac.uk/about-us/faculties-institutes-services' },
       { name: 'School of Biological and Chemical Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.mmu.ac.uk/about-us/faculties-institutes-services' },
@@ -254,6 +256,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.mmu.ac.uk/study/international', label: 'International Study — Manchester Metropolitan University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'royal-northern-college-of-music',
@@ -268,8 +271,9 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.rncm.ac.uk',
     organisation: [
-      { name: 'Schools of Composition, Conducting, Keyboard Studies, Popular Music, Strings, Vocal Studies and Opera & Wind, Brass and Percussion', specialization: 'arts-humanities', sourceUrl: 'https://www.rncm.ac.uk/study/schools-and-departments/' },
-      { name: 'Departments of Academic Studies, Chamber Music & Music Education', specialization: 'education', sourceUrl: 'https://www.rncm.ac.uk/study/schools-and-departments/' },
+      { name: 'Popular Music', specialization: 'arts-humanities', sourceUrl: 'https://www.rncm.ac.uk/study/schools-and-departments/' },
+      { name: 'Chamber Music', specialization: 'arts-humanities', sourceUrl: 'https://www.rncm.ac.uk/study/schools-and-departments/' },
+      { name: 'Music Education', specialization: 'education', sourceUrl: 'https://www.rncm.ac.uk/study/schools-and-departments/' },
     ],
     applyLines: [
       {
@@ -294,6 +298,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.rncm.ac.uk/study/international-students/', label: 'International Students — Royal Northern College of Music', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'university-academy-92',
@@ -307,10 +312,10 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://ua92.ac.uk',
     organisation: [
-      { name: 'World of Business (Accounting, Finance, Business Management & Business of Football)', specialization: 'business', sourceUrl: 'https://ua92.ac.uk/study-with-us/undergraduate/courses/' },
-      { name: 'World of Digital (Computer Science & Cyber Security)', specialization: 'computing', sourceUrl: 'https://ua92.ac.uk/study-with-us/undergraduate/courses/' },
-      { name: 'World of Media (Digital Marketing, Football Broadcast & Sports Journalism)', specialization: 'media-communication', sourceUrl: 'https://ua92.ac.uk/study-with-us/undergraduate/courses/' },
-      { name: 'World of Sport (Health, Exercise & Sport)', specialization: 'medicine-health', sourceUrl: 'https://ua92.ac.uk/study-with-us/undergraduate/courses/' },
+      { name: 'World of Business', specialization: 'business', sourceUrl: 'https://ua92.ac.uk/study-with-us/undergraduate/courses/' },
+      { name: 'World of Digital', specialization: 'computing', sourceUrl: 'https://ua92.ac.uk/study-with-us/undergraduate/courses/' },
+      { name: 'World of Media', specialization: 'media-communication', sourceUrl: 'https://ua92.ac.uk/study-with-us/undergraduate/courses/' },
+      { name: 'World of Sport', specialization: 'medicine-health', sourceUrl: 'https://ua92.ac.uk/study-with-us/undergraduate/courses/' },
     ],
     applyLines: [
       {
@@ -335,6 +340,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://ua92.ac.uk/study-with-us/undergraduate/international-students/', label: 'International Students — University Academy 92', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
 
   // ── England: Birmingham (unlocks /regions/uk-ireland/universities/uk/england/birmingham) ──
@@ -351,10 +357,11 @@ const SEEDS: UkIeSeed[] = [
     websiteUrl: 'https://www.aston.ac.uk',
     organisation: [
       { name: 'College of Engineering and Physical Sciences', specialization: 'engineering', sourceUrl: 'https://www.aston.ac.uk/about/departments' },
-      { name: 'Aston Business School (College of Business and Social Sciences)', specialization: 'business', sourceUrl: 'https://www.aston.ac.uk/about/departments' },
+      { name: 'Aston Business School', specialization: 'business', sourceUrl: 'https://www.aston.ac.uk/about/departments' },
       { name: 'Aston Law School', specialization: 'law', sourceUrl: 'https://www.aston.ac.uk/about/departments' },
       { name: 'School of Social Sciences and Humanities', specialization: 'social-sciences', sourceUrl: 'https://www.aston.ac.uk/about/departments' },
-      { name: 'Aston Medical School & College of Health and Life Sciences', specialization: 'medicine-health', sourceUrl: 'https://www.aston.ac.uk/about/departments' },
+      { name: 'Aston Medical School', specialization: 'medicine-health', sourceUrl: 'https://www.aston.ac.uk/about/departments' },
+      { name: 'College of Health and Life Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.aston.ac.uk/about/departments' },
     ],
     applyLines: [
       {
@@ -386,6 +393,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.aston.ac.uk/international/students-applying-to-aston', label: 'International Students: Applying to Aston — Aston University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'birmingham-city-university',
@@ -399,13 +407,14 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.bcu.ac.uk',
     organisation: [
-      { name: 'School of Arts & Royal Birmingham Conservatoire', specialization: 'arts-humanities', sourceUrl: 'https://www.bcu.ac.uk/about-us/schools' },
+      { name: 'School of Arts', specialization: 'arts-humanities', sourceUrl: 'https://www.bcu.ac.uk/about-us/schools' },
+      { name: 'Royal Birmingham Conservatoire', specialization: 'arts-humanities', sourceUrl: 'https://www.bcu.ac.uk/about-us/schools' },
       { name: 'Business School', specialization: 'business', sourceUrl: 'https://www.bcu.ac.uk/about-us/schools' },
       { name: 'School of Law and Social Sciences', specialization: 'law', sourceUrl: 'https://www.bcu.ac.uk/about-us/schools' },
-      { name: 'School of Law and Social Sciences (Education & Criminology)', specialization: 'education', sourceUrl: 'https://www.bcu.ac.uk/about-us/schools' },
       { name: 'School of Architecture, Built Environment, Computing and Engineering', specialization: 'architecture-design', sourceUrl: 'https://www.bcu.ac.uk/about-us/schools' },
-      { name: 'School of Architecture, Built Environment, Computing and Engineering (Computing & Engineering)', specialization: 'computing', sourceUrl: 'https://www.bcu.ac.uk/about-us/schools' },
-      { name: 'School of Life and Health Sciences & School of Nursing and Midwifery', specialization: 'medicine-health', sourceUrl: 'https://www.bcu.ac.uk/about-us/schools' },
+      { name: 'Computing and Digital Technology', specialization: 'computing', sourceUrl: 'https://www.bcu.ac.uk/about-us/schools' },
+      { name: 'School of Life and Health Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.bcu.ac.uk/about-us/schools' },
+      { name: 'School of Nursing and Midwifery', specialization: 'medicine-health', sourceUrl: 'https://www.bcu.ac.uk/about-us/schools' },
     ],
     applyLines: [
       {
@@ -437,6 +446,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.bcu.ac.uk/international', label: 'International Study — Birmingham City University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
 
   // ── England: Leeds (unlocks /regions/uk-ireland/universities/uk/england/leeds) ──
@@ -456,8 +466,8 @@ const SEEDS: UkIeSeed[] = [
       { name: 'Leeds Law School', specialization: 'law', sourceUrl: 'https://www.leedsbeckett.ac.uk/leeds-law-school/' },
       { name: 'Leeds School of Arts', specialization: 'arts-humanities', sourceUrl: 'https://www.leedsbeckett.ac.uk/leeds-school-of-arts/' },
       { name: 'School of Built Environment, Engineering and Computing', specialization: 'engineering', sourceUrl: 'https://www.leedsbeckett.ac.uk/school-of-built-environment-engineering-and-computing/' },
-      { name: 'School of Built Environment, Engineering and Computing (Computer Science)', specialization: 'computing', sourceUrl: 'https://www.leedsbeckett.ac.uk/school-of-built-environment-engineering-and-computing/' },
-      { name: 'School of Health & Carnegie School of Sport', specialization: 'medicine-health', sourceUrl: 'https://www.leedsbeckett.ac.uk/school-of-health/' },
+      { name: 'School of Health', specialization: 'medicine-health', sourceUrl: 'https://www.leedsbeckett.ac.uk/school-of-health/' },
+      { name: 'Carnegie School of Sport', specialization: 'medicine-health', sourceUrl: 'https://www.leedsbeckett.ac.uk/carnegie-school-of-sport/', readOn: '2026-12-01' },
       { name: 'Carnegie School of Education', specialization: 'education', sourceUrl: 'https://www.leedsbeckett.ac.uk/carnegie-school-of-education/' },
     ],
     applyLines: [
@@ -495,6 +505,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.leedsbeckett.ac.uk/international-students/application-process/', label: 'International Application Process — Leeds Beckett University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'leeds-arts-university',
@@ -509,11 +520,6 @@ const SEEDS: UkIeSeed[] = [
     programLevels: ['bachelors', 'masters'],
     englishTaught: true,
     websiteUrl: 'https://www.leeds-art.ac.uk',
-    organisation: [
-      { name: 'Undergraduate & Postgraduate Fine Art, Illustration, Photography and Creative Writing Programmes', specialization: 'arts-humanities', sourceUrl: 'https://www.leeds-art.ac.uk/about-us/our-story' },
-      { name: 'Graphic Design, Textile Design, Fashion & Interior/Spatial Design Programmes', specialization: 'architecture-design', sourceUrl: 'https://www.leeds-art.ac.uk/about-us/our-story' },
-      { name: 'Filmmaking, Animation & Comic and Concept Art Programmes', specialization: 'media-communication', sourceUrl: 'https://www.leeds-art.ac.uk/about-us/our-story' },
-    ],
     applyLines: [
       {
         audience: 'domestic',
@@ -544,6 +550,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.leeds-art.ac.uk/international/information-for-international-students', label: 'Information for International Students — Leeds Arts University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
 
   // ── England: Liverpool (unlocks /regions/uk-ireland/universities/uk/england/liverpool) ──
@@ -559,15 +566,16 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.ljmu.ac.uk',
     organisation: [
-      { name: 'Liverpool Business School (Faculty of Society and Culture)', specialization: 'business', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
+      { name: 'Liverpool Business School', specialization: 'business', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
       { name: 'Liverpool School of Art and Creative Industries', specialization: 'arts-humanities', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
       { name: 'School of Law and Justice Studies', specialization: 'law', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
       { name: 'School of Education', specialization: 'education', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
       { name: 'School of Humanities and Social Science', specialization: 'social-sciences', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
-      { name: 'School of Engineering and Built Environment (Faculty of Health, Innovation, Technology and Science)', specialization: 'engineering', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
+      { name: 'School of Engineering and Built Environment', specialization: 'engineering', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
       { name: 'School of Computer Science and Mathematics', specialization: 'computing', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
-      { name: 'School of Biological and Environmental Sciences & Astrophysics Research Institute', specialization: 'natural-sciences', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
-      { name: 'School of Nursing, Public and Allied Health & School of Pharmacy and Biomolecular Sciences', specialization: 'medicine-health', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
+      { name: 'School of Biological and Environmental Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
+      { name: 'School of Nursing, Public and Allied Health', specialization: 'medicine-health', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
+      { name: 'School of Pharmacy and Biomolecular Sciences', specialization: 'medicine-health', sourceUrl: 'https://www.ljmu.ac.uk/about-us/faculties' },
     ],
     applyLines: [
       {
@@ -599,6 +607,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.ljmu.ac.uk/international', label: 'International Students — Liverpool John Moores University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'liverpool-school-of-tropical-medicine',
@@ -613,10 +622,6 @@ const SEEDS: UkIeSeed[] = [
     programLevels: ['masters', 'phd', 'professional'],
     englishTaught: true,
     websiteUrl: 'https://lstmed.ac.uk',
-    organisation: [
-      { name: 'Postgraduate Taught Master’s & Professional Diplomas in Tropical Medicine, Global Health & Humanitarian Studies', specialization: 'medicine-health', sourceUrl: 'https://lstmed.ac.uk/study/' },
-      { name: 'Doctoral & Research Programmes in Vector Biology, Tropical Disease Biology & International Public Health', specialization: 'natural-sciences', sourceUrl: 'https://lstmed.ac.uk/study/' },
-    ],
     applyLines: [
       {
         audience: 'domestic',
@@ -640,6 +645,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://lstmed.ac.uk/study/fees-and-funding-international/', label: 'International Fees, Funding & Study — Liverpool School of Tropical Medicine', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
 
   // ── England: Bristol, Sheffield, Newcastle, Oxford, Cambridge, South East, East of England & London ──
@@ -655,13 +661,10 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.uwe.ac.uk',
     organisation: [
-      { name: 'College of Arts, Technology and Environment (Architecture, Arts, Computing & Engineering)', specialization: 'engineering', sourceUrl: 'https://www.uwe.ac.uk/about/colleges-and-schools' },
-      { name: 'College of Arts, Technology and Environment (Computing & Creative Technologies)', specialization: 'computing', sourceUrl: 'https://www.uwe.ac.uk/about/colleges-and-schools' },
-      { name: 'College of Arts, Technology and Environment (Architecture & Arts)', specialization: 'architecture-design', sourceUrl: 'https://www.uwe.ac.uk/about/colleges-and-schools' },
-      { name: 'College of Health, Science and Society (Health, Applied Sciences, Education & Social Sciences)', specialization: 'medicine-health', sourceUrl: 'https://www.uwe.ac.uk/about/colleges-and-schools' },
-      { name: 'College of Health, Science and Society (Applied Sciences)', specialization: 'natural-sciences', sourceUrl: 'https://www.uwe.ac.uk/about/colleges-and-schools' },
-      { name: 'College of Business and Law (Bristol Business School)', specialization: 'business', sourceUrl: 'https://www.uwe.ac.uk/about/colleges-and-schools' },
-      { name: 'College of Business and Law (Bristol Law School)', specialization: 'law', sourceUrl: 'https://www.uwe.ac.uk/about/colleges-and-schools' },
+      { name: 'College of Arts, Technology and Environment', specialization: 'engineering', sourceUrl: 'https://www.uwe.ac.uk/about/colleges-and-schools' },
+      { name: 'College of Health, Science and Society', specialization: 'medicine-health', sourceUrl: 'https://www.uwe.ac.uk/about/colleges-and-schools' },
+      { name: 'Bristol Business School', specialization: 'business', sourceUrl: 'https://www.uwe.ac.uk/about/colleges-and-schools' },
+      { name: 'Bristol Law School', specialization: 'law', sourceUrl: 'https://www.uwe.ac.uk/about/colleges-and-schools' },
     ],
     applyLines: [
       {
@@ -693,6 +696,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.uwe.ac.uk/courses/international-study', label: 'International Study — UWE Bristol', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'sheffield-hallam-university',
@@ -706,13 +710,14 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.shu.ac.uk',
     organisation: [
-      { name: 'Sheffield Business School (College of Business, Technology and Engineering)', specialization: 'business', sourceUrl: 'https://www.shu.ac.uk/about-us/academic-departments' },
+      { name: 'Sheffield Business School', specialization: 'business', sourceUrl: 'https://www.shu.ac.uk/about-us/academic-departments' },
       { name: 'School of Computing and Digital Technologies', specialization: 'computing', sourceUrl: 'https://www.shu.ac.uk/about-us/academic-departments' },
       { name: 'School of Engineering and Built Environment', specialization: 'engineering', sourceUrl: 'https://www.shu.ac.uk/about-us/academic-departments' },
-      { name: 'Sheffield Creative Industries Institute (College of Social Sciences and Arts)', specialization: 'arts-humanities', sourceUrl: 'https://www.shu.ac.uk/about-us/academic-departments' },
+      { name: 'Sheffield Creative Industries Institute', specialization: 'arts-humanities', sourceUrl: 'https://www.shu.ac.uk/about-us/academic-departments' },
       { name: 'Sheffield Institute of Law and Social Sciences', specialization: 'law', sourceUrl: 'https://www.shu.ac.uk/about-us/academic-departments' },
       { name: 'Sheffield Institute of Education', specialization: 'education', sourceUrl: 'https://www.shu.ac.uk/about-us/academic-departments' },
-      { name: 'School of Health and Social Care & School of Sport and Physical Activity (College of Health, Wellbeing and Life Sciences)', specialization: 'medicine-health', sourceUrl: 'https://www.shu.ac.uk/about-us/academic-departments' },
+      { name: 'School of Health and Social Care', specialization: 'medicine-health', sourceUrl: 'https://www.shu.ac.uk/about-us/academic-departments' },
+      { name: 'School of Sport and Physical Activity', specialization: 'medicine-health', sourceUrl: 'https://www.shu.ac.uk/about-us/academic-departments' },
       { name: 'School of Biosciences and Chemistry', specialization: 'natural-sciences', sourceUrl: 'https://www.shu.ac.uk/about-us/academic-departments' },
     ],
     applyLines: [
@@ -745,6 +750,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.shu.ac.uk/study-here/international', label: 'International Students — Sheffield Hallam University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'northumbria-university',
@@ -758,14 +764,16 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.northumbria.ac.uk',
     organisation: [
-      { name: 'Newcastle Business School (Faculty of Society and Culture)', specialization: 'business', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
-      { name: 'School of Law', specialization: 'law', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
+      { name: 'Newcastle Business School', specialization: 'business', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
+      { name: 'Northumbria School of Law', specialization: 'law', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
       { name: 'School of Design, Arts and Creative Industries', specialization: 'architecture-design', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
       { name: 'School of Humanities and Social Sciences', specialization: 'social-sciences', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
-      { name: 'School of Computer Science (Faculty of Science and Environment)', specialization: 'computing', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
-      { name: 'School of Engineering, Physics and Mathematics & School of Architecture and Built Environment', specialization: 'engineering', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
+      { name: 'School of Computer Science', specialization: 'computing', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
+      { name: 'School of Engineering, Physics and Mathematics', specialization: 'engineering', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
+      { name: 'School of Architecture and Built Environment', specialization: 'architecture-design', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
       { name: 'School of Geography and Natural Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
-      { name: 'School of Healthcare and Nursing Sciences, School of Psychology & School of Sport, Exercise and Rehabilitation (Faculty of Health and Wellbeing)', specialization: 'medicine-health', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
+      { name: 'School of Healthcare and Nursing Sciences', specialization: 'medicine-health', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
+      { name: 'School of Psychology', specialization: 'medicine-health', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
       { name: 'School of Communities and Education', specialization: 'education', sourceUrl: 'https://www.northumbria.ac.uk/about-us/our-schools/' },
     ],
     applyLines: [
@@ -799,6 +807,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.northumbria.ac.uk/international/', label: 'International Students — Northumbria University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'oxford-brookes-university',
@@ -812,16 +821,17 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.brookes.ac.uk',
     organisation: [
-      { name: 'Oxford Brookes Business School (Faculty of Arts, Humanities and Social Sciences)', specialization: 'business', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
+      { name: 'Oxford Brookes Business School', specialization: 'business', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
       { name: 'Oxford Brookes Law School', specialization: 'law', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
-      { name: 'School of Architecture', specialization: 'architecture-design', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
+      { name: 'Oxford School of Architecture', specialization: 'architecture-design', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
       { name: 'School of Arts', specialization: 'arts-humanities', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
       { name: 'School of Education, Humanities and Languages', specialization: 'education', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
       { name: 'School of Social Sciences', specialization: 'social-sciences', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
-      { name: 'School of Engineering, Computing and Mathematics (Faculty of Health, Science and Technology)', specialization: 'engineering', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
-      { name: 'School of Engineering, Computing and Mathematics (Computing & Data)', specialization: 'computing', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
+      { name: 'School of Engineering, Computing and Mathematics', specialization: 'engineering', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
+      { name: 'School of the Built Environment', specialization: 'architecture-design', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
       { name: 'School of Biological and Medical Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
-      { name: 'Oxford School of Nursing and Midwifery & School of Sport, Nutrition and Allied Health Professions', specialization: 'medicine-health', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
+      { name: 'Oxford School of Nursing and Midwifery', specialization: 'medicine-health', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
+      { name: 'School of Sport, Nutrition and Allied Health Professions', specialization: 'medicine-health', sourceUrl: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
     ],
     applyLines: [
       {
@@ -853,6 +863,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.brookes.ac.uk/study/international-students', label: 'International Students — Oxford Brookes University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'anglia-ruskin-university',
@@ -867,14 +878,13 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.aru.ac.uk',
     organisation: [
-      { name: 'Arts, Creative and Media (including Cambridge School of Art)', specialization: 'arts-humanities', sourceUrl: 'https://www.aru.ac.uk/study/undergraduate' },
-      { name: 'Business, Marketing and Finance', specialization: 'business', sourceUrl: 'https://www.aru.ac.uk/study/undergraduate' },
-      { name: 'Computing, IT and Computer Games', specialization: 'computing', sourceUrl: 'https://www.aru.ac.uk/study/undergraduate' },
+      { name: 'Arts, Humanities, Education and Social Sciences', specialization: 'arts-humanities', sourceUrl: 'https://www.aru.ac.uk/study/undergraduate' },
+      { name: 'Business and Marketing', specialization: 'business', sourceUrl: 'https://www.aru.ac.uk/study/undergraduate' },
+      { name: 'Computing and IT', specialization: 'computing', sourceUrl: 'https://www.aru.ac.uk/study/undergraduate' },
       { name: 'Engineering and Built Environment', specialization: 'engineering', sourceUrl: 'https://www.aru.ac.uk/study/undergraduate' },
       { name: 'Law, Crime and Social Sciences', specialization: 'law', sourceUrl: 'https://www.aru.ac.uk/study/undergraduate' },
-      { name: 'Medical, Nursing and Applied Healthcare', specialization: 'medicine-health', sourceUrl: 'https://www.aru.ac.uk/study/undergraduate' },
-      { name: 'Education and Teaching', specialization: 'education', sourceUrl: 'https://www.aru.ac.uk/study/undergraduate' },
-      { name: 'Environment, Animal and Land Management (Writtle)', specialization: 'agriculture-environment', sourceUrl: 'https://www.aru.ac.uk/study/undergraduate' },
+      { name: 'Nursing, Medicine and Applied Healthcare', specialization: 'medicine-health', sourceUrl: 'https://www.aru.ac.uk/study/undergraduate' },
+      { name: 'Writtle College', specialization: 'agriculture-environment', sourceUrl: 'https://www.aru.ac.uk/study/undergraduate' },
     ],
     applyLines: [
       {
@@ -906,6 +916,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.aru.ac.uk/international/how-to-apply', label: 'International Students: How to Apply — Anglia Ruskin University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'university-of-surrey',
@@ -919,12 +930,16 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.surrey.ac.uk',
     organisation: [
-      { name: 'Faculty of Engineering and Physical Sciences (Engineering, Chemistry & Chemical Engineering)', specialization: 'engineering', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
+      { name: 'School of Engineering', specialization: 'engineering', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
+      { name: 'School of Chemistry and Chemical Engineering', specialization: 'engineering', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
       { name: 'School of Computer Science and Electronic Engineering', specialization: 'computing', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
       { name: 'School of Mathematics and Physics', specialization: 'mathematics', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
-      { name: 'Faculty of Arts, Business and Social Sciences (Surrey Business School & Social Sciences)', specialization: 'business', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
-      { name: 'School of Arts, Humanities and Creative Industries (including Guildford School of Acting)', specialization: 'arts-humanities', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
-      { name: 'Faculty of Health and Medical Sciences (Medicine, Veterinary Medicine, Health Sciences & Biosciences)', specialization: 'medicine-health', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
+      { name: 'Surrey Business School', specialization: 'business', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
+      { name: 'School of Social Sciences', specialization: 'social-sciences', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
+      { name: 'School of Arts, Humanities and Creative Industries', specialization: 'arts-humanities', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
+      { name: 'School of Medicine', specialization: 'medicine-health', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
+      { name: 'School of Health Sciences', specialization: 'medicine-health', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
+      { name: 'School of Veterinary Medicine', specialization: 'agriculture-environment', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
       { name: 'School of Biosciences', specialization: 'natural-sciences', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
       { name: 'Surrey Institute of Education', specialization: 'education', sourceUrl: 'https://www.surrey.ac.uk/faculties-and-schools' },
     ],
@@ -958,6 +973,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.surrey.ac.uk/international', label: 'International Students — University of Surrey', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'university-of-sussex',
@@ -974,12 +990,12 @@ const SEEDS: UkIeSeed[] = [
     organisation: [
       { name: 'University of Sussex Business School', specialization: 'business', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
       { name: 'Faculty of Media, Arts and Humanities', specialization: 'arts-humanities', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
-      { name: 'Faculty of Media, Arts and Humanities (Media & Film)', specialization: 'media-communication', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
-      { name: 'School of Engineering and Informatics (Faculty of Science, Engineering and Medicine)', specialization: 'engineering', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
-      { name: 'School of Engineering and Informatics (Informatics & AI)', specialization: 'computing', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
-      { name: 'School of Life Sciences & School of Mathematical and Physical Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
-      { name: 'Brighton and Sussex Medical School & School of Psychology', specialization: 'medicine-health', sourceUrl: 'https://www.sussex.ac.uk/about/who' },
-      { name: 'School of Law, Politics and Sociology (Faculty of Social Sciences)', specialization: 'law', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
+      { name: 'School of Engineering and Informatics', specialization: 'computing', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
+      { name: 'School of Life Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
+      { name: 'School of Mathematical and Physical Sciences', specialization: 'mathematics', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
+      { name: 'Brighton and Sussex Medical School', specialization: 'medicine-health', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
+      { name: 'School of Psychology', specialization: 'medicine-health', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
+      { name: 'School of Law, Politics and Sociology', specialization: 'law', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
       { name: 'School of Global Studies', specialization: 'social-sciences', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
       { name: 'School of Education and Social Work', specialization: 'education', sourceUrl: 'https://www.sussex.ac.uk/about/who/schools-and-departments' },
     ],
@@ -1014,6 +1030,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.sussex.ac.uk/study/international-students', label: 'International Students — University of Sussex', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'university-of-east-anglia',
@@ -1028,13 +1045,12 @@ const SEEDS: UkIeSeed[] = [
     websiteUrl: 'https://www.uea.ac.uk',
     organisation: [
       { name: 'Faculty of Arts and Humanities', specialization: 'arts-humanities', sourceUrl: 'https://www.uea.ac.uk/about/faculties-and-schools' },
-      { name: 'Faculty of Medicine and Health Sciences (including Norwich Medical School & Health Sciences)', specialization: 'medicine-health', sourceUrl: 'https://www.uea.ac.uk/about/faculties-and-schools' },
-      { name: 'Faculty of Science (Environmental, Biological, Chemical, Computing, Engineering & Mathematical Sciences)', specialization: 'natural-sciences', sourceUrl: 'https://www.uea.ac.uk/about/faculties-and-schools' },
-      { name: 'Faculty of Science (Computing Sciences)', specialization: 'computing', sourceUrl: 'https://www.uea.ac.uk/about/faculties-and-schools' },
-      { name: 'Faculty of Science (Environmental Sciences)', specialization: 'agriculture-environment', sourceUrl: 'https://www.uea.ac.uk/about/faculties-and-schools' },
-      { name: 'Faculty of Social Sciences (Business, Economics, Law, International Development, Education & Psychology)', specialization: 'social-sciences', sourceUrl: 'https://www.uea.ac.uk/about/faculties-and-schools' },
-      { name: 'Faculty of Social Sciences (Norwich Business School)', specialization: 'business', sourceUrl: 'https://www.uea.ac.uk/about/faculties-and-schools' },
-      { name: 'Faculty of Social Sciences (UEA Law School)', specialization: 'law', sourceUrl: 'https://www.uea.ac.uk/about/faculties-and-schools' },
+      { name: 'Faculty of Medicine and Health Sciences', specialization: 'medicine-health', sourceUrl: 'https://www.uea.ac.uk/about/faculties-and-schools' },
+      { name: 'Faculty of Science', specialization: 'natural-sciences', sourceUrl: 'https://www.uea.ac.uk/about/faculties-and-schools' },
+      { name: 'School of Computing Sciences', specialization: 'computing', sourceUrl: 'https://www.uea.ac.uk/about/school-of-computing-sciences', readOn: '2026-12-01' },
+      { name: 'School of Environmental Sciences', specialization: 'agriculture-environment', sourceUrl: 'https://www.uea.ac.uk/about/school-of-environmental-sciences', readOn: '2026-12-01' },
+      { name: 'Faculty of Social Sciences', specialization: 'social-sciences', sourceUrl: 'https://www.uea.ac.uk/about/faculties-and-schools' },
+      { name: 'Norwich Business School', specialization: 'business', sourceUrl: 'https://www.uea.ac.uk/about/norwich-business-school', readOn: '2026-12-01' },
     ],
     applyLines: [
       {
@@ -1066,6 +1082,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.uea.ac.uk/study/international-students', label: 'International Students — University of East Anglia', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'university-of-reading',
@@ -1080,11 +1097,12 @@ const SEEDS: UkIeSeed[] = [
     websiteUrl: 'https://www.reading.ac.uk',
     organisation: [
       { name: 'Henley Business School', specialization: 'business', sourceUrl: 'https://www.reading.ac.uk/ready-to-study/' },
-      { name: 'Agriculture, Food and Environmental / Climate Sciences', specialization: 'agriculture-environment', sourceUrl: 'https://www.reading.ac.uk/ready-to-study/' },
-      { name: 'Architecture, Building, Surveying and Construction Management', specialization: 'architecture-design', sourceUrl: 'https://www.reading.ac.uk/ready-to-study/' },
-      { name: 'Energy, Environmental and Architectural Engineering', specialization: 'engineering', sourceUrl: 'https://www.reading.ac.uk/ready-to-study/' },
-      { name: 'Law', specialization: 'law', sourceUrl: 'https://www.reading.ac.uk/ready-to-study/' },
-      { name: 'Art, English, History and Languages', specialization: 'arts-humanities', sourceUrl: 'https://www.reading.ac.uk/ready-to-study/' },
+      { name: 'Climate Science', specialization: 'agriculture-environment', sourceUrl: 'https://www.reading.ac.uk/ready-to-study/' },
+      { name: 'Architecture', specialization: 'architecture-design', sourceUrl: 'https://www.reading.ac.uk/ready-to-study/' },
+      { name: 'Energy and Environmental Engineering', specialization: 'engineering', sourceUrl: 'https://www.reading.ac.uk/ready-to-study/' },
+      { name: 'Computer Science', specialization: 'computing', sourceUrl: 'https://www.reading.ac.uk/ready-to-study/' },
+      { name: 'Biological Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.reading.ac.uk/ready-to-study/' },
+      { name: 'Mathematics', specialization: 'mathematics', sourceUrl: 'https://www.reading.ac.uk/ready-to-study/' },
     ],
     applyLines: [
       {
@@ -1117,6 +1135,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.reading.ac.uk/ready-to-study/international-and-eu', label: 'International and EU Students — University of Reading', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'goldsmiths-university-of-london',
@@ -1130,12 +1149,13 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.gold.ac.uk',
     organisation: [
-      { name: 'School of Art & School of Music, English and Theatre (Faculty of Creative Arts and Media)', specialization: 'arts-humanities', sourceUrl: 'https://www.gold.ac.uk/schools/' },
+      { name: 'School of Art', specialization: 'arts-humanities', sourceUrl: 'https://www.gold.ac.uk/schools/' },
+      { name: 'School of Music, English and Theatre', specialization: 'arts-humanities', sourceUrl: 'https://www.gold.ac.uk/schools/' },
       { name: 'School of Design', specialization: 'architecture-design', sourceUrl: 'https://www.gold.ac.uk/schools/' },
       { name: 'School of Media, Communications and Cultural Studies', specialization: 'media-communication', sourceUrl: 'https://www.gold.ac.uk/schools/' },
-      { name: 'School of Computing (Faculty of Society and Innovation)', specialization: 'computing', sourceUrl: 'https://www.gold.ac.uk/schools/' },
-      { name: 'School of Global Change (Law, Politics & Sociology) & School of Mind, Body and Society', specialization: 'social-sciences', sourceUrl: 'https://www.gold.ac.uk/schools/' },
-      { name: 'School of Global Change (Law)', specialization: 'law', sourceUrl: 'https://www.gold.ac.uk/schools/' },
+      { name: 'School of Computing', specialization: 'computing', sourceUrl: 'https://www.gold.ac.uk/schools/' },
+      { name: 'School of Global Change', specialization: 'social-sciences', sourceUrl: 'https://www.gold.ac.uk/schools/' },
+      { name: 'School of Mind, Body and Society', specialization: 'social-sciences', sourceUrl: 'https://www.gold.ac.uk/schools/' },
       { name: 'School of Creative Management', specialization: 'business', sourceUrl: 'https://www.gold.ac.uk/schools/' },
     ],
     applyLines: [
@@ -1161,6 +1181,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.gold.ac.uk/international/', label: 'Information for International Students — Goldsmiths, University of London', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
 
   // ── Ireland: Cork & Galway Technological Universities ──
@@ -1175,12 +1196,10 @@ const SEEDS: UkIeSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.mtu.ie',
     organisation: [
-      { name: 'MTU Bishopstown & Kerry Campuses (Engineering, Science, Computing & Business)', specialization: 'engineering', sourceUrl: 'https://www.mtu.ie/about-mtu/our-campuses/' },
-      { name: 'MTU Computing & Information Technology Programmes', specialization: 'computing', sourceUrl: 'https://www.mtu.ie/courses/' },
-      { name: 'MTU Business & Accounting Programmes', specialization: 'business', sourceUrl: 'https://www.mtu.ie/courses/' },
-      { name: 'MTU Crawford College of Art and Design', specialization: 'architecture-design', sourceUrl: 'https://www.mtu.ie/about-mtu/our-campuses/' },
+      { name: 'MTU Crawford College of Art & Design', specialization: 'architecture-design', sourceUrl: 'https://www.mtu.ie/about-mtu/our-campuses/' },
       { name: 'MTU Cork School of Music', specialization: 'arts-humanities', sourceUrl: 'https://www.mtu.ie/about-mtu/our-campuses/' },
-      { name: 'National Maritime College of Ireland (Ringaskiddy, Cork Harbour)', specialization: 'natural-sciences', sourceUrl: 'https://www.mtu.ie/about-mtu/our-campuses/' },
+      { name: 'National Maritime College of Ireland', specialization: 'engineering', sourceUrl: 'https://www.mtu.ie/about-mtu/our-campuses/' },
+      { name: 'Graduate Research School', specialization: 'natural-sciences', sourceUrl: 'https://www.mtu.ie/about-mtu/our-campuses/' },
     ],
     applyLines: [
       {
@@ -1213,6 +1232,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.mtu.ie/international/non-eu/', label: 'Non-EU International Applicants — Munster Technological University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'atlantic-technological-university',
@@ -1227,12 +1247,12 @@ const SEEDS: UkIeSeed[] = [
     organisation: [
       { name: 'Faculty of Business', specialization: 'business', sourceUrl: 'https://www.atu.ie/courses' },
       { name: 'Faculty of Design, Education and Social Science', specialization: 'architecture-design', sourceUrl: 'https://www.atu.ie/courses' },
-      { name: 'Faculty of Design, Education and Social Science (Education)', specialization: 'education', sourceUrl: 'https://www.atu.ie/courses' },
-      { name: 'Faculty of Design, Education and Social Science (Social Science)', specialization: 'social-sciences', sourceUrl: 'https://www.atu.ie/courses' },
+      { name: 'Education Sciences', specialization: 'education', sourceUrl: 'https://www.atu.ie/courses' },
+      { name: 'Social Science & Humanities', specialization: 'social-sciences', sourceUrl: 'https://www.atu.ie/courses' },
       { name: 'Faculty of Engineering and Computing', specialization: 'engineering', sourceUrl: 'https://www.atu.ie/courses' },
-      { name: 'Faculty of Engineering and Computing (Computing)', specialization: 'computing', sourceUrl: 'https://www.atu.ie/courses' },
+      { name: 'Computing and Information Systems', specialization: 'computing', sourceUrl: 'https://www.atu.ie/courses' },
       { name: 'Faculty of Science and Health', specialization: 'natural-sciences', sourceUrl: 'https://www.atu.ie/courses' },
-      { name: 'Faculty of Science and Health (Nursing & Health)', specialization: 'medicine-health', sourceUrl: 'https://www.atu.ie/courses' },
+      { name: 'Nursing and Healthcare', specialization: 'medicine-health', sourceUrl: 'https://www.atu.ie/courses' },
     ],
     applyLines: [
       {
@@ -1265,6 +1285,7 @@ const SEEDS: UkIeSeed[] = [
       { url: 'https://www.atu.ie/study/global', label: 'ATU Global: International Applicants — Atlantic Technological University', readOn: '2026-11-30' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
   },
 ];
 

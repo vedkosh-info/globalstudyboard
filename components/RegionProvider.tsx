@@ -9,7 +9,7 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import { useSelectedLayoutSegments } from 'next/navigation';
+import { usePathname, useSelectedLayoutSegments } from 'next/navigation';
 import { REGION_SLUGS, DEFAULT_REGION, getRegionBySlug, type RegionSlug } from '@/lib/regions';
 import { announceRegionChanged } from '@/lib/preference-events';
 
@@ -105,6 +105,7 @@ function expireCookie(name: string) {
  */
 export function RegionProvider({ children }: { children: ReactNode }) {
   const segments = useSelectedLayoutSegments();
+  const pathname = usePathname();
   const [region, setRegionState] = useState<RegionSlug | null>(null);
   const [countryState, setCountryState] = useState<string | null>(null);
   const [declaredPageRegion, setPageRegionState] = useState<RegionSlug | null>(null);
@@ -132,6 +133,16 @@ export function RegionProvider({ children }: { children: ReactNode }) {
     // Lets a signed-in account remember the choice too (see lib/preference-events).
     announceRegionChanged(slug);
   }, []);
+
+  // Opening a destination hub is a choice. Remember it when nothing is saved
+  // yet, so leaving that page does not snap the header and search back to India.
+  // An existing choice is left alone: a remembered destination still wins over
+  // the page being read.
+  useEffect(() => {
+    if (!ready || region !== null) return;
+    const slug = pathname.match(/^\/regions\/([^/]+)/)?.[1];
+    if (isRegionSlug(slug)) setRegion(slug);
+  }, [pathname, ready, region, setRegion]);
 
   const clearRegion = useCallback(() => {
     setRegionState(null);

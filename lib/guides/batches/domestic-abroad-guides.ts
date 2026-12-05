@@ -290,9 +290,13 @@ export const DOMESTIC_ABROAD_GUIDES: Guide[] = [
         sourceUrls: [feesFreeUrl],
       },
     ],
-    relatedExamSlugs: ['ucat-anz', 'gamsat', 'casper'],
+    relatedExamSlugs: ['ucat-anz', 'gamsat', 'stat', 'lantite', 'casper'],
     relatedCollegeSlugs: ['university-of-melbourne', 'university-of-sydney', 'unsw-sydney', 'australian-national-university', 'university-of-auckland'],
-    relatedGuideSlugs: ['postgraduate-research-funding-australia-new-zealand'],
+    relatedGuideSlugs: [
+      'new-zealand-studylink-student-allowance-and-loan-explained',
+      'acer-isat-and-stat-admission-tests-australia-explained',
+      'postgraduate-research-funding-australia-new-zealand',
+    ],
     sources: [
       { label: 'Australian Government StudyAssist — Commonwealth supported places (CSPs)', url: cspUrl },
       { label: 'Australian Government StudyAssist — HECS-HELP eligibility', url: hecsUrl },
@@ -301,6 +305,7 @@ export const DOMESTIC_ABROAD_GUIDES: Guide[] = [
       { label: 'New Zealand Inland Revenue — Fees Free (ending 31 December 2026)', url: feesFreeUrl },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: [
       'Commonwealth Supported Places CSP',
       'HECS-HELP Australia',
@@ -479,7 +484,7 @@ export const DOMESTIC_ABROAD_GUIDES: Guide[] = [
         sourceUrls: [sgTuitionGrant],
       },
     ],
-    relatedExamSlugs: ['hkdse', 'a-levels', 'international-baccalaureate'],
+    relatedExamSlugs: ['hkdse', 'singapore-a-level', 'a-levels', 'international-baccalaureate'],
     relatedCollegeSlugs: ['university-of-hong-kong', 'hong-kong-university-of-science-and-technology', 'chinese-university-of-hong-kong', 'national-university-of-singapore', 'nanyang-technological-university'],
     relatedGuideSlugs: ['non-jupas-application-route-for-hong-kong-universities-explained', 'national-university-of-singapore-admission-guide', 'university-of-hong-kong-admission-guide'],
     sources: [
@@ -489,6 +494,7 @@ export const DOMESTIC_ABROAD_GUIDES: Guide[] = [
       { label: 'Singapore Ministry of Education — Tuition Grant Scheme', url: sgTuitionGrant },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: [
       'JUPAS Hong Kong HKDSE 332A',
       'Singapore local university admission',

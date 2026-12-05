@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { Suspense } from 'react';
 import { CalendarClock, ClipboardCheck, ListChecks, ShieldCheck } from 'lucide-react';
 import { getToolBySlug } from '@/lib/tools';
@@ -10,6 +9,7 @@ import { ENTRANCE_EXAMS, type EntranceExam } from '@/lib/admission-guides';
 import { EXAM_VALIDITY, validityKindLabel } from '@/lib/test-validity';
 import { SCORE_LIMITS, readinessIntro } from '@/lib/test-scores';
 import BreadcrumbsView from '@/components/BreadcrumbsView';
+import IntentLink from '@/components/IntentLink';
 import LastUpdated from '@/components/LastUpdated';
 import RegionFlag from '@/components/RegionFlag';
 import TableScroller from '@/components/tools/TableScroller';
@@ -58,7 +58,7 @@ const FEATURES = [
   // promise more than the view does: a profile line may name a test the tracker
   // does not record (JLPT, EJU, HSK…) or no test at all (G8-SK2-4).
   { icon: ListChecks, title: 'Readiness for your shortlist', text: `${readinessIntro('the chosen destination')} Presence only — never a verdict.` },
-  { icon: ShieldCheck, title: 'Private, portable, yours', text: 'Scores are private to your account, follow you to every device, download as a CSV or a printable report and PDF, sit in your data download and are deleted with the account.' },
+  { icon: ShieldCheck, title: 'Private, portable, yours', text: 'Scores are private to your account, follow you to every device, download as a CSV or a printable report and PDF, sit in your data download and are deleted with the account or after 12 months with no account activity.' },
 ];
 
 const STEPS = [
@@ -154,11 +154,11 @@ export default function TestScoreTrackerPage() {
               rule in words instead. Universities may set their own recency rules — confirm with each one.
             </li>
             <li>
-              Scores are private to your account, in your data download, and deleted with the account. Please keep registration numbers, dates of birth
+              Scores are private to your account, in your data download, and deleted with the account or after 12 months with no account activity. Please keep registration numbers, dates of birth
               and ID numbers out of notes. Accounts are for people aged 18 or over — see the{' '}
-              <Link href="/privacy" className="text-forest-700 underline hover:text-forest-800">
+              <IntentLink href="/privacy" className="text-forest-700 underline hover:text-forest-800">
                 Privacy Policy
-              </Link>
+              </IntentLink>
               .
             </li>
           </ul>
@@ -206,9 +206,9 @@ export default function TestScoreTrackerPage() {
                       return (
                         <tr key={e.slug} className="border-t border-stone-100 align-top">
                           <th scope="row" className="px-4 py-2.5 text-left font-semibold text-ink">
-                            <Link href={`/exams/${e.slug}`} className="text-ink no-underline hover:text-forest-700 hover:underline">
+                            <IntentLink href={`/exams/${e.slug}`} className="text-ink no-underline hover:text-forest-700 hover:underline">
                               {e.shortName}
-                            </Link>
+                            </IntentLink>
                           </th>
                           {v ? (
                             <>

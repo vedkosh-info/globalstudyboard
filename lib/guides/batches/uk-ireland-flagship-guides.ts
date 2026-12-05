@@ -256,7 +256,7 @@ export const UK_IRELAND_FLAGSHIP_GUIDES: Guide[] = [
       {
         headingEn: 'Clifton precinct & Temple Quarter Enterprise Campus faculties',
         bodyEn:
-          'Centered in Clifton with a growing Temple Quarter Enterprise Campus beside Bristol Temple Meads station, the University of Bristol groups its schools into Arts, Law and Social Sciences (including the University of Bristol Law School and Business School), Health and Life Sciences (Bristol Medical School, Bristol Dental School and Langford-based Bristol Veterinary School), and Science and Engineering (renowned for Aerospace, Civil, Engineering Mathematics and Computer Science).\n\nAdmissions teams check published subject profiles closely — many quantitative and bioscience degrees stipulate specific A-level or IB Higher Level science/maths grades rather than general UCAS tariff totals.',
+          'Centered in Clifton with a growing Temple Quarter Enterprise Campus beside Bristol Temple Meads station, the University of Bristol groups its schools into Arts, Law and Social Sciences (including the University of Bristol Law School and Business School), Health and Life Sciences (Bristol Medical School, Bristol Dental School and Langford-based Bristol Veterinary School), and Science and Engineering (including Aerospace, Civil, Engineering Mathematics and Computer Science).\n\nAdmissions teams check published subject profiles closely — many quantitative and bioscience degrees stipulate specific A-level or IB Higher Level science/maths grades rather than general UCAS tariff totals.',
         sourceUrls: [
           'https://www.bristol.ac.uk/faculties/',
           'https://www.bristol.ac.uk/study/undergraduate/apply/',
@@ -317,6 +317,7 @@ export const UK_IRELAND_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Graduate Visa Overview — GOV.UK', url: GOVUK_GRADUATE_VISA },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
     keywords: ['how to get into University of Bristol', 'Bristol LNAT Law', 'Bristol UCAT Medicine', 'Bristol contextual offer'],
     tags: ['uk-ireland-admissions', 'uk-ireland-universities'],
   },

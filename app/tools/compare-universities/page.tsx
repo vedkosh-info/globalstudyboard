@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { Columns3, ListChecks, Scale, ShieldCheck } from 'lucide-react';
 import { getToolBySlug } from '@/lib/tools';
 import { PUBLISHER_LD, SITE_URL, pageMetadata } from '@/lib/seo';
@@ -8,6 +7,7 @@ import { REGIONS_ALPHABETICAL } from '@/lib/regions';
 import { COLLEGES } from '@/lib/colleges';
 import { COMPARE_LIMITS, DEFAULT_CRITERIA } from '@/lib/compare';
 import BreadcrumbsView from '@/components/BreadcrumbsView';
+import IntentLink from '@/components/IntentLink';
 import LastUpdated from '@/components/LastUpdated';
 import RegionFlag from '@/components/RegionFlag';
 import CompareGate from '@/app/tools/compare-universities/CompareGate';
@@ -45,7 +45,7 @@ const FEATURES = [
   { icon: Columns3, title: `Up to ${COMPARE_LIMITS.entriesPerSet} side by side`, text: 'Pick from our verified profiles for your destination, or add a university of your own. Rankings named to the body that published them, location, tests accepted, application platform, levels, language, courses, official site.' },
   { icon: ListChecks, title: 'Your criteria, your weights', text: `Six starting criteria — programme fit, cost and funding, location, reputation as you see it, scholarships, career outcomes — rename them, reweight them, or add your own (up to ${COMPARE_LIMITS.criteriaPerSet}).` },
   { icon: Scale, title: 'Your score, with the arithmetic shown', text: 'Rate each university 1–5 on each criterion. The tool multiplies by your weights, prints the sum under every result, and names your own top pick. It never adds a view of its own.' },
-  { icon: ShieldCheck, title: 'Private, portable, yours', text: 'Comparisons are private to your account, follow you to every device, download as a CSV, sit in your data download and are deleted with the account.' },
+  { icon: ShieldCheck, title: 'Private, portable, yours', text: 'Comparisons are private to your account, follow you to every device, download as a CSV, sit in your data download and are deleted with the account or after 12 months with no account activity.' },
 ];
 
 const STEPS = [
@@ -122,11 +122,11 @@ export default function CompareUniversitiesPage() {
               university and not a prediction of admission. We never rank, score or recommend a university ourselves.
             </li>
             <li>
-              Comparisons are private to your account, in your data download, and deleted with the account. Please do not
+              Comparisons are private to your account, in your data download, and deleted with the account or after 12 months with no account activity. Please do not
               record personal details in notes. Accounts are for people aged 18 or over — see the{' '}
-              <Link href="/privacy" className="text-forest-700 underline hover:text-forest-800">
+              <IntentLink href="/privacy" className="text-forest-700 underline hover:text-forest-800">
                 Privacy Policy
-              </Link>
+              </IntentLink>
               .
             </li>
           </ul>
@@ -147,9 +147,9 @@ export default function CompareUniversitiesPage() {
             <li key={r.slug} className="flex items-center gap-3 rounded-2xl border border-stone-200 bg-white px-4 py-3">
               <RegionFlag slug={r.slug} className="h-4" />
               <span className="min-w-0">
-                <Link href={`/regions/${r.slug}/universities`} className="block font-semibold text-ink no-underline hover:underline">
+                <IntentLink href={`/regions/${r.slug}/universities`} className="block font-semibold text-ink no-underline hover:underline">
                   {r.displayName}
-                </Link>
+                </IntentLink>
                 <span className="block text-xs text-stone-600">
                   {counts.get(r.slug)} verified profile{counts.get(r.slug) === 1 ? '' : 's'}
                 </span>

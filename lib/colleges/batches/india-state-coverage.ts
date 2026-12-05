@@ -302,7 +302,8 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Damodaram Sanjivayya National Law University is a specialist school in Visakhapatnam, Andhra Pradesh, India.',
     courses: [],
     organisation: [
-      { name: 'Faculty of Law (5-Year B.A. LL.B. (Hons.), 3-Year LL.B., One-Year LL.M. and Ph.D./LL.D.)', specialization: 'law', sourceUrl: 'https://dsnlu.ac.in/admissions/' },
+      { name: 'B.A., LL.B. (Hons.)', specialization: 'law', sourceUrl: 'https://dsnlu.ac.in/admissions/' },
+      { name: 'LL.M.', specialization: 'law', sourceUrl: 'https://dsnlu.ac.in/admissions/' },
     ],
     applyLines: [
       {
@@ -325,6 +326,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://dsnlu.ac.in/admissions/', label: 'Admissions — Damodaram Sanjivayya National Law University', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'aiims-mangalagiri',
@@ -347,8 +349,9 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'All India Institute of Medical Sciences, Mangalagiri is a specialist school in Mangalagiri, Andhra Pradesh, India, established in 2018.',
     courses: [],
     organisation: [
-      { name: 'Medical & Surgical Specialty Departments', specialization: 'medicine-health', sourceUrl: 'https://www.aiimsmangalagiri.edu.in/academic/department/' },
-      { name: 'College of Nursing', specialization: 'medicine-health', sourceUrl: 'https://www.aiimsmangalagiri.edu.in/aboutus/about-us/' },
+      { name: 'General Medicine', specialization: 'medicine-health', sourceUrl: 'https://www.aiimsmangalagiri.edu.in/academic/department/' },
+      { name: 'Community & Family Medicine', specialization: 'medicine-health', sourceUrl: 'https://www.aiimsmangalagiri.edu.in/academic/department/' },
+      { name: 'College of Nursing', specialization: 'medicine-health', sourceUrl: 'https://www.aiimsmangalagiri.edu.in/academic/department/' },
     ],
     applyLines: [
       {
@@ -380,6 +383,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.aiimsmangalagiri.edu.in/admissioncategory/mbbs-admission/', label: 'MBBS Admission — AIIMS Mangalagiri', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
 
   // ─────────────────────────── Punjab (4) ───────────────────────────
@@ -460,12 +464,6 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
     descriptionEn:
       'Dr B R Ambedkar National Institute of Technology Jalandhar is an institute of technology in Jalandhar, Punjab, India, established in 1987.',
     courses: [],
-    organisation: [
-      { name: 'Engineering and Technology Programmes (B.Tech., M.Tech. and Ph.D.)', specialization: 'engineering', sourceUrl: 'https://www.nitj.ac.in/admin/index.html' },
-      { name: 'Science Programmes (M.Sc. and Ph.D.)', specialization: 'natural-sciences', sourceUrl: 'https://www.nitj.ac.in/admin/index.html' },
-      { name: 'Management Programme (MBA)', specialization: 'business', sourceUrl: 'https://www.nitj.ac.in/admissions/index.html' },
-      { name: 'Integrated Teacher Education Programme (B.Sc.-B.Ed.)', specialization: 'education', sourceUrl: 'https://www.nitj.ac.in/admissions/index.html' },
-    ],
     applyLines: [
       {
         audience: 'domestic',
@@ -494,6 +492,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.nitj.ac.in/admissions/index.html', label: 'Admissions (JoSAA/CSAB, CCMT, DASA, ICCR & Study in India) — NIT Jalandhar', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'rgnul-patiala',
@@ -516,8 +515,9 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Rajiv Gandhi National University of Law, Punjab is a specialist school in Patiala, Punjab, India, established in 2006.',
     courses: [],
     organisation: [
-      { name: 'School of Law (B.A. LL.B. (Hons.), LL.M., Ph.D. and LL.D.)', specialization: 'law', sourceUrl: 'https://www.rgnul.ac.in/2/history' },
-      { name: 'M.A. (English) and Social Sciences Interdisciplinary Teaching', specialization: 'arts-humanities', sourceUrl: 'https://www.rgnul.ac.in/2/history' },
+      { name: 'B.A.LL.B. (Hons.)', specialization: 'law', sourceUrl: 'https://www.rgnul.ac.in/2/history' },
+      { name: 'LL.M.', specialization: 'law', sourceUrl: 'https://www.rgnul.ac.in/2/history' },
+      { name: 'School of Social Sciences', specialization: 'social-sciences', sourceUrl: 'https://www.rgnul.ac.in/2/history' },
     ],
     applyLines: [
       {
@@ -549,6 +549,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.rgnul.ac.in/74/phd-admission', label: 'Ph.D. Admission — RGNUL Punjab', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'iim-amritsar',
@@ -757,8 +758,14 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'National Institute of Technical Teachers Training and Research, Chandigarh is an institute of technology in Chandigarh, India, established in 1967.',
     courses: [],
     organisation: [
-      { name: 'Postgraduate Engineering (M.E. Regular and Modular Programmes)', specialization: 'engineering', sourceUrl: 'https://www.nitttrchd.ac.in/core/pg_regularadmission.php' },
-      { name: 'Technical Teacher Education, Curriculum and Media Research', specialization: 'education', sourceUrl: 'https://www.nitttrchd.ac.in/core/aboutus.php' },
+      { name: 'Civil Engineering', specialization: 'engineering', sourceUrl: 'https://www.nitttrchd.ac.in/core/aboutus.php' },
+      { name: 'Computer Science & Engineering', specialization: 'computing', sourceUrl: 'https://www.nitttrchd.ac.in/core/aboutus.php' },
+      { name: 'Electrical Engineering', specialization: 'engineering', sourceUrl: 'https://www.nitttrchd.ac.in/core/aboutus.php' },
+      { name: 'Electronics & Communication Engineering', specialization: 'engineering', sourceUrl: 'https://www.nitttrchd.ac.in/core/aboutus.php' },
+      { name: 'Mechanical Engineering', specialization: 'engineering', sourceUrl: 'https://www.nitttrchd.ac.in/core/aboutus.php' },
+      { name: 'Applied Science', specialization: 'natural-sciences', sourceUrl: 'https://www.nitttrchd.ac.in/core/aboutus.php' },
+      { name: 'Education and Educational Management', specialization: 'education', sourceUrl: 'https://www.nitttrchd.ac.in/core/aboutus.php' },
+      { name: 'Media Engineering', specialization: 'media-communication', sourceUrl: 'https://www.nitttrchd.ac.in/core/aboutus.php' },
     ],
     applyLines: [
       {
@@ -781,12 +788,13 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.nitttrchd.ac.in/core/pg_regularadmission.php', label: 'Regular Postgraduate (M.E.) Admission — NITTTR Chandigarh', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'gmch-chandigarh',
     slug: 'gmch-chandigarh',
     nameEn: 'Government Medical College and Hospital, Chandigarh',
-    type: 'medical-school',
+    type: 'research-university',
     category: 'specialist-school',
     control: 'public',
     region: 'india',
@@ -801,10 +809,6 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
     descriptionEn:
       'Government Medical College and Hospital, Chandigarh is a specialist school in Chandigarh, India, established in 1991.',
     courses: [],
-    organisation: [
-      { name: 'Undergraduate Medical & Allied Health Sciences (MBBS and B.Sc. Paramedical)', specialization: 'medicine-health', sourceUrl: 'https://gmch.gov.in/educational/courses' },
-      { name: 'Postgraduate Clinical & Paraclinical Specialties (MD/MS)', specialization: 'medicine-health', sourceUrl: 'https://gmch.gov.in/about-us/directory-of-hods' },
-    ],
     applyLines: [
       {
         audience: 'domestic',
@@ -834,6 +838,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://gmch.gov.in/educationalcourses/mbbs-courses', label: 'MBBS Courses — GMCH Chandigarh', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
 
   // ─────────────────────────── Bihar (4) ───────────────────────────
@@ -920,8 +925,11 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Indian Institute of Management Bodh Gaya is a specialist school in Bodh Gaya, Bihar, India, established in 2015.',
     courses: [],
     organisation: [
-      { name: 'Master of Business Administration (MBA, MBA-Digital Business and AI, MBA-Hospital and Healthcare Management)', specialization: 'business', sourceUrl: 'https://iimbg.ac.in/programs/' },
-      { name: 'Integrated Programme in Management (IPM) & Doctoral Programmes (Ph.D. and Executive Ph.D.)', specialization: 'business', sourceUrl: 'https://iimbg.ac.in/programs/' },
+      { name: 'Master of Business Administration (MBA)', specialization: 'business', sourceUrl: 'https://iimbg.ac.in/programs/' },
+      { name: 'MBA - Digital Business and AI', specialization: 'business', sourceUrl: 'https://iimbg.ac.in/programs/' },
+      { name: 'MBA – Hospital & Healthcare Management', specialization: 'business', sourceUrl: 'https://iimbg.ac.in/programs/' },
+      { name: 'Integrated Programme in Management (IPM)', specialization: 'business', sourceUrl: 'https://iimbg.ac.in/programs/' },
+      { name: 'Ph.D. Program in Management', specialization: 'business', sourceUrl: 'https://iimbg.ac.in/programs/' },
     ],
     applyLines: [
       {
@@ -953,6 +961,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://iimbg.ac.in/international-admission/', label: 'International Admission (GMAT & Study in India) — IIM Bodh Gaya', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'nit-patna',
@@ -1037,8 +1046,10 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Chanakya National Law University is a specialist school in Patna, Bihar, India.',
     courses: [],
     organisation: [
-      { name: 'Undergraduate Law (B.A., LL.B. (Hons.), B.B.A., LL.B. (Hons.) and 3-Year LL.B. (Hons.))', specialization: 'law', sourceUrl: 'https://www.cnlu.ac.in/under-graduate-courses/' },
-      { name: 'Postgraduate Law & Interdisciplinary Studies (LL.M. and M.Sc. Cyber Security & Digital Forensics)', specialization: 'law', sourceUrl: 'https://www.cnlu.ac.in/admissions/' },
+      { name: 'B.A., LL.B. (Hons.)', specialization: 'law', sourceUrl: 'https://www.cnlu.ac.in/under-graduate-courses/' },
+      { name: 'B.B.A., LL.B. (Hons.)', specialization: 'law', sourceUrl: 'https://www.cnlu.ac.in/under-graduate-courses/' },
+      { name: '3-Year LL.B. (Hons.)', specialization: 'law', sourceUrl: 'https://www.cnlu.ac.in/admissions/' },
+      { name: 'LL.M.', specialization: 'law', sourceUrl: 'https://www.cnlu.ac.in/admissions/' },
     ],
     applyLines: [
       {
@@ -1069,6 +1080,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.cnlu.ac.in/admissions/', label: 'Admissions — Chanakya National Law University, Patna', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
 
   // ─────────────────────────── Haryana (3) ───────────────────────────
@@ -1098,7 +1110,6 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { name: 'Department of Mechanical Engineering', specialization: 'engineering', sourceUrl: 'https://nitkkr.ac.in/about-us-me/' },
       { name: 'Department of Energy Science and Engineering', specialization: 'engineering', sourceUrl: 'https://nitkkr.ac.in/department-energy-science-and-engineering/' },
       { name: 'Department of VLSI Design and Systems Engineering', specialization: 'engineering', sourceUrl: 'https://nitkkr.ac.in/department-of-vlsi-design-and-systems-engineering/' },
-      { name: 'Master of Business Administration (MBA) & Sciences', specialization: 'business', sourceUrl: 'https://nitkkr.ac.in/education-admission-system/' },
     ],
     applyLines: [
       {
@@ -1129,6 +1140,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://nitkkr.ac.in/programmes/', label: 'UG, PG & Doctoral Programmes — NIT Kurukshetra', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'ashoka-university',
@@ -1208,8 +1220,8 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Management Development Institute Gurgaon is a specialist school in Gurugram, Haryana, India, established in 1972.',
     courses: [],
     organisation: [
-      { name: 'Post Graduate Programmes in Management (PGDM, PGDM-HRM, PGDM-IB, PGDM-BA, PGDM-BFS)', specialization: 'business', sourceUrl: 'https://mdi.ac.in/programmes' },
-      { name: 'School of Management of Financial Institutions (SoMFI)', specialization: 'business', sourceUrl: 'https://mdi.ac.in/schools' },
+      { name: 'PGDM', specialization: 'business', sourceUrl: 'https://mdi.ac.in/schools' },
+      { name: 'School of Management of Financial Institutions', specialization: 'business', sourceUrl: 'https://mdi.ac.in/schools' },
       { name: 'School of Public Policy and Governance', specialization: 'social-sciences', sourceUrl: 'https://mdi.ac.in/schools' },
     ],
     applyLines: [
@@ -1235,6 +1247,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://mdi.ac.in/admissions', label: 'Admissions — Management Development Institute Gurgaon', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
 
   // ─────────────────────────── Chhattisgarh (3) ───────────────────────────
@@ -1258,9 +1271,11 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Indian Institute of Management Raipur is a specialist school in Raipur, Chhattisgarh, India.',
     courses: [],
     organisation: [
-      { name: 'Master of Business Administration (MBA, Executive MBA & Executive MBA HRM)', specialization: 'business', sourceUrl: 'https://iimraipur.ac.in/programmes-academic-calendar/' },
-      { name: 'MBA (Public Policy and Governance)', specialization: 'social-sciences', sourceUrl: 'https://iimraipur.ac.in/programmes-academic-calendar/' },
-      { name: 'Doctor of Philosophy (Ph.D. and Ph.D. Practice Track)', specialization: 'business', sourceUrl: 'https://iimraipur.ac.in/programmes-academic-calendar/' },
+      { name: 'MBA Programme', specialization: 'business', sourceUrl: 'https://iimraipur.ac.in/programmes-academic-calendar/' },
+      { name: 'Executive MBA Programme', specialization: 'business', sourceUrl: 'https://iimraipur.ac.in/programmes-academic-calendar/' },
+      { name: 'Executive MBA HRM', specialization: 'business', sourceUrl: 'https://iimraipur.ac.in/programmes-academic-calendar/' },
+      { name: 'MBA in Public Policy and Governance', specialization: 'social-sciences', sourceUrl: 'https://iimraipur.ac.in/programmes-academic-calendar/' },
+      { name: 'Ph.D.', specialization: 'business', sourceUrl: 'https://iimraipur.ac.in/programmes-academic-calendar/' },
     ],
     applyLines: [
       {
@@ -1283,6 +1298,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://iimraipur.ac.in/faculty-research/?type=32', label: 'Faculty & Academic Research Areas — IIM Raipur', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'hnlu-raipur',
@@ -1305,8 +1321,9 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Hidayatullah National Law University is a specialist school in Raipur, Chhattisgarh, India, established in 2003.',
     courses: [],
     organisation: [
-      { name: 'Five-Year Integrated B.A. LL.B. (Hons.)', specialization: 'law', sourceUrl: 'https://hnlu.ac.in/hnlu/programs/b-a-ll-b-hons/' },
-      { name: 'One-Year LL.M. and Ph.D. in Law', specialization: 'law', sourceUrl: 'https://hnlu.ac.in/hnlu/programs/ll-m-one-year/' },
+      { name: 'B.A.LL.B (Hons.)', specialization: 'law', sourceUrl: 'https://hnlu.ac.in/hnlu/programs/b-a-ll-b-hons/' },
+      { name: 'LL.M. (One Year)', specialization: 'law', sourceUrl: 'https://hnlu.ac.in/hnlu/programs/ll-m-one-year/' },
+      { name: 'Ph.D.', specialization: 'law', sourceUrl: 'https://hnlu.ac.in/hnlu/programs/b-a-ll-b-hons/' },
     ],
     applyLines: [
       {
@@ -1331,6 +1348,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://hnlu.ac.in/admission-2026/', label: 'Admissions — Hidayatullah National Law University, Raipur', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'aiims-raipur',
@@ -1352,8 +1370,11 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'All India Institute of Medical Sciences, Raipur is a specialist school in Raipur, Chhattisgarh, India.',
     courses: [],
     organisation: [
-      { name: 'Undergraduate & Postgraduate Medical Education (MBBS, MD/MS, DM/M.Ch.)', specialization: 'medicine-health', sourceUrl: 'https://www.aiimsraipur.edu.in/user/academic.php' },
-      { name: 'Nursing, Dental, Master of Public Health & Doctoral Courses', specialization: 'medicine-health', sourceUrl: 'https://www.aiimsraipur.edu.in/user/academic.php' },
+      { name: 'Under Graduate Medical Education', specialization: 'medicine-health', sourceUrl: 'https://www.aiimsraipur.edu.in/user/academic.php' },
+      { name: 'Post Graduate Medical Education', specialization: 'medicine-health', sourceUrl: 'https://www.aiimsraipur.edu.in/user/academic.php' },
+      { name: 'College Of Nursing', specialization: 'medicine-health', sourceUrl: 'https://www.aiimsraipur.edu.in/user/academic.php' },
+      { name: 'School of Public Health', specialization: 'medicine-health', sourceUrl: 'https://www.aiimsraipur.edu.in/user/academic.php' },
+      { name: 'Dental Education', specialization: 'medicine-health', sourceUrl: 'https://www.aiimsraipur.edu.in/user/academic.php' },
     ],
     applyLines: [
       {
@@ -1385,6 +1406,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.aiimsraipur.edu.in/user/admission-to-phd-programme.php', label: 'Admission to Ph.D. Programme — AIIMS Raipur', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
 
   // ─────────────────────────── Himachal Pradesh (3) ───────────────────────────
@@ -1470,9 +1492,10 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Indian Institute of Management Sirmaur is a specialist school in Dhaula Kuan, Himachal Pradesh, India, established in 2015.',
     courses: [],
     organisation: [
-      { name: 'Master of Business Administration (MBA, MBA Tourism Management & MBA Travel, Tourism and Hospitality)', specialization: 'business', sourceUrl: 'https://www.iimsirmaur.ac.in/academics' },
-      { name: 'Bachelor of Management Studies (BMS)', specialization: 'business', sourceUrl: 'https://www.iimsirmaur.ac.in/academics' },
-      { name: 'Doctoral & Executive Programmes (Ph.D., Ph.D. Executive & PGPEX-LSM)', specialization: 'business', sourceUrl: 'https://www.iimsirmaur.ac.in/academics' },
+      { name: 'Bachelors of Management Studies (BMS)', specialization: 'business', sourceUrl: 'https://www.iimsirmaur.ac.in/academics' },
+      { name: 'MBA Tourism', specialization: 'business', sourceUrl: 'https://www.iimsirmaur.ac.in/academics' },
+      { name: 'MBA (TTHM)', specialization: 'business', sourceUrl: 'https://www.iimsirmaur.ac.in/academics' },
+      { name: 'EMBA with AI (for Working Professionals)', specialization: 'business', sourceUrl: 'https://www.iimsirmaur.ac.in/academics' },
     ],
     applyLines: [
       {
@@ -1506,6 +1529,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://admissions.iimsirmaur.ac.in/mba-international-student-admissions-policy-2026', label: 'MBA International Student Admissions Policy — IIM Sirmaur', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'nit-hamirpur',
@@ -1527,12 +1551,6 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
     descriptionEn:
       'National Institute of Technology Hamirpur is an institute of technology in Hamirpur, Himachal Pradesh, India, established in 1986.',
     courses: [],
-    organisation: [
-      { name: 'Engineering Departments (Civil, Computer Science, Electrical, Electronics & Communication, Mechanical, Chemical, Material Science)', specialization: 'engineering', sourceUrl: 'https://nith.ac.in/head-of-departments' },
-      { name: 'Department of Architecture', specialization: 'architecture-design', sourceUrl: 'https://nith.ac.in/head-of-departments' },
-      { name: 'Pure Sciences and Mathematics & Scientific Computing', specialization: 'mathematics', sourceUrl: 'https://nith.ac.in/head-of-departments' },
-      { name: 'Management Studies and Humanities & Social Sciences', specialization: 'business', sourceUrl: 'https://nith.ac.in/head-of-departments' },
-    ],
     applyLines: [
       {
         audience: 'domestic',
@@ -1563,6 +1581,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://nith.ac.in/international/index.html', label: 'International Students Admission (ICCR, Study in India & DASA) — NIT Hamirpur', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
 
   // ─────────────────────────── Uttarakhand (2) ───────────────────────────
@@ -1587,8 +1606,13 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'National Institute of Technology, Uttarakhand is an institute of technology in Srinagar, Uttarakhand, India, established in 2009.',
     courses: [],
     organisation: [
-      { name: 'Engineering Programmes (Civil, Computer Science, Electronics, Electrical, Mechanical)', specialization: 'engineering', sourceUrl: 'https://nituk.ac.in/history' },
-      { name: 'Sciences and Humanities Programmes (M.Sc. & Ph.D.)', specialization: 'natural-sciences', sourceUrl: 'https://nituk.ac.in/admissions' },
+      { name: 'Civil Engineering', specialization: 'engineering', sourceUrl: 'https://nituk.ac.in/history' },
+      { name: 'Computer Science & Engineering', specialization: 'computing', sourceUrl: 'https://nituk.ac.in/history' },
+      { name: 'Electrical Engineering', specialization: 'engineering', sourceUrl: 'https://nituk.ac.in/history' },
+      { name: 'Electronics Engineering', specialization: 'engineering', sourceUrl: 'https://nituk.ac.in/history' },
+      { name: 'Mechanical Engineering', specialization: 'engineering', sourceUrl: 'https://nituk.ac.in/history' },
+      { name: 'Mathematics', specialization: 'mathematics', sourceUrl: 'https://nituk.ac.in/history' },
+      { name: 'Humanities and Social Sciences', specialization: 'social-sciences', sourceUrl: 'https://nituk.ac.in/history' },
     ],
     applyLines: [
       {
@@ -1619,6 +1643,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://nituk.ac.in/admissions', label: 'Admissions (JoSAA/CSAB, DASA, CCMT, CCMN & Ph.D.) — NIT Uttarakhand', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'upes-dehradun',
@@ -1694,9 +1719,17 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'National Institute of Technology Silchar is an institute of technology in Silchar, Assam, India, established in 1967.',
     courses: [],
     organisation: [
-      { name: 'Engineering Programmes (Civil, Mechanical, Electrical, Electronics & Communication, Computer Science, Electronics & Instrumentation)', specialization: 'engineering', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
-      { name: 'Pure Sciences Programmes (Physics, Chemistry & Mathematics)', specialization: 'natural-sciences', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
-      { name: 'Department of Management Studies (MBA)', specialization: 'business', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
+      { name: 'Civil Engineering', specialization: 'engineering', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
+      { name: 'Mechanical Engineering', specialization: 'engineering', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
+      { name: 'Electrical Engineering', specialization: 'engineering', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
+      { name: 'Electronics & Communication Engineering', specialization: 'engineering', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
+      { name: 'Computer Science & Engineering', specialization: 'computing', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
+      { name: 'Electronics & Instrumentation Engineering', specialization: 'engineering', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
+      { name: 'Department of Mathematics', specialization: 'mathematics', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
+      { name: 'Department of Physics', specialization: 'natural-sciences', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
+      { name: 'Department of Chemistry', specialization: 'natural-sciences', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
+      { name: 'Department of Humanities and Social Sciences', specialization: 'social-sciences', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
+      { name: 'Department of Management Studies', specialization: 'business', sourceUrl: 'https://www.nits.ac.in/academic/programmes-and-curriculum' },
     ],
     applyLines: [
       {
@@ -1727,6 +1760,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.nits.ac.in/admission-details/admission-notices', label: 'Admission Notices (JoSAA/CSAB, DASA, CCMT, CCMN, MBA & Ph.D.) — NIT Silchar', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'tezpur-university',
@@ -1746,10 +1780,10 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Tezpur University is a public research university in Tezpur, Assam, India.',
     courses: [],
     organisation: [
-      { name: 'School of Engineering (B.Tech., M.Tech., M.Des. & Ph.D.)', specialization: 'engineering', sourceUrl: 'https://www.tezu.ernet.in/academic/admission2025/' },
-      { name: 'School of Sciences (Integrated M.Sc., M.Sc. & Ph.D.)', specialization: 'natural-sciences', sourceUrl: 'https://www.tezu.ernet.in/academic/admission2025/' },
-      { name: 'School of Management Sciences (Integrated M.Com., MBA & Ph.D.)', specialization: 'business', sourceUrl: 'https://www.tezu.ernet.in/academic/admission2025/' },
-      { name: 'School of Humanities and Social Sciences (B.A., Integrated M.A., Integrated B.Sc.B.Ed., M.A. & Ph.D.)', specialization: 'arts-humanities', sourceUrl: 'https://www.tezu.ernet.in/academic/admission2025/' },
+      { name: 'School of Engineering', specialization: 'engineering', sourceUrl: 'https://www.tezu.ernet.in/academic/admission2025/' },
+      { name: 'School of Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.tezu.ernet.in/academic/admission2025/' },
+      { name: 'School of Management Sciences', specialization: 'business', sourceUrl: 'https://www.tezu.ernet.in/academic/admission2025/' },
+      { name: 'School of Humanities and Social Sciences', specialization: 'arts-humanities', sourceUrl: 'https://www.tezu.ernet.in/academic/admission2025/' },
     ],
     applyLines: [
       {
@@ -1779,6 +1813,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.tezu.ernet.in/Academic/convo_xxiii/', label: 'Academic & Convocation Portal — Tezpur University', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'aiims-guwahati',
@@ -1801,8 +1836,10 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'All India Institute of Medical Sciences, Guwahati is a specialist school in Guwahati, Assam, India, established in 2017.',
     courses: [],
     organisation: [
-      { name: 'Pre-Clinical, Para-Clinical & Clinical Medical Departments (MBBS, MD/MS)', specialization: 'medicine-health', sourceUrl: 'https://aiimsguwahati.ac.in/page/departments' },
-      { name: 'College of Nursing (B.Sc. Nursing)', specialization: 'medicine-health', sourceUrl: 'https://aiimsguwahati.ac.in/page/courses' },
+      { name: 'General Medicine', specialization: 'medicine-health', sourceUrl: 'https://aiimsguwahati.ac.in/page/departments' },
+      { name: 'Community & Family Medicine', specialization: 'medicine-health', sourceUrl: 'https://aiimsguwahati.ac.in/page/departments' },
+      { name: 'Pathology & Lab Medicine', specialization: 'medicine-health', sourceUrl: 'https://aiimsguwahati.ac.in/page/departments' },
+      { name: 'B.Sc (Nursing)', specialization: 'medicine-health', sourceUrl: 'https://aiimsguwahati.ac.in/page/departments' },
     ],
     applyLines: [
       {
@@ -1834,6 +1871,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://aiimsguwahati.ac.in/page/admissions', label: 'Admissions — AIIMS Guwahati', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'iiit-guwahati',
@@ -1913,13 +1951,17 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Indian Institute of Technology (Indian School of Mines) Dhanbad is an institute of technology in Dhanbad, Jharkhand, India, established in 1926.',
     courses: [],
     organisation: [
-      { name: 'Applied Geology and Applied Geophysics', specialization: 'natural-sciences', sourceUrl: 'https://www.iitism.ac.in/departments' },
-      { name: 'Mining Engineering, Petroleum Engineering & Fuel, Minerals and Metallurgical Engineering', specialization: 'engineering', sourceUrl: 'https://www.iitism.ac.in/departments' },
-      { name: 'Chemical, Civil, Electrical, Electronics, Environmental & Mechanical Engineering', specialization: 'engineering', sourceUrl: 'https://www.iitism.ac.in/departments' },
+      { name: 'Chemical Engineering', specialization: 'engineering', sourceUrl: 'https://www.iitism.ac.in/departments' },
+      { name: 'Civil Engineering', specialization: 'engineering', sourceUrl: 'https://www.iitism.ac.in/departments' },
       { name: 'Computer Science and Engineering', specialization: 'computing', sourceUrl: 'https://www.iitism.ac.in/departments' },
-      { name: 'Mathematics and Computing', specialization: 'mathematics', sourceUrl: 'https://www.iitism.ac.in/departments' },
-      { name: 'Chemistry and Chemical Biology & Physics', specialization: 'natural-sciences', sourceUrl: 'https://www.iitism.ac.in/departments' },
+      { name: 'Electrical Engineering', specialization: 'engineering', sourceUrl: 'https://www.iitism.ac.in/departments' },
+      { name: 'Electronics Engineering', specialization: 'engineering', sourceUrl: 'https://www.iitism.ac.in/departments' },
+      { name: 'Environmental Science and Engineering', specialization: 'agriculture-environment', sourceUrl: 'https://www.iitism.ac.in/departments' },
+      { name: 'Fuel, Minerals and Metallurgical Engineering', specialization: 'engineering', sourceUrl: 'https://www.iitism.ac.in/departments' },
       { name: 'Management Studies and Industrial Engineering', specialization: 'business', sourceUrl: 'https://www.iitism.ac.in/departments' },
+      { name: 'Mathematics & Computing', specialization: 'mathematics', sourceUrl: 'https://www.iitism.ac.in/departments' },
+      { name: 'Mechanical Engineering', specialization: 'engineering', sourceUrl: 'https://www.iitism.ac.in/departments' },
+      { name: 'Mining Engineering', specialization: 'engineering', sourceUrl: 'https://www.iitism.ac.in/departments' },
       { name: 'Humanities and Social Sciences', specialization: 'social-sciences', sourceUrl: 'https://www.iitism.ac.in/departments' },
     ],
     applyLines: [
@@ -1952,6 +1994,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.iitism.ac.in/phdadmission', label: 'PG & Ph.D. Admissions — IIT (ISM) Dhanbad', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'iim-ranchi',
@@ -1974,9 +2017,12 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Indian Institute of Management Ranchi is a specialist school in Ranchi, Jharkhand, India, established in 2009.',
     courses: [],
     organisation: [
-      { name: 'Post Graduate Programmes (MBA, MBA-Human Resource Management, MBA-Business Analytics & MBA Executive)', specialization: 'business', sourceUrl: 'https://iimranchi.ac.in/about/' },
-      { name: 'Five-Year Integrated Programme in Management (IPM)', specialization: 'business', sourceUrl: 'https://iimranchi.ac.in/admissions/' },
-      { name: 'Doctoral Programmes (Ph.D. and Executive Ph.D. across 9 Academic Areas)', specialization: 'business', sourceUrl: 'https://iimranchi.ac.in/admissions/' },
+      { name: 'MBA', specialization: 'business', sourceUrl: 'https://iimranchi.ac.in/admissions/' },
+      { name: 'MBA-HR', specialization: 'business', sourceUrl: 'https://iimranchi.ac.in/admissions/' },
+      { name: 'MBA-BA', specialization: 'business', sourceUrl: 'https://iimranchi.ac.in/admissions/' },
+      { name: 'MBA (Executive)', specialization: 'business', sourceUrl: 'https://iimranchi.ac.in/admissions/' },
+      { name: 'Ph.D.', specialization: 'business', sourceUrl: 'https://iimranchi.ac.in/admissions/' },
+      { name: 'Executive Ph.D.', specialization: 'business', sourceUrl: 'https://iimranchi.ac.in/admissions/' },
     ],
     applyLines: [
       {
@@ -2007,6 +2053,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://iimranchi.ac.in/internationalization/', label: 'International Relations Office — IIM Ranchi', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'bit-mesra',
@@ -2026,13 +2073,6 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
     descriptionEn:
       'Birla Institute of Technology, Mesra is an institute of technology in Ranchi, Jharkhand, India.',
     courses: [],
-    organisation: [
-      { name: 'Engineering and Technology Departments (B.Tech., M.Tech. & Ph.D.)', specialization: 'engineering', sourceUrl: 'https://bitmesra.ac.in/admission/content/1/28' },
-      { name: 'Architecture and Planning (B.Arch. & M.U.P.)', specialization: 'architecture-design', sourceUrl: 'https://bitmesra.ac.in/admission/content/1/28' },
-      { name: 'Pharmaceutical Sciences and Technology (B.Pharm. & M.Pharm.)', specialization: 'medicine-health', sourceUrl: 'https://bitmesra.ac.in/admission/content/1/28' },
-      { name: 'Management and Computer Applications (BBA, BCA, MBA & MCA)', specialization: 'business', sourceUrl: 'https://bitmesra.ac.in/admission/content/1/28' },
-      { name: 'Basic and Applied Sciences (Integrated M.Sc., M.Sc. & Ph.D.)', specialization: 'natural-sciences', sourceUrl: 'https://bitmesra.ac.in/admission/content/1/28' },
-    ],
     applyLines: [
       {
         audience: 'domestic',
@@ -2062,6 +2102,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://bitmesra.ac.in/Other-Department-Pages/content/1/202/65', label: 'Deemed University Recognition & Collaborations — BIT Mesra', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
 
   // ─────────────────────────── Puducherry (2) ───────────────────────────
@@ -2069,7 +2110,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
     id: 'mgpgids-puducherry',
     slug: 'mgpgids-puducherry',
     nameEn: 'Mahatma Gandhi Postgraduate Institute of Dental Sciences',
-    type: 'medical-school',
+    type: 'research-university',
     category: 'specialist-school',
     control: 'public',
     region: 'india',
@@ -2084,10 +2125,6 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
     descriptionEn:
       'Mahatma Gandhi Postgraduate Institute of Dental Sciences is a specialist school in Puducherry, India, established in 1990.',
     courses: [],
-    organisation: [
-      { name: 'Bachelor of Dental Surgery (5-Year BDS including Compulsory Rotatory Internship)', specialization: 'medicine-health', sourceUrl: 'https://mgpgi.py.gov.in/about-us' },
-      { name: 'Master of Dental Surgery (3-Year MDS across 7 Dental Specialties)', specialization: 'medicine-health', sourceUrl: 'https://mgpgi.py.gov.in/programmes-schemes' },
-    ],
     applyLines: [
       {
         audience: 'domestic',
@@ -2117,6 +2154,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://mgpgi.py.gov.in/admission', label: 'BDS & MDS Admission (Domicile, All-India & NRI/Foreign Seats) — MGPGIDS Puducherry', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'sri-balaji-vidyapeeth',
@@ -2141,7 +2179,8 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { name: 'Indira Gandhi Institute of Dental Sciences', specialization: 'medicine-health', sourceUrl: 'https://sbvu.ac.in/academiccalendar/' },
       { name: 'Kasturba Gandhi Nursing College', specialization: 'medicine-health', sourceUrl: 'https://sbvu.ac.in/academiccalendar/' },
       { name: 'School of Pharmacy', specialization: 'medicine-health', sourceUrl: 'https://sbvu.ac.in/academiccalendar/' },
-      { name: 'School of Physiotherapy and School of Allied Health Sciences', specialization: 'medicine-health', sourceUrl: 'https://sbvu.ac.in/academiccalendar/' },
+      { name: 'School of Physiotherapy', specialization: 'medicine-health', sourceUrl: 'https://sbvu.ac.in/academiccalendar/' },
+      { name: 'School of Allied Health Sciences', specialization: 'medicine-health', sourceUrl: 'https://sbvu.ac.in/academiccalendar/' },
       { name: 'School of Biomedical Sciences', specialization: 'natural-sciences', sourceUrl: 'https://sbvu.ac.in/academiccalendar/' },
     ],
     applyLines: [
@@ -2166,6 +2205,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://sbvu.ac.in/admissions/', label: 'Admissions — Sri Balaji Vidyapeeth, Puducherry', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
 
   // ─────────────────────────── Telangana Additions (3) ───────────────────────────
@@ -2190,8 +2230,10 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'All India Institute of Medical Sciences, Bibinagar is a specialist school in Bibinagar, Telangana, India, established in 2019.',
     courses: [],
     organisation: [
-      { name: 'Medical & Surgical Specialty Departments (MBBS, MD/MS & DM/M.Ch.)', specialization: 'medicine-health', sourceUrl: 'https://aiimsbibinagar.edu.in/Department.html' },
-      { name: 'College of Nursing & B.Sc. Paramedical Courses', specialization: 'medicine-health', sourceUrl: 'https://aiimsbibinagar.edu.in/Department.html' },
+      { name: 'General Medicine', specialization: 'medicine-health', sourceUrl: 'https://aiimsbibinagar.edu.in/Department.html' },
+      { name: 'Community and Family Medicine', specialization: 'medicine-health', sourceUrl: 'https://aiimsbibinagar.edu.in/Department.html' },
+      { name: 'Pathology and Lab Medicine', specialization: 'medicine-health', sourceUrl: 'https://aiimsbibinagar.edu.in/Department.html' },
+      { name: 'College of Nursing', specialization: 'medicine-health', sourceUrl: 'https://aiimsbibinagar.edu.in/Department.html' },
     ],
     applyLines: [
       {
@@ -2221,6 +2263,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://aiimsbibinagar.edu.in/Department.html', label: 'Academic Departments & College of Nursing — AIIMS Bibinagar', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'kakatiya-university',
@@ -2292,10 +2335,15 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Rajiv Gandhi University of Knowledge Technologies, Basar is an institute of technology in Basar, Telangana, India, established in 2008.',
     courses: [],
     organisation: [
-      { name: 'Computer Science and Engineering & Information Technology', specialization: 'computing', sourceUrl: 'https://www.rgukt.ac.in/departments.html' },
-      { name: 'Chemical, Civil, Electrical, Electronics & Communication, Mechanical, and Metallurgical & Materials Engineering', specialization: 'engineering', sourceUrl: 'https://www.rgukt.ac.in/departments.html' },
-      { name: 'Bio Sciences, Chemistry, Mathematics and Physics', specialization: 'natural-sciences', sourceUrl: 'https://www.rgukt.ac.in/departments.html' },
-      { name: 'Department of Management and Humanities & Social Sciences', specialization: 'business', sourceUrl: 'https://www.rgukt.ac.in/departments.html' },
+      { name: 'Computer Science & Engg.', specialization: 'computing', sourceUrl: 'https://www.rgukt.ac.in/departments.html' },
+      { name: 'Chemical Engineering', specialization: 'engineering', sourceUrl: 'https://www.rgukt.ac.in/departments.html' },
+      { name: 'Civil Engineering', specialization: 'engineering', sourceUrl: 'https://www.rgukt.ac.in/departments.html' },
+      { name: 'Electrical Engineering', specialization: 'engineering', sourceUrl: 'https://www.rgukt.ac.in/departments.html' },
+      { name: 'Mechanical Engineering', specialization: 'engineering', sourceUrl: 'https://www.rgukt.ac.in/departments.html' },
+      { name: 'Bio Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.rgukt.ac.in/departments.html' },
+      { name: 'Mathematics', specialization: 'mathematics', sourceUrl: 'https://www.rgukt.ac.in/departments.html' },
+      { name: 'Management', specialization: 'business', sourceUrl: 'https://www.rgukt.ac.in/departments.html' },
+      { name: 'Humanities & Social Sciences', specialization: 'social-sciences', sourceUrl: 'https://www.rgukt.ac.in/departments.html' },
     ],
     applyLines: [
       {
@@ -2326,6 +2374,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.rgukt.ac.in/departments.html', label: 'Academic Departments — RGUKT Basar', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
 
   // ─────────────────────────── Rajasthan, Tamil Nadu, Maharashtra & Odisha Additions (6) ───────────────────────────
@@ -2350,9 +2399,11 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Indian Institute of Management Udaipur is a specialist school in Udaipur, Rajasthan, India, established in 2011.',
     courses: [],
     organisation: [
-      { name: 'Two-Year MBA & Executive MBA', specialization: 'business', sourceUrl: 'https://www.iimu.ac.in/programs/' },
-      { name: 'One-Year Full-Time MBAs (Global Supply Chain Management, Digital Enterprise Management & Investment and Wealth Management)', specialization: 'business', sourceUrl: 'https://www.iimu.ac.in/programs/' },
-      { name: 'Doctoral Programmes (Ph.D. and Executive Ph.D. in Management)', specialization: 'business', sourceUrl: 'https://www.iimu.ac.in/programs/' },
+      { name: 'Two-Year MBA Program', specialization: 'business', sourceUrl: 'https://www.iimu.ac.in/programs/' },
+      { name: 'Executive MBA Program', specialization: 'business', sourceUrl: 'https://www.iimu.ac.in/programs/' },
+      { name: 'MBA in Global Supply Chain Management', specialization: 'business', sourceUrl: 'https://www.iimu.ac.in/programs/' },
+      { name: 'MBA in Digital Enterprise Management', specialization: 'business', sourceUrl: 'https://www.iimu.ac.in/programs/' },
+      { name: 'MBA in Investment and Wealth Management', specialization: 'business', sourceUrl: 'https://www.iimu.ac.in/programs/' },
     ],
     applyLines: [
       {
@@ -2376,6 +2427,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.iimu.ac.in/programs/', label: 'MBA, One-Year MBA & Ph.D. Programmes — IIM Udaipur', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'iim-trichy',
@@ -2398,9 +2450,11 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Indian Institute of Management Tiruchirappalli is a specialist school in Tiruchirappalli, Tamil Nadu, India, established in 2011.',
     courses: [],
     organisation: [
-      { name: 'Post Graduate Programmes in Management (PGPM / MBA and PGPM-HR / MBA-HR)', specialization: 'business', sourceUrl: 'https://www.iimtrichy.ac.in/admissions/' },
-      { name: 'Post Graduate Programme in Business Management (PGPBM for Working Executives, Chennai Campus)', specialization: 'business', sourceUrl: 'https://www.iimtrichy.ac.in/admissions/' },
-      { name: 'Doctoral Programmes (Ph.D. and Executive Ph.D. in Management)', specialization: 'business', sourceUrl: 'https://www.iimtrichy.ac.in/admissions/' },
+      { name: 'PGPM (MBA)', specialization: 'business', sourceUrl: 'https://www.iimtrichy.ac.in/admissions/' },
+      { name: 'PGPM HR (MBA HR)', specialization: 'business', sourceUrl: 'https://www.iimtrichy.ac.in/admissions/' },
+      { name: 'PGPBM (Executive MBA)', specialization: 'business', sourceUrl: 'https://www.iimtrichy.ac.in/admissions/' },
+      { name: 'Ph.D (Doctoral Programme)', specialization: 'business', sourceUrl: 'https://www.iimtrichy.ac.in/admissions/' },
+      { name: 'Executive Ph.D (Executive Doctoral Programme)', specialization: 'business', sourceUrl: 'https://www.iimtrichy.ac.in/admissions/' },
     ],
     applyLines: [
       {
@@ -2423,6 +2477,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.iimtrichy.ac.in/admissions/', label: 'Admissions (PGPM, PGPM-HR, PGPBM, Ph.D. & Executive Ph.D.) — IIM Tiruchirappalli', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'iim-nagpur',
@@ -2445,9 +2500,12 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Indian Institute of Management Nagpur is a specialist school in Nagpur, Maharashtra, India, established in 2015.',
     courses: [],
     organisation: [
-      { name: 'Master of Business Administration (Two-Year Residential MBA at MIHAN Campus)', specialization: 'business', sourceUrl: 'https://www.iimnagpur.ac.in/programmes/mba/about-mba/' },
-      { name: 'Executive & Blended MBA Programmes (Nagpur & Pune Campuses, Energy Management, Data Science & Management)', specialization: 'business', sourceUrl: 'https://www.iimnagpur.ac.in/about-iimn-2/about-iim-nagpur/' },
-      { name: 'Doctoral Programmes (Ph.D. and Executive Ph.D.)', specialization: 'business', sourceUrl: 'https://www.iimnagpur.ac.in/about-iimn-2/about-iim-nagpur/' },
+      { name: 'Master in Business Administration (MBA)', specialization: 'business', sourceUrl: 'https://www.iimnagpur.ac.in/programmes/mba/about-mba/' },
+      { name: 'Executive MBA (Hybrid)', specialization: 'business', sourceUrl: 'https://www.iimnagpur.ac.in/about-iimn-2/about-iim-nagpur/' },
+      { name: 'Blended MBA for Working Professionals', specialization: 'business', sourceUrl: 'https://www.iimnagpur.ac.in/about-iimn-2/about-iim-nagpur/' },
+      { name: 'Blended MBA in Data Science & Management', specialization: 'business', sourceUrl: 'https://www.iimnagpur.ac.in/about-iimn-2/about-iim-nagpur/' },
+      { name: 'Executive MBA in Energy Management', specialization: 'business', sourceUrl: 'https://www.iimnagpur.ac.in/about-iimn-2/about-iim-nagpur/' },
+      { name: 'Ph.D. Programmes', specialization: 'business', sourceUrl: 'https://www.iimnagpur.ac.in/about-iimn-2/about-iim-nagpur/' },
     ],
     applyLines: [
       {
@@ -2470,6 +2528,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.iimnagpur.ac.in/programmes/mba/about-mba/', label: 'About MBA & Admissions Policy — IIM Nagpur', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'vnit-nagpur',
@@ -2492,12 +2551,18 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'Visvesvaraya National Institute of Technology, Nagpur is an institute of technology in Nagpur, Maharashtra, India, established in 1960.',
     courses: [],
     organisation: [
-      { name: 'Applied Mechanics, Chemical, Civil, Electrical, Electronics & Communication, Mechanical, Metallurgical & Material, and Mining Engineering', specialization: 'engineering', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
-      { name: 'Computer Science and Engineering & Centre for VLSI and Nanotechnology', specialization: 'computing', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
-      { name: 'Architecture and Planning', specialization: 'architecture-design', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
-      { name: 'Chemistry and Physics', specialization: 'natural-sciences', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
-      { name: 'Mathematics', specialization: 'mathematics', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
-      { name: 'Humanities', specialization: 'social-sciences', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
+      { name: 'Chemical Engineering', specialization: 'engineering', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
+      { name: 'Civil Engineering', specialization: 'engineering', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
+      { name: 'Computer Science & Engineering', specialization: 'computing', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
+      { name: 'Electrical Engineering', specialization: 'engineering', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
+      { name: 'Mechanical Engineering', specialization: 'engineering', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
+      { name: 'Metallurgical & Materials Engineering', specialization: 'engineering', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
+      { name: 'Mining Engineering', specialization: 'engineering', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
+      { name: 'Architecture & Planning', specialization: 'architecture-design', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
+      { name: 'Department of Physics', specialization: 'natural-sciences', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
+      { name: 'Department of Chemistry', specialization: 'natural-sciences', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
+      { name: 'Department of Mathematics', specialization: 'mathematics', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
+      { name: 'Humanities & Social Sciences', specialization: 'social-sciences', sourceUrl: 'https://vnit.ac.in/head-of-departments/' },
     ],
     applyLines: [
       {
@@ -2528,6 +2593,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://vnit.ac.in/academic-programs/', label: 'Academic Programmes (JoSAA, CCMT & CCMN) — VNIT Nagpur', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'aiims-nagpur',
@@ -2550,8 +2616,10 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       'All India Institute of Medical Sciences, Nagpur is a specialist school in Nagpur, Maharashtra, India, established in 2018.',
     courses: [],
     organisation: [
-      { name: 'Undergraduate Medical & Nursing Courses (MBBS & B.Sc. (Hons.) Nursing)', specialization: 'medicine-health', sourceUrl: 'https://aiimsnagpur.edu.in/courses-offered' },
-      { name: 'Postgraduate, Super-Specialty & Doctoral Courses (MD/MS, MDS, DM/M.Ch., M.Sc. & Ph.D.)', specialization: 'medicine-health', sourceUrl: 'https://aiimsnagpur.edu.in/courses-offered' },
+      { name: 'College of Nursing', specialization: 'medicine-health', sourceUrl: 'https://aiimsnagpur.edu.in/courses-offered' },
+      { name: 'Community Medicine', specialization: 'medicine-health', sourceUrl: 'https://aiimsnagpur.edu.in/courses-offered' },
+      { name: 'Cardiology', specialization: 'medicine-health', sourceUrl: 'https://aiimsnagpur.edu.in/courses-offered' },
+      { name: 'Biochemistry', specialization: 'medicine-health', sourceUrl: 'https://aiimsnagpur.edu.in/courses-offered' },
     ],
     applyLines: [
       {
@@ -2583,6 +2651,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://aiimsnagpur.edu.in/admission', label: 'PG Admission through INI-CET — AIIMS Nagpur', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     id: 'niser-bhubaneswar',
@@ -2617,7 +2686,7 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       {
         audience: 'domestic',
         level: 'undergraduate',
-        text: 'Admissions to NISER’s flagship five-year Integrated M.Sc. programme after Class 12 (affiliated to Homi Bhabha National Institute under the Department of Atomic Energy) run via the National Entrance Screening Test (NEST).',
+        text: 'Admissions to NISER’s five-year Integrated M.Sc. programme after Class 12 (affiliated to Homi Bhabha National Institute under the Department of Atomic Energy) run via the National Entrance Screening Test (NEST).',
         sourceUrl: 'https://www.niser.ac.in/acad/admission',
         readOn: '2026-11-29',
       },
@@ -2641,5 +2710,6 @@ export const INDIA_STATE_COVERAGE_BATCH: College[] = [
       { url: 'https://www.niser.ac.in/acad/admission', label: 'Academic Admission (NEST, JAM/JEST & Ph.D.) — NISER Bhubaneswar', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
 ];

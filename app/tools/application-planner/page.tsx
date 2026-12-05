@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { CalendarDays, ClipboardList, ListChecks, NotebookPen } from 'lucide-react';
 import { getToolBySlug } from '@/lib/tools';
 import { PUBLISHER_LD, SITE_URL, pageMetadata } from '@/lib/seo';
 import { SITE_REVIEWED } from '@/lib/site-meta';
 import { REGIONS_ALPHABETICAL } from '@/lib/regions';
 import BreadcrumbsView from '@/components/BreadcrumbsView';
+import IntentLink from '@/components/IntentLink';
 import LastUpdated from '@/components/LastUpdated';
 import PlannerGate from '@/app/tools/application-planner/PlannerGate';
 
@@ -120,13 +120,13 @@ export default function ApplicationPlannerPage() {
             </li>
             <li>
               Your plan is private to your account: it is in your data download, follows you across devices, and is deleted with
-              the account. Please do not record sensitive personal details in notes.
+              the account, or after 12 months with no activity on your account. Please do not record sensitive personal details in notes.
             </li>
             <li>
               Free, no limits that matter (100 applications, 1,000 items). Accounts are for people aged 18 or over — see the{' '}
-              <Link href="/privacy" className="text-forest-700 underline hover:text-forest-800">
+              <IntentLink href="/privacy" className="text-forest-700 underline hover:text-forest-800">
                 Privacy Policy
-              </Link>
+              </IntentLink>
               .
             </li>
           </ul>

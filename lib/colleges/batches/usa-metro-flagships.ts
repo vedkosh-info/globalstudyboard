@@ -18,8 +18,12 @@ const SEEDS: MetroSeed[] = [
       { name: 'Kenneth P. Dietrich School of Arts and Sciences', specialization: 'arts-humanities', sourceUrl: 'https://www.pitt.edu/academics' },
       { name: 'Swanson School of Engineering', specialization: 'engineering', sourceUrl: 'https://www.pitt.edu/academics' },
       { name: 'School of Computing and Information', specialization: 'computing', sourceUrl: 'https://www.pitt.edu/academics' },
-      { name: 'College of Business Administration & Joseph M. Katz Graduate School of Business', specialization: 'business', sourceUrl: 'https://www.pitt.edu/academics' },
-      { name: 'School of Medicine, School of Nursing, School of Pharmacy & School of Dental Medicine', specialization: 'medicine-health', sourceUrl: 'https://www.pitt.edu/academics' },
+      { name: 'College of Business Administration', specialization: 'business', sourceUrl: 'https://www.pitt.edu/academics' },
+      { name: 'Joseph M. Katz Graduate School of Business', specialization: 'business', sourceUrl: 'https://www.pitt.edu/academics' },
+      { name: 'School of Medicine', specialization: 'medicine-health', sourceUrl: 'https://www.pitt.edu/academics' },
+      { name: 'School of Nursing', specialization: 'medicine-health', sourceUrl: 'https://www.pitt.edu/academics' },
+      { name: 'School of Pharmacy', specialization: 'medicine-health', sourceUrl: 'https://www.pitt.edu/academics' },
+      { name: 'School of Dental Medicine', specialization: 'medicine-health', sourceUrl: 'https://www.pitt.edu/academics' },
       { name: 'School of Law', specialization: 'law', sourceUrl: 'https://www.pitt.edu/academics' },
       { name: 'School of Education', specialization: 'education', sourceUrl: 'https://www.pitt.edu/academics' },
       { name: 'Graduate School of Public and International Affairs', specialization: 'social-sciences', sourceUrl: 'https://www.pitt.edu/academics' },
@@ -54,6 +58,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://admissions.pitt.edu/international/', label: 'International Undergraduate Admissions — University of Pittsburgh', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'chatham-university',
@@ -66,9 +71,9 @@ const SEEDS: MetroSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.chatham.edu',
     organisation: [
-      { name: 'School of Arts, Science & Business', specialization: 'arts-humanities', sourceUrl: 'https://www.chatham.edu/academics/colleges/' },
-      { name: 'School of Health Sciences', specialization: 'medicine-health', sourceUrl: 'https://www.chatham.edu/academics/colleges/' },
-      { name: 'Falk School of Sustainability & Environment', specialization: 'agriculture-environment', sourceUrl: 'https://www.chatham.edu/academics/colleges/' },
+      { name: 'College of Arts & Sciences', specialization: 'arts-humanities', sourceUrl: 'https://www.chatham.edu/academics/colleges/' },
+      { name: 'College of Health Sciences', specialization: 'medicine-health', sourceUrl: 'https://www.chatham.edu/academics/colleges/' },
+      { name: 'Falk College of Environment, Leadership & Management (ELM)', specialization: 'agriculture-environment', sourceUrl: 'https://www.chatham.edu/academics/colleges/' },
     ],
     applyLines: [
       {
@@ -101,6 +106,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://www.chatham.edu/admission-and-aid/graduate/', label: 'Graduate Admission & Aid — Chatham University', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'university-of-illinois-chicago',
@@ -116,7 +122,12 @@ const SEEDS: MetroSeed[] = [
       { name: 'College of Engineering', specialization: 'engineering', sourceUrl: 'https://admissions.uic.edu/undergraduate' },
       { name: 'College of Liberal Arts and Sciences', specialization: 'natural-sciences', sourceUrl: 'https://admissions.uic.edu/undergraduate' },
       { name: 'College of Business Administration', specialization: 'business', sourceUrl: 'https://admissions.uic.edu/undergraduate' },
-      { name: 'Colleges of Medicine, Nursing, Pharmacy, Dentistry, Applied Health Sciences & School of Public Health', specialization: 'medicine-health', sourceUrl: 'https://admissions.uic.edu/graduate-professional' },
+      { name: 'College of Medicine', specialization: 'medicine-health', sourceUrl: 'https://admissions.uic.edu/graduate-professional' },
+      { name: 'College of Nursing', specialization: 'medicine-health', sourceUrl: 'https://admissions.uic.edu/undergraduate' },
+      { name: 'College of Pharmacy', specialization: 'medicine-health', sourceUrl: 'https://admissions.uic.edu/graduate-professional' },
+      { name: 'College of Dentistry', specialization: 'medicine-health', sourceUrl: 'https://admissions.uic.edu/graduate-professional' },
+      { name: 'College of Applied Health Sciences', specialization: 'medicine-health', sourceUrl: 'https://admissions.uic.edu/undergraduate' },
+      { name: 'School of Public Health', specialization: 'medicine-health', sourceUrl: 'https://admissions.uic.edu/graduate-professional' },
       { name: 'College of Architecture, Design, and the Arts', specialization: 'architecture-design', sourceUrl: 'https://admissions.uic.edu/undergraduate' },
       { name: 'School of Law', specialization: 'law', sourceUrl: 'https://admissions.uic.edu/graduate-professional' },
       { name: 'College of Urban Planning and Public Affairs', specialization: 'social-sciences', sourceUrl: 'https://admissions.uic.edu/graduate-professional' },
@@ -150,6 +161,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://admissions.uic.edu/graduate-professional', label: 'Graduate & Professional Admissions — University of Illinois Chicago', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'illinois-institute-of-technology',
@@ -166,7 +178,8 @@ const SEEDS: MetroSeed[] = [
     organisation: [
       { name: 'Armour College of Engineering', specialization: 'engineering', sourceUrl: 'https://www.iit.edu/about' },
       { name: 'College of Computing', specialization: 'computing', sourceUrl: 'https://www.iit.edu/about' },
-      { name: 'College of Architecture & Institute of Design', specialization: 'architecture-design', sourceUrl: 'https://www.iit.edu/about' },
+      { name: 'College of Architecture', specialization: 'architecture-design', sourceUrl: 'https://www.iit.edu/about' },
+      { name: 'Institute of Design', specialization: 'architecture-design', sourceUrl: 'https://www.iit.edu/about' },
       { name: 'Stuart School of Business', specialization: 'business', sourceUrl: 'https://www.iit.edu/about' },
       { name: 'Chicago-Kent College of Law', specialization: 'law', sourceUrl: 'https://www.iit.edu/about' },
       { name: 'Lewis College of Science and Letters', specialization: 'natural-sciences', sourceUrl: 'https://www.iit.edu/about' },
@@ -201,6 +214,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://www.iit.edu/admissions-aid/graduate-admission', label: 'Graduate Admission — Illinois Institute of Technology', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'university-of-houston',
@@ -215,8 +229,10 @@ const SEEDS: MetroSeed[] = [
     websiteUrl: 'https://www.uh.edu',
     organisation: [
       { name: 'Cullen College of Engineering', specialization: 'engineering', sourceUrl: 'https://www.uh.edu/academics/colleges-departments/' },
-      { name: 'College of Natural Sciences and Mathematics (including Computer Science)', specialization: 'computing', sourceUrl: 'https://www.uh.edu/academics/colleges-departments/' },
-      { name: 'C. T. Bauer College of Business & Conrad N. Hilton College of Global Hospitality Leadership', specialization: 'business', sourceUrl: 'https://www.uh.edu/academics/colleges-departments/' },
+      { name: 'College of Natural Sciences and Mathematics', specialization: 'natural-sciences', sourceUrl: 'https://www.uh.edu/academics/colleges-departments/' },
+      { name: 'Department of Computer Science', specialization: 'computing', sourceUrl: 'https://www.uh.edu/nsm/computer-science/', readOn: '2026-12-01' },
+      { name: 'C.T. Bauer College of Business', specialization: 'business', sourceUrl: 'https://www.uh.edu/academics/colleges-departments/' },
+      { name: 'Conrad N. Hilton College of Global Hospitality Leadership', specialization: 'business', sourceUrl: 'https://www.uh.edu/academics/colleges-departments/' },
       { name: 'Gerald D. Hines College of Architecture and Design', specialization: 'architecture-design', sourceUrl: 'https://www.uh.edu/academics/colleges-departments/' },
       { name: 'UH Law Center', specialization: 'law', sourceUrl: 'https://www.uh.edu/academics/colleges-departments/' },
       { name: 'College of Liberal Arts and Social Sciences', specialization: 'social-sciences', sourceUrl: 'https://www.uh.edu/academics/colleges-departments/' },
@@ -253,6 +269,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://www.uh.edu/graduate-school/admissions/', label: 'UH Graduate School Admissions', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'university-of-houston-downtown',
@@ -346,9 +363,11 @@ const SEEDS: MetroSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://lesley.edu',
     organisation: [
-      { name: 'Education, Counseling, Mental Health & Expressive Therapies Programs', specialization: 'education', sourceUrl: 'https://lesley.edu/my-education-goals' },
-      { name: 'Art, Design & Liberal Arts Programs', specialization: 'architecture-design', sourceUrl: 'https://lesley.edu/my-education-goals' },
-      { name: 'Social Sciences, Psychology & Human Services Programs', specialization: 'social-sciences', sourceUrl: 'https://lesley.edu/my-education-goals' },
+      { name: 'Education Programs', specialization: 'education', sourceUrl: 'https://lesley.edu/my-education-goals' },
+      { name: 'Mental Health & Well-Being Programs', specialization: 'medicine-health', sourceUrl: 'https://lesley.edu/my-education-goals' },
+      { name: 'Counseling & Psychology', specialization: 'social-sciences', sourceUrl: 'https://lesley.edu/my-education-goals' },
+      { name: 'Art & Design Programs', specialization: 'architecture-design', sourceUrl: 'https://lesley.edu/my-education-goals' },
+      { name: 'Liberal Arts & Business Programs', specialization: 'arts-humanities', sourceUrl: 'https://lesley.edu/my-education-goals' },
     ],
     applyLines: [
       {
@@ -372,6 +391,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://lesley.edu/admissions', label: 'Undergraduate, Graduate & International Admissions — Lesley University', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'cal-state-los-angeles',
@@ -428,9 +448,12 @@ const SEEDS: MetroSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.oxy.edu',
     organisation: [
-      { name: 'Arts & Humanities Departments', specialization: 'arts-humanities', sourceUrl: 'https://www.oxy.edu/academics' },
-      { name: 'Natural Sciences & Computer Science Departments', specialization: 'natural-sciences', sourceUrl: 'https://www.oxy.edu/academics' },
-      { name: 'Social Sciences, Diplomacy & World Affairs, and Economics Departments', specialization: 'social-sciences', sourceUrl: 'https://www.oxy.edu/academics' },
+      { name: 'Art & Art History', specialization: 'arts-humanities', sourceUrl: 'https://www.oxy.edu/academics/areas-study', readOn: '2026-12-01' },
+      { name: 'Biology', specialization: 'natural-sciences', sourceUrl: 'https://www.oxy.edu/academics/areas-study', readOn: '2026-12-01' },
+      { name: 'Chemistry', specialization: 'natural-sciences', sourceUrl: 'https://www.oxy.edu/academics/areas-study', readOn: '2026-12-01' },
+      { name: 'Computer Science', specialization: 'computing', sourceUrl: 'https://www.oxy.edu/academics/areas-study', readOn: '2026-12-01' },
+      { name: 'Diplomacy & World Affairs', specialization: 'social-sciences', sourceUrl: 'https://www.oxy.edu/academics/areas-study', readOn: '2026-12-01' },
+      { name: 'Economics', specialization: 'social-sciences', sourceUrl: 'https://www.oxy.edu/academics/areas-study', readOn: '2026-12-01' },
     ],
     applyLines: [
       {
@@ -454,6 +477,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://www.oxy.edu/admission-aid', label: 'Admission & Financial Aid — Occidental College', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'morehouse-school-of-medicine',
@@ -467,9 +491,10 @@ const SEEDS: MetroSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.msm.edu',
     organisation: [
-      { name: 'Doctor of Medicine (M.D.) & Physician Assistant (PA) Programs', specialization: 'medicine-health', sourceUrl: 'https://www.msm.edu/Education/index.php' },
-      { name: 'Graduate Education in Biomedical Sciences (Ph.D. & M.S.)', specialization: 'natural-sciences', sourceUrl: 'https://www.msm.edu/Education/index.php' },
-      { name: 'Graduate Education in Public Health (MPH) & Nursing', specialization: 'medicine-health', sourceUrl: 'https://www.msm.edu/Education/index.php' },
+      { name: 'Doctor of Medicine', specialization: 'medicine-health', sourceUrl: 'https://www.msm.edu/Education/index.php' },
+      { name: 'Graduate Education in Biomedical Sciences Programs', specialization: 'natural-sciences', sourceUrl: 'https://www.msm.edu/Education/index.php' },
+      { name: 'Graduate Education in Public Health', specialization: 'medicine-health', sourceUrl: 'https://www.msm.edu/Education/index.php' },
+      { name: 'Graduate Education in Nursing', specialization: 'medicine-health', sourceUrl: 'https://www.msm.edu/Education/index.php' },
     ],
     applyLines: [
       {
@@ -494,6 +519,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://www.msm.edu/Admissions/publichealthadmissions.php', label: 'MPH & International Credential Evaluation Requirements — MSM', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'rhode-island-college',
@@ -508,8 +534,9 @@ const SEEDS: MetroSeed[] = [
     organisation: [
       { name: 'Faculty of Arts and Sciences', specialization: 'arts-humanities', sourceUrl: 'https://www.ric.edu/academics/our-schools' },
       { name: 'Feinstein School of Education and Human Development', specialization: 'education', sourceUrl: 'https://www.ric.edu/academics/our-schools' },
-      { name: 'School of Business', specialization: 'business', sourceUrl: 'https://www.ric.edu/academics/our-schools' },
-      { name: 'Zvart Onanian School of Nursing & School of Social Work', specialization: 'medicine-health', sourceUrl: 'https://www.ric.edu/academics/our-schools' },
+      { name: 'School of Business & Technology', specialization: 'business', sourceUrl: 'https://www.ric.edu/academics/our-schools' },
+      { name: 'Zvart Onanian School of Nursing', specialization: 'medicine-health', sourceUrl: 'https://www.ric.edu/academics/our-schools' },
+      { name: 'School of Social Work', specialization: 'social-sciences', sourceUrl: 'https://www.ric.edu/academics/our-schools' },
     ],
     applyLines: [
       {
@@ -533,6 +560,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://www.ric.edu/admissions-financial-aid', label: 'Admissions & Financial Aid — Rhode Island College', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'lsu-new-orleans',
@@ -549,7 +577,7 @@ const SEEDS: MetroSeed[] = [
       { name: 'Henry Bernstein College of Business Administration', specialization: 'business', sourceUrl: 'https://www.lsuneworleans.edu/academics' },
       { name: 'College of Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.lsuneworleans.edu/academics' },
       { name: 'College of Liberal Arts & Education', specialization: 'arts-humanities', sourceUrl: 'https://www.lsuneworleans.edu/academics' },
-      { name: 'School of Interdisciplinary Studies & The Graduate School', specialization: 'social-sciences', sourceUrl: 'https://www.lsuneworleans.edu/academics' },
+      { name: 'School of Interdisciplinary Studies', specialization: 'social-sciences', sourceUrl: 'https://www.lsuneworleans.edu/academics' },
     ],
     applyLines: [
       {
@@ -573,6 +601,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://www.lsuneworleans.edu/admissions', label: 'Undergraduate, Graduate & International Admissions — LSU New Orleans', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'milwaukee-school-of-engineering',
@@ -587,10 +616,14 @@ const SEEDS: MetroSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.msoe.edu',
     organisation: [
-      { name: 'Engineering Programs (Mechanical, Electrical, Civil, Architectural, Biomedical, Chemical & Industrial)', specialization: 'engineering', sourceUrl: 'https://www.msoe.edu/academics/' },
-      { name: 'Computer Science, Software Engineering & Data Science Programs', specialization: 'computing', sourceUrl: 'https://www.msoe.edu/academics/' },
-      { name: 'Rader School of Business', specialization: 'business', sourceUrl: 'https://www.msoe.edu/about-msoe/' },
-      { name: 'School of Nursing', specialization: 'medicine-health', sourceUrl: 'https://www.msoe.edu/about-msoe/' },
+      { name: 'Dwight and Dian Diercks School of Advanced Computing', specialization: 'computing', sourceUrl: 'https://www.msoe.edu/academics/departments/', readOn: '2026-12-01' },
+      { name: 'Civil and Architectural Engineering and Construction Management', specialization: 'engineering', sourceUrl: 'https://www.msoe.edu/academics/departments/', readOn: '2026-12-01' },
+      { name: 'Electrical, Computer and Biomedical Engineering', specialization: 'engineering', sourceUrl: 'https://www.msoe.edu/academics/departments/', readOn: '2026-12-01' },
+      { name: 'Mechanical and Industrial Engineering', specialization: 'engineering', sourceUrl: 'https://www.msoe.edu/academics/departments/', readOn: '2026-12-01' },
+      { name: 'Rader School of Business', specialization: 'business', sourceUrl: 'https://www.msoe.edu/academics/departments/', readOn: '2026-12-01' },
+      { name: 'School of Nursing', specialization: 'medicine-health', sourceUrl: 'https://www.msoe.edu/academics/departments/', readOn: '2026-12-01' },
+      { name: 'Mathematics', specialization: 'mathematics', sourceUrl: 'https://www.msoe.edu/academics/departments/', readOn: '2026-12-01' },
+      { name: 'Humanities, Social Science and Communication', specialization: 'social-sciences', sourceUrl: 'https://www.msoe.edu/academics/departments/', readOn: '2026-12-01' },
     ],
     applyLines: [
       {
@@ -615,6 +648,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://www.msoe.edu/admissions-aid/international-admissions/', label: 'International Admissions — Milwaukee School of Engineering', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'morgan-state-university',
@@ -631,9 +665,11 @@ const SEEDS: MetroSeed[] = [
       { name: 'Clarence M. Mitchell, Jr. School of Engineering', specialization: 'engineering', sourceUrl: 'https://www.morgan.edu/academics' },
       { name: 'Earl G. Graves School of Business and Management', specialization: 'business', sourceUrl: 'https://www.morgan.edu/academics' },
       { name: 'School of Architecture and Planning', specialization: 'architecture-design', sourceUrl: 'https://www.morgan.edu/academics' },
-      { name: 'James H. Gilliam, Jr. College of Liberal Arts & School of Education and Urban Studies', specialization: 'arts-humanities', sourceUrl: 'https://www.morgan.edu/academics' },
+      { name: 'James H. Gilliam, Jr. College of Liberal Arts', specialization: 'arts-humanities', sourceUrl: 'https://www.morgan.edu/academics' },
+      { name: 'School of Education and Urban Studies', specialization: 'education', sourceUrl: 'https://www.morgan.edu/academics' },
       { name: 'School of Computer, Mathematical and Natural Sciences', specialization: 'computing', sourceUrl: 'https://www.morgan.edu/academics' },
-      { name: 'School of Community Health and Policy & School of Social Work', specialization: 'medicine-health', sourceUrl: 'https://www.morgan.edu/academics' },
+      { name: 'School of Community Health and Policy', specialization: 'medicine-health', sourceUrl: 'https://www.morgan.edu/academics' },
+      { name: 'School of Social Work', specialization: 'social-sciences', sourceUrl: 'https://www.morgan.edu/academics' },
     ],
     applyLines: [
       {
@@ -658,6 +694,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://www.morgan.edu/internationalaffairs', label: 'Division of International Affairs & OISS — Morgan State University', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'university-of-baltimore',
@@ -708,10 +745,11 @@ const SEEDS: MetroSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://northseattle.edu',
     organisation: [
-      { name: 'Bachelor of Applied Science (BAS) & Computer Science Programs', specialization: 'computing', sourceUrl: 'https://northseattle.edu/programs' },
-      { name: 'Business, Accounting & International Business Programs', specialization: 'business', sourceUrl: 'https://northseattle.edu/programs' },
-      { name: 'Healthcare, Nursing & Allied Health Programs', specialization: 'medicine-health', sourceUrl: 'https://northseattle.edu/programs' },
-      { name: 'University Transfer (Associate of Arts & Associate of Science) Programs', specialization: 'natural-sciences', sourceUrl: 'https://northseattle.edu/programs' },
+      { name: 'Science, Technology, Engineering, and Math (STEM)', specialization: 'computing', sourceUrl: 'https://northseattle.edu/programs' },
+      { name: 'Business and Accounting', specialization: 'business', sourceUrl: 'https://northseattle.edu/programs' },
+      { name: 'Health and Medical', specialization: 'medicine-health', sourceUrl: 'https://northseattle.edu/programs' },
+      { name: 'Arts, Design, and Graphics', specialization: 'architecture-design', sourceUrl: 'https://northseattle.edu/programs' },
+      { name: 'Social Sciences, Humanities, and Language', specialization: 'social-sciences', sourceUrl: 'https://northseattle.edu/programs' },
     ],
     applyLines: [
       {
@@ -735,6 +773,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://northseattle.edu/enrollment-funding', label: 'Admissions, Enrollment & Funding — North Seattle College', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'tufts-university',
@@ -748,12 +787,16 @@ const SEEDS: MetroSeed[] = [
     englishTaught: true,
     websiteUrl: 'https://www.tufts.edu',
     organisation: [
-      { name: 'School of Arts and Sciences & Graduate School of Arts and Sciences', specialization: 'arts-humanities', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
+      { name: 'School of Arts and Sciences', specialization: 'arts-humanities', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
+      { name: 'Graduate School of Arts and Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
       { name: 'School of Engineering', specialization: 'engineering', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
-      { name: 'The Fletcher School (Global Affairs)', specialization: 'social-sciences', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
-      { name: 'School of Medicine, School of Dental Medicine, Graduate School of Biomedical Sciences & Friedman School of Nutrition Science and Policy', specialization: 'medicine-health', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
+      { name: 'The Fletcher School', specialization: 'social-sciences', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
+      { name: 'School of Medicine', specialization: 'medicine-health', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
+      { name: 'School of Dental Medicine', specialization: 'medicine-health', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
+      { name: 'Graduate School of Biomedical Sciences', specialization: 'medicine-health', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
+      { name: 'Gerald J. and Dorothy R. Friedman School of Nutrition Science and Policy', specialization: 'medicine-health', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
       { name: 'Cummings School of Veterinary Medicine', specialization: 'agriculture-environment', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
-      { name: 'School of the Museum of Fine Arts at Tufts (SMFA)', specialization: 'architecture-design', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
+      { name: 'School of the Museum of Fine Arts at Tufts University', specialization: 'architecture-design', sourceUrl: 'https://www.tufts.edu/academics/schools-colleges' },
     ],
     applyLines: [
       {
@@ -777,6 +820,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://admissions.tufts.edu/apply/applying-to-tufts/', label: 'Applying to Tufts (Common App, Coalition, QuestBridge & ED Rounds)', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'university-of-miami',
@@ -791,22 +835,24 @@ const SEEDS: MetroSeed[] = [
     websiteUrl: 'https://welcome.miami.edu',
     organisation: [
       { name: 'College of Arts and Sciences', specialization: 'natural-sciences', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
-      { name: 'Miami Herbert Business School', specialization: 'business', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
+      { name: 'University of Miami Business School', specialization: 'business', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
       { name: 'College of Engineering', specialization: 'engineering', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
-      { name: 'Leonard M. Miller School of Medicine & School of Nursing and Health Studies', specialization: 'medicine-health', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
+      { name: 'Leonard M. Miller School of Medicine', specialization: 'medicine-health', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
+      { name: 'School of Nursing and Health Studies', specialization: 'medicine-health', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
       { name: 'Rosenstiel School of Marine, Atmospheric, and Earth Science', specialization: 'agriculture-environment', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
       { name: 'School of Architecture', specialization: 'architecture-design', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
       { name: 'School of Law', specialization: 'law', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
-      { name: 'Frost School of Music & School of Communication', specialization: 'arts-humanities', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
+      { name: 'Phillip and Patricia Frost School of Music', specialization: 'arts-humanities', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
+      { name: 'School of Communication', specialization: 'media-communication', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
       { name: 'School of Education and Human Development', specialization: 'education', sourceUrl: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html' },
     ],
     applyLines: [
       {
         audience: 'domestic',
         level: 'undergraduate',
-        text: 'First-year students apply via the Common App across Early Decision I, Early Action, Early Decision II or Regular Decision (with November 1 priority consideration for premier merit scholarships).',
-        sourceUrl: 'https://admissions.miami.edu/undergraduate/application-process/index.html',
-        readOn: '2026-11-29',
+        text: 'First-year students apply via the Common App across Early Decision I, Early Action, Early Decision II or Regular Decision (with November 1 priority consideration for UM Premier Scholarships).',
+        sourceUrl: 'https://admissions.miami.edu/undergraduate/application-process/options-and-deadlines/index.html',
+        readOn: '2026-12-01',
       },
       {
         audience: 'international',
@@ -820,8 +866,10 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://welcome.miami.edu/about-um/index.html', label: 'About the University of Miami (Chartered in 1925)', readOn: '2026-11-29' },
       { url: 'https://welcome.miami.edu/academics/schools-and-colleges/index.html', label: '12 Schools and Colleges — University of Miami', readOn: '2026-11-29' },
       { url: 'https://admissions.miami.edu/undergraduate/application-process/index.html', label: 'Undergraduate Application Process & Plans — University of Miami', readOn: '2026-11-29' },
+      { url: 'https://admissions.miami.edu/undergraduate/application-process/options-and-deadlines/index.html', label: 'Application Options & Deadlines (ED I, EA, ED II, RD & Premier Scholarships) — University of Miami', readOn: '2026-12-01' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'university-of-rochester',
@@ -835,11 +883,12 @@ const SEEDS: MetroSeed[] = [
     websiteUrl: 'https://www.rochester.edu',
     organisation: [
       { name: 'School of Arts & Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.rochester.edu/academics/' },
-      { name: 'Hajim School of Engineering & Applied Sciences (including Optics & Computer Science)', specialization: 'engineering', sourceUrl: 'https://www.rochester.edu/academics/' },
+      { name: 'Hajim School of Engineering & Applied Sciences', specialization: 'engineering', sourceUrl: 'https://www.rochester.edu/academics/' },
       { name: 'Simon Business School', specialization: 'business', sourceUrl: 'https://www.rochester.edu/academics/' },
-      { name: 'School of Medicine and Dentistry & School of Nursing', specialization: 'medicine-health', sourceUrl: 'https://www.rochester.edu/about/' },
+      { name: 'School of Medicine & Dentistry', specialization: 'medicine-health', sourceUrl: 'https://www.rochester.edu/academics/' },
+      { name: 'School of Nursing & Health Sciences', specialization: 'medicine-health', sourceUrl: 'https://www.rochester.edu/academics/' },
       { name: 'Eastman School of Music', specialization: 'arts-humanities', sourceUrl: 'https://www.rochester.edu/academics/' },
-      { name: 'Warner School of Education', specialization: 'education', sourceUrl: 'https://www.rochester.edu/academics/' },
+      { name: 'Warner School of Education & Human Development', specialization: 'education', sourceUrl: 'https://www.rochester.edu/academics/' },
     ],
     applyLines: [
       {
@@ -864,6 +913,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://admissions.rochester.edu/applying/international-students/', label: 'International Students — University of Rochester', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
   {
     slug: 'rensselaer-polytechnic-institute',
@@ -879,7 +929,8 @@ const SEEDS: MetroSeed[] = [
     websiteUrl: 'https://www.rpi.edu',
     organisation: [
       { name: 'School of Engineering', specialization: 'engineering', sourceUrl: 'https://www.rpi.edu/academics' },
-      { name: 'School of Science (including Computer Science & IT and Web Science)', specialization: 'computing', sourceUrl: 'https://www.rpi.edu/academics' },
+      { name: 'School of Science', specialization: 'natural-sciences', sourceUrl: 'https://www.rpi.edu/academics' },
+      { name: 'Computer Science', specialization: 'computing', sourceUrl: 'https://www.rpi.edu/academics' },
       { name: 'School of Architecture', specialization: 'architecture-design', sourceUrl: 'https://www.rpi.edu/academics' },
       { name: 'Lally School of Management', specialization: 'business', sourceUrl: 'https://www.rpi.edu/academics' },
       { name: 'School of Humanities, Arts, and Social Sciences', specialization: 'arts-humanities', sourceUrl: 'https://www.rpi.edu/academics' },
@@ -907,6 +958,7 @@ const SEEDS: MetroSeed[] = [
       { url: 'https://undergrad.admissions.rpi.edu/apply/international-applicants', label: 'International Applicants — RPI Undergraduate Admissions', readOn: '2026-11-29' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
   },
 ];
 

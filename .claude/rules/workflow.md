@@ -51,7 +51,7 @@ globs: "**/*.{ts,tsx,js,jsx}"
 
 ## SEO & Monetization (BINDING — constitution §13)
 - Every page: `generateMetadata()` (title, description, self-referential canonical — **no hreflang; single-language English site**), `generateStaticParams()` for `[slug]` routes, appropriate structured data, sitemap entry, and internal links (no orphans).
-- **Google Ads/AdSense-ready but off until approved**: keep `public/ads.txt` and reserved ad slots; do not render ads or add trackers until the account is approved and `/privacy` is updated. Ads never degrade content quality, speed, accessibility, or obscure content — content always outranks monetization.
+- **Google AdSense is approved and live (2 Dec 2026)**: keep `public/ads.txt` and `components/AdsLoader.tsx` (no ads on account pages); add no new tracker without updating `/privacy` first. Ads never degrade content quality, speed, accessibility, or obscure content — content always outranks monetization.
 
 ## Multi-Jurisdiction Legal Compliance (BINDING — constitution §14 — EVERY country, EVERY new unit)
 - **Legal compliance is NOT USA-only.** The laws of **each destination** we cover (USA, UK & Ireland, Canada, Europe, Australia & New Zealand, India, and any new region) apply to the content we publish about it, plus the laws protecting our audience there. Enforce this for ALL existing content and EVERY new content unit, in every language, on every page.

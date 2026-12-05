@@ -141,9 +141,9 @@ export default function RegionSwitcher() {
           Ireland", 171px at 600 14px Inter) — the figure is what actually RENDERS,
           which is smaller than the cap because the pill shrinks before the menu does:
 
-            < 390px   name hidden, flag identifies the destination
-            390px     max-w-6rem     renders ~80px  ("United Ki…")
-            430px     max-w-8.5rem   renders ~116px
+            < 640px   name hidden. At 390px a 6rem cap rendered "U…" on an
+                      iPhone 14, which does not name the destination. The flag does.
+            sm        max-w-8.5rem   the name can truncate, but it is no longer one letter
             xl        max-w-12rem    full 171px name
 
           Two traps. A BIGGER cap can push the menu off screen while showing LESS
@@ -153,7 +153,7 @@ export default function RegionSwitcher() {
           "United Kingdom & Ireland" render as "United…" — they only diverge above
           that. Re-measure before changing either the caps or the wordmark size.
         */}
-        <span className="hidden min-w-0 truncate min-[390px]:inline min-[390px]:max-w-[6rem] min-[430px]:max-w-[8.5rem] xl:max-w-[12rem]">
+        <span className="hidden min-w-0 truncate sm:inline sm:max-w-[8.5rem] xl:max-w-[12rem]">
           {active?.displayName ?? 'Choose destination'}
         </span>
         <ChevronDown

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { AlertTriangle } from 'lucide-react';
 import { IMAGE_COPY } from '@/lib/image-policy';
 import { readableParagraphs } from '@/lib/readable';
@@ -97,9 +97,9 @@ export default function DisclaimerPage() {
           To the fullest extent permitted by law, GlobalStudyBoard accepts no liability for any loss
           or inconvenience resulting from reliance on information published here. Your use of the site
           is entirely at your own risk. See also our{' '}
-          <Link href="/terms" className="text-forest-700 hover:text-forest-800 underline">
+          <IntentLink href="/terms" className="text-forest-700 hover:text-forest-800 underline">
             Terms of Use
-          </Link>
+          </IntentLink>
           .
         </p>
       </Section>

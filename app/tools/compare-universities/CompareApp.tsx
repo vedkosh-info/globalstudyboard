@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useId, useMemo, useRef, useState, type FormEvent } from 'react';
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { ArrowDownWideNarrow, ChevronDown, ChevronLeft, ChevronRight, Download, ExternalLink, Plus, RotateCw, Search, Trash2, X } from 'lucide-react';
 import ReportView from '@/components/tools/ReportView';
 import { saveBlob } from '@/lib/download-file';
@@ -1526,9 +1526,9 @@ function SetView({
                         <span className="block">{e.name}</span>
                         <span className="mt-1.5 flex flex-wrap items-center gap-2">
                           {e.college_slug && (
-                            <Link href={`/colleges/${e.college_slug}`} className="text-xs font-semibold text-forest-700 underline underline-offset-2 hover:text-forest-800">
+                            <IntentLink href={`/colleges/${e.college_slug}`} className="text-xs font-semibold text-forest-700 underline underline-offset-2 hover:text-forest-800">
                               View full profile
-                            </Link>
+                            </IntentLink>
                           )}
                           <button type="button" onClick={() => removeEntry(e.id)} className={`${ICON_BTN} h-8 w-8`} aria-label={`Remove ${e.name} from this comparison`}>
                             <Trash2 className="h-4 w-4" aria-hidden="true" />

@@ -115,7 +115,18 @@ alter table public.test_scores add constraint test_scores_exam_slug_check check 
     'uceed', 'ceed', 'xat', 'snap', 'niftee', 'jipmat', 'aiapget', 'jest',
     'dat', 'oat', 'fe-exam', 'usmle', 'clep', 'praxis',
     'tara', 'scottish-highers', 'fe-1', 'nmc-toc', 'gdc-ore',
-    'cael', 'tef-canada', 'dat-canada', 'mccqe', 'nac-osce', 'pebc-qe'
+    'cael', 'tef-canada', 'dat-canada', 'mccqe', 'nac-osce', 'pebc-qe',
+    'tolc', 'cent-s', 'cils', 'celi', 'dele', 'siele',
+    'isat', 'stat', 'lantite', 'amc-mcq',
+    'tocfl', 'muet', 'singapore-a-level',
+    'pet-israel', 'unt-kazakhstan',
+    'ini-cet', 'iiser-iat', 'nimcet', 'cmat', 'ncet', 'gat-b', 'icar-aieea-pg', 'mat', 'tancet', 'slat',
+    'cambridge-c1-advanced', 'oet', 'toeic', 'pce-unedasiss', 'osd', 'csat-suneung',
+    'nclex-rn', 'ube', 'mpre', 'comlex-usa',
+    'amirnet', 'yaelnet', 'mitam', 'dhp-qatar', 'ct-kazakhstan',
+    'ncea-ue', 'amc-clinical', 'tisus', 'yki-finland', 'tef-etudes',
+    'imat', 'delf-dalf', 'dsh', 'enem', 'irish-leaving-certificate',
+    'atar', 'cambridge-b2-first', 'cambridge-c2-proficiency', 'ged', 'accuplacer'
   ));
 
 alter table public.test_scores enable row level security;

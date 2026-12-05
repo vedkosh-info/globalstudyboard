@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { useEffect } from 'react';
 import { CHUNK_FAILED_HELP, ReloadPageButton } from '@/components/tools/ToolStates';
 import { settleHandOffs } from '@/components/tools/useDestinationHint';
@@ -36,9 +36,9 @@ export default function ToolsError() {
         <p className="m-0 mt-2 text-base leading-relaxed text-stone-700">{CHUNK_FAILED_HELP}</p>
         <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
           <ReloadPageButton />
-          <Link href="/tools" className="text-sm font-semibold text-forest-700 underline underline-offset-2 hover:text-forest-800">
+          <IntentLink href="/tools" className="text-sm font-semibold text-forest-700 underline underline-offset-2 hover:text-forest-800">
             See all tools
-          </Link>
+          </IntentLink>
         </div>
       </div>
     </div>

@@ -1,9 +1,9 @@
 # GlobalStudyBoard — Accounts (login + user management): owner runbook
 
-**Production schema update — 29 October 2026:** migration
+**Production schema update — 29 October 2026 (plus 2 December 2026 `0006` catalogue sync note):** migration
 `0008_scholarship_tracker.sql` was applied in the authenticated SQL Editor to
 `globalstudyboard` (`xrfcxocqqshfilseojau`). Both tables and all three RPCs resolve
-in SQL and the live REST schema. A rollback-only live test passed own-row RLS,
+in SQL and the live REST schema. **On the next production deploy (Wave 3C / Wave 4C exam additions), re-run `supabase/migrations/0006_test_scores.sql` in the authenticated Supabase SQL Editor as `postgres` under `contact@globalstudyboard.com` so the named `test_scores_exam_slug_check` constraint updates to the current exam catalogue (`check-tools.ts` + local `PGlite` verified idempotent re-application).** A rollback-only live test passed own-row RLS,
 anonymous-write revocation, creation/default checklist, retry preservation,
 stale-edit refusal, duplicate-safe funding, cross-account isolation and
 password-session refusal. All synthetic test data was rolled back. Existing
@@ -223,6 +223,10 @@ URLs), and the Supabase host can be replaced by a custom auth domain (Supabase p
   means the OAuth client is misconfigured (the site logs only a fixed reason per failure).
 - Retention: a `pg_cron` job (`gsb-purge-admin-actions`, 03:17 UTC daily, migration 0002) purges
   `admin_actions` rows older than 12 months; opening the console also triggers the same purge.
+  A second job (`gsb-purge-inactive-tool-data`, 03:27 UTC daily, migration 0009) deletes every
+  tool record and saved page of an account with no activity for 12 months (no sign-in, session
+  refresh or saved change). It keeps the account itself. `/privacy`, `/delete-account`, `/account`
+  and each tool page say so; keep them in step if the period changes.
   Check it is still scheduled after any Supabase plan/region change:
   `select jobname, active from cron.job where jobname like 'gsb-%';`
 - Provider security logs (Auth → Logs) are retained by Supabase under the plan's log retention

@@ -41,7 +41,7 @@ export const FIELD_META: Record<Specialization, FieldMeta> = {
     summary:
       'Universities and institutes of technology whose official academic structure includes a faculty, school or college of engineering, applied science or technology.',
     examDomains: ['engineering'],
-    explicitExamSlugs: ['esat', 'tara', 'fe-exam', 'jee-main', 'jee-advanced', 'gate', 'bitsat', 'viteee', 'mht-cet', 'kcet', 'wbjee', 'comedk-uget', 'eju', 'testas', 'sat', 'act', 'gre'],
+    explicitExamSlugs: ['esat', 'tara', 'fe-exam', 'tolc', 'cent-s', 'pet-israel', 'unt-kazakhstan', 'jee-main', 'jee-advanced', 'gate', 'bitsat', 'viteee', 'mht-cet', 'kcet', 'wbjee', 'comedk-uget', 'eju', 'testas', 'sat', 'act', 'gre'],
     guideTerms: ['engineering', 'btech', 'mtech', 'stem', 'iit', 'nit', 'jee', 'gate'],
   },
   computing: {
@@ -51,7 +51,7 @@ export const FIELD_META: Record<Specialization, FieldMeta> = {
     summary:
       'Institutions with a dedicated faculty, school, college or division of computer science, computing, informatics, data science or information systems.',
     examDomains: ['engineering'],
-    explicitExamSlugs: ['tmua', 'esat', 'tara', 'jee-main', 'jee-advanced', 'gate', 'bitsat', 'sat', 'act', 'gre', 'cuet-ug'],
+    explicitExamSlugs: ['tmua', 'esat', 'tara', 'tolc', 'cent-s', 'jee-main', 'jee-advanced', 'gate', 'bitsat', 'sat', 'act', 'gre', 'cuet-ug'],
     guideTerms: ['computer science', 'computing', 'data science', 'informatics', 'software', 'ai ', 'artificial intelligence'],
   },
   'natural-sciences': {
@@ -61,7 +61,7 @@ export const FIELD_META: Record<Specialization, FieldMeta> = {
     summary:
       'Universities organised with a faculty, school or college of natural, physical, chemical, biological or life sciences.',
     examDomains: ['science'],
-    explicitExamSlugs: ['esat', 'iit-jam', 'jest', 'cuet-ug', 'cuet-pg', 'csir-net', 'gate', 'eju', 'testas', 'ap-exams', 'a-levels', 'scottish-highers', 'international-baccalaureate', 'gre'],
+    explicitExamSlugs: ['esat', 'tolc', 'cent-s', 'iit-jam', 'jest', 'cuet-ug', 'cuet-pg', 'csir-net', 'gate', 'eju', 'testas', 'ap-exams', 'a-levels', 'singapore-a-level', 'scottish-highers', 'international-baccalaureate', 'gre'],
     guideTerms: ['science', 'physics', 'chemistry', 'biology', 'bsc', 'msc', 'iisc', 'jam'],
   },
   mathematics: {
@@ -81,7 +81,7 @@ export const FIELD_META: Record<Specialization, FieldMeta> = {
     summary:
       'Universities and specialist medical schools whose official structure includes a faculty or school of medicine, dentistry, pharmacy, nursing, public health or allied health sciences.',
     examDomains: ['medicine'],
-    explicitExamSlugs: ['neet-ug', 'neet-pg', 'aiapget', 'mcat', 'dat', 'dat-canada', 'oat', 'usmle', 'mccqe', 'nac-osce', 'pebc-qe', 'ucat', 'ucat-anz', 'gamsat', 'hpat', 'nmc-toc', 'gdc-ore', 'casper', 'nmat-philippines'],
+    explicitExamSlugs: ['neet-ug', 'neet-pg', 'aiapget', 'mcat', 'dat', 'dat-canada', 'oat', 'usmle', 'mccqe', 'nac-osce', 'pebc-qe', 'ucat', 'ucat-anz', 'gamsat', 'isat', 'amc-mcq', 'hpat', 'nmc-toc', 'gdc-ore', 'casper', 'nmat-philippines'],
     guideTerms: ['medicine', 'mbbs', 'medical', 'dentistry', 'dental', 'nursing', 'pharmacy', 'public health', 'neet', 'mcat', 'ucat', 'aiims'],
   },
   business: {
@@ -91,7 +91,7 @@ export const FIELD_META: Record<Specialization, FieldMeta> = {
     summary:
       'Universities and graduate management institutes with an official school, faculty or college of business, management, commerce, finance or economics-and-business.',
     examDomains: ['management'],
-    explicitExamSlugs: ['gmat', 'gre', 'cat', 'xat', 'snap', 'ipmat', 'jipmat', 'cuet-ug', 'cuet-pg', 'tmua', 'tara', 'sat', 'act'],
+    explicitExamSlugs: ['gmat', 'gre', 'tolc', 'cent-s', 'cat', 'xat', 'snap', 'ipmat', 'jipmat', 'cuet-ug', 'cuet-pg', 'tmua', 'tara', 'sat', 'act'],
     guideTerms: ['mba', 'business', 'management', 'finance', 'commerce', 'iim', 'cat ', 'gmat'],
   },
   law: {
@@ -121,7 +121,7 @@ export const FIELD_META: Record<Specialization, FieldMeta> = {
     summary:
       'Universities and liberal arts colleges with a faculty, school or college of arts, humanities, letters, languages, history, philosophy or fine and performing arts.',
     examDomains: ['language'],
-    explicitExamSlugs: ['cuet-ug', 'cuet-pg', 'ugc-net', 'tara', 'sat', 'act', 'a-levels', 'scottish-highers', 'international-baccalaureate', 'hkdse', 'ielts', 'toefl', 'cael', 'tef-canada', 'jlpt', 'topik', 'hsk', 'torfl', 'testdaf'],
+    explicitExamSlugs: ['cuet-ug', 'cuet-pg', 'ugc-net', 'tara', 'tolc', 'sat', 'act', 'a-levels', 'singapore-a-level', 'scottish-highers', 'international-baccalaureate', 'hkdse', 'ielts', 'toefl', 'cael', 'tef-canada', 'cils', 'celi', 'dele', 'siele', 'jlpt', 'topik', 'hsk', 'tocfl', 'muet', 'torfl', 'testdaf'],
     guideTerms: ['liberal arts', 'humanities', 'arts', 'languages', 'literature', 'history'],
   },
   'architecture-design': {
@@ -141,7 +141,7 @@ export const FIELD_META: Record<Specialization, FieldMeta> = {
     summary:
       'Universities with an official faculty, school or college of education, teacher training, pedagogy or educational studies.',
     examDomains: [],
-    explicitExamSlugs: ['ctet', 'praxis', 'ugc-net', 'cuet-ug', 'cuet-pg', 'casper', 'gre', 'ielts', 'toefl', 'cael', 'tef-canada'],
+    explicitExamSlugs: ['ctet', 'praxis', 'lantite', 'stat', 'ugc-net', 'cuet-ug', 'cuet-pg', 'casper', 'gre', 'ielts', 'toefl', 'cael', 'tef-canada'],
     guideTerms: ['education', 'teaching', 'teacher', 'ctet', 'b.ed'],
   },
   'agriculture-environment': {

@@ -1,8 +1,8 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import Link from 'next/link';
 import { ArrowLeft, Check, ClipboardPlus } from 'lucide-react';
+import IntentLink from '@/components/IntentLink';
 import ReportView from '@/components/tools/ReportView';
 import ToolLink from '@/components/tools/ToolLink';
 import { evaluateCheck, evidenceCurrent, nextActions, publishedWays, type BandInput, type CheckAnswer, type CheckProgramme } from '@/lib/application-check';
@@ -125,7 +125,7 @@ export default function ProgrammeResult({ programme, userId, onChange }: { progr
       <p className="m-0 text-sm font-semibold text-forest-700">{programme.university}</p>
       <h2 ref={heading} tabIndex={-1} className="mb-0 mt-1 font-display text-2xl font-bold tracking-editorial text-ink focus:outline-none sm:text-3xl">{programme.name}</h2>
       <p className="mb-0 mt-3 max-w-prose text-base leading-relaxed text-stone-700">{programme.scope}</p>
-      <p className="mb-0 mt-3 text-sm"><OfficialSource url={programme.officialUrl} label="Programme’s official page" /><span className="mx-2 text-stone-400" aria-hidden="true">·</span><Link className={LINK} href={'/colleges/' + programme.collegeSlug}>University profile</Link></p>
+      <p className="mb-0 mt-3 text-sm"><OfficialSource url={programme.officialUrl} label="Programme’s official page" /><span className="mx-2 text-stone-400" aria-hidden="true">·</span><IntentLink className={LINK} href={'/colleges/' + programme.collegeSlug}>University profile</IntentLink></p>
     </div>
     {!current ? <div className="rounded-2xl border border-terracotta-200 bg-terracotta-50 p-5" role="status">
       <h3 className="m-0 text-lg font-semibold text-ink">This check needs a fresh review</h3>

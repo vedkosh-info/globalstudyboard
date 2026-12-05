@@ -45,6 +45,14 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://www.nzscholarships.govt.nz/',
     sourceReviewed: '2026-11-29',
   },
+  {
+    slug: 'new-zealand-studylink-student-allowance-and-loan-explained',
+    name: 'StudyLink Student Allowance (New Zealand)',
+    provider: 'Ministry of Social Development — StudyLink (New Zealand)',
+    region: 'australia-nz',
+    officialUrl: 'https://www.studylink.govt.nz/products/a-z-products/student-allowance/index.html',
+    sourceReviewed: '2026-12-01',
+  },
 
   // ── Canada ────────────────────────────────────────────────────────────────
   {
@@ -169,6 +177,38 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://www.moe.gov.sg/financial-matters/tuition-grant-scheme',
     sourceReviewed: '2026-11-29',
   },
+  {
+    slug: 'singapore-international-graduate-award-singa-guide',
+    name: 'Singapore International Graduate Award (SINGA)',
+    provider: 'Agency for Science, Technology and Research (A*STAR), Singapore',
+    region: 'east-southeast-asia',
+    officialUrl: 'https://www.a-star.edu.sg/scholarships',
+    sourceReviewed: '2026-12-02',
+  },
+  {
+    slug: 'huayu-enrichment-scholarship-guide',
+    name: 'Huayu Enrichment Scholarship (HES)',
+    provider: 'Ministry of Education, Taiwan',
+    region: 'east-southeast-asia',
+    officialUrl: 'https://english.moe.gov.tw/cp-24-24284-3ea37-1.html',
+    sourceReviewed: '2026-12-02',
+  },
+  {
+    slug: 'schwarzman-scholars-and-yenching-academy-china-guide',
+    name: 'Schwarzman Scholars',
+    provider: 'Schwarzman Scholars — Tsinghua University',
+    region: 'east-southeast-asia',
+    officialUrl: 'https://www.schwarzmanscholars.org/admissions/',
+    sourceReviewed: '2026-12-02',
+  },
+  {
+    slug: 'taiwan-moe-and-icdf-scholarships-guide',
+    name: 'TaiwanICDF International Higher Education Scholarship Program',
+    provider: 'International Cooperation and Development Fund (TaiwanICDF)',
+    region: 'east-southeast-asia',
+    officialUrl: 'https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2',
+    sourceReviewed: '2026-12-02',
+  },
 
   // ── Europe ────────────────────────────────────────────────────────────────
   {
@@ -243,6 +283,54 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://investyourtalentapplication.esteri.it/SitoIYT/EN/invest-your-talent-in-italy',
     sourceReviewed: '2026-11-29',
   },
+  {
+    slug: 'belgium-master-mind-and-ares-government-scholarships-guide',
+    name: 'Flanders Master Mind Scholarship',
+    provider: 'Flemish Ministry of Education and Training',
+    region: 'europe',
+    officialUrl: 'https://www.studyinflanders.be/scholarships/master-mind-scholarships',
+    sourceReviewed: '2026-12-01',
+  },
+  {
+    slug: 'crous-bcs-student-social-criteria-grants-france',
+    name: 'CROUS Higher Education Scholarship on Social Criteria (BCS)',
+    provider: 'CROUS / Ministère de l’Enseignement supérieur (France)',
+    region: 'europe',
+    officialUrl: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=en',
+    sourceReviewed: '2026-12-01',
+  },
+  {
+    slug: 'bafoeg-german-federal-student-aid-grants-and-loans',
+    name: 'BAföG (German Federal Student Grants & Loans)',
+    provider: 'Bundesministerium für Bildung und Forschung (BMBF, Germany)',
+    region: 'europe',
+    officialUrl: 'https://www.xn--bafg-7qa.de/bafoeg/de/das-bafoeg-alle-infos-auf-einen-blick/das-bafoeg-alle-infos-auf-einen-blick_node.html',
+    sourceReviewed: '2026-12-01',
+  },
+  {
+    slug: 'nordic-domestic-student-aid-kela-finland-and-lanekassen-norway',
+    name: 'Kela Study Grant for Higher Education (Finland)',
+    provider: 'Social Insurance Institution of Finland (Kela)',
+    region: 'europe',
+    officialUrl: 'https://www.kela.fi/study-grant-higher-education',
+    sourceReviewed: '2026-12-02',
+  },
+  {
+    slug: 'eu-and-domestic-student-finance-duo-su-and-csn-explained',
+    name: 'DUO Student Finance (Studiefinanciering — Netherlands)',
+    provider: 'Dienst Uitvoering Onderwijs (DUO) — Ministry of Education, Culture and Science, Netherlands',
+    region: 'europe',
+    officialUrl: 'https://duo.nl/particulier/student-finance/',
+    sourceReviewed: '2026-12-02',
+  },
+  {
+    slug: 'italian-government-scholarships-and-university-funding-guide',
+    name: 'MAECI Grants for Foreign and Italian Citizens Living Abroad',
+    provider: 'Ministry of Foreign Affairs and International Cooperation (MAECI), Italy',
+    region: 'europe',
+    officialUrl: 'https://www.esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/borsestudio_stranieri/',
+    sourceReviewed: '2026-12-02',
+  },
 
   // ── India ─────────────────────────────────────────────────────────────────
   {
@@ -260,6 +348,15 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     region: 'india',
     officialUrl: 'https://a2ascholarships.iccr.gov.in/',
     sourceReviewed: '2026-11-29',
+  },
+  {
+    slug: 'education-loan-without-collateral-guide',
+    name: 'PM-Vidyalaxmi Scheme',
+    provider: 'Department of Higher Education — Ministry of Education, Government of India',
+    region: 'india',
+    // Dedicated Government of India portal for the PM-Vidyalaxmi scheme.
+    officialUrl: 'https://pmvidyalaxmi.co.in/',
+    sourceReviewed: '2026-12-02',
   },
 
   // ── Middle East ───────────────────────────────────────────────────────────
@@ -395,6 +492,30 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     region: 'uk-ireland',
     officialUrl: 'https://www.marshallscholarship.org/apply/eligibility/',
     sourceReviewed: '2026-11-30',
+  },
+  {
+    slug: 'research-ireland-empower-postgraduate-funding-guide',
+    name: 'Research Ireland Empower Programme',
+    provider: 'Taighde Éireann – Research Ireland',
+    region: 'uk-ireland',
+    officialUrl: 'https://www.researchireland.ie/funding/empower/',
+    sourceReviewed: '2026-12-02',
+  },
+  {
+    slug: 'inlaks-shivdasani-scholarship-guide',
+    name: 'Inlaks Scholarship',
+    provider: 'Inlaks Shivdasani Foundation',
+    region: 'uk-ireland',
+    officialUrl: 'https://inlaksfoundation.org/opportunities/scholarship/',
+    sourceReviewed: '2026-12-02',
+  },
+  {
+    slug: 'postgraduate-masters-loans-for-uk-and-ireland-study',
+    name: 'UK Postgraduate Master’s Loan (Student Finance England)',
+    provider: 'UK Government — Student Loans Company',
+    region: 'uk-ireland',
+    officialUrl: 'https://www.gov.uk/masters-loan',
+    sourceReviewed: '2026-12-02',
   },
 
   // ── United States ─────────────────────────────────────────────────────────

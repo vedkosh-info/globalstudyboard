@@ -9,14 +9,22 @@ import {
 import { USA_BATCH } from './colleges/batches/usa';
 import { INDIA_BATCH } from './colleges/batches/india';
 import { INDIA_STATE_COVERAGE_BATCH } from './colleges/batches/india-state-coverage';
+import { INDIA_INI_WAVE2_BATCH } from './colleges/batches/india-ini-wave2';
+import { INDIA_AIIMS_NLU_STATES_WAVE2_BATCH } from './colleges/batches/india-aiims-nlu-states-wave2';
 import { AUSTRALIA_NZ_BATCH } from './colleges/batches/australia-nz';
+import { ANZ_EXPANSION_BATCH } from './colleges/batches/anz-expansion';
 import { UK_IRELAND_BATCH } from './colleges/batches/uk-ireland';
 import { EUROPE_BATCH } from './colleges/batches/europe';
 import { EUROPE_PLACES_BATCH } from './colleges/batches/europe-places';
+import { EUROPE_METRO_EXPANSION_BATCH } from './colleges/batches/europe-metro-expansion';
 import { EAST_SOUTHEAST_ASIA_BATCH } from './colleges/batches/east-southeast-asia';
+import { ASIA_METRO_EXPANSION_BATCH } from './colleges/batches/asia-metro-expansion';
 import { CANADA_BATCH } from './colleges/batches/canada';
 import { MIDDLE_EAST_BATCH } from './colleges/batches/middle-east';
 import { RUSSIA_BATCH } from './colleges/batches/russia';
+import { applyWave4BExamEnrichments } from './colleges/batches/wave4b-exam-enrichment';
+import { applyWave5CExamEnrichments } from './colleges/batches/wave5c-exam-enrichment';
+import { applyWave6AExamNormalization } from './colleges/batches/wave6a-exam-normalization';
 
 export type {
   CollegeCategory,
@@ -6869,19 +6877,116 @@ const LEGACY_COLLEGES: College[] = [
     id: 'universidad-complutense',
     slug: 'complutense-university-of-madrid',
     nameEn: 'Complutense University of Madrid',
-    type: 'research-university',
+    type: 'public-university',
+    category: 'public-research-university',
     region: 'europe',
     country: 'spain',
     city: 'Madrid',
-    established: 1293,
-    admissionExams: ['DELE (Spanish) / IELTS / TOEFL'],
-    applicationPlatform: 'UNEDasiss / direct',
+    established: 1499,
+    admissionExams: [
+      'PAU / EvAU (Selectividad)',
+      'UNED Official Credential (foreign secondary systems)',
+    ],
     programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.ucm.es',
+    englishTaught: false,
+    instructionNote: {
+      text: 'Spanish is the primary language of instruction; Complutense also offers courses taught in languages other than Spanish and international combined and Erasmus Mundus degree programmes.',
+      sourceUrl: 'https://www.ucm.es/english/study-with-us',
+    },
+    websiteUrl: 'https://www.ucm.es/english',
     descriptionEn:
-      'Public research university in Madrid, Spain, with historical origins dating to 1293. Most programmes are taught in Spanish, alongside selected master\'s and bilingual tracks taught in English.',
-    courses: ['Law', 'Medicine', 'Economics', 'Communication'],
+      'Complutense University of Madrid is a public research university in Madrid, Spain, established in 1499.',
+    courses: [],
+    organisation: [
+      { name: 'Fine Arts', specialization: 'arts-humanities', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Biological Science', specialization: 'natural-sciences', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Chemical Science', specialization: 'natural-sciences', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Commerce and Tourism', specialization: 'business', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Computer Science and Engineering', specialization: 'computing', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Dentistry', specialization: 'medicine-health', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Economics and Business Administration', specialization: 'business', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Education – Teaching and Learning Centre', specialization: 'education', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Geography and History', specialization: 'arts-humanities', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Geological Science', specialization: 'natural-sciences', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Language Studies', specialization: 'arts-humanities', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Law', specialization: 'law', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Library Science', specialization: 'social-sciences', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Mathematical Science', specialization: 'mathematics', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Media & Communication Science', specialization: 'media-communication', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Medicine', specialization: 'medicine-health', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Nursing, Physiotherapy and Podiatry', specialization: 'medicine-health', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Optics and Optometry', specialization: 'medicine-health', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Pharmacy', specialization: 'medicine-health', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Philosophy', specialization: 'arts-humanities', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Physical Science', specialization: 'natural-sciences', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Political and Social Science', specialization: 'social-sciences', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Psychology', specialization: 'social-sciences', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Social Work', specialization: 'social-sciences', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Statistical Studies', specialization: 'mathematics', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+      { name: 'Veterinary Medicine', specialization: 'medicine-health', sourceUrl: 'https://www.ucm.es/english/faculties-departments-faculties' },
+    ],
+    applyLines: [
+      {
+        audience: 'domestic',
+        level: 'undergraduate',
+        text: 'Domestic undergraduate applicants apply through the Madrid public-university pre-enrolment process using PAU/EvAU (Selectividad), Formación Profesional, or other Spanish statutory access routes.',
+        sourceUrl: 'https://www.ucm.es/admision-a-grado',
+        readOn: '2026-12-01',
+      },
+      {
+        audience: 'international',
+        level: 'undergraduate',
+        text: 'Applicants from foreign secondary systems obtain Spanish Ministry of Education recognition or an official UNED credential and submit attested transcripts and identity documents to the UCM Admission Department.',
+        sourceUrl:
+          'https://www.ucm.es/english/eu-students-and-non-eu-international-students-from-coutnries-with-bilateral-agreement-with-spain',
+        readOn: '2026-12-01',
+      },
+      {
+        audience: 'international',
+        level: 'postgraduate',
+        text: 'Master’s and doctoral applicants hold an EHEA bachelor’s or master’s degree (including at least 300 ECTS with 60 master’s ECTS for PhD entry) or pass UCM equivalence verification of a non-EHEA degree.',
+        sourceUrl: 'https://www.ucm.es/english/pg-entry-requirements',
+        readOn: '2026-12-01',
+      },
+    ],
+    sources: [
+      {
+        url: 'https://www.ucm.es/english/History',
+        label: 'UCM History (founded 13 April 1499) — Complutense University of Madrid',
+        readOn: '2026-12-01',
+      },
+      {
+        url: 'https://www.ucm.es/english/faculties-departments-faculties',
+        label: 'Faculties — Complutense University of Madrid',
+        readOn: '2026-12-01',
+      },
+      {
+        url: 'https://www.ucm.es/english/study-with-us',
+        label: 'Study with Us — Complutense University of Madrid',
+        readOn: '2026-12-01',
+      },
+      {
+        url: 'https://www.ucm.es/english/international-degree-programmes',
+        label: 'International Degree Programmes — Complutense University of Madrid',
+        readOn: '2026-12-01',
+      },
+      {
+        url: 'https://www.ucm.es/admision-a-grado',
+        label: 'Admisión a Grado Universitario — Universidad Complutense de Madrid',
+        readOn: '2026-12-01',
+      },
+      {
+        url: 'https://www.ucm.es/english/eu-students-and-non-eu-international-students-from-coutnries-with-bilateral-agreement-with-spain',
+        label: 'Foreign Educational Systems (Undergraduate Entry) — Complutense University of Madrid',
+        readOn: '2026-12-01',
+      },
+      {
+        url: 'https://www.ucm.es/english/pg-entry-requirements',
+        label: 'Postgraduate Entry Requirements — Complutense University of Madrid',
+        readOn: '2026-12-01',
+      },
+    ],
+    lastVerified: '2026-12-01',
   },
   {
     id: 'aarhus',
@@ -9079,18 +9184,90 @@ const LEGACY_COLLEGES: College[] = [
     slug: 'qatar-university',
     nameEn: 'Qatar University',
     type: 'public-university',
+    category: 'public-research-university',
     region: 'middle-east',
     country: 'qatar',
     city: 'Doha',
-    established: 1973,
-    admissionExams: ['SAT / IELTS / TOEFL'],
-    applicationPlatform: 'Direct via QU',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.qu.edu.qa',
+    established: 1977,
+    admissionExams: [
+      'IELTS Academic / TOEFL iBT / ACCUPLACER ESL (English-track colleges)',
+      'SAT / ACT / QU-Placer Math Test (STEM & Health Cluster colleges)',
+    ],
+    programLevels: ['bachelors', 'masters', 'phd', 'professional'],
+    englishTaught: false,
+    instructionNote: {
+      text: 'Instruction at Qatar University varies by college and track: Engineering, Science tracks, Secondary Mathematics/Science Education, and the Health Cluster colleges require English and Mathematics competency (or the Foundation Program where eligible), alongside Arabic-medium tracks in other colleges.',
+      sourceUrl: 'https://www.qu.edu.qa/en-us/testing-center/rules',
+    },
+    websiteUrl: 'https://www.qu.edu.qa/en-us',
     descriptionEn:
-      'Qatar\'s national university with the country\'s largest student body. Most undergraduate programs in English (engineering, business, medicine, computing), with some humanities programs in Arabic.',
-    courses: ['Engineering', 'Business', 'Medicine', 'Computer Science'],
+      'Qatar University is a public research university in Doha, Qatar, established in 1977.',
+    courses: [],
+    organisation: [
+      { name: 'College of Education', specialization: 'education', sourceUrl: 'https://www.qu.edu.qa/en-us/colleges' },
+      { name: 'College of Engineering', specialization: 'engineering', sourceUrl: 'https://www.qu.edu.qa/en-us/colleges' },
+      { name: 'College of Business and Economics', specialization: 'business', sourceUrl: 'https://www.qu.edu.qa/en-us/colleges' },
+      { name: 'College of Arts and Sciences', specialization: 'natural-sciences', sourceUrl: 'https://www.qu.edu.qa/en-us/colleges' },
+      { name: 'College of Law', specialization: 'law', sourceUrl: 'https://www.qu.edu.qa/en-us/colleges' },
+      { name: 'College of Pharmacy', specialization: 'medicine-health', sourceUrl: 'https://www.qu.edu.qa/en-us/colleges' },
+      { name: 'College of Medicine', specialization: 'medicine-health', sourceUrl: 'https://www.qu.edu.qa/en-us/colleges' },
+      { name: 'College of Health Sciences', specialization: 'medicine-health', sourceUrl: 'https://www.qu.edu.qa/en-us/colleges' },
+      { name: 'College of Dental Medicine', specialization: 'medicine-health', sourceUrl: 'https://www.qu.edu.qa/en-us/colleges' },
+      { name: 'College of Nursing', specialization: 'medicine-health', sourceUrl: 'https://www.qu.edu.qa/en-us/colleges' },
+      { name: 'College of Sport Sciences', specialization: 'medicine-health', sourceUrl: 'https://www.qu.edu.qa/en-us/colleges' },
+    ],
+    applyLines: [
+      {
+        audience: 'domestic',
+        level: 'undergraduate',
+        text: 'Qatari and resident first-year applicants apply online through Qatar University with a certified Qatari Secondary School Certificate or recognised private/international high school credentials, plus Foundation Program placement or competency test scores where required.',
+        sourceUrl:
+          'https://www.qu.edu.qa/en-us/students/admission/undergraduate/admission-requirements',
+        readOn: '2026-12-01',
+      },
+      {
+        audience: 'international',
+        level: 'undergraduate',
+        text: 'Applicants from outside Qatar submit an online application, passport copy, and certified 12-year secondary transcripts; non-Qatari applicants to Health Cluster colleges must meet IELTS/TOEFL iBT and SAT/ACT/QU-Placer Math thresholds at application.',
+        sourceUrl: 'https://www.qu.edu.qa/en-us/testing-center/rules',
+        readOn: '2026-12-01',
+      },
+      {
+        audience: 'international',
+        level: 'postgraduate',
+        text: 'Certificate, master’s, PharmD, and doctoral applicants apply online through Graduate Admissions with certified university transcripts and programme-specific competency test scores.',
+        sourceUrl: 'https://www.qu.edu.qa/en-us/students/admission/graduate',
+        readOn: '2026-12-01',
+      },
+    ],
+    sources: [
+      {
+        url: 'https://www.qu.edu.qa/en-us/about',
+        label: 'About Us (inception 1977) — Qatar University',
+        readOn: '2026-12-01',
+      },
+      {
+        url: 'https://www.qu.edu.qa/en-us/colleges',
+        label: 'Our Colleges — Qatar University',
+        readOn: '2026-12-01',
+      },
+      {
+        url: 'https://www.qu.edu.qa/en-us/students/admission/undergraduate/admission-requirements',
+        label: 'Undergraduate Admission Requirements — Qatar University',
+        readOn: '2026-12-01',
+      },
+      {
+        url: 'https://www.qu.edu.qa/en-us/testing-center/rules',
+        label: 'Exemption and Placement Rules — Qatar University Testing Center',
+        readOn: '2026-12-01',
+      },
+      {
+        url: 'https://www.qu.edu.qa/en-us/students/admission/graduate',
+        label: 'Graduate Admissions — Qatar University',
+        readOn: '2026-12-01',
+      },
+    ],
+    lastVerified: '2026-12-01',
   },
   {
     id: 'technion',
@@ -11914,15 +12091,24 @@ export const COLLEGES: College[] = [
   ...USA_BATCH,
   ...INDIA_BATCH,
   ...INDIA_STATE_COVERAGE_BATCH,
+  ...INDIA_INI_WAVE2_BATCH,
+  ...INDIA_AIIMS_NLU_STATES_WAVE2_BATCH,
   ...AUSTRALIA_NZ_BATCH,
+  ...ANZ_EXPANSION_BATCH,
   ...UK_IRELAND_BATCH,
   ...EUROPE_BATCH,
   ...EUROPE_PLACES_BATCH,
+  ...EUROPE_METRO_EXPANSION_BATCH,
   ...EAST_SOUTHEAST_ASIA_BATCH,
+  ...ASIA_METRO_EXPANSION_BATCH,
   ...CANADA_BATCH,
   ...MIDDLE_EAST_BATCH,
   ...RUSSIA_BATCH,
-].map(withDerived);
+]
+  .map(applyWave4BExamEnrichments)
+  .map(applyWave5CExamEnrichments)
+  .map(applyWave6AExamNormalization)
+  .map(withDerived);
 
 /** Lookup helpers */
 export const COLLEGES_BY_TYPE = (type: CollegeType) =>

@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useId, useMemo, useRef, useState, type FormEvent } from 'react';
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { Check, ChevronDown, Download, ExternalLink, Pencil, Plus, Trash2, X } from 'lucide-react';
 import ReportView from '@/components/tools/ReportView';
 import { saveBlob } from '@/lib/download-file';
@@ -1201,9 +1201,9 @@ function FundsRuleCard({ region, country, rule }: { region: Region; country: str
           <ul className="m-0 mt-1 list-none space-y-1 p-0 text-sm">
             {rule.guides.map((gl) => (
               <li key={gl.slug}>
-                <Link href={`/guides/${gl.slug}`} className={LINK}>
+                <IntentLink href={`/guides/${gl.slug}`} className={LINK}>
                   {gl.title}
-                </Link>
+                </IntentLink>
               </li>
             ))}
           </ul>
@@ -1381,9 +1381,9 @@ function CategoryLinks({ category, region, forWork }: { category: CategoryDef; r
         </span>
       )}
       {category.guides?.map((gl) => (
-        <Link key={gl.slug} href={`/guides/${gl.slug}`} className={LINK}>
+        <IntentLink key={gl.slug} href={`/guides/${gl.slug}`} className={LINK}>
           {gl.title}
-        </Link>
+        </IntentLink>
       ))}
     </span>
   );

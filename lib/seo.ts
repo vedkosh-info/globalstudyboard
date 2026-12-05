@@ -101,14 +101,35 @@ export function ogImageFor(region: RegionSlug | 'global' | null | undefined): Og
 }
 
 /**
+ * Bing Webmaster flags a title longer than 70 characters ("Title too long").
+ * Cut on a word boundary and drop a dangling comma or dash. The page H1 keeps
+ * the full title; only the document title is fitted.
+ */
+function fitSearchTitle(title: string): string {
+  const clean = title.replace(/\s+/g, ' ').trim();
+  if (clean.length <= SEARCH_TITLE_LIMIT) return clean;
+  const room = clean.slice(0, SEARCH_TITLE_LIMIT + 1);
+  const space = room.lastIndexOf(' ');
+  const trimmed = (space >= 24 ? room.slice(0, space) : room.slice(0, SEARCH_TITLE_LIMIT))
+    .replace(/[\s,:;&|–—/-]+$/u, '')
+    .trim();
+  return trimmed.length > 0 ? trimmed : clean.slice(0, SEARCH_TITLE_LIMIT);
+}
+
+function asSearchTitle(title: string): Metadata['title'] {
+  const fitted = fitSearchTitle(title);
+  return fitted.length > TITLE_SUFFIX_BUDGET ? { absolute: fitted } : fitted;
+}
+
+/**
  * <title> value: the brand template for short titles, `{ absolute }` (no brand)
  * once the raw title would already fill the SERP width — every character of the
  * query-bearing title stays visible instead of being cut to make room for
- * " · GlobalStudyBoard".
+ * " · GlobalStudyBoard". Anything still over 70 characters is fitted to that limit.
  */
 export function seoTitle(title: string, path = ''): Metadata['title'] {
   const override = SEARCH_TITLE_OVERRIDES[path];
-  if (override) return { absolute: override };
+  if (override) return { absolute: fitSearchTitle(override) };
 
   if (title.length > SEARCH_TITLE_LIMIT) {
     // Keep the full university identity and destination. The editable page
@@ -121,7 +142,7 @@ export function seoTitle(title: string, path = ''): Metadata['title'] {
       );
       if (name !== title) {
         const withAdmissions = `${name}: Admissions`;
-        return { absolute: withAdmissions.length <= SEARCH_TITLE_LIMIT ? withAdmissions : name };
+        return asSearchTitle(withAdmissions.length <= SEARCH_TITLE_LIMIT ? withAdmissions : name);
       }
     }
 
@@ -134,15 +155,15 @@ export function seoTitle(title: string, path = ''): Metadata['title'] {
         const detailed = fees
           ? `${name} ${cycle}: Pattern, Eligibility & Fees (${region})`
           : `${name} ${cycle}: Pattern & Eligibility (${region})`;
-        return {
-          absolute: detailed.length <= SEARCH_TITLE_LIMIT
+        return asSearchTitle(
+          detailed.length <= SEARCH_TITLE_LIMIT
             ? detailed
             : `${name} ${cycle}: Pattern & Eligibility (${region})`,
-        };
+        );
       }
     }
   }
-  return title.length > TITLE_SUFFIX_BUDGET ? { absolute: title } : title;
+  return asSearchTitle(title);
 }
 
 /** Canonical + the RSS discovery link together — `alternates` is replaced wholesale per segment. */

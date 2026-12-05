@@ -16,6 +16,7 @@ export interface AnalyticsConsent {
 
 export const ANALYTICS_UI = {
   title: 'Your analytics choice',
+  prompt: 'Allow Google Analytics if you are 18 or over. Browsing works either way.',
   description: 'If you are 18 or over, you can allow Google Analytics cookies to help us understand which public pages are useful. Browsing works either way.',
   privacy: 'We do not send your saved plans, form answers or questions to Google Analytics.',
   allow: 'Allow analytics (18+)',

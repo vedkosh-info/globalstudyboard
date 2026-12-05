@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 
 export interface PlaceLink {
   key: string;
@@ -19,7 +19,7 @@ export function PlaceChips({ title, places }: { title: string; places: PlaceLink
       </h2>
       <ul className="m-0 flex list-none flex-wrap gap-2 p-0">
         {places.map((p) => {
-          const PlaceAnchor = p.href.startsWith('#') ? 'a' : Link;
+          const PlaceAnchor = p.href.startsWith('#') ? 'a' : IntentLink;
           return (
             <li key={p.key} className="m-0">
               <PlaceAnchor

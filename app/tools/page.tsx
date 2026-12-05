@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { ArrowRight, Award, CalendarCheck2, ListChecks, ClipboardList, Coins, Columns3, GraduationCap, Lock, ShieldCheck, type LucideIcon } from 'lucide-react';
 import { TOOLS, TOOLS_INDEX_DESCRIPTION_MAX, toolsIndexDescription } from '@/lib/tools';
 import { pageMetadata } from '@/lib/seo';
 import { SITE_REVIEWED } from '@/lib/site-meta';
+import IntentLink from '@/components/IntentLink';
 import LastUpdated from '@/components/LastUpdated';
 import FeedbackButton from '@/components/FeedbackButton';
 import ToolsIndexHint from '@/app/tools/ToolsIndexHint';
@@ -132,9 +132,9 @@ export default function ToolsPage() {
         </ul>
         <p className="mt-5 text-sm text-stone-700">
           Accounts are for people aged 18 or over. Read what an account stores in our{' '}
-          <Link href="/privacy" className="text-forest-700 underline hover:text-forest-800">
+          <IntentLink href="/privacy" className="text-forest-700 underline hover:text-forest-800">
             Privacy Policy
-          </Link>
+          </IntentLink>
           .
         </p>
       </section>

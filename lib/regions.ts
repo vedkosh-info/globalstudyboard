@@ -166,7 +166,7 @@ export const REGIONS: Region[] = [
     primaryApplicationPlatform: 'Uni-Assist (DE) / Campus France / Studielink (NL) / direct',
     educationSystemSummary:
       'The Bologna Process aligns most EU degrees: 3-year bachelor\'s, 2-year master\'s, 3-4 year PhDs. Public universities in most German states charge no tuition (semester fees apply; exceptions include Baden-Württemberg and specific non-EU fee schedules), whereas Nordic countries charge tuition to non-EU/EEA students. English-taught programs are widely available at the master\'s level and expanding at the bachelor\'s level. Erasmus+ supports exchange across Europe.',
-    keyExamSlugs: ['ielts', 'toefl', 'testas', 'gre', 'gmat', 'duolingo-english-test'],
+    keyExamSlugs: ['ielts', 'toefl', 'testas', 'testdaf', 'tolc', 'cent-s', 'cils', 'celi', 'dele', 'siele', 'gre', 'gmat', 'duolingo-english-test'],
     popularQueries: [
       'free-tuition-universities-europe',
       'english-taught-bachelors-germany',
@@ -195,7 +195,7 @@ export const REGIONS: Region[] = [
     primaryApplicationPlatform: 'Direct via university / UAC (NSW) / VTAC (VIC)',
     educationSystemSummary:
       'Three- or four-year bachelor\'s (honours adds one year), one- or two-year master\'s by coursework or research, three-to-four-year PhDs. Australia\'s Group of Eight (Go8) leads research output. International students apply directly to most universities; New South Wales uses UAC for undergraduate.',
-    keyExamSlugs: ['ucat-anz', 'gamsat', 'ielts', 'toefl', 'pte-academic', 'gre', 'gmat'],
+    keyExamSlugs: ['ucat-anz', 'gamsat', 'isat', 'stat', 'lantite', 'amc-mcq', 'ielts', 'toefl', 'pte-academic', 'gre', 'gmat'],
     popularQueries: [
       'australia-student-visa-financial-requirements',
       'temporary-graduate-visa-485',
@@ -226,7 +226,7 @@ export const REGIONS: Region[] = [
     primaryApplicationPlatform: 'Direct via university / official government admission portal',
     educationSystemSummary:
       'Four-year bachelor\'s, two-year master\'s, three-to-four-year aspirantura (PhD-equivalent). Specialist degrees (5-6 years, integrated) are common in medicine and engineering. The Russian government offers quota scholarships and the Open Doors competition for international students. English-medium programs are offered at research universities including HSE, MIPT, ITMO, and Skoltech.',
-    keyExamSlugs: ['torfl', 'ielts', 'toefl'],
+    keyExamSlugs: ['torfl', 'unt-kazakhstan', 'ielts', 'toefl'],
     popularQueries: [
       'how-to-study-in-russia-complete-guide',
       'mbbs-in-russia-for-indian-students',
@@ -255,7 +255,7 @@ export const REGIONS: Region[] = [
     primaryApplicationPlatform: 'Direct via university',
     educationSystemSummary:
       'A growing destination with American-style universities (NYU Abu Dhabi, AUS, AUD), branch campuses (Texas A&M Qatar, Carnegie Mellon Qatar), and research institutions (KAUST, Khalifa, Technion). Most programs are taught in English, and merit- or need-based scholarships are offered at several institutions. Hub cities Dubai, Abu Dhabi, and Doha host international campuses.',
-    keyExamSlugs: ['sat', 'ielts', 'toefl', 'gre', 'gmat'],
+    keyExamSlugs: ['emsat', 'pet-israel', 'sat', 'ielts', 'toefl', 'gre', 'gmat'],
     popularQueries: [
       'how-to-study-in-the-gulf-complete-guide',
       'kaust-fellowship-guide',
@@ -324,7 +324,7 @@ export const REGIONS: Region[] = [
       'Direct via each university (no single regional platform; Japan via university portals/JASSO, Hong Kong undergraduate via JUPAS for local students)',
     educationSystemSummary:
       "A study region spanning public and private research universities across Singapore, Japan, Hong Kong, South Korea, Taiwan, mainland China, Malaysia, Thailand, and the Philippines. Bachelor's degrees run three to four years, master's one to two, and PhDs three to five. English-taught programs are widely available in Singapore, Hong Kong, Malaysia, and the Philippines and are expanding in Japan (MEXT/SGU), South Korea, Taiwan, Thailand, and mainland China. Most international applicants apply directly to each university, and government scholarships (Japan MEXT, Korea GKS, Taiwan MOE/ICDF, China CSC, and Singapore awards) cover major study tracks. Malaysia hosts branch campuses of UK and Australian universities, while English-medium medical degrees in China and the Philippines draw international applicants (for Indian citizens, eligibility is governed by NEET and NMC rules).",
-    keyExamSlugs: ['eju', 'jlpt', 'topik', 'hsk', 'hkdse', 'nmat-philippines', 'ielts', 'toefl'],
+    keyExamSlugs: ['eju', 'jlpt', 'topik', 'hsk', 'tocfl', 'muet', 'singapore-a-level', 'hkdse', 'nmat-philippines', 'ielts', 'toefl'],
     popularQueries: [
       'how-to-study-in-japan-from-india',
       'mext-scholarship-guide-for-indian-students',

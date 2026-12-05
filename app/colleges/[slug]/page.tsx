@@ -58,7 +58,23 @@ interface Props {
   params: Promise<{ slug: string }>;
 }
 
-const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+const norm = (s: string) =>
+  s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, '');
+
+const words = (s: string) =>
+  s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .split(/[^a-z0-9]+/)
+    .filter(Boolean);
+
+const startsWithWords = (hay: string[], needle: string[]) =>
+  needle.length > 0 && hay.length >= needle.length && needle.every((w, i) => hay[i] === w);
 
 const APPLY_STATUS_LABELS = {
   domestic: 'Domestic · home students of this destination',
@@ -86,6 +102,7 @@ function recordAddsDetail(name: string, exam: { shortName: string; fullName: str
 /** Map a free-text admission-exam name to a known exam record, when we cover it. */
 function findExam(name: string, collegeRegion: RegionSlug) {
   const target = norm(name);
+  const targetWords = words(name);
   const exact = ENTRANCE_EXAMS.filter((e) => {
     const sn = norm(e.shortName);
     const fn = norm(e.fullName);
@@ -95,11 +112,11 @@ function findExam(name: string, collegeRegion: RegionSlug) {
     return exact.find((e) => matchesRegion(collegeRegion, e.region, e.regions)) ?? exact[0];
   }
   const candidates = ENTRANCE_EXAMS.filter((e) => {
-    const sn = norm(e.shortName);
-    if (target.startsWith(sn)) return true;
+    const snWords = words(e.shortName);
+    if (startsWithWords(targetWords, snWords)) return true;
     // Allow shorter college tokens ("TOEFL" → "TOEFL iBT") only when the exam is
     // relevant to this college's region, preventing cross-region false matches.
-    return sn.startsWith(target) && matchesRegion(collegeRegion, e.region, e.regions);
+    return startsWithWords(snWords, targetWords) && matchesRegion(collegeRegion, e.region, e.regions);
   });
   candidates.sort((a, b) => {
     const ra = matchesRegion(collegeRegion, a.region, a.regions) ? 1 : 0;

@@ -49,11 +49,10 @@ export const DESTINATION_LINE =
 export const CONTACT_EMAIL = 'contact@globalstudyboard.com';
 
 /** Month the catalogue was last broadly reviewed (ISO 'YYYY-MM'). */
-// 2026-11: whole-catalogue 9-region IQA and liveness pass across all ~7,400
-// cited URLs, 643 colleges, 61 exams, 2,703 guides, 9 regions and 6 tools,
-// replacing all 47 confirmed-dead official URLs with verified live pages (see
-// scripts/linkcheck.ts and the audit log).
-export const SITE_REVIEWED = '2026-11';
+// 2026-12: 9-region catalogue & Wave 2 / Wave 3A–3C / Wave 4A–4C / Wave 5–6
+// expansion and independent QA review across 857 colleges, 149 exams, 234 place
+// directories, 3,384 guides, 9 regions and 6 tools (see the audit log).
+export const SITE_REVIEWED = '2026-12';
 
 /**
  * Sitemap <lastmod> for every URL that has no per-unit date (home, listings,
@@ -66,7 +65,7 @@ export const SITE_REVIEWED = '2026-11';
  * `contentUpdated` when their content changed without a full re-check
  * (`guideModified()` / `examModified()`).
  */
-export const SITE_LASTMOD = '2026-12-01';
+export const SITE_LASTMOD = '2026-12-05';
 
 /**
  * The publisher logo for Organization / Article structured data. Google's

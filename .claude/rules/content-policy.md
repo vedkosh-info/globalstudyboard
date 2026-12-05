@@ -506,10 +506,13 @@ page level, so a specific question can rank and be jumped-to directly.
   global bundle (only `/search` ships the full index; anchors are recomputed
   client-side from headings, never shipped).
 
-### 13.2 Google Ads / AdSense readiness (privacy-first)
-- The site is **built ads-ready** (slots reserved, `public/ads.txt` present) but
-  **no ads render until the account is approved**; ad config details are filled
-  in only after approval.
+### 13.2 Google Ads / AdSense (privacy-first)
+- **AdSense is approved and live** (owner, 2 December 2026): Auto ads through
+  `components/AdsLoader.tsx`, publisher `ca-pub-5355138646489429`, `public/ads.txt`.
+  Ads load only after a scroll or tap, never on `/login`, `/account`, `/admin`
+  or `/auth`, and also show in the Android app (it renders the site). The AdSense
+  account belongs to a different Google account from Play Console and Search
+  Console; keep the Play "Contains ads" and Data-safety answers in step with it.
 - Ads must **never** degrade content quality, page speed, or accessibility, and
   must never be placed to cause accidental clicks or to obscure content.
 - Ads must comply with privacy law (§9): no PII in ad targeting beyond what the
@@ -838,7 +841,9 @@ readable without one. Rules:
   nationality, phone or photo. `/privacy`, `/cookies`, `/terms` and
   `/delete-account` describe exactly this; change them in the same commit as
   any data change (§9.4). Retention is enforced by a scheduled purge
-  (migration 0002), not by whoever happens to open the console.
+  (migration 0002), not by whoever happens to open the console. Tool records and
+  saved pages are deleted after 12 months without account activity (migration
+  0009, daily); the account itself stays until the student deletes it.
 - **Owner console** (`/admin`): ADMIN_EMAILS allowlist over the same session,
   passwordless + 24 h step-up for mutations, lookup by POST, no admin-on-admin
   actions, e-mail-scrubbed 12-month audit trail, ban/unban/delete only.

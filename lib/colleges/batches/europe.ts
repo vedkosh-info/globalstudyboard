@@ -750,11 +750,16 @@ export const EUROPE_BATCH: College[] = [
     established: 1825,
     admissionExams: ['Abitur / HZB', 'DSH / TestDaF (German)', 'IELTS / TOEFL (English-taught programmes)'],
     programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
+    englishTaught: false,
     websiteUrl: 'https://www.kit.edu',
     descriptionEn:
       'Karlsruhe Institute of Technology is an institute of technology in Karlsruhe, Germany, established in 1825.',
     courses: [],
+    instructionNote: {
+      text: 'Most Bachelor’s programmes at Karlsruhe Institute of Technology are taught in German, alongside Mechanical Engineering International (B.Sc.) and numerous English-taught Master’s tracks.',
+      sourceUrl: 'https://www.sle.kit.edu/english/vorstudium/index.php',
+      readOn: '2026-12-02',
+    },
     organisation: [
       {
         name: 'Division I – Biology, Chemistry, and Process Engineering',
@@ -816,6 +821,7 @@ export const EUROPE_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-12-02',
   },
   {
     id: 'university-of-freiburg',
@@ -827,13 +833,18 @@ export const EUROPE_BATCH: College[] = [
     country: 'germany',
     city: 'Freiburg',
     established: 1457,
-    admissionExams: ['Abitur / HZB', 'DSH / TestDaF (German)', 'IELTS / TOEFL (English-taught MSc/MA)'],
+    admissionExams: ['Abitur / HZB', 'DSH / TestDaF (German)', 'IELTS / TOEFL (English-taught programmes)'],
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: true,
+    englishTaught: false,
     websiteUrl: 'https://uni-freiburg.de',
     descriptionEn:
       'University of Freiburg is a public research university in Freiburg, Germany, established in 1457.',
     courses: [],
+    instructionNote: {
+      text: 'Most Bachelor’s and Staatsexamen degrees at the University of Freiburg are taught in German, alongside University College Freiburg’s English-taught Liberal Arts and Sciences (B.A./B.Sc.) and English-taught Master’s programmes.',
+      sourceUrl: 'https://uni-freiburg.de/en/studies/degree-programmes/',
+      readOn: '2026-12-02',
+    },
     organisation: [
       {
         name: 'Faculty of Biology',
@@ -918,9 +929,14 @@ export const EUROPE_BATCH: College[] = [
         label: 'Applying — University of Freiburg',
         readOn: '2026-11-22',
       },
+      {
+        url: 'https://uni-freiburg.de/en/studies/degree-programmes/',
+        label: 'Degree Programmes Directory — University of Freiburg',
+        readOn: '2026-12-02',
+      },
     ],
     lastVerified: '2026-11-22',
-    contentUpdated: '2026-11-28',
+    contentUpdated: '2026-12-02',
   },
   {
     id: 'university-of-bonn',

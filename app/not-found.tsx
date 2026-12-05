@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 
+import IntentLink from '@/components/IntentLink';
 import NotFoundDestinations from '@/components/NotFoundDestinations';
 import { SITE_NAME } from '@/lib/seo';
 
@@ -71,13 +71,13 @@ export default function NotFound() {
         </h2>
         <div className="flex flex-wrap gap-2">
           {SECTIONS.map((s) => (
-            <Link
+            <IntentLink
               key={s.href}
               href={s.href}
               className="inline-flex items-center rounded-full border border-stone-200 bg-white px-3.5 py-1.5 text-sm font-medium text-stone-700 no-underline transition-colors hover:border-forest-300 hover:text-forest-700"
             >
               {s.label}
-            </Link>
+            </IntentLink>
           ))}
         </div>
       </section>

@@ -27,10 +27,8 @@ export default function Header() {
             over. (a) The row is wordmark (shrink-0) + pill + menu (shrink-0), so it
             cannot compress: at 320px a 24px wordmark needed 337px and pushed the
             menu button 1px past the viewport, where the page's horizontal-overflow
-            clip hid the evidence. (b) It is what buys the destination name room to appear on a
-            phone at all — measured on the live site, the widest name renders 80px at
-            390px and 112px at 412px with a 160px wordmark, versus 32px and 56px with
-            a 213px one, i.e. unreadable. It steps up at sm and down again at lg
+            clip hid the evidence. (b) Phones show the destination flag only. A name
+            cap at 390px rendered as "U…" and did not identify the destination. It steps up at sm and down again at lg
             (back up at xl): at exactly 1024px the row is wordmark + nav with nothing
             to spare, so a 30px wordmark squeezed the destination control until its
             name truncated to "In…". Measure against 320px, 390px and 1024px — at the
@@ -75,7 +73,7 @@ export default function Header() {
             {/* Bell stays left of the destination and the menu. The menu is the
                 rightmost control below lg so it cannot be pushed off screen.
                 Below 390px the wordmark steps down to text-base (the destination
-                name is already hidden there) to make room for this button. */}
+                name is hidden below sm) to make room for this button. */}
             <NotificationCenter />
             <RegionSwitcher />
             <MobileMenu />

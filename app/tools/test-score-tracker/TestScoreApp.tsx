@@ -2,7 +2,7 @@
 
 import { ToolLoadError, ToolOffline, ToolSessionEnded, ToolSetup, ToolSkeleton } from '@/components/tools/ToolStates';
 import { useCallback, useEffect, useId, useMemo, useRef, useState, type FormEvent } from 'react';
-import Link from 'next/link';
+import ToolLink from '@/components/tools/ToolLink';
 import { Download, ExternalLink, Pencil, Plus, RotateCw, Trash2, X } from 'lucide-react';
 import ReportView from '@/components/tools/ReportView';
 import { saveBlob } from '@/lib/download-file';
@@ -1031,9 +1031,9 @@ export default function TestScoreApp({ examNames = {} }: { examNames?: Record<st
               <>
                 <p className="m-0">
                   Your planner has no applications for {region.proseName} yet.{' '}
-                  <Link href={toolHref('application-planner')} className={LINK}>
+                  <ToolLink href={toolHref('application-planner')} className={LINK}>
                     Open the Application Planner
-                  </Link>{' '}
+                  </ToolLink>{' '}
                   to shortlist universities — the tests our profile of each one names then show up here.
                 </p>
                 {otherAppsCount > 0 && (

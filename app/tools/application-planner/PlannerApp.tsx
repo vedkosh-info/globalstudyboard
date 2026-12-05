@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useId, useMemo, useRef, useState, type FormEvent } from 'react';
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { CalendarDays, Check, ChevronDown, ClipboardList, Download, ExternalLink, Plus, RotateCw, Search, Trash2, X } from 'lucide-react';
 import AddToCompareButton from '@/components/AddToCompareButton';
 import ToolLink from '@/components/tools/ToolLink';
@@ -933,9 +933,9 @@ export default function PlannerApp() {
             {anythingSaved && (
               <p id="planner-scope-hint" className="m-0 max-w-xs text-xs leading-relaxed text-stone-600 sm:text-right">
                 This file covers {region.proseName} and your test dates. Every destination is in the data download on your{' '}
-                <Link href="/account?tab=data" className="text-forest-700 underline hover:text-forest-800">
+                <IntentLink href="/account?tab=data" className="text-forest-700 underline hover:text-forest-800">
                   account page
-                </Link>
+                </IntentLink>
                 .
               </p>
             )}
@@ -1653,9 +1653,9 @@ function ApplicationCard({
         <div className="min-w-0">
           <h3 id={`${uid}-h`} ref={headingRef} tabIndex={-1} className="font-display text-xl font-bold tracking-editorial text-ink outline-none m-0">
             {app.college_slug ? (
-              <Link href={`/colleges/${app.college_slug}`} className="no-underline hover:underline">
+              <IntentLink href={`/colleges/${app.college_slug}`} className="no-underline hover:underline">
                 {app.name}
-              </Link>
+              </IntentLink>
             ) : (
               app.name
             )}

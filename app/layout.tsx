@@ -24,6 +24,7 @@ import { REGIONS } from '@/lib/regions';
 import { ENTRANCE_EXAMS } from '@/lib/admission-guides';
 import { ADSENSE_CLIENT_ID } from '@/lib/adsense';
 import AdsLoader from '@/components/AdsLoader';
+import VignetteOptOut from '@/components/VignetteOptOut';
 import GoogleAnalytics from '@/components/analytics/GoogleAnalytics';
 import { CONTACT_EMAIL, ORG_LOGO, SITE_DESCRIPTION } from '@/lib/site-meta';
 import { ROOT_OG_IMAGE, SITE_NAME, SITE_URL } from '@/lib/seo';
@@ -231,6 +232,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </RegionProvider>
         {/* Google AdSense Auto-ads loader — see components/AdsLoader.tsx for why
             it is a client component (no ads on the account surfaces) and lazyOnload. */}
+        <VignetteOptOut />
         <AdsLoader />
         <Analytics />
         <GoogleAnalytics />

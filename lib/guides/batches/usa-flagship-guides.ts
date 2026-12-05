@@ -828,7 +828,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
       {
         headingEn: 'Undergraduate divisions and cross-school flexibility in St. Louis',
         bodyEn:
-          'Washington University in St. Louis (WashU) admits undergraduates into Arts & Sciences, the McKelvey School of Engineering, Olin Business School, and the Sam Fox School of Design & Visual Arts (Architecture and Art), encouraging students to combine majors and minors across divisions while connecting with WashU’s top-ranked medical, social work, public health and law schools.',
+          'Washington University in St. Louis (WashU) admits undergraduates into Arts & Sciences, the McKelvey School of Engineering, Olin Business School, and the Sam Fox School of Design & Visual Arts (Architecture and Art), encouraging students to combine majors and minors across divisions while connecting with WashU’s medical, social work, public health and law schools.',
         sourceUrls: [
           'https://admissions.washu.edu/how-to-apply/first-year-us-applicants/',
           'https://gradstudies.artsci.wustl.edu/admissions',
@@ -887,6 +887,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'DHS Study in the States — Students and the Form I-20', url: DHS_I20 },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['how to get into WashU', 'WashU Early Action vs Early Decision', 'Washington University in St Louis admissions', 'WashU international aid'],
     tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
   },
@@ -1047,7 +1048,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
       {
         headingEn: 'Arts & Sciences, School of Engineering and SMFA at Tufts',
         bodyEn:
-          'Straddling Medford/Somerville and Boston, Massachusetts, Tufts University admits undergraduates into the School of Arts and Sciences, the School of Engineering, or the School of the Museum of Fine Arts at Tufts (SMFA BFA and five-year combined degree), alongside renowned graduate divisions including The Fletcher School (global affairs), Medicine, Dental Medicine, Friedman Nutrition, and Cummings Veterinary Medicine.',
+          'Straddling Medford/Somerville and Boston, Massachusetts, Tufts University admits undergraduates into the School of Arts and Sciences, the School of Engineering, or the School of the Museum of Fine Arts at Tufts (SMFA BFA and five-year combined degree), alongside graduate and professional divisions including The Fletcher School (global affairs), Medicine, Dental Medicine, Friedman Nutrition, and Cummings Veterinary Medicine.',
         sourceUrls: [
           'https://admissions.tufts.edu/apply/first-year-students/',
           'https://asegrad.tufts.edu/admissions',
@@ -1105,6 +1106,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'DHS Study in the States — Students and the Form I-20', url: DHS_I20 },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['how to get into Tufts', 'Tufts Tuition Pact 150000', 'Tufts ED1 ED2', 'SMFA at Tufts admissions'],
     tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
   },
@@ -1287,7 +1289,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic first-year review, California TAG transfers & state aid',
         audience: 'domestic',
         bodyEn:
-          'Domestic first-year applicants submit the test-free UC Application (October–November filing period) with A-G coursework and four Personal Insight Questions. For transfer students attending a California Community College, UC Davis is a leading participant in the UC Transfer Admission Guarantee (TAG) for eligible non-excluded majors when TAG GPA and course sequences are met in September.\n\nIn-state students submit the FAFSA or California Dream Act Application by California’s priority spring deadline for Cal Grant, Middle Class Scholarship and UC institutional grants.',
+          'Domestic first-year applicants submit the test-free UC Application (October–November filing period) with A-G coursework and four Personal Insight Questions. For transfer students attending a California Community College, UC Davis participates in the UC Transfer Admission Guarantee (TAG) for eligible non-excluded majors when TAG GPA and course sequences are met in September.\n\nIn-state students submit the FAFSA or California Dream Act Application by California’s priority spring deadline for Cal Grant, Middle Class Scholarship and UC institutional grants.',
         sourceUrls: ['https://www.ucdavis.edu/admissions/undergraduate/first-year'],
       },
       {
@@ -1333,6 +1335,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'DHS Study in the States — Students and the Form I-20', url: DHS_I20 },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['how to get into UC Davis', 'UC Davis TAG transfer', 'UC Davis Veterinary Medicine admissions', 'UC Davis international students'],
     tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa', 'university-specific-admissions'],
   },
@@ -1490,7 +1493,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
       {
         headingEn: 'Direct-major competition across six Learn by Doing colleges',
         bodyEn:
-          'California Polytechnic State University (Cal Poly) in San Luis Obispo is the flagship polytechnic campus of the California State University system, spanning Engineering, Architecture and Environmental Design, Orfalea Business, Agriculture, Food and Environmental Sciences, Science and Mathematics, and Liberal Arts.\n\nEvery applicant must declare a major on day one, and Cal Poly evaluates candidates strictly against other applicants seeking that exact same major.',
+          'California Polytechnic State University (Cal Poly) in San Luis Obispo is a polytechnic campus of the California State University system, spanning Engineering, Architecture and Environmental Design, Orfalea Business, Agriculture, Food and Environmental Sciences, Science and Mathematics, and Liberal Arts.\n\nEvery applicant must declare a major on day one, and Cal Poly evaluates candidates strictly against other applicants seeking that exact same major.',
         sourceUrls: [
           'https://www.calpoly.edu/admissions/first-year-student/selection-criteria',
           'https://catalog.calpoly.edu/colleges-departments/',
@@ -1549,6 +1552,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'DHS Study in the States — Students and the Form I-20', url: DHS_I20 },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['how to get into Cal Poly SLO', 'Cal Poly SLO selection criteria', 'Cal State Apply Nov 30', 'Cal Poly English proficiency'],
     tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa', 'university-specific-admissions'],
   },
@@ -1722,7 +1726,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     readMinutes: 6,
     sections: [
       {
-        headingEn: 'Flagship Boulder schools led by Engineering, Leeds Business & Sciences',
+        headingEn: 'Boulder schools led by Engineering, Leeds Business & Sciences',
         bodyEn:
           'At the foot of the Rocky Mountains, the University of Colorado Boulder (CU Boulder) offers bachelor’s and advanced degrees across the College of Engineering and Applied Science (including Aerospace Engineering Sciences and Computer Science), Leeds School of Business, College of Arts and Sciences, College of Media, Communication and Information, Environmental Design, Music, Education, and Colorado Law.',
         sourceUrls: [
@@ -1783,6 +1787,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'DHS Study in the States — Students and the Form I-20', url: DHS_I20 },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['how to get into CU Boulder', 'CU Boulder Early Action Nov 15', 'CU Boulder Aerospace Engineering', 'CU Promise financial aid'],
     tags: ['us-admissions', 'us-public-university-admissions', 'engineering-disciplines-usa', 'university-specific-admissions'],
   },
@@ -1867,7 +1872,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
       {
         headingEn: 'Rochester’s open cluster curriculum vs the Eastman School of Music',
         bodyEn:
-          'At the University of Rochester, undergraduates in Arts, Sciences & Engineering design their own academic trajectory without traditional general-education mandates (completing one major plus two three-course thematic clusters across humanities, social sciences and natural sciences/engineering).\n\nPay close attention if you are applying solely for a Bachelor of Music at the renowned Eastman School of Music: you must apply directly through the Eastman application rather than submitting the Common App or Coalition App.',
+          'At the University of Rochester, undergraduates in Arts, Sciences & Engineering design their own academic trajectory without traditional general-education mandates (completing one major plus two three-course thematic clusters across humanities, social sciences and natural sciences/engineering).\n\nPay close attention if you are applying solely for a Bachelor of Music at the Eastman School of Music: you must apply directly through the Eastman application rather than submitting the Common App or Coalition App.',
         sourceUrls: [
           'https://admissions.rochester.edu/applying/first-year/',
           'https://admissions.rochester.edu/applying/',
@@ -1927,6 +1932,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'DHS Study in the States — Students and the Form I-20', url: DHS_I20 },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['how to get into University of Rochester', 'Rochester cluster curriculum', 'Eastman School of Music application', 'REMS Rochester'],
     tags: ['us-admissions', 'us-private-and-tech-university-admissions', 'university-specific-admissions'],
   },

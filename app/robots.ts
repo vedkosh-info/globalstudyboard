@@ -36,14 +36,16 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        // Block infinite query-param URLs (search and Ask GSB). The base pages are
+        // Block infinite query-param URLs (search and Ask). The base pages are
         // crawlable; only their ?q= variants are excluded to save crawl budget.
-        // /gsb-ai with no query stays allowed so Google can see the 301 to /ask.
+        // /gsb-ai, with or without a query, stays allowed: it 308s to /ask with
+        // the query dropped. Blocking /gsb-ai?* left 309 known URLs that Google
+        // could not recrawl, so the "Blocked by robots.txt" validation failed.
         // /auth (the sign-in callback, no HTML) and /admin (owner console) are
         // blocked outright. /account, /login and the base /search stay crawlable:
         // they carry `noindex`, and a robots-blocked URL can never have its
         // noindex read — leaving them crawlable is what keeps them out of the index.
-        disallow: ['/api/', '/auth/', '/admin', '/gsb-ai?*', '/ask?*', '/search?*'],
+        disallow: ['/api/', '/auth/', '/admin', '/ask?*', '/search?*'],
       },
       { userAgent: BULK_AND_TRAINING_CRAWLERS, disallow: '/' },
       { userAgent: META_AI_SEARCH_CRAWLER, disallow: '/' },

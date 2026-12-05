@@ -1,5 +1,6 @@
 import type { College, CollegeSource } from '@/lib/colleges';
 import { collegeIdentityLine, legacyTypeFor } from '@/lib/college-taxonomy';
+import { USA_STATE_ADDITIONS_ENRICHMENT } from './usa-state-additions-enrichment';
 
 type StateProfile = Omit<College, 'id' | 'type' | 'region' | 'country' | 'descriptionEn' | 'courses' | 'admissionExams'>;
 
@@ -2208,13 +2209,26 @@ const profiles: StateProfile[] = [
   },
 ];
 
-export const USA_STATE_ADDITIONS: College[] = profiles.map((profile) => ({
-  ...profile,
-  id: profile.slug,
-  type: legacyTypeFor(profile),
-  region: 'usa',
-  country: 'usa',
-  descriptionEn: collegeIdentityLine({ ...profile, country: 'usa' }),
-  courses: [],
-  admissionExams: [],
-}));
+export const USA_STATE_ADDITIONS: College[] = profiles.map((profile) => {
+  const enrichment = USA_STATE_ADDITIONS_ENRICHMENT[profile.slug];
+  const existingUrls = new Set((profile.sources ?? []).map((s) => s.url));
+  const mergedSources = enrichment?.extraSources?.length
+    ? [
+        ...(profile.sources ?? []),
+        ...enrichment.extraSources.filter((s) => !existingUrls.has(s.url)),
+      ]
+    : profile.sources;
+  return {
+    ...profile,
+    id: profile.slug,
+    type: legacyTypeFor(profile),
+    region: 'usa',
+    country: 'usa',
+    descriptionEn: collegeIdentityLine({ ...profile, country: 'usa' }),
+    courses: [],
+    admissionExams: enrichment?.admissionExams ?? [],
+    ...(enrichment?.organisation?.length ? { organisation: enrichment.organisation } : {}),
+    ...(mergedSources ? { sources: mergedSources } : {}),
+    ...(enrichment?.contentUpdated ? { contentUpdated: enrichment.contentUpdated } : {}),
+  };
+});

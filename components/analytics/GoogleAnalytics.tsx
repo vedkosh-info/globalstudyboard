@@ -103,34 +103,39 @@ export default function GoogleAnalytics() {
       {visible && (
         <section
           aria-labelledby="analytics-choice-title"
-          className="fixed inset-x-3 bottom-3 z-[100] mx-auto max-h-[75dvh] max-w-xl overflow-y-auto rounded-2xl border border-stone-300 bg-cream-50 p-5 text-stone-800 shadow-xl sm:inset-x-auto sm:right-5 sm:bottom-5 sm:w-[34rem]"
+          className="fixed inset-x-0 bottom-0 z-[1100] border-t border-stone-300 bg-cream-50 px-4 py-3 pr-20 text-stone-800 shadow-[0_-6px_20px_rgba(28,25,23,0.08)] print:hidden pb-[max(0.75rem,env(safe-area-inset-bottom))]"
           onKeyDown={event => {
             if (event.key === 'Escape' && preferences) closePreferences();
           }}
         >
-          <div className="flex items-start justify-between gap-3">
-            <h2 id="analytics-choice-title" ref={heading} tabIndex={-1} className="m-0 font-display text-xl font-semibold text-forest-900 focus:outline-none">
-              {ANALYTICS_UI.title}
-            </h2>
-            {preferences && (
-              <button type="button" className="min-h-11 rounded-lg px-2 text-sm text-stone-700 underline underline-offset-4" onClick={closePreferences}>
-                {ANALYTICS_UI.close}
+          <div className="mx-auto flex max-w-5xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <div className="min-w-0">
+              <div className="flex items-start justify-between gap-3">
+                <h2 id="analytics-choice-title" ref={heading} tabIndex={-1} className="m-0 text-base font-semibold text-forest-900 focus:outline-none">
+                  {ANALYTICS_UI.title}
+                </h2>
+                {preferences && (
+                  <button type="button" className="min-h-11 shrink-0 rounded-lg px-2 text-sm text-stone-700 underline underline-offset-4" onClick={closePreferences}>
+                    {ANALYTICS_UI.close}
+                  </button>
+                )}
+              </div>
+              <p className="m-0 mt-1 text-sm leading-snug text-stone-700">
+                {preferences ? `${ANALYTICS_UI.description} ${ANALYTICS_UI.privacy}` : ANALYTICS_UI.prompt}{' '}
+                <a href="/cookies" className="text-forest-800 underline underline-offset-4">{ANALYTICS_UI.details}</a>
+              </p>
+              {preferences && <p className="my-2 text-sm font-medium">{signal ? ANALYTICS_UI.signal : choice === 'granted' ? ANALYTICS_UI.on : ANALYTICS_UI.off}</p>}
+              {!saved && <p className="my-2 text-sm text-stone-600">{ANALYTICS_UI.memoryOnly}</p>}
+            </div>
+            <div className="flex shrink-0 gap-2">
+              <button type="button" className={buttonStyle} onClick={() => choose('denied')}>
+                {choice === 'granted' ? ANALYTICS_UI.turnOff : ANALYTICS_UI.decline}
               </button>
-            )}
+              <button type="button" className={buttonStyle} disabled={signal} onClick={() => choose('granted')}>
+                {ANALYTICS_UI.allow}
+              </button>
+            </div>
           </div>
-          <p className="mb-2 mt-3 text-base leading-relaxed">{ANALYTICS_UI.description}</p>
-          <p className="mb-3 mt-0 text-base leading-relaxed">{ANALYTICS_UI.privacy}</p>
-          {preferences && <p className="my-3 text-base font-medium">{signal ? ANALYTICS_UI.signal : choice === 'granted' ? ANALYTICS_UI.on : ANALYTICS_UI.off}</p>}
-          {!saved && <p className="my-3 text-base text-stone-600">{ANALYTICS_UI.memoryOnly}</p>}
-          <div className="flex flex-col gap-2 sm:flex-row">
-            <button type="button" className={buttonStyle} onClick={() => choose('denied')}>
-              {choice === 'granted' ? ANALYTICS_UI.turnOff : ANALYTICS_UI.decline}
-            </button>
-            <button type="button" className={buttonStyle} disabled={signal} onClick={() => choose('granted')}>
-              {ANALYTICS_UI.allow}
-            </button>
-          </div>
-          <a href="/cookies" className="mt-3 inline-block text-base text-forest-800 underline underline-offset-4">{ANALYTICS_UI.details}</a>
         </section>
       )}
     </>

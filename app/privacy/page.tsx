@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { CONTACT_EMAIL } from '@/lib/site-meta';
 import { SCHOLARSHIP_ACCOUNT_COPY } from '@/lib/scholarship-options';
 import { ANALYTICS_POLICY } from '@/lib/analytics-policy';
@@ -13,7 +13,7 @@ export const metadata: Metadata = pageMetadata({
   path: '/privacy',
 });
 
-const LAST_UPDATED = '29 November 2026';
+const LAST_UPDATED = '2 December 2026';
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -173,9 +173,9 @@ export default function PrivacyPage() {
             advertising, and is removed when you sign out or delete your account. While you start
             a sign-in, a short-lived first-party cookie records only that you ticked the consent
             box. See our{' '}
-            <Link href="/cookies" className="text-forest-700 hover:text-forest-800 underline">
+            <IntentLink href="/cookies" className="text-forest-700 hover:text-forest-800 underline">
               Cookie Policy
-            </Link>
+            </IntentLink>
             .
           </li>
           <li>
@@ -202,9 +202,15 @@ export default function PrivacyPage() {
             provider&rsquo;s data-processing agreement and standard contractual clauses.
           </li>
           <li>
-            <strong>How long we keep it</strong> — for as long as your account exists. Delete the
-            account and everything above is erased immediately; there is no deactivated state and
-            no recovery period. If we ever had to suspend an account — or deleted one by e-mail at its
+            <strong>How long we keep it</strong> — your account, display name and remembered
+            choices are kept for as long as the account exists. What you save in our tools (the
+            Application Planner, Cost &amp; Funding Planner, Compare Universities, Test Score Tracker
+            and Scholarship Tracker) and your saved pages are kept while you use your account: if
+            your account has no activity for 12 months — no sign-in, no visit while signed in and no
+            change to anything you saved — a scheduled job deletes all of it automatically, and it
+            cannot be recovered. Download your data from Your account before then if you want a
+            copy. Delete the account and everything above is erased immediately; there is no
+            deactivated state and no recovery period. If we ever had to suspend an account — or deleted one by e-mail at its
             owner&rsquo;s request — we keep the action, its time
             and an internal account identifier — the note explaining it (which you can see in your
             data download while the account exists) is deleted with the account, and never your
@@ -214,14 +220,14 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong>Your controls</strong> — from{' '}
-            <Link href="/account" className="text-forest-700 hover:text-forest-800 underline">
+            <IntentLink href="/account" className="text-forest-700 hover:text-forest-800 underline">
               Your account
-            </Link>{' '}
+            </IntentLink>{' '}
             you can download everything we hold about you as a file, change your display name,
             remove saved pages, sign out, or delete the account permanently. The{' '}
-            <Link href="/delete-account" className="text-forest-700 hover:text-forest-800 underline">
+            <IntentLink href="/delete-account" className="text-forest-700 hover:text-forest-800 underline">
               Delete your account
-            </Link>{' '}
+            </IntentLink>{' '}
             page explains the same steps for the Android app and for requests by e-mail.
           </li>
           <li>
@@ -398,17 +404,23 @@ export default function PrivacyPage() {
           .
         </p>
         <p>
-          You can also control or disable cookies in your browser settings.
+          Ads appear on our public pages and inside our Android app, which shows the same pages.
+          We do not show ads on the sign-in, account or owner pages. Ads are placed by Google; we
+          do not choose individual ads, and we never pass your account details, saved pages or
+          tool data to an advertiser. If you visit from the European Economic Area, the United
+          Kingdom or Switzerland, Google&rsquo;s consent message asks for your choice before
+          advertising cookies are used, and you can change that choice later from the same
+          message.
         </p>
         <p>
-          You can also block or delete cookies in your browser.
+          You can also control, block or delete cookies in your browser settings.
         </p>
         <p>
           For a fuller
           breakdown of the cookies we use and how to manage them, see our{' '}
-          <Link href="/cookies" className="text-forest-700 hover:text-forest-800 underline">
+          <IntentLink href="/cookies" className="text-forest-700 hover:text-forest-800 underline">
             Cookie Policy
-          </Link>
+          </IntentLink>
           .
         </p>
       </Section>
@@ -426,10 +438,12 @@ export default function PrivacyPage() {
         <p>
           Some privacy laws (such as
           California&rsquo;s CCPA/CPRA) treat the use of advertising cookies for personalised ads as a
-          &ldquo;sale&rdquo; or &ldquo;share&rdquo; — you can limit this through the choices in our{' '}
-          <Link href="/cookies" className="text-forest-700 hover:text-forest-800 underline">
+          &ldquo;sale&rdquo; or &ldquo;share&rdquo;. If you visit from a US state with such a law, Google shows a &ldquo;Do Not
+          Sell or Share My Personal Information&rdquo; link on our pages that lets you opt out; you
+          can also use the choices in our{' '}
+          <IntentLink href="/cookies" className="text-forest-700 hover:text-forest-800 underline">
             Cookie Policy
-          </Link>
+          </IntentLink>
           .
         </p>
       </Section>
@@ -465,9 +479,9 @@ export default function PrivacyPage() {
         <p>
           If you have an account, you can download, correct or delete your own data
           yourself at any time from{' '}
-          <Link href="/account" className="text-forest-700 hover:text-forest-800 underline">
+          <IntentLink href="/account" className="text-forest-700 hover:text-forest-800 underline">
             Your account
-          </Link>
+          </IntentLink>
           .
         </p>
         <p>
@@ -501,9 +515,9 @@ export default function PrivacyPage() {
             {CONTACT_EMAIL}
           </a>{' '}
           or use the{' '}
-          <Link href="/contact" className="text-forest-700 hover:text-forest-800 underline">
+          <IntentLink href="/contact" className="text-forest-700 hover:text-forest-800 underline">
             contact page
-          </Link>
+          </IntentLink>
           .
         </p>
         <p>

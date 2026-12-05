@@ -170,10 +170,9 @@ const nextConfig = {
       { source: '/colleges/india/nlus', destination: '/guides/list-of-national-law-universities', permanent: true },
       { source: '/colleges/india/aiims', destination: '/colleges/aiims-delhi', permanent: true },
       { source: '/colleges/india/:slug*', destination: '/regions/india/universities', permanent: true },
-      // The question page moved off /gsb-ai. The clean URL stays crawlable
-      // (robots.txt blocks only /gsb-ai?*) so this 301 is visible. Query
-      // strings are preserved and then blocked as /ask?*.
-      { source: '/gsb-ai', destination: '/ask', permanent: true },
+      // /gsb-ai, including /gsb-ai?q=..., is a route handler. A redirect here
+      // would keep the query and land on /ask?q=, which robots.txt blocks, so
+      // Google could never see the move. The handler drops the query.
       // Withheld under the content constitution; preserve old links by sending
       // readers to the existing general finance degree guide for this destination.
       {
@@ -195,6 +194,13 @@ const nextConfig = {
       { source: '/regions/:region/track/:track/twitter-image', destination: '/regions/:region/opengraph-image', permanent: true },
       { source: '/regions/:region/:category/opengraph-image', destination: '/regions/:region/opengraph-image', permanent: true },
       { source: '/regions/:region/:category/twitter-image', destination: '/regions/:region/opengraph-image', permanent: true },
+      // Old generated-image filenames. The photographs that replaced them use a
+      // content hash in the name, so these exact URLs 404. Search Console still
+      // lists them under Not found.
+      { source: '/images/regions/india/campus-quad-golden-hour.avif', destination: '/images/regions/india/campus-quad-golden-hour-photo-f5680e90.avif', permanent: true },
+      { source: '/images/regions/india/campus-quad-golden-hour.webp', destination: '/images/regions/india/campus-quad-golden-hour-photo-f5680e90.webp', permanent: true },
+      { source: '/images/regions/canada/maple-campus-autumn.avif', destination: '/images/regions/canada/maple-campus-autumn-photo-13122720.avif', permanent: true },
+      { source: '/images/regions/canada/maple-campus-autumn.webp', destination: '/images/regions/canada/maple-campus-autumn-photo-13122720.webp', permanent: true },
     ];
   },
   async headers() {

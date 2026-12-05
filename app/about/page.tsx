@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { ShieldCheck, BookOpenCheck, RefreshCw, Globe2, AlertTriangle } from 'lucide-react';
 import { REGIONS } from '@/lib/regions';
 import LastUpdated from '@/components/LastUpdated';
@@ -83,22 +83,22 @@ export default function AboutPage() {
         </p>
         <p className="text-stone-700 leading-relaxed mt-3 mb-0">
           Our{' '}
-          <Link href="/editorial-policy" className="text-forest-700 underline underline-offset-2">
+          <IntentLink href="/editorial-policy" className="text-forest-700 underline underline-offset-2">
             editorial policy
-          </Link>{' '}
+          </IntentLink>{' '}
           sets out the research, separate verification pass and correction process each page goes
           through. The complete index of{' '}
-          <Link href="/sources" className="text-forest-700 underline underline-offset-2">
+          <IntentLink href="/sources" className="text-forest-700 underline underline-offset-2">
             official sources we cite
-          </Link>{' '}
+          </IntentLink>{' '}
           is public.
         </p>
         <p className="text-stone-700 leading-relaxed mt-3 mb-0">
           Use us to orient and compare, then confirm the final details on the official website
           before you act on them (see our{' '}
-          <Link href="/disclaimer" className="text-forest-700 underline underline-offset-2">
+          <IntentLink href="/disclaimer" className="text-forest-700 underline underline-offset-2">
             disclaimer
-          </Link>
+          </IntentLink>
           ).
         </p>
       </section>
@@ -149,12 +149,12 @@ export default function AboutPage() {
           We&rsquo;d rather hear it from you than leave it wrong. Tell us and we&rsquo;ll check it
           against the official source.
         </p>
-        <Link
+        <IntentLink
           href="/contact"
           className="inline-flex items-center justify-center bg-cream-50 hover:bg-cream-100 text-forest-900 font-semibold px-6 py-3 rounded-full no-underline transition-colors"
         >
           Contact us →
-        </Link>
+        </IntentLink>
         <p className="text-cream-50/85 text-sm mt-4 mb-0">
           Or email us directly at{' '}
           <a

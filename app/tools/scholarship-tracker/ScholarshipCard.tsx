@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import { Check, ExternalLink, Pencil, Plus, Trash2 } from 'lucide-react';
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import ToolLink from '@/components/tools/ToolLink';
 import { toolHref } from '@/lib/tools';
 import { cleanScholarshipNotes, cleanScholarshipText, cleanScholarshipUrl, formatScholarshipDue, isScholarshipClosed, isScholarshipDate, newScholarshipId, nextScholarshipTask, SCHOLARSHIP_LIMITS as LIMITS, SCHOLARSHIP_STATUSES, SCHOLARSHIP_STATUS_LABEL, canTransferScholarship, type ScholarshipEntry, type ScholarshipTask, type ScholarshipStatus } from '@/lib/scholarship-tracker';
@@ -74,7 +74,7 @@ export default function ScholarshipCard({ entry, tasks, applications, budgets, a
           {(entry.provider || entry.cycle) && <p className="m-0 mt-1 break-words text-sm text-stone-600">{[entry.provider, entry.cycle].filter(Boolean).join(' · ')}</p>}
           <div className="mt-2 flex flex-wrap gap-x-4 gap-y-2 text-sm">
             {entry.official_url && <a href={entry.official_url} target="_blank" rel="noopener noreferrer" className={`${LINK} inline-flex min-h-11 items-center gap-1`}>{UI.official}<ExternalLink className="h-3.5 w-3.5" aria-hidden="true" /></a>}
-            {entry.guide_slug && <Link href={`/guides/${entry.guide_slug}`} className={`${LINK} inline-flex min-h-11 items-center`}>{UI.guide}</Link>}
+            {entry.guide_slug && <IntentLink href={`/guides/${entry.guide_slug}`} className={`${LINK} inline-flex min-h-11 items-center`}>{UI.guide}</IntentLink>}
           </div>
         </div>
         <div className="w-full sm:w-48">

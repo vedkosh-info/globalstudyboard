@@ -652,7 +652,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     costUsd: 'In Germany: €215 (paper-based) or €210 (digital). Elsewhere the price depends on which of three country price groups applies; the test centre or online registration shows it. In China the fee is paid to the NEEA.',
     descriptionEn:
       'TestDaF (Test Deutsch als Fremdsprache) is the German-language test for international applicants to German universities, run by the TestDaF-Institut of g.a.s.t. It has four parts (Reading, Listening, Writing and Speaking). Each part is rated separately at TDN 3, 4 or 5 (levels mapped to CEFR B2–C1), with no overall grade. It is taken on computer or on paper at licensed test centres. The TestDaF-Institut states that all German universities recognize the certificate. Under the German universities’ language-test framework (RO-DT), TDN 4 in all four parts counts as proof of German for unrestricted admission to all degree programmes. Some programmes accept lower levels, so check your course. Other accepted proofs include DSH-2, telc Deutsch C1 Hochschule and Goethe-Zertifikat C2. The certificate does not expire, though some universities accept only recent proof.',
-    collegesAccepting: ['tu-munich', 'lmu-munich', 'heidelberg'],
+    collegesAccepting: ['tu-munich', 'lmu-munich', 'heidelberg', 'charite-berlin', 'university-of-innsbruck'],
     sources: [
       // testdaf.de/en answered HTTP 500 on 30 Sep 2026, so the German pages are cited. The g.a.s.t. schedule lists the 2027 dates — re-check it each year.
       { label: 'TestDaF (g.a.s.t. / TestDaF-Institut) — official site', url: 'https://www.testdaf.de/de/' },
@@ -672,7 +672,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'Heidelberg University — language requirements for international students (TestDaF TDN 4; DSH-2; Goethe C2)', url: 'https://www.uni-heidelberg.de/en/study/advisory-services/learning-languages/language-requirements-for-international-students' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
+    contentUpdated: '2026-12-02',
   },
 
   // ─────────────────────────── Global English tests ───────────────────────────
@@ -2101,12 +2101,12 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://www.jlpt.jp/e/',
     descriptionEn:
       'The Japanese-Language Proficiency Test (JLPT) is run by the Japan Foundation and Japan Educational Exchanges and Services. It is a multiple-choice test, scored by computer, with no speaking or writing section. It is sat on a mark sheet at a test site, including outside Japan, not as an at-home test. Levels run from N5 to N1. The official FAQ says the certificate does not expire, including results of the old test through 2009. A company or school may still set its own time limit.',
-    collegesAccepting: ['tohoku-university', 'waseda-university', 'hokkaido-university'],
+    collegesAccepting: ['tohoku-university', 'waseda-university', 'hokkaido-university', 'hiroshima-university'],
     sources: [
       { label: 'JLPT — FAQ (sittings, eligibility, scoring, certificate expiry)', url: 'https://www.jlpt.jp/e/faq/' },
     ],
     lastVerified: '2026-11-06',
-    contentUpdated: '2026-11-23',
+    contentUpdated: '2026-12-04',
   },
   {
     id: 'topik',
@@ -2161,6 +2161,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'institute-of-science-tokyo',
       'kyushu-university',
       'hokkaido-university',
+      'hiroshima-university',
     ],
     sources: [
       { label: 'JASSO — EJU score (two-year validity and which session to submit)', url: 'https://www.jasso.go.jp/en/ryugaku/eju/about/score/index.html' },
@@ -2168,7 +2169,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'JASSO — what is EJU? (June and November; Japanese or English)', url: 'https://www.jasso.go.jp/en/ryugaku/eju/about/about_a/about_eju.html' },
     ],
     lastVerified: '2026-11-06',
-    contentUpdated: '2026-11-23',
+    contentUpdated: '2026-12-04',
   },
   {
     id: 'hsk',
@@ -2192,12 +2193,14 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'zhejiang-university',
       'university-of-science-and-technology-of-china',
       'nanjing-university',
+      'beihang-university',
+      'beijing-institute-of-technology',
     ],
     sources: [
       { label: 'Chinese Testing International — HSK about page', url: 'https://www.chinesetest.cn/HSK/' },
     ],
     lastVerified: '2026-11-06',
-    contentUpdated: '2026-11-23',
+    contentUpdated: '2026-12-04',
   },
   {
     id: 'lnat',
@@ -2220,6 +2223,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'cambridge',
       'durham',
       'glasgow',
+      'ie-university',
       'kings-college-london',
       'lse',
       'oxford',
@@ -2233,7 +2237,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'LNAT — results (no fixed weight; when scores are released)', url: 'https://lnat.ac.uk/what-is-lnat/results/' },
     ],
     lastVerified: '2026-11-06',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-12-02',
   },
   {
     id: 'gamsat',
@@ -2701,6 +2705,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'tezpur-university',
       'bit-mesra',
       'christ-university-bengaluru',
+      'vit-vellore',
     ],
     sources: [
       { label: 'XLRI — XAT 2027 Bulletin (cities, registration and fees)', url: 'https://xatonline.in/assets/pdf/xat-bulletin-2027.pdf' },
@@ -2709,6 +2714,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'XLRI — XAT 2027 Official Portal (12-unanswered-question update)', url: 'https://xatonline.in/' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-02',
   },
   {
     id: 'snap',
@@ -3278,6 +3284,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'carleton-university',
       'british-columbia-institute-of-technology',
       'sait',
+      'institut-national-de-la-recherche-scientifique',
     ],
     sources: [
       { label: 'CAEL — Test Overview & CAEL Online Features', url: 'https://cael.ca/take-cael/overview/' },
@@ -3286,6 +3293,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'CAEL — Participating Canadian Universities, Colleges & Regulators', url: 'https://cael.ca/take-cael/score-users/' },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-02',
   },
   {
     id: 'tef-canada',
@@ -3456,6 +3464,1829 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'PEBC — Policies & Procedures (Three-Year Rule for Completing Part I & Part II)', url: 'https://pebc.ca/general-informations/policies-procedures/' },
     ],
     lastVerified: '2026-11-30',
+  },
+  // ── Continental Europe admissions & language exams — verified 1 Dec 2026 ──
+  {
+    id: 'tolc',
+    slug: 'tolc',
+    shortName: 'TOLC',
+    fullName: 'CISIA Online Test (Test Online CISIA — Italy)',
+    region: 'europe',
+    domain: 'undergraduate-admission',
+    conductingBody: 'CISIA (Consorzio Interuniversitario Sistemi Integrati per l’Accesso)',
+    frequency:
+      'Year-round test calendar scheduled by participating Italian universities; candidates may take each TOLC type at most once per calendar month',
+    mode: 'both',
+    duration:
+      'Format varies by subject test (typically 105–130 minutes including timed disciplinary sections plus a supplementary 15-minute English proficiency section on Italian-language TOLCs)',
+    totalMarks:
+      'Section-scored multiple-choice exam with five options per question (+1 correct, 0 unanswered, −0.25 incorrect on standard TOLCs); universities apply their own weighting and cutoff rules in each degree call',
+    eligibility:
+      'Prospective undergraduate and single-cycle degree applicants (from the second-to-last year of secondary school onwards), whether educated in Italy or abroad.',
+    websiteUrl: 'https://www.cisiaonline.it/en/tolc/all-about-TOLC/what-is-the-TOLC',
+    costUsd: '€35.00 mandatory registration fee per test for 2026 (non-refundable)',
+    descriptionEn:
+      'The Test Online CISIA (TOLC) is Italy’s standardized consortium entrance and orientation exam used by Italian public universities for both open-admission assessments and selective ranking-based degree programmes. Disciplines span Engineering (TOLC-I), Economics and Social Sciences (TOLC-E), Pharmacy and Sciences (TOLC-F, TOLC-B, TOLC-S), Humanities (TOLC-SU), Psychology (TOLC-PSI), Agriculture and Veterinary Sciences (TOLC-AV), Applied Sciences (TOLC-LP) and Political Science (TOLC-SPS). Candidates can sit TOLC@UNI in university computer labs or TOLC@HOME via remote CISIA supervision, and scores achieved at one consortium university are recognised across participating Italian universities using the same TOLC type and format. For the 2026 cycle, CISIA sets the fee at €35.00 and states TOLC results remain valid across participating institutions at least for the calendar year taken.',
+    collegesAccepting: ['university-of-bologna', 'sapienza-university-of-rome'],
+    sources: [
+      { label: 'CISIA — What is the TOLC (Types, Formats & Validity Overview)', url: 'https://www.cisiaonline.it/en/tolc/all-about-TOLC/what-is-the-TOLC' },
+      { label: 'CISIA — TOLC Rules for Participants (2026: €35.00 Fee, Structure & Calendar-Year Validity)', url: 'https://www.cisiaonline.it/en/tolc/all-about-tolc/TOLC-rules' },
+      { label: 'CISIA — TOLC@UNI and TOLC@HOME Delivery Guide', url: 'https://www.cisiaonline.it/en/tolc/all-about-TOLC/TOLC-at-uni-and-at-home' },
+      { label: 'CISIA — Booking a TOLC in 5 Steps', url: 'https://www.cisiaonline.it/en/tolc/all-about-tolc/booking-a-tolc' },
+    ],
+    lastVerified: '2026-12-01',
+  },
+  {
+    id: 'cent-s',
+    slug: 'cent-s',
+    shortName: 'CEnT-S',
+    fullName: 'CISIA English Test – Sciences (Italy)',
+    region: 'europe',
+    domain: 'undergraduate-admission',
+    conductingBody: 'CISIA (Consorzio Interuniversitario Sistemi Integrati per l’Accesso)',
+    frequency:
+      'Five macro-periods per academic cycle (Nov–Jan, Feb–Mar, Apr–May, Jun–Jul, Aug–Sep); candidates may sit CEnT-S once per macro-period',
+    mode: 'both',
+    duration:
+      '140 minutes total (effective 1 Nov 2026 – 31 Oct 2027) across six sections: Reading and Comprehension (30 min), Mathematics (30 min), Reasoning on Texts and Data (30 min), Biology (20 min), Chemistry (20 min), and Physics (10 min)',
+    totalMarks:
+      '65 multiple-choice questions; raw correct/unanswered/incorrect counts appear at test end, with the normalised final score released at the end of each macro-period',
+    eligibility:
+      'Domestic and international applicants applying to English-taught undergraduate degree courses in Engineering, Economics, Sciences, Biology, Pharmacy, Psychology or Agriculture at participating Italian universities.',
+    websiteUrl: 'https://www.cisiaonline.it/en/cent/all-about-CEnT/all-about-CEnT',
+    costUsd: '€55 per CEnT sitting (payable by credit card or Italian MAV bank slip)',
+    descriptionEn:
+      'The CISIA English Test – Sciences (CEnT-S) is Italy’s unified English-language entrance test administered by CISIA for English-taught bachelor’s degree programmes, replacing the former English TOLC-E, English TOLC-I and English TOLC-F formats. Delivered both in campus computer classrooms (CEnT@UNI) and remotely in university-proctored virtual classrooms (CEnT@HOME), the 2026/27 edition runs 140 minutes across 65 questions spanning reading comprehension, mathematics, text-and-data reasoning, biology, chemistry and physics. Candidates may take the exam once in each of the five annual macro-periods, pay €55 per booking, and submit their normalised score directly into each target university’s call for admission.',
+    collegesAccepting: ['politecnico-di-milano', 'university-of-bologna', 'sapienza-university-of-rome', 'university-of-padua'],
+    sources: [
+      { label: 'CISIA — CEnT Complete Overview (€55 Fee & Five Macro-Periods)', url: 'https://www.cisiaonline.it/en/cent/all-about-CEnT/all-about-CEnT' },
+      { label: 'CISIA — CEnT Rules for Participants (Nov 2026–Oct 2027 65-Question / 140-Minute Structure)', url: 'https://www.cisiaonline.it/en/cent/all-about-CEnT/CEnT-rules' },
+      { label: 'CISIA — CEnT FAQs for Prospective Students', url: 'https://www.cisiaonline.it/en/cent/all-about-CEnT/faqs-CEnT' },
+    ],
+    lastVerified: '2026-12-01',
+    contentUpdated: '2026-12-04',
+  },
+  {
+    id: 'cils',
+    slug: 'cils',
+    shortName: 'CILS',
+    fullName: 'Certificazione di Italiano come Lingua Straniera (Università per Stranieri di Siena)',
+    region: 'europe',
+    domain: 'language',
+    conductingBody: 'Centro CILS — Università per Stranieri di Siena',
+    frequency: 'Multiple fixed international exam sessions each year at authorised CILS centres in Italy and abroad',
+    mode: 'offline',
+    duration: 'Varies by chosen CEFR level (A1 through C2), assessing listening, reading comprehension, language structures, written production and oral production',
+    totalMarks:
+      'Five graded skill components per chosen CEFR level (A1, A2, UNO-B1, DUE-B2, TRE-C1, QUATTRO-C2); Italian university admission typically specifies B2 (CILS DUE-B2)',
+    eligibility:
+      'Foreign citizens and Italian citizens resident abroad of any age or educational background; no prerequisite lower-level CILS exam is required.',
+    websiteUrl: 'https://cils.unistrasi.it/1/98/Esami_CILS.htm',
+    costUsd: 'Exam fees vary by CEFR level and authorised examination centre; confirm directly with your local CILS centre',
+    descriptionEn:
+      'CILS (Certificazione di Italiano come Lingua Straniera) is an official Italian language proficiency qualification issued by the Università per Stranieri di Siena and aligned to all six levels of the Common European Framework of Reference (CEFR A1 to C2). Recognised across Italian public and private universities, CILS DUE-B2 is widely referenced for enrolment in Italian-taught undergraduate and master’s programmes (while TRE-C1 and QUATTRO-C2 serve advanced academic or professional tracks, and UNO-B1 serves residence/citizenship contexts). Candidates register directly through an authorised CILS exam centre for a chosen level, and Centro CILS states that CILS certificates currently carry no expiry date.',
+    collegesAccepting: ['iulm-university'],
+    sources: [
+      { label: 'Centro CILS — Esami CILS Overview (Università per Stranieri di Siena)', url: 'https://cils.unistrasi.it/1/98/Esami_CILS.htm' },
+      { label: 'Centro CILS — I Livelli CILS (CEFR A1–C2)', url: 'https://cils.unistrasi.it/1/79/I_livelli_CILS.htm' },
+      { label: 'Centro CILS — Official FAQ (Eligibility, Levels & Non-Expiring Validity)', url: 'https://cils.unistrasi.it/1/210/412/FAQ.htm' },
+    ],
+    lastVerified: '2026-12-01',
+    contentUpdated: '2026-12-04',
+  },
+  {
+    id: 'celi',
+    slug: 'celi',
+    shortName: 'CELI',
+    fullName: 'Certificato di Conoscenza della Lingua Italiana (CVCL Perugia)',
+    region: 'europe',
+    domain: 'language',
+    conductingBody: 'CVCL — Università per Stranieri di Perugia',
+    frequency: 'Fixed annual international exam sessions managed through CVCL-affiliated examination centres',
+    mode: 'offline',
+    duration: 'Multi-part written and oral proficiency examination calibrated to the chosen CEFR level (A1 to C2)',
+    totalMarks:
+      'ALTE-aligned graded assessment across CEFR levels A1–C2 (CELI Impatto A1, CELI 1 A2, CELI 2 B1, CELI 3 B2, CELI 4 C1, CELI 5 C2)',
+    eligibility:
+      'International and non-native Italian speakers seeking certified general-academic (CELI generici A1–C2), adolescent (CELI a A2–B2) or adult-integration (CELI i A1–B1) proof of Italian.',
+    websiteUrl: 'https://cvcl.unistrapg.it/pagine/esami-celi-lingua-italiana',
+    costUsd: 'Fees are set per level and examination centre; confirm directly with the CVCL-accredited centre where you sit',
+    descriptionEn:
+      'CELI (Certificati di Lingua Italiana) is issued by the Centro per la Valutazione e le Certificazioni Linguistiche (CVCL) of the Università per Stranieri di Perugia, one of Italy’s four CLIQ-recognised official Italian certification bodies. Aligned to the Council of Europe’s CEFR and ALTE standards across six levels from CELI Impatto (A1) to CELI 5 (C2), CELI 3 (B2) is commonly cited by Italian universities for admission to Italian-taught degrees. CVCL explicitly states that CELI certificates do not expire (“non hanno scadenza”), though individual faculties confirm exact level and recency rules in each admission notice.',
+    collegesAccepting: ['iulm-university'],
+    sources: [
+      { label: 'CVCL Università per Stranieri di Perugia — Official Homepage', url: 'https://cvcl.unistrapg.it/' },
+      { label: 'CVCL Perugia — Esami CELI (CEFR A1–C2 & Non-Expiring Validity)', url: 'https://cvcl.unistrapg.it/pagine/esami-celi-lingua-italiana' },
+    ],
+    lastVerified: '2026-12-01',
+    contentUpdated: '2026-12-04',
+  },
+  {
+    id: 'dele',
+    slug: 'dele',
+    shortName: 'DELE',
+    fullName: 'Diplomas de Español como Lengua Extranjera (Instituto Cervantes)',
+    region: 'europe',
+    domain: 'language',
+    conductingBody: 'Instituto Cervantes (on behalf of Spain’s Ministry of Education)',
+    frequency: 'Fixed global exam calls across the year (March, April, May, July, September, October and November in the 2027 calendar)',
+    mode: 'offline',
+    duration: 'Four core skill papers (Reading Comprehension, Listening Comprehension, Written Expression/Interaction, Oral Expression/Interaction) calibrated to the registered level',
+    totalMarks:
+      'Pass / Fail qualification (APTO / NO APTO) at the chosen CEFR level: A1, A2, B1, B2, C1 or C2 (plus Escolares A1 and A2/B1 for school-age candidates)',
+    eligibility:
+      'Open internationally to non-native Spanish speakers applying for university study, degree accreditation, citizenship or professional licensing; candidates register for one specific CEFR level per sitting.',
+    websiteUrl: 'https://cervantes.org/es/examenes/dele',
+    costUsd: 'Examination fees vary by CEFR level (A1–C2) and country of test centre; check your local Instituto Cervantes portal',
+    descriptionEn:
+      'The Diplomas de Español como Lengua Extranjera (DELE), awarded on behalf of Spain’s Ministry of Education and administered worldwide by the Instituto Cervantes, certify Spanish language competence from CEFR A1 through C2 on fixed international sitting dates. Unlike adaptive multilevel tests, candidates choose a single CEFR diploma level in advance (most Spanish-taught bachelor’s or master’s programmes ask for B1, B2 or C1 depending on faculty) and receive an APTO/NO APTO qualification with permanent, indefinite validity.',
+    collegesAccepting: ['universidad-complutense'],
+    sources: [
+      { label: 'Instituto Cervantes — DELE Examination Calendar & Sessions (2026–2027)', url: 'https://cervantes.org/es/examenes/dele' },
+    ],
+    lastVerified: '2026-12-01',
+  },
+  {
+    id: 'siele',
+    slug: 'siele',
+    shortName: 'SIELE',
+    fullName: 'Servicio Internacional de Evaluación de la Lengua Española',
+    region: 'europe',
+    domain: 'language',
+    conductingBody: 'Instituto Cervantes, UNAM, Universidad de Salamanca & Universidad de Buenos Aires',
+    frequency: 'Year-round flexible computer-delivered appointments at authorised SIELE exam centres worldwide',
+    mode: 'online',
+    duration:
+      'Up to 3 hours for full SIELE Global: Reading Comprehension (60 min), Listening Comprehension (55 min), Written Expression & Interaction (50 min), and Spoken Expression & Interaction (15 min), plus five independent modular combinations',
+    totalMarks:
+      '0–1000 digital multilevel score for SIELE Global (up to 250 points per skill), mapped across CEFR levels A1 to C1 (not pass/fail)',
+    eligibility:
+      'University applicants, current students and professionals needing rapid, flexible computer-based Spanish certification across international varieties of Spanish.',
+    websiteUrl: 'https://siele.org/en/examen',
+    costUsd: 'Fees vary by country and modality (SIELE Global vs 5 independent modalities); confirm at booking on siele.org',
+    descriptionEn:
+      'SIELE (Servicio Internacional de Evaluación de la Lengua Española) is a flexible, computer-administered digital Spanish proficiency exam backed by the Instituto Cervantes, UNAM, Universidad de Salamanca and Universidad de Buenos Aires. Rather than testing a single pre-selected CEFR level on fixed annual dates, SIELE Global evaluates reading, listening, writing and speaking on a unified 0–1000 multilevel scale mapped from A1 to C1 (while five independent modalities certify targeted skill combinations), returning official digital results in roughly three weeks and remaining valid for five years from the test date.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'SIELE — Official Exam Modalities, Skill Timings & Five-Year Validity', url: 'https://siele.org/en/examen' },
+    ],
+    lastVerified: '2026-12-01',
+  },
+  {
+    id: 'isat',
+    slug: 'isat',
+    shortName: 'ISAT',
+    fullName: 'International Student Admissions Test (ACER)',
+    region: 'australia-nz',
+    regions: ['australia-nz', 'uk-ireland', 'europe'],
+    domain: 'medicine',
+    conductingBody: 'Australian Council for Educational Research (ACER)',
+    frequency:
+      'Four online test windows per year (January, April–May, July–August, and October–November in 2027, with the final two days of each window reserved for resits)',
+    mode: 'online',
+    duration: '3 hours (180 minutes), computer-based via remote proctoring (ProctorU)',
+    totalMarks:
+      '100 multiple-choice questions assessing Critical Reasoning (humanities/social sciences stimuli) and Quantitative Reasoning (mathematics/sciences stimuli); results reported as scale scores and percentile ranks',
+    eligibility:
+      'International applicants applying to undergraduate or graduate-entry medicine, dentistry, veterinary medicine, occupational therapy, or speech and language therapy courses at participating universities; test takers may re-sit only after 12 months.',
+    websiteUrl: 'https://isat.acer.org/',
+    costUsd: 'A$440 registration fee payable online to ACER',
+    descriptionEn:
+      'The International Student Admissions Test (ISAT) is a three-hour, 100-question online multiple-choice admissions test developed by the Australian Council for Educational Research (ACER) for international applicants targeting medicine, dentistry, veterinary medicine, and allied health degrees in Australia (such as UNSW Sydney, Monash University, UWA, and University of Tasmania) as well as selected programmes in Ireland and continental Europe. ISAT measures critical reasoning and quantitative reasoning rather than curriculum-specific science recall, and results remain current for two years with a mandatory 12-month wait between sittings.',
+    collegesAccepting: [
+      'unsw',
+      'university-of-western-australia',
+      'western-sydney-university',
+      'university-of-limerick',
+    ],
+    sources: [
+      { label: 'ACER — International Student Admissions Test (ISAT) Overview, Windows & Fees', url: 'https://isat.acer.org/' },
+      { label: 'ACER — ISAT Results & Two-Year Currency Rule', url: 'https://isat.acer.org/results' },
+    ],
+    lastVerified: '2026-12-01',
+  },
+  {
+    id: 'stat',
+    slug: 'stat',
+    shortName: 'STAT',
+    fullName: 'Skills for Tertiary Admissions Test (ACER)',
+    region: 'australia-nz',
+    domain: 'undergraduate-admission',
+    conductingBody: 'Australian Council for Educational Research (ACER)',
+    frequency: 'Multiple online test windows throughout the year aligned with Australian TAC offer rounds (administered through TISC in metropolitan Perth)',
+    mode: 'online',
+    duration: 'STAT Multiple Choice: 120 minutes; STAT Written English: 60 minutes (2 short essays) — sat together or separately per course rules',
+    totalMarks:
+      '100–200 scale score with a mean of 150 (Multiple Choice Overall = average of Verbal Reasoning and Quantitative Reasoning; Written English reported separately; no pass/fail cutoff)',
+    eligibility:
+      'Non-school-leaver, mature-age, alternative-pathway, or prerequisite-gap domestic and eligible applicants applying to participating Australian universities.',
+    websiteUrl: 'https://stat.acer.org/au',
+    costUsd: 'A$250 (STAT Multiple Choice) and A$230 (STAT Written English); A$65 late fee where applicable',
+    descriptionEn:
+      'The Skills for Tertiary Admissions Test (STAT — formerly the Special Tertiary Admissions Test), developed by ACER, evaluates general verbal and quantitative aptitude for applicants entering Australian universities outside standard Year 12 ATAR pathways. Candidates sit the 120-minute STAT Multiple Choice test, the 60-minute STAT Written English essay test, or both depending on state Tertiary Admissions Centre (UAC, VTAC, QTAC, SATAC, TISC) and university requirements, receiving a 100–200 scale score valid for up to three years.',
+    collegesAccepting: ['u-sydney', 'anu', 'university-of-queensland', 'university-of-adelaide', 'flinders-university', 'murdoch-university'],
+    sources: [
+      { label: 'ACER — Skills for Tertiary Admissions Test (STAT Australia)', url: 'https://stat.acer.org/au' },
+      { label: 'ACER — STAT Scoring (100–200 Scale) & Three-Year Currency', url: 'https://stat.acer.org/au/results' },
+    ],
+    lastVerified: '2026-12-01',
+  },
+  {
+    id: 'lantite',
+    slug: 'lantite',
+    shortName: 'LANTITE',
+    fullName: 'Literacy and Numeracy Test for Initial Teacher Education (ACER)',
+    region: 'australia-nz',
+    domain: 'general',
+    conductingBody: 'Australian Council for Educational Research (ACER)',
+    frequency: 'Four scheduled test windows per year across test centres and remote proctoring',
+    mode: 'online',
+    duration: '120 minutes for Literacy (65 questions) + 120 minutes for Numeracy (65 questions: 52 calculator-permitted, 13 non-calculator)',
+    totalMarks:
+      'Standard-referenced Pass / Not Met report per component, benchmarked to the top 30% of the Australian adult population (no negative marking)',
+    eligibility:
+      'Students enrolled in, or prospective applicants preparing to enter, an accredited Australian undergraduate or postgraduate Initial Teacher Education (ITE) degree; unlimited re-sit attempts apply from 2025.',
+    websiteUrl: 'https://teacheredtest.acer.edu.au/',
+    costUsd: 'A$196 GST-inclusive for both components in 2026 (A$98 for a single component)',
+    descriptionEn:
+      'The Literacy and Numeracy Test for Initial Teacher Education Students (LANTITE), administered by ACER, is the mandatory national graduation and teacher-registration benchmark across accredited Australian BEd and Master of Teaching programmes. Comprising a 65-question Literacy test (120 minutes) and a two-part 65-question Numeracy test (120 minutes), LANTITE verifies personal literacy and numeracy equivalent to the top 30% of Australian adults; passed component results are transferable between universities and never expire.',
+    collegesAccepting: ['u-melbourne', 'u-sydney', 'university-of-queensland', 'deakin-university', 'university-of-canberra', 'western-sydney-university'],
+    sources: [
+      { label: 'ACER — LANTITE Test Structure & Timing', url: 'https://teacheredtest.acer.edu.au/about' },
+      { label: 'ACER — LANTITE 2026 Registration Fees', url: 'https://teacheredtest.acer.edu.au/register/payment' },
+      { label: 'ACER — LANTITE After-the-Test FAQ (Non-Expiring Transferable Results)', url: 'https://teacheredtest.acer.edu.au/faq/after-the-test' },
+      { label: 'ACER — LANTITE Re-sit Policy (No Attempt Cap from 2025)', url: 'https://teacheredtest.acer.edu.au/results/re-sit' },
+    ],
+    lastVerified: '2026-12-01',
+  },
+  {
+    id: 'amc-mcq',
+    slug: 'amc-mcq',
+    shortName: 'AMC CAT MCQ',
+    fullName: 'Australian Medical Council CAT Multiple Choice Question Examination',
+    region: 'australia-nz',
+    domain: 'medicine',
+    conductingBody: 'Australian Medical Council (AMC)',
+    frequency: 'Scheduled examination events throughout the year at Pearson VUE test centres in Australia and worldwide (12-month scheduling authorisation)',
+    mode: 'online',
+    duration: '3.5 hours (210 minutes) in a single computer-adaptive session',
+    totalMarks:
+      '150 scored single-best-answer multiple-choice items (five options each) covering the disease process, clinical examination, diagnosis, investigation, therapy, management, and Indigenous health',
+    eligibility:
+      'International Medical Graduates (IMGs) holding an eligible primary medical qualification verified via an AMC portfolio and EPIC primary source verification under the Standard Pathway.',
+    websiteUrl: 'https://www.amc.org.au/pathways/standard-pathway/amc-assessments/mcq-examination/',
+    costUsd: 'A$2,920 CAT MCQ examination authorisation fee (plus AMC portfolio/EPIC fees)',
+    descriptionEn:
+      'The Australian Medical Council (AMC) Computer Adaptive Test (CAT) Multiple Choice Question (MCQ) Examination is the primary medical-knowledge gateway for International Medical Graduates (IMGs) pursuing medical registration in Australia via the Standard Pathway. Delivered in a single 3.5-hour session of 150 items at Pearson VUE centres worldwide, passing the AMC CAT MCQ qualifies doctors to progress to either the AMC Clinical Examination or an accredited Workplace Based Assessment (WBA) programme toward the AMC Certificate.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'AMC — CAT MCQ Examination Format, Content & Procedures', url: 'https://www.amc.org.au/pathways/standard-pathway/amc-assessments/mcq-examination/' },
+      { label: 'AMC — Standard Pathway Fees and Charges (A$2,920 CAT MCQ)', url: 'https://www.amc.org.au/pathways/fees-and-charges/' },
+      { label: 'AMC — Standard Pathway & Workplace Based Assessment FAQs', url: 'https://www.amc.org.au/pathways/faqs/' },
+    ],
+    lastVerified: '2026-12-01',
+  },
+  {
+    id: 'tocfl',
+    slug: 'tocfl',
+    shortName: 'TOCFL',
+    fullName: 'Test of Chinese as a Foreign Language (SC-TOP, Taiwan)',
+    region: 'east-southeast-asia',
+    domain: 'language',
+    conductingBody: 'Steering Committee for the Test Of Proficiency-Huayu (SC-TOP), Ministry of Education, Taiwan',
+    frequency: 'Multiple scheduled formal and pilot test sessions per year in Taiwan and at overseas venues worldwide',
+    mode: 'both',
+    duration:
+      'Core Listening & Reading test (~120 minutes total, or Computerized Adaptive Test ~60–90 minutes), plus optional standalone Speaking and Writing tests',
+    totalMarks:
+      'Novice Band + Band A (Levels 1–2), Band B (Levels 3–4), and Band C (Levels 5–6) aligned with CEFR A1–C2 in Traditional Chinese characters',
+    eligibility:
+      'Non-native speakers of Chinese applying to universities, government scholarships (MOE Taiwan Scholarship / TaiwanICDF), or employment in Taiwan.',
+    websiteUrl: 'https://tocfl.edu.tw/tocfl/index.php/home/index',
+    costUsd: 'Fees vary by band/skill paper and test region (Taiwan vs overseas test centres); confirm on tocfl.edu.tw',
+    descriptionEn:
+      'The Test of Chinese as a Foreign Language (TOCFL), administered in Traditional Chinese characters by SC-TOP under Taiwan’s Ministry of Education, is the standard Mandarin proficiency credential for Chinese-taught university degrees and MOE scholarships in Taiwan. Organised into a Novice tier plus Bands A, B, and C (Levels 1–6 mapped to CEFR A1–C2), TOCFL awards core band placement through its Listening and Reading test while offering standalone Speaking, Writing, and Computerized Adaptive Test (CAT) options.',
+    collegesAccepting: [
+      'ntu-tw',
+      'national-tsing-hua-university',
+      'national-yang-ming-chiao-tung-university',
+      'national-cheng-kung-university',
+      'national-taipei-university-of-technology',
+    ],
+    sources: [
+      { label: 'SC-TOP — Official TOCFL Portal & 2027 Test Schedule', url: 'https://tocfl.edu.tw/tocfl/index.php/home/index' },
+      { label: 'SC-TOP — TOCFL Practice Tests & Band Structure', url: 'https://tocfl.edu.tw/tocfl/index.php/exam/test/1' },
+      { label: 'SC-TOP — TOCFL Transcript & Certificate Re-issuance Rules', url: 'https://tocfl.edu.tw/tocfl/index.php/apply/certificate' },
+    ],
+    lastVerified: '2026-12-01',
+    contentUpdated: '2026-12-04',
+  },
+  {
+    id: 'muet',
+    slug: 'muet',
+    shortName: 'MUET',
+    fullName: 'Malaysian University English Test (MPM)',
+    region: 'east-southeast-asia',
+    domain: 'language',
+    conductingBody: 'Malaysian Examinations Council / Majlis Peperiksaan Malaysia (MPM)',
+    frequency: 'Three scheduled standard sessions per year plus MUET on Demand (MoD) computer-based sittings',
+    mode: 'both',
+    duration:
+      '230 minutes across 4 compulsory papers: Paper 1 Listening (800/1, 50 min), Paper 2 Speaking (800/2, 30 min), Paper 3 Reading (800/3, 75 min), and Paper 4 Writing (800/4, 75 min)',
+    totalMarks:
+      'CEFR-aligned proficiency scale from Band 1.0 up to Band 5+ across aggregated Listening, Speaking, Reading, and Writing scores',
+    eligibility:
+      'No formal academic precondition is imposed by MPM; compulsory for STPM, matriculation, diploma, and pre-university candidates entering bachelor’s degrees at Malaysian public universities (subject to university senate rules).',
+    websiteUrl: 'https://portal.mpm.edu.my/en/muet/muet-components',
+    costUsd: 'RM150 for Malaysian citizens; RM350 for non-citizens (per MPM standard session schedule)',
+    descriptionEn:
+      'The Malaysian University English Test (MUET), developed and administered by the Malaysian Examinations Council (MPM), is the national CEFR-aligned English proficiency benchmark required for bachelor’s degree admission across Malaysian public universities (IPTA) and accepted by selected institutions in Malaysia and Singapore. Assessing Listening (50 min), Speaking (30 min), Reading (75 min), and Writing (75 min) from Band 1.0 to Band 5+, MUET results issued from 2009 onward remain valid for five years from the date of result issue.',
+    collegesAccepting: [
+      'um-malaya',
+      'universiti-putra-malaysia',
+      'universiti-kebangsaan-malaysia',
+      'universiti-sains-malaysia',
+    ],
+    sources: [
+      { label: 'MPM — MUET Components & Paper Durations (800/1–800/4)', url: 'https://portal.mpm.edu.my/en/muet/muet-components' },
+      { label: 'MPM — MUET Entry Requirements & Five-Year Validity Period', url: 'https://portal.mpm.edu.my/en/muet/entry-requirements-and-validity-period' },
+      { label: 'MPM — Official MUET Registration Fees (RM150 / RM350)', url: 'https://portal.mpm.edu.my/en/muet/fees' },
+      { label: 'MyGovernment Malaysia — MUET Overview & Band Scale (Band 1.0 to 5+)', url: 'https://www.malaysia.gov.my/en/personas/pelajar-ipt/menyambung-pengajian-ijazah-sarjana-muda/malaysian-university-english-test-muet' },
+    ],
+    lastVerified: '2026-12-01',
+  },
+  {
+    id: 'singapore-a-level',
+    slug: 'singapore-a-level',
+    shortName: 'Singapore GCE A-Level',
+    fullName: 'Singapore-Cambridge General Certificate of Education Advanced Level (SEAB)',
+    region: 'east-southeast-asia',
+    regions: ['east-southeast-asia', 'uk-ireland', 'australia-nz', 'usa'],
+    domain: 'undergraduate-admission',
+    conductingBody: 'Singapore Examinations and Assessment Board (SEAB), Ministry of Education (MOE) Singapore & Cambridge International',
+    frequency: 'Annual national examination cycle in Singapore (oral, practical, and October–November written papers)',
+    mode: 'both',
+    duration: 'Multi-paper national senior secondary examination across H1, H2, and optional H3 subjects plus General Paper and Project Work',
+    totalMarks:
+      'Grades A, B, C, D, E (plus S/U) for H1 and H2 subjects; Distinction, Merit, or Pass for H3 university-level extension subjects (ranked via Singapore University Admission Score)',
+    eligibility:
+      'Junior college / Millennia Institute school candidates and eligible private candidates in Singapore meeting SEAB age and registration rules.',
+    websiteUrl: 'https://www.seab.gov.sg/gce-a-level/about-gce-a-level/',
+    costUsd: 'Fees vary by residency status, school vs private candidacy, and subject count; confirm in SEAB’s annual Registration Information booklet',
+    descriptionEn:
+      'Introduced in 1975 and delinked from the UK GCE A-Level since 2002 under Singapore’s Ministry of Education (MOE) and the Singapore Examinations and Assessment Board (SEAB) in collaboration with Cambridge, the Singapore-Cambridge GCE A-Level is Singapore’s standard pre-university national examination. Structured across H1, H2, and advanced H3 syllabuses, it anchors domestic admission to NUS, NTU, SMU, SUTD, SIT, and SUSS while serving as an internationally recognised direct-entry qualification across the UK, Australia, and the United States.',
+    collegesAccepting: [
+      'nus',
+      'ntu-sg',
+      'smu',
+      'singapore-university-of-technology-and-design',
+    ],
+    sources: [
+      { label: 'SEAB — About Singapore-Cambridge GCE Advanced Level', url: 'https://www.seab.gov.sg/gce-a-level/about-gce-a-level/' },
+      { label: 'SEAB — GCE A-Level for School Candidates (2026–2027 Syllabuses & Calendar)', url: 'https://www.seab.gov.sg/gce-a-level/school-candidates/' },
+      { label: 'Singapore MOE — Post-Secondary Admissions Exercises', url: 'https://www.moe.gov.sg/post-secondary/admissions' },
+    ],
+    lastVerified: '2026-12-01',
+  },
+  {
+    id: 'pet-israel',
+    slug: 'pet-israel',
+    shortName: 'PET (Israel)',
+    fullName: 'Psychometric Entrance Test (NITE, Israel)',
+    region: 'middle-east',
+    domain: 'undergraduate-admission',
+    conductingBody: 'National Institute for Testing & Evaluation (NITE)',
+    frequency:
+      'Four scheduled sittings per year (December, April, July, and September; Combined/English, Russian, and French versions offered in April and July)',
+    mode: 'both',
+    duration:
+      'Two-domain format from December 2026 onward: Writing Task (30 min in Hebrew; 35 min in other languages) + 5 multiple-choice sections of 20 minutes each across Verbal Reasoning and Quantitative Reasoning (~130–135 minutes)',
+    totalMarks:
+      '200–800 general composite scale (with Verbal Reasoning and Quantitative Reasoning domain scores reported on a 50–150 scale)',
+    eligibility:
+      'Undergraduate applicants to Israeli universities and academic colleges (international tracks often allow SAT or ACT alternatives; check faculty rules).',
+    websiteUrl: 'https://www.nite.org.il/two-domain-psychometric-entrance-test/?lang=en',
+    costUsd: 'ILS 495 regular registration fee (ILS 745 late registration; confirm current schedule on nite.org.il)',
+    descriptionEn:
+      'Administered by the National Institute for Testing & Evaluation (NITE), the Psychometric Entrance Test (PET) is Israel’s standardised university admissions examination, combined alongside secondary matriculation (Bagrut) to calculate faculty admission scores at institutions such as Technion and Tel Aviv University. Transitioning from December 2026 onward to NITE’s Two-Domain Psychometric Entrance Test across Verbal Reasoning (including a timed essay) and Quantitative Reasoning (with English placement handled separately via AMIRNET), PET reports a 200–800 composite score and offers Combined/English, Arabic, Russian, and French sittings alongside Hebrew.',
+    collegesAccepting: ['technion', 'tel-aviv-university'],
+    sources: [
+      { label: 'NITE — The Two-Domain Psychometric Entrance Test (Dec 2026 Onward, Schedule & ILS 495 Fee)', url: 'https://www.nite.org.il/two-domain-psychometric-entrance-test/?lang=en' },
+      { label: 'NITE — Two-Domain Psychometric Test Format & Section Timings', url: 'https://www.nite.org.il/two-domain-psychometric-entrance-test/format/?lang=en' },
+      { label: 'NITE — PET Score Calculation (50–150 Domain & 200–800 General Scale)', url: 'https://www.nite.org.il/psychometric-entrance-test/scores/calculation/?lang=en' },
+      { label: 'NITE — Reporting PET Scores to Academic Institutions', url: 'https://www.nite.org.il/psychometric-entrance-test/scores/reporting-to-institutions/?lang=en' },
+    ],
+    lastVerified: '2026-12-01',
+  },
+  {
+    id: 'unt-kazakhstan',
+    slug: 'unt-kazakhstan',
+    shortName: 'UNT (ЕНТ)',
+    fullName: 'Unified National Testing / Единое национальное тестирование (Kazakhstan)',
+    region: 'russia',
+    domain: 'undergraduate-admission',
+    conductingBody: 'National Testing Center (NTC), Ministry of Science and Higher Education of the Republic of Kazakhstan',
+    frequency: 'Four official sittings per year (January, March, main May–July state-grant window, and August)',
+    mode: 'online',
+    duration: 'Computer-delivered sitting at regional NTC testing centres across 5 subjects (full-term undergraduate entry) or 2 subjects (abbreviated vocational-to-degree entry)',
+    totalMarks:
+      'Subject-composite score across 3 compulsory subjects (History of Kazakhstan, Reading Literacy, Mathematical Literacy) and 2 profile subjects matched to the chosen degree group (international SAT/ACT/IB/A-Level/IELTS/TOEFL conversion rules also published by NTC)',
+    eligibility:
+      'Secondary-school graduates and college diploma holders applying for state educational grants or fee-paying undergraduate admission at universities in Kazakhstan (foreign citizens typically enter via university interview instead).',
+    websiteUrl: 'https://testcenter.kz/?page_id=14510&lang=en',
+    costUsd: 'Registration fees are set in Kazakhstani tenge (KZT) via app.testcenter.kz; confirm current session fee on testcenter.kz',
+    descriptionEn:
+      'Introduced in 2004 and administered four times annually by Kazakhstan’s National Testing Center (NTC), Unified National Testing (UNT / ЕНТ) is the primary computer-based entrance and state-scholarship allocation exam for bachelor’s degree admission across Kazakhstani universities such as Al-Farabi KazNU. Full-term school-leavers sit five subjects — three compulsory literacy/history blocks plus two profile subjects aligned to their degree group — and receive a QR-verified UNT certificate valid until 31 December of the calendar year in which the test was taken.',
+    collegesAccepting: [
+      'kaznu',
+      'kazakh-national-medical-university',
+      'almaty-management-university',
+      'astana-medical-university',
+      'semey-medical-university',
+      'sdu-university',
+    ],
+    sources: [
+      { label: 'National Testing Center (NTC) Kazakhstan — Unified National Testing (UNT / ЕНТ) Overview & Validity', url: 'https://testcenter.kz/?page_id=14510&lang=en' },
+      { label: 'Ministry of Science and Higher Education of the Republic of Kazakhstan', url: 'https://www.gov.kz/org/sci?lang=en' },
+    ],
+    lastVerified: '2026-12-01',
+  },
+  // ── Wave 3C standalone entrance, language & licensure exams — verified 2 Dec 2026 ──
+  {
+    id: 'ini-cet',
+    slug: 'ini-cet',
+    shortName: 'INI-CET',
+    fullName: 'Institutes of National Importance Combined Entrance Test (AIIMS)',
+    region: 'india',
+    domain: 'medicine',
+    conductingBody: 'All India Institute of Medical Sciences (AIIMS), New Delhi',
+    frequency: 'Twice a year (January and July admission sessions; November and May sittings)',
+    mode: 'online',
+    duration: '3 hours (180 minutes across 4 sequentially timed parts of 45 minutes and 50 questions each)',
+    totalMarks:
+      '200 objective questions (+1 for correct, -1/3 for incorrect); ranked by percentile score (50th percentile UR/EWS/OCI/Foreign; 45th percentile OBC/SC/ST/PwBD)',
+    eligibility:
+      'MBBS degree (for MD/MS/DM-6 yrs/MCh-6 yrs/MD Hospital Administration) or BDS degree (for MDS) recognised by NMC/DCI with 12 months compulsory rotating internship completed by the session cut-off (31 January 2027 for January 2027 session) and at least 55% aggregate marks (50% for SC/ST).',
+    websiteUrl: 'https://www.aiimsexams.ac.in/about',
+    costUsd:
+      '₹4,000 for General/OBC (NCL)/Foreign National/OCI/Sponsored; ₹3,200 for SC/ST/EWS (January 2027 session; PwBD exempt from exam fee)',
+    descriptionEn:
+      'Administered twice yearly by AIIMS New Delhi, the Institutes of National Importance Combined Entrance Test (INI-CET) is the national computer-based postgraduate medical and dental entrance exam for MD, MS, 6-year DM/MCh, and MDS seats across all AIIMS campuses, JIPMER Puducherry, PGIMER Chandigarh, NIMHANS Bengaluru, and SCTIMST Trivandrum. The 180-minute test delivers 200 objective items across four locked 45-minute blocks of 50 questions (+1 correct, −1/3 incorrect), allocating seats through centralised online rounds for that specific session.',
+    collegesAccepting: [
+      'aiims-delhi',
+      'aiims-jodhpur',
+      'aiims-bhubaneswar',
+      'aiims-rishikesh',
+      'jipmer-puducherry',
+      'nimhans-bengaluru',
+      'aiims-mangalagiri',
+      'aiims-raipur',
+      'aiims-nagpur',
+      'aiims-bibinagar',
+      'aiims-bathinda',
+    ],
+    sources: [
+      { label: 'AIIMS New Delhi — INI-CET January 2027 Session Prospectus Part-A (Eligibility, ₹4,000/₹3,200 Fee & 200-Item Scheme)', url: 'https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2026/10/INICET-PROSPECTUS-Part-A.pdf' },
+      { label: 'AIIMS Examinations Section — Official Portal Overview', url: 'https://www.aiimsexams.ac.in/about' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'iiser-iat',
+    slug: 'iiser-iat',
+    shortName: 'IISER IAT',
+    fullName: 'IISER Aptitude Test',
+    region: 'india',
+    domain: 'science',
+    conductingBody: 'Indian Institutes of Science Education and Research (Joint Admissions Committee)',
+    frequency: 'Once a year (June computer-based sitting)',
+    mode: 'online',
+    duration: '3 hours (180 minutes)',
+    totalMarks:
+      '240 marks across 60 multiple-choice questions — 15 each in Biology, Chemistry, Mathematics, and Physics (+4 for correct, -1 for incorrect)',
+    eligibility:
+      'Indian nationals, OCI/PIO, or Foreign Nationals who passed Class XII (or equivalent) in 2024 or 2025 or appear in 2026 with at least three subjects among Biology, Chemistry, Mathematics, and Physics and at least 60% aggregate marks (55% for SC/ST/PwD); Mathematics in Class XII is mandatory for BS/B.Tech. and Computational & Data Sciences programmes.',
+    websiteUrl: 'https://www.iiseradmission.in/pages/admission/iat.html',
+    costUsd:
+      '₹2,000 for General/EWS/OBC/OBC-NCL; ₹1,000 for SC/ST/PwD/Kashmiri Migrants; ₹12,000 for Foreign Nationals (IAT 2026)',
+    descriptionEn:
+      'The IISER Aptitude Test (IAT), conducted annually as a 180-minute computer-based examination by the IISER Joint Admissions Committee, is the sole entrance channel for 5-year BS-MS dual degrees and 4-year BS and B.Tech. programmes across the seven Indian Institutes of Science Education and Research (Berhampur, Bhopal, Kolkata, Mohali, Pune, Thiruvananthapuram, and Tirupati). Candidates answer 60 multiple-choice questions — 15 each in Biology, Chemistry, Mathematics, and Physics — scored out of 240 marks (+4 correct, −1 incorrect) for centralised online counselling.',
+    collegesAccepting: [
+      'iiser-pune',
+      'iiser-kolkata',
+      'iiser-mohali',
+      'iiser-bhopal',
+      'iiser-thiruvananthapuram',
+      'iiser-tirupati',
+      'iiser-berhampur',
+    ],
+    sources: [
+      { label: 'IISER Admissions 2026 — IAT Exam Pattern & Marking Scheme (60 Questions / 240 Marks)', url: 'https://www.iiseradmission.in/pages/admission/iat.html' },
+      { label: 'IISER Admissions 2026 — Eligibility Criteria', url: 'https://www.iiseradmission.in/pages/admission/eligibility.html' },
+      { label: 'IISER Admissions 2026 — Application & Seat Acceptance Fees', url: 'https://www.iiseradmission.in/pages/admission/fees.html' },
+      { label: 'IISER Admissions 2026 — Online Counselling & Admission Process', url: 'https://www.iiseradmission.in/pages/admission/admission.html' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'nimcet',
+    slug: 'nimcet',
+    shortName: 'NIMCET',
+    fullName: 'NIT MCA Common Entrance Test',
+    region: 'india',
+    domain: 'graduate-admission',
+    conductingBody: 'Participating National Institutes of Technology (NIMCET-2026 coordinated by NIT Tiruchirappalli)',
+    frequency: 'Once a year (June computer-based sitting)',
+    mode: 'online',
+    duration: '2 hours (120 minutes across three fixed-time parts: Part I 70 min, Part II 30 min, Part III 20 min)',
+    totalMarks:
+      '1,000 marks across 120 MCQs: Mathematics (50 Qs × 12 = 600), Analytical Ability & Logical Reasoning (40 Qs × 6 = 240), Computer Awareness (20 Qs × 6 = 120), General English (10 Qs × 4 = 40), with 25% negative marking',
+    eligibility:
+      'Indian nationals with at least 60% marks or 6.5/10 CGPA (55% or 6.0 CGPA for SC/ST/PwD) in a minimum 3-year undergraduate degree with Mathematics or Statistics as a subject, or in B.E./B.Tech. from a recognised institution (final-year students eligible).',
+    websiteUrl: 'https://nimcet.admissions.nic.in/information-brochure/',
+    costUsd:
+      '₹2,500 for OPEN/OPEN-EWS/OBC; ₹1,250 for SC/ST/PwD (NIMCET-2026 non-refundable processing fee)',
+    descriptionEn:
+      'Coordinated rotationally by the National Institutes of Technology (NIT Tiruchirappalli for 2026), the NIT MCA Common Entrance Test (NIMCET) is the centralised national computer-based entrance exam for Master of Computer Applications (MCA) admission across 11 participating NITs and 2 IIITs (IIIT Bhopal and IIIT Vadodara). The 120-minute paper tests 120 multiple-choice questions across three separately timed sections — Mathematics (70 min), Analytical Ability & Logical Reasoning (30 min), and Computer Awareness with General English (20 min) — weighted out of 1,000 marks with 25% negative marking.',
+    collegesAccepting: [
+      'nit-trichy',
+      'mnnit-allahabad',
+      'nit-kurukshetra',
+      'manit-bhopal',
+      'nit-raipur',
+      'nit-patna',
+      'nit-delhi',
+      'nit-agartala',
+      'nit-meghalaya',
+    ],
+    sources: [
+      { label: 'NIT Tiruchirappalli — NIMCET-2026 Information Brochure (§2 Eligibility, §5 Fee & §11 Test Pattern)', url: 'https://cdnbbsr.s3waas.gov.in/s33e6260b81898beacda3d16db379ed329/uploads/2026/02/202602271304076377.pdf' },
+      { label: 'NIMCET Official Portal — Information Brochure & Participating Institutes', url: 'https://nimcet.admissions.nic.in/information-brochure/' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'cmat',
+    slug: 'cmat',
+    shortName: 'CMAT',
+    fullName: 'Common Management Admission Test',
+    region: 'india',
+    domain: 'management',
+    conductingBody: 'National Testing Agency (NTA)',
+    frequency: 'Once a year (February computer-based sitting for CMAT-2027)',
+    mode: 'online',
+    duration: '3 hours (180 minutes)',
+    totalMarks:
+      '400 marks across 100 MCQs — 20 questions (80 marks) each in Quantitative Techniques & Data Interpretation, Logical Reasoning, Language Comprehension, General Awareness, and Innovation & Entrepreneurship (+4 correct, -1 incorrect)',
+    eligibility:
+      'Indian citizens holding a recognised Bachelor’s degree in any discipline (or final-year undergraduate students whose results are declared before 2027–28 admissions begin); no upper or lower age limit.',
+    websiteUrl: 'https://cmat.nta.nic.in/about-cmat/',
+    costUsd:
+      '₹2,500 for General (UR) Male; ₹1,250 for General Female, Gen-EWS, OBC-NCL, SC, ST, PwD/PwBD, and Third Gender (CMAT-2027)',
+    descriptionEn:
+      'Conducted annually in English by the National Testing Agency (NTA), the Common Management Admission Test (CMAT) is a national-level computer-based entrance examination accepted by AICTE-approved institutions and university management departments across India for MBA and PGDM admissions. Over 180 minutes, candidates attempt 100 multiple-choice questions evenly split across Quantitative Techniques and Data Interpretation, Logical Reasoning, Language Comprehension, General Awareness, and Innovation and Entrepreneurship, scored out of 400 marks (+4 correct, −1 incorrect).',
+    collegesAccepting: [
+      'christ-university-bengaluru',
+      'tezpur-university',
+      'nit-kurukshetra',
+    ],
+    sources: [
+      { label: 'NTA — CMAT-2027 Information Bulletin (Dates, ₹2,500/₹1,250 Fee, 100-MCQ Pattern & Eligibility)', url: 'https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf' },
+      { label: 'NTA — About Common Management Admission Test (CMAT)', url: 'https://cmat.nta.nic.in/about-cmat/' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'ncet',
+    slug: 'ncet',
+    shortName: 'NCET',
+    fullName: 'National Common Entrance Test (4-Year ITEP)',
+    region: 'india',
+    domain: 'undergraduate-admission',
+    conductingBody: 'National Testing Agency (NTA) on behalf of the National Council for Teacher Education (NCTE)',
+    frequency: 'Once a year (April computer-based sitting)',
+    mode: 'online',
+    duration: '3 hours (180 minutes)',
+    totalMarks:
+      '640 marks across 160 attempted MCQs (out of 181 offered across 2 Languages, 3 Domain-Specific Subjects, General Test, and Teaching Aptitude; +4 correct, -1 incorrect)',
+    eligibility:
+      'Candidates who have passed or are appearing in Class 12 / equivalent examination from a recognised Central or State Board; NTA imposes no age limit, subject to admitting university/institution criteria.',
+    websiteUrl: 'https://exams.nta.nic.in/about-department/ncet-introduction/',
+    costUsd:
+      '₹1,200 for General (UR); ₹1,000 for OBC-NCL/EWS; ₹650 for SC/ST/PwD/PwBD/Third Gender (NCET 2026)',
+    descriptionEn:
+      'Administered by the National Testing Agency (NTA) on behalf of the National Council for Teacher Education (NCTE), the National Common Entrance Test (NCET) is the mandatory national computer-based entrance examination for the 4-Year Integrated Teacher Education Programme (ITEP — B.A. B.Ed., B.Sc. B.Ed., and B.Com. B.Ed.) at participating IITs, NITs, Regional Institutes of Education (RIEs), Central and State Universities, and Government Colleges. Delivered in 13 languages over 180 minutes, NCET requires attempting 160 of 181 questions across two Languages, three Domain Subjects, a General Test, and Teaching Aptitude for 640 total marks.',
+    collegesAccepting: [
+      'university-of-delhi',
+      'jamia-millia-islamia',
+      'panjab-university',
+      'tezpur-university',
+      'university-of-kashmir',
+      'rajiv-gandhi-university',
+      'mizoram-university',
+      'nagaland-university',
+    ],
+    sources: [
+      { label: 'NTA — NCET 2026 Information Bulletin (§2 Pattern, §3 Eligibility, ₹1,200/₹1,000/₹650 Fee & §12.1 Score Validity)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/02/202603061783155582.pdf' },
+      { label: 'NTA — NCET 2026 Participating Central/State Universities, IITs, NITs & RIEs', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101898228214.pdf' },
+      { label: 'NTA — National Common Entrance Test (NCET) Introduction', url: 'https://exams.nta.nic.in/about-department/ncet-introduction/' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'gat-b',
+    slug: 'gat-b',
+    shortName: 'GAT-B',
+    fullName: 'Graduate Aptitude Test – Biotechnology',
+    region: 'india',
+    domain: 'science',
+    conductingBody: 'National Testing Agency (NTA) on behalf of Regional Centre for Biotechnology (RCB), Department of Biotechnology (DBT)',
+    frequency: 'Once a year (May computer-based sitting)',
+    mode: 'online',
+    duration: '3 hours (180 minutes)',
+    totalMarks:
+      '240 marks across 120 attempted MCQs (out of 160): Section A has 60 compulsory 10+2-level Physics/Chemistry/Maths/Biology MCQs (+1, -0.5 = 60 marks); Section B requires 60 of 100 graduate-level Biology/Biotechnology MCQs (+3, -1 = 180 marks)',
+    eligibility:
+      'Bonafide Indian nationals meeting the programme-specific bachelor’s degree eligibility criteria of participating DBT-supported universities/institutions (final-year result-awaited candidates eligible with institutional attestation).',
+    websiteUrl: 'https://exams.nta.nic.in/about-department/gat-bet-introduction/',
+    costUsd:
+      '₹1,300 for General (UR)/OBC-NCL/EWS; ₹650 for SC/ST/PwD (GAT-B 2026; ₹2,600 / ₹1,300 if combined with BET)',
+    descriptionEn:
+      'Administered by the National Testing Agency (NTA) for the Regional Centre for Biotechnology (RCB) under the Department of Biotechnology (DBT), Government of India, the Graduate Aptitude Test – Biotechnology (GAT-B) ranks candidates for DBT-supported postgraduate degrees (M.Sc. Biotechnology and allied areas, M.Tech. Biotechnology, M.Sc. Agricultural Biotechnology, and M.V.Sc. Animal Biotechnology) carrying DBT studentships. Its 180-minute computer-based paper totals 240 marks across a 60-mark 10+2 science section and a 180-mark graduate-level life-sciences and biotechnology section.',
+    collegesAccepting: [
+      'university-of-delhi',
+      'banaras-hindu-university',
+      'university-of-hyderabad',
+      'pondicherry-university',
+      'tezpur-university',
+      'university-of-kashmir',
+    ],
+    sources: [
+      { label: 'NTA / RCB — GAT-B & BET 2026 Information Bulletin (§2.1.2 Validity, ₹1,300/₹650 Fee & §4.2–4.4 Pattern)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/20260319564085673.pdf' },
+      { label: 'NTA — GAT-B / BET Portal Introduction', url: 'https://exams.nta.nic.in/about-department/gat-bet-introduction/' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'icar-aieea-pg',
+    slug: 'icar-aieea-pg',
+    shortName: 'ICAR AIEEA (PG)',
+    fullName: 'ICAR All India Entrance Examination for Admission (Postgraduate)',
+    region: 'india',
+    domain: 'graduate-admission',
+    conductingBody: 'National Testing Agency (NTA) on behalf of the Indian Council of Agricultural Research (ICAR)',
+    frequency: 'Once a year (July computer-based sitting)',
+    mode: 'online',
+    duration: '2 hours (120 minutes)',
+    totalMarks:
+      '480 marks across 120 discipline-specific multiple-choice questions (+4 for correct, -1 for incorrect)',
+    eligibility:
+      'Indian nationals with a 4/5/5.5/6-year bachelor’s degree (e.g., B.Sc. Ag., B.Tech., B.V.Sc. & AH; 3-year degrees accepted only for select IARI/IVRI/NDRI courses) and at least 6.60/10 OGPA or 60% marks for General/OBC-NCL/UPS/EWS (5.60/10 OGPA or 50% for SC/ST/PwBD/Third Gender); minimum age 19 years.',
+    websiteUrl: 'https://exams.nta.nic.in/about-department/icar-introduction/',
+    costUsd:
+      '₹1,300 for General/Unreserved; ₹1,255 for OBC-NCL/UPS/EWS; ₹675 for SC/ST/PwBD/Third Gender (AIEEA PG 2026)',
+    descriptionEn:
+      'Conducted in English by the National Testing Agency (NTA) for the Indian Council of Agricultural Research (ICAR), ICAR AIEEA (PG) is the national computer-based entrance test for All India Quota master’s degree seats and ICAR-PG Scholarships / National Talent Scholarships (PG) across Agricultural Universities (State, Central, and ICAR-Deemed Universities) in Agriculture, Horticulture, Veterinary, Fisheries, Dairy, Forestry, Agricultural Engineering, and Community Science. Candidates sit a single 120-minute subject-group paper of 120 multiple-choice questions worth 480 marks (+4 correct, −1 incorrect).',
+    collegesAccepting: [
+      'banaras-hindu-university',
+      'aligarh-muslim-university',
+      'nagaland-university',
+    ],
+    sources: [
+      { label: 'NTA / ICAR — AIEEA (PG)-2026 Information Bulletin (₹1,300/₹1,255/₹675 Fee, §2.3 120-MCQ Scheme & §3.1 Eligibility)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/05/202605091397132773.pdf' },
+      { label: 'NTA — ICAR Examinations Introduction', url: 'https://exams.nta.nic.in/about-department/icar-introduction/' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'mat',
+    slug: 'mat',
+    shortName: 'MAT',
+    fullName: 'Management Aptitude Test (AIMA)',
+    region: 'india',
+    domain: 'management',
+    conductingBody: 'All India Management Association (AIMA)',
+    frequency: 'Four cycles a year (February, May, September, and December)',
+    mode: 'both',
+    duration: '2 hours (120 minutes)',
+    totalMarks:
+      'Composite Score on a 200–800 scale (plus 0–100 scaled scores and percentiles across 5 equal-weight 30-question sections = 150 MCQs; -0.25 negative marking)',
+    eligibility:
+      'Graduates in any discipline from a recognised university or equivalent degree, as well as final-year undergraduate students appearing provisionally (minimum graduation marks vary by participating B-school).',
+    websiteUrl: 'https://aima.in/mat/faq/',
+    costUsd:
+      '₹2,300 for a single test mode (PBT or CBT); ₹4,000 for both PBT + CBT modes (2026 schedule on aima.in)',
+    descriptionEn:
+      'Administered since 1988 by the All India Management Association (AIMA) and recognised by the Ministry of Education as a national-level test, the Management Aptitude Test (MAT) is conducted four times annually (February, May, September, and December) in Paper-Based Test (PBT) and Computer-Based Test (CBT) modes for MBA and PGDM admission at 600+ participating B-schools across India. Candidates attempt 150 multiple-choice questions in 120 minutes across five 30-question sections — Language Comprehension, Intelligence & Critical Reasoning, Mathematical Skills, Data Analysis & Sufficiency, and Economic & Business Environment — reported on a 200–800 composite scale.',
+    collegesAccepting: [
+      'vit-vellore',
+      'christ-university-bengaluru',
+      'tezpur-university',
+    ],
+    sources: [
+      { label: 'AIMA — MAT Frequently Asked Questions (Four Cycles, ₹2,300/₹4,000 Fees, Eligibility & One-Year Validity)', url: 'https://aima.in/mat/faq/' },
+      { label: 'AIMA — MAT Score & Interpretation (0–100 Section Scales & 200–800 Composite Score)', url: 'https://aima.in/mat/mat-score-interpretation/' },
+      { label: 'AIMA — MAT Official Registration Portal & 150-Question / 120-Minute Exam Structure', url: 'https://mat.aima.in/' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'tancet',
+    slug: 'tancet',
+    shortName: 'TANCET',
+    fullName: 'Tamil Nadu Common Entrance Test (Anna University)',
+    region: 'india',
+    domain: 'graduate-admission',
+    conductingBody: 'Anna University, Chennai (authorised by the Government of Tamil Nadu)',
+    frequency: 'Once a year (May pen-and-paper sitting)',
+    mode: 'offline',
+    duration: '2 hours (120 minutes) per paper (MCA morning shift; MBA afternoon shift)',
+    totalMarks:
+      '100 marks across 100 four-option MCQs (+1 for correct, -1/4 for wrong answer or multiple shading; final scorecard reports percentile score)',
+    eligibility:
+      'Recognised minimum 3-year Bachelor’s degree with at least 50% marks (45% for BC/BCM/MBC/SC/SCA/ST of Tamil Nadu); MCA additionally requires BCA/B.Sc. (IT/CS) or Mathematics at 10+2 or graduation level (final-year students and other-state candidates eligible).',
+    websiteUrl: 'https://tancet.annauniv.edu/tancet/',
+    costUsd:
+      '₹1,000 per paper (MBA or MCA); ₹500 for SC/SCA/ST candidates belonging to Tamil Nadu (TANCET 2026)',
+    descriptionEn:
+      'Conducted annually on OMR sheets by Anna University, Chennai on behalf of the Government of Tamil Nadu, the Tamil Nadu Common Entrance Test (TANCET) is the state-level postgraduate entrance exam for MBA and MCA degree admissions across Anna University departments, regional campuses, Annamalai University, government and government-aided colleges, and participating self-financing colleges in Tamil Nadu (with M.E./M.Tech./M.Arch./M.Plan. covered alongside via CEETA-PG). Each 2-hour paper comprises 100 four-option multiple-choice questions (+1 correct, −1/4 incorrect), reported as a percentile score for single-window counselling.',
+    collegesAccepting: [
+      'anna-university-chennai',
+    ],
+    sources: [
+      { label: 'Anna University — TANCET / CEETA-PG 2026 Information Brochure (Eligibility, ₹1,000/₹500 Fee & 100-MCQ Scheme)', url: 'https://tancet.annauniv.edu/tancet/Information%20Brochure%202026.pdf' },
+      { label: 'Anna University — Official TANCET 2026 Portal', url: 'https://tancet.annauniv.edu/tancet/' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'slat',
+    slug: 'slat',
+    shortName: 'SLAT',
+    fullName: 'Symbiosis Law Admission Test',
+    region: 'india',
+    domain: 'law',
+    conductingBody: 'Symbiosis International (Deemed University) (SIU)',
+    frequency: 'Annual admission cycle with up to two CBT test dates in December (higher score counted)',
+    mode: 'online',
+    duration: '1 hour (60 minutes)',
+    totalMarks:
+      '60 marks across 60 compulsory MCQs — 12 questions (12 marks) each in Logical Reasoning, Legal Reasoning, Analytical Reasoning, Reading Comprehension, and General Knowledge (no negative marking)',
+    eligibility:
+      'Passed or appearing in Standard XII (10+2) or equivalent examination from any recognised board with a minimum of 45% marks or equivalent grade (40% for SC/ST).',
+    websiteUrl: 'https://www.slat-test.org/structure.php',
+    costUsd:
+      '₹2,550 per test attempt plus ₹1,000 non-refundable programme registration fee per Symbiosis Law School programme applied for (SLAT 2027)',
+    descriptionEn:
+      'Administered by Symbiosis International (Deemed University) (SIU), the Symbiosis Law Admission Test (SLAT) is the mandatory 60-minute computer-based entrance test for five-year integrated undergraduate law degrees — B.A. LL.B. (Hons.), B.B.A. LL.B. (Hons.), B.Com. LL.B. (Hons.), B.A. LL.B., and B.B.A. LL.B. — across Symbiosis Law Schools in Pune, Noida, Hyderabad, and Nagpur. Candidates may sit one or both December test dates (with the higher raw score out of 60 across five 12-question sections used for percentile calculation and no negative marking) before Personal Interaction shortlisting.',
+    collegesAccepting: [
+      'symbiosis-international-pune',
+    ],
+    sources: [
+      { label: 'SIU — SLAT 2027 Official Bulletin (Dates, ₹2,550 Test Fee, ₹1,000 Programme Fee & 2027–28 Validity)', url: 'https://www.slat-test.org/docs/SLAT%202027%20bulletin.pdf' },
+      { label: 'SIU — SLAT 2027 Test Structure & Marking Scheme (60 Questions / 60 Minutes)', url: 'https://www.slat-test.org/structure.php' },
+      { label: 'SIU — SLAT 2027 Programme Eligibility Criteria', url: 'https://www.slat-test.org/eligibility.php' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'cambridge-c1-advanced',
+    slug: 'cambridge-c1-advanced',
+    shortName: 'C1 Advanced',
+    fullName: 'Cambridge English: C1 Advanced (CAE)',
+    region: 'global',
+    domain: 'language',
+    conductingBody: 'Cambridge English (Cambridge University Press & Assessment)',
+    frequency: 'Multiple digital and paper-based exam dates every month at authorised exam centres worldwide',
+    mode: 'both',
+    duration: 'About 4 hours across 4 papers: Reading & Use of English (90 min), Writing (90 min), Listening (~40 min), and Speaking (15 min per pair of candidates)',
+    totalMarks:
+      'Cambridge English Scale: 180–199 awards C1 Advanced (Grade C: 180–192; Grade B: 193–199), 200–210 awards Grade A (CEFR C2), and 160–179 certifies CEFR B2',
+    eligibility:
+      'Open to English learners worldwide targeting university admission or professional registration; a test-day photograph and valid government photo ID are required for adult C1 Advanced sittings.',
+    websiteUrl: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/',
+    descriptionEn:
+      'Developed by Cambridge English (part of Cambridge University Press & Assessment), C1 Advanced — formerly Cambridge English: Advanced (CAE) — is an internationally recognised high-level English qualification accepted by thousands of universities, employers, and government bodies worldwide. Available in identical digital and paper-based formats across four papers — Reading and Use of English (90 min), Writing (90 min), Listening (~40 min), and paired face-to-face Speaking (15 min) — it reports results on the Cambridge English Scale (180–199 for CEFR C1; 200–210 Grade A certifying C2) and issues non-expiring certificates. Exam fees are set locally by each authorised Cambridge English exam centre and country; confirm current registration pricing via cambridgeenglish.org.',
+    collegesAccepting: [
+      'oxford',
+      'cambridge',
+      'imperial',
+      'harvard',
+      'stanford',
+      'yale',
+      'u-melbourne',
+      'u-sydney',
+      'eth-zurich',
+      'tu-delft',
+      'university-of-canterbury',
+      'witt-western-institute-of-technology-at-taranaki',
+      'endeavour-college-of-natural-health',
+      'deakin-university',
+      'university-of-bergen',
+      'tampere-university',
+      'wu-vienna',
+      'corvinus-university-of-budapest',
+      'medical-university-of-plovdiv',
+      'wageningen-university',
+      'copenhagen-business-school',
+      'pompeu-fabra-university',
+    ],
+    sources: [
+      { label: 'Cambridge English — C1 Advanced Overview', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/' },
+      { label: 'Cambridge English — C1 Advanced Exam Format (4 Papers & Timings)', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/format/' },
+      { label: 'Cambridge English — Results, Scale Scores (180–210) & Non-Expiring Certificates', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/results/' },
+      { label: 'Cambridge English — Accept and Verify Exams (Institutional Recognition)', url: 'https://www.cambridgeenglish.org/educators-organisations/accept-verify-exams/' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'oet',
+    slug: 'oet',
+    shortName: 'OET',
+    fullName: 'Occupational English Test (Healthcare)',
+    region: 'global',
+    domain: 'language',
+    conductingBody: 'Cambridge Boxhill Language Assessment (CBLA — Cambridge English & Box Hill Institute)',
+    frequency: 'Multiple scheduled monthly sittings worldwide via OET Test on Paper, OET Test on Computer, and OET@Home',
+    mode: 'both',
+    duration: 'Approximately 165 minutes across 4 sub-tests: Listening (~40 min), Reading (60 min: Part A 15 min + Parts B/C 45 min), profession-specific Writing (45 min), and Speaking (20 min)',
+    totalMarks:
+      '0–500 numerical scale in 10-point increments per sub-test mapped to Grades A (450–500), B (350–440), C+ (300–340), C (200–290), D (100–190), and E (0–90)',
+    eligibility:
+      'Open to healthcare graduates, students, and practitioners across 12 healthcare professions (Medicine, Nursing, Dentistry, Pharmacy, Physiotherapy, Occupational Therapy, Optometry, Dietetics, Podiatry, Radiography, Speech Pathology, and Veterinary Science) presenting valid photo ID.',
+    websiteUrl: 'https://oet.com/test/oet-test',
+    descriptionEn:
+      'Owned by Cambridge Boxhill Language Assessment (CBLA), the Occupational English Test (OET) is an international English proficiency test purpose-built for 12 healthcare professions and recognised by healthcare regulators, universities, and immigration authorities across the UK, Ireland, Australia, New Zealand, the United States, Canada, and Singapore. Offered on paper, on computer at test venues, and remotely via OET@Home, OET combines generic healthcare Listening (~40 min, 42 questions) and Reading (60 min, 42 questions) sub-tests with profession-specific clinical letter Writing (45 min) and role-play Speaking (20 min), each reported from 0 to 500 (Grades E to A). Booking fees vary by country, delivery mode, and full-test versus sub-test registration; confirm current pricing in the booking portal on oet.com.',
+    collegesAccepting: [
+      'unsw',
+      'imperial',
+      'northtec',
+      'cquniversity-australia',
+      'tafe-sa',
+      'north-metropolitan-tafe',
+      'south-regional-tafe',
+      'yoobee-colleges',
+    ],
+    sources: [
+      { label: 'OET — Official Test Overview & 12 Healthcare Professions', url: 'https://oet.com/test/oet-test' },
+      { label: 'OET — Results and Scoring (0–500 Scale, Grades A–E & Validity FAQ)', url: 'https://oet.com/test/results-and-scoring' },
+      { label: 'OET — Test Handbook 2026 (Sub-Test Timings, Delivery Modes & Results Validity)', url: 'https://cdn-aus.aglty.io/oet/pdf-files/OET%20Test%20Handbook%202026.pdf' },
+      { label: 'OET — Who Recognises the OET Test', url: 'https://oet.com/test/who-recognises-oet' },
+    ],
+    lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-04',
+  },
+  {
+    id: 'toeic',
+    slug: 'toeic',
+    shortName: 'TOEIC',
+    fullName: 'Test of English for International Communication (Listening and Reading)',
+    region: 'global',
+    domain: 'language',
+    conductingBody: 'Educational Testing Service (ETS)',
+    frequency: 'Scheduled public and institutional testing sessions throughout the year via local ETS Preferred Network (EPN) offices worldwide',
+    mode: 'both',
+    duration: '2 hours of timed testing: Section I Listening (45 minutes) + Section II Reading (75 minutes), or ~2.5 hours including administrative/biographical questions',
+    totalMarks:
+      '10–990 total scaled score across 200 multiple-choice questions: Listening (100 questions, 5–495 scaled) and Reading (100 questions, 5–495 scaled)',
+    eligibility:
+      'Open to non-native English learners, university students, and professionals worldwide; ETS sets no prerequisite English level or academic qualification.',
+    websiteUrl: 'https://www.ets.org/toeic/about/listening-reading.html',
+    descriptionEn:
+      'Developed by Educational Testing Service (ETS), the TOEIC Listening and Reading Test is a global benchmark for workplace and academic receptive English proficiency used by universities (including French engineering degrees and East Asian institutions), corporations, and government agencies worldwide. Delivered in paper-based and online formats depending on region, the 2-hour test comprises 100 Listening items (45 minutes) and 100 Reading items (75 minutes), reporting equated section scores of 5–495 and a total scaled score from 10 to 990 (with optional standalone TOEIC Speaking and Writing tests available separately). Registration fees vary by country, public versus institutional session, and local ETS Preferred Network (EPN) office; confirm on ets.org/toeic.',
+    collegesAccepting: [
+      'u-tokyo',
+      'kyoto-u',
+      'waseda-university',
+      'keio-university',
+      'hiroshima-university',
+      'snu',
+      'kaist',
+      'national-taipei-university-of-technology',
+      'kmutt',
+      'amsterdam-university-of-applied-sciences',
+      'politecnico-di-torino',
+      'corvinus-university-of-budapest',
+      'ichec-brussels-management-school',
+      'medical-university-of-warsaw',
+      'sgh-warsaw-school-of-economics',
+      'agh-university-of-krakow',
+    ],
+    sources: [
+      { label: 'ETS — About the TOEIC Listening and Reading Test (200 Items & 45/75-Minute Sections)', url: 'https://www.ets.org/toeic/about/listening-reading.html' },
+      { label: 'ETS — TOEIC Listening & Reading Product FAQs (5–495 Section & 10–990 Total Scale)', url: 'https://www.ets.org/toeic/about/faq/product-specific-faq/toeic-listening-reading.html' },
+      { label: 'ETS — TOEIC Test Taker FAQs (Online Availability, Timing & Two-Year Score Validation)', url: 'https://www.ets.org/toeic/about/faq/test-taker-related-faq.html' },
+      { label: 'ETS — TOEIC Score Reports (Public vs Institutional Sessions)', url: 'https://www.ets.org/toeic/resources/scores.html' },
+    ],
+    lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-04',
+  },
+  {
+    id: 'pce-unedasiss',
+    slug: 'pce-unedasiss',
+    shortName: 'PCE (UNEDasiss)',
+    fullName: 'Pruebas de Competencias Específicas — UNEDasiss Specific Competency Tests',
+    region: 'europe',
+    domain: 'undergraduate-admission',
+    conductingBody: 'Universidad Nacional de Educación a Distancia (UNED — UNEDasiss)',
+    frequency: 'Two examination calls per year: ordinary call in May/June and extraordinary call in September (in Spain and international UNED centres)',
+    mode: 'offline',
+    duration: 'In-person subject examinations (up to 6 subjects per candidate; typically 90 minutes per subject paper under UNEDasiss subject guides)',
+    totalMarks:
+      '0–10 per PCE subject (minimum 5 to pass); feeds UNEDasiss Admission Score (5–10 scale) plus up to 4 university-weighted admission points (up to 14 total)',
+    eligibility:
+      'Students who completed pre-university secondary education outside the Spanish system: EU/EHEA/IB/agreement-system applicants meeting home-country university access, or non-EU applicants obtaining Spanish Ministry of Education Bachillerato homologation.',
+    websiteUrl: 'https://unedasiss.uned.es/oferta_asignaturas&idioma=en',
+    descriptionEn:
+      'Administered by Spain’s Universidad Nacional de Educación a Distancia (UNED) through its UNEDasiss service, the Specific Competency Tests (Pruebas de Competencias Específicas, PCE) are the standardised subject entrance exams international secondary-school graduates sit in May/June or September to enter Spanish public and participating private universities. Candidates take up to six subjects (typically 2 weighted subjects for EU/IB/agreement students, or 4–6 subjects for non-EU Bachillerato-homologation applicants), with bilingual Spanish/English statements, raising their 5–10 UNEDasiss Admission Score by up to 4 university-weighted points toward Spain’s 14-point scale. UNED-approved public fees vary by accreditation service package, number of PCE subjects, and Spain versus international venue; confirm current fees in the UNEDasiss portal.',
+    collegesAccepting: [
+      'universidad-complutense',
+      'universidad-autonoma-de-madrid',
+      'universidad-carlos-iii-de-madrid',
+      'universitat-autonoma-de-barcelona',
+      'pompeu-fabra-university',
+    ],
+    sources: [
+      { label: 'UNEDasiss — Specific Competency Tests (PCE) Subjects & Bilingual Format', url: 'https://unedasiss.uned.es/oferta_asignaturas&idioma=en' },
+      { label: 'UNEDasiss — Types of International Students (EU/IB vs Non-EU Pathways)', url: 'https://unedasiss.uned.es/publico_destino&idioma=en' },
+      { label: 'UNEDasiss — Key Dates 2026 (May/June and September PCE Calls)', url: 'https://unedasiss.uned.es/fechas_clave&idioma=en' },
+      { label: 'UNEDasiss — Frequently Asked Questions (5–10 Admission Score, +4 Weighting & Validity)', url: 'https://unedasiss.uned.es/faqs&idioma=en' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'osd',
+    slug: 'osd',
+    shortName: 'ÖSD',
+    fullName: 'Österreichisches Sprachdiplom Deutsch (Austrian German Language Diploma)',
+    region: 'europe',
+    domain: 'language',
+    conductingBody: 'Österreichisches Sprachdiplom Deutsch (ÖSD)',
+    frequency: 'Scheduled throughout the year across ~400 licensed ÖSD examination centres worldwide',
+    mode: 'both',
+    duration: 'Two separately certifiable modules at most levels — Written exam (Reading, Listening, Writing) and Oral exam (Speaking) — or four individual modules at Zertifikat B1 and C2; timings vary by CEFR level',
+    totalMarks:
+      'CEFR-aligned pluricentric German proficiency across 6 levels (A1, A2, B1, B2, C1, C2) with module and full completion certificates',
+    eligibility:
+      'Course-independent and open to learners of German as a foreign or second language worldwide with valid photo ID (standard adult C1/C2 exams target ages 16+; youth variants from ages 10–14+).',
+    websiteUrl: 'https://osd.at/en/osd-exams/',
+    descriptionEn:
+      'The Österreichisches Sprachdiplom Deutsch (ÖSD) is Austria’s state-approved, course-independent German proficiency examination system covering all six CEFR levels (A1–C2) across roughly 400 licensed centres worldwide. Following a pluricentric approach that treats the standard German varieties of Austria, Switzerland, and Germany equally, ÖSD offers modular paper and digital sittings (typically Written and Oral modules, or four skill modules at B1 and C2) recognised for admission across all Austrian universities (A2 for conditional/preparatory applications; B1–C2 for degree enrolment) and widely across German and Swiss universities. Exam fees are set individually by each licensed ÖSD examination centre by CEFR level and country; confirm directly with your chosen centre via osd.at.',
+    collegesAccepting: [
+      'univie',
+      'tu-wien',
+      'wu-vienna',
+      'medical-university-of-vienna',
+      'university-of-graz',
+      'university-of-innsbruck',
+      'karlsruhe-institute-of-technology',
+      'university-of-bonn',
+      'eth-zurich',
+      'university-of-zurich',
+    ],
+    sources: [
+      { label: 'ÖSD — Overview of All CEFR A1–C2 Examinations', url: 'https://osd.at/en/osd-exams/' },
+      { label: 'ÖSD — Worldwide Recognition (Austrian, German & Swiss Universities)', url: 'https://osd.at/en/worldwide-recognition/' },
+      { label: 'ÖSD — Organisational Procedures (Modular Certification & Centre Fees)', url: 'https://osd.at/en/organisational-procedures/' },
+      { label: 'ÖSD — Frequently Asked Questions (Q18: Unlimited Certificate Validity)', url: 'https://osd.at/en/faq-en/' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'csat-suneung',
+    slug: 'csat-suneung',
+    shortName: 'CSAT (Suneung)',
+    fullName: 'College Scholastic Ability Test (대학수학능력시험 / Suneung)',
+    region: 'east-southeast-asia',
+    domain: 'undergraduate-admission',
+    conductingBody: 'Korea Institute for Curriculum and Evaluation (KICE), commissioned by the Ministry of Education of the Republic of Korea',
+    frequency: 'Once a year (national single-day sitting in November)',
+    mode: 'offline',
+    duration: 'Single-day sitting from 08:40 to 17:45 (397 testing minutes across 5 sessions): Language Arts (80 min), Mathematics (100 min), English (70 min), Korean History & Inquiry (107 min), and Second Foreign Language/Classical Chinese (40 min)',
+    totalMarks:
+      'Standard scores (0–200 in Language Arts and Mathematics; 0–100 per Inquiry subject), percentile ranks, and Stanine/Criterion Levels 1 (highest) to 9; English, Korean History, and Foreign Language report Levels 1–9 only',
+    eligibility:
+      'Korean upper-secondary (high school) graduates, graduating seniors, and candidates holding recognised high-school equivalency qualifications applying through South Korea’s regular (Jeongsi) or minimum-standard early (Susi) admissions tracks.',
+    websiteUrl: 'https://www.kice.re.kr/sub/info.do?m=0205&s=english',
+    descriptionEn:
+      'Developed and administered every November by the Korea Institute for Curriculum and Evaluation (KICE) on behalf of South Korea’s Ministry of Education, the College Scholastic Ability Test (CSAT, known domestically as Suneung) is South Korea’s national university entrance examination. Conducted in a single full-day paper sitting from 08:40 to 17:45 across six areas — compulsory Korean History (required for a valid score report), Korean Language Arts (45 items), Mathematics (30 items), English, Social/Science/Vocational Inquiry (up to 2 subjects of 20 items each), and Second Foreign Language/Classical Chinese — CSAT anchors regular (Jeongsi) admissions across Korean universities. Registration fees are published annually in Korean won (KRW) by KICE according to the number of subject areas selected; confirm in KICE’s annual announcement on kice.re.kr.',
+    collegesAccepting: [
+      'snu',
+      'kaist',
+      'yonsei-university',
+      'korea-university',
+      'sungkyunkwan-university',
+    ],
+    sources: [
+      { label: 'KICE — Official College Scholastic Ability Test (CSAT) Subjects, Schedule & Scoring', url: 'https://www.kice.re.kr/sub/info.do?m=0205&s=english' },
+      { label: 'KICE — National Level Tests & Assessment Overview', url: 'https://www.kice.re.kr/sub/info.do?m=0206&s=english' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'nclex-rn',
+    slug: 'nclex-rn',
+    shortName: 'NCLEX-RN',
+    fullName: 'National Council Licensure Examination for Registered Nurses',
+    region: 'usa',
+    regions: ['usa', 'canada', 'australia-nz'],
+    domain: 'medicine',
+    conductingBody: 'National Council of State Boards of Nursing (NCSBN)',
+    frequency: 'Year-round by appointment at Pearson VUE test centres (up to 8 attempts per year with at least 45 test-free days between attempts, subject to NRB rules)',
+    mode: 'online',
+    duration: 'Up to 5 hours (including introductory tutorial and optional breaks)',
+    totalMarks:
+      'Pass/Fail via Computerized Adaptive Testing (CAT) across 85–150 items (including 15 unscored pretest items and 3 Next Generation NCLEX clinical judgment case studies) against a 0.00 logit passing standard (through 31 March 2029)',
+    eligibility:
+      'Nursing graduates declared eligible (granted an Authorization to Test, averaging 90 days) by a participating Nursing Regulatory Body (NRB) in the United States, Canada, or Australia (Ahpra).',
+    websiteUrl: 'https://www.nclex.com/computerized-adaptive-testing.page',
+    costUsd:
+      'US$200 for U.S. or Australian licensure and CA$360 for Canadian licensure before 1 Feb 2027 (rising to US$350 / CA$570 from 1 Feb 2027; +US$150 / CA$150 international scheduling fee where applicable)',
+    descriptionEn:
+      'Developed by the National Council of State Boards of Nursing (NCSBN) and delivered at Pearson VUE centres in English (plus Canadian French for Canada), the NCLEX-RN is the mandatory entry-to-practice licensure examination for registered nurses across the United States, Canada, and Australia (via Ahpra’s outcomes-based pathway). Using Computerized Adaptive Testing (CAT) with Next Generation NCLEX (NGN) clinical judgment case studies over up to five hours, candidates answer between 85 and 150 items and receive an official Pass/Fail determination from their Nursing Regulatory Body against NCSBN’s 0.00-logit passing standard. Licensure eligibility, fee updates, and retake intervals are governed by each U.S., Canadian, or Australian Nursing Regulatory Body — verify current rules on nclex.com and with your target nursing board.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'NCSBN — 2026 NCLEX-RN Test Plan (85–150 Items, 5-Hour Limit & NGN Case Studies)', url: 'https://www.nclex.com/files/2026_rn_test-plan.pdf' },
+      { label: 'NCSBN — Computerized Adaptive Testing (CAT) & Pass/Fail Rules', url: 'https://www.nclex.com/computerized-adaptive-testing.page' },
+      { label: 'NCSBN — NCLEX Passing Standard (0.00 Logits Through March 31, 2029)', url: 'https://www.nclex.com/passing-standard.page' },
+      { label: 'NCSBN — NCLEX Registration Fees & Feb 1, 2027 Fee Schedule', url: 'https://www.nclex.com/fees-payment.page' },
+      { label: 'NCSBN — NCLEX Results & 45-Day Retake Policy', url: 'https://www.nclex.com/results.page' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'ube',
+    slug: 'ube',
+    shortName: 'UBE',
+    fullName: 'Uniform Bar Examination (NCBE)',
+    region: 'usa',
+    domain: 'law',
+    conductingBody: 'National Conference of Bar Examiners (NCBE) & participating U.S. bar admission jurisdictions',
+    frequency: 'Twice a year on the last Tuesday and Wednesday of February and July (legacy UBE administered through February 2028 alongside phased NextGen UBE rollout from July 2026)',
+    mode: 'both',
+    duration: '12 hours over two days (legacy UBE: Tuesday has six 30-min MEE essays [3 hrs] + two 90-min MPT tasks [3 hrs]; Wednesday has 200 MBE multiple-choice questions [6 hrs])',
+    totalMarks:
+      '400-point portable scaled score (legacy UBE weights: MBE 50%, MEE 30%, MPT 20%); minimum passing thresholds (typically 260–270) are set individually by each UBE jurisdiction',
+    eligibility:
+      'Set individually by each U.S. bar admission jurisdiction — typically a J.D. from an ABA-approved law school (with foreign LL.B./LL.M. pathways in select states such as New York and Texas) plus character and fitness review.',
+    websiteUrl: 'https://www.ncbex.org/exams/ube/about-ube',
+    descriptionEn:
+      'Coordinated by the National Conference of Bar Examiners (NCBE) and adopted across the majority of U.S. jurisdictions, the Uniform Bar Examination (UBE) yields a portable 400-point bar exam score transferable across participating states and D.C. In its legacy two-day, 12-hour format (administered through February 2028 as jurisdictions transition between July 2026 and July 2028 to the computer-based NextGen UBE), examinees complete the Multistate Essay Examination (30%), two Multistate Performance Test tasks (20%), and the 200-question Multistate Bar Examination (50%), subject to jurisdiction-specific passing cut-offs and local law components. Bar examination registration fees, passing cut-offs, and character-and-fitness rules are set individually by each U.S. bar admission jurisdiction; confirm directly with your state or territory board via ncbex.org.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'NCBE — About the Uniform Bar Examination (Components, Schedule & Jurisdiction Policies)', url: 'https://www.ncbex.org/exams/ube/about-ube' },
+      { label: 'NCBE — Legacy UBE Scores (400-Point Scale & 50%/30%/20% Component Weights)', url: 'https://www.ncbex.org/exams/ube/ube-scores' },
+      { label: 'NCBE — UBE Maximum Score Age by Jurisdiction (2 to 5 Years)', url: 'https://www.ncbex.org/exams/ube/ube-maximum-score-age' },
+      { label: 'NCBE — Multistate Bar Examination (6-Hour, 200-Question MBE)', url: 'https://www.ncbex.org/exams/mbe' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'mpre',
+    slug: 'mpre',
+    shortName: 'MPRE',
+    fullName: 'Multistate Professional Responsibility Examination',
+    region: 'usa',
+    domain: 'law',
+    conductingBody: 'National Conference of Bar Examiners (NCBE)',
+    frequency: 'Three administrations per year (March, August, and November at Pearson VUE test centres)',
+    mode: 'online',
+    duration: '2 hours (120 minutes)',
+    totalMarks:
+      '50–150 equated scaled score across 60 multiple-choice questions; minimum passing scores are set individually by each U.S. jurisdiction',
+    eligibility:
+      'Law students and bar applicants meeting the eligibility rules of the U.S. jurisdiction where they seek admission (required in all U.S. jurisdictions except Wisconsin and Puerto Rico; Connecticut and New Jersey also accept an approved law-school ethics course).',
+    websiteUrl: 'https://www.ncbex.org/exams/mpre/about-mpre',
+    costUsd:
+      'US$185 test fee for all 2026 and 2027 administrations (plus US$30 per additional MPRE Score Report transfer)',
+    descriptionEn:
+      'Developed by the National Conference of Bar Examiners (NCBE) and administered on computer at Pearson VUE centres in March, August, and November, the Multistate Professional Responsibility Examination (MPRE) is the standalone two-hour, 60-question legal ethics examination required for bar admission in all U.S. jurisdictions except Wisconsin and Puerto Rico. Assessing established rules of professional conduct for lawyers and judges rather than personal ethics, the MPRE reports equated scaled scores from 50 to 150 against state-specific passing thresholds. Passing score cut-offs and score-age limits vary across U.S. jurisdictions — verify current bar admission requirements on ncbex.org and with your target jurisdiction’s bar admission agency.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'NCBE — About the MPRE (2-Hour, 60-Question Format & Jurisdiction Map)', url: 'https://www.ncbex.org/exams/mpre/about-mpre' },
+      { label: 'NCBE — MPRE Registration & US$185 Fee for 2026–2027 Administrations', url: 'https://www.ncbex.org/exams/mpre/registering-mpre' },
+      { label: 'NCBE — MPRE Scores (50–150 Equated Scaled Score)', url: 'https://www.ncbex.org/exams/mpre/mpre-scores' },
+      { label: 'NCBE — MPRE Score Reports (US$30 Fee & Jurisdiction Maximum Score Age)', url: 'https://www.ncbex.org/score-services/mpre-score-reports' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'comlex-usa',
+    slug: 'comlex-usa',
+    shortName: 'COMLEX-USA',
+    fullName: 'Comprehensive Osteopathic Medical Licensing Examination of the United States',
+    region: 'usa',
+    domain: 'medicine',
+    conductingBody: 'National Board of Osteopathic Medical Examiners (NBOME)',
+    frequency: 'Scheduled testing windows throughout the year across Levels 1, 2-CE, and 3 (capped at 4 scored attempts per Level)',
+    mode: 'online',
+    duration: 'Level 1: 1 day / 8 hours (two 4-hr sessions); Level 2-CE: 1 day / 8 hours (two 4-hr sessions); Level 3: 2 days / 14 hours total (7 hours per day)',
+    totalMarks:
+      'Level 1 (320 MCQs): Pass/Fail only (since May 2022); Level 2-CE (320 MCQs) & Level 3 (420 MCQs + ~26 clinical decision-making cases): Pass/Fail plus 3-digit standard score',
+    eligibility:
+      'Students and graduates of COCA-accredited U.S. colleges of osteopathic medicine (COMs) with dean/program-director attestation of good academic and professional standing; each Level must be passed sequentially before taking the next.',
+    websiteUrl: 'https://www.nbome.org/assessments/comlex-usa/',
+    costUsd:
+      'US$745 for Level 1; US$745 for Level 2-CE; US$950 for Level 3 (2026–2027 NBOME schedule; US$65 certified transcript fee)',
+    descriptionEn:
+      'Administered by the National Board of Osteopathic Medical Examiners (NBOME) and accepted by medical and osteopathic licensing boards across all 50 U.S. states, COMLEX-USA is the three-level national licensure examination series required for Doctor of Osteopathic Medicine (DO) graduation, residency progression, and physician licensure. Under the 2026–2027 Blueprint, Level 1 and Level 2-CE each comprise 320 multiple-choice items over an 8-hour day (Level 1 Pass/Fail; Level 2-CE 3-digit score), followed during residency by the two-day, 14-hour Level 3 exam combining 420 MCQs with roughly 26 clinical decision-making cases. State medical and osteopathic licensing boards set individual time limits and attempt caps for licensure — verify current policies on nbome.org and with your state licensing board.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'NBOME — COMLEX-USA Series Overview', url: 'https://www.nbome.org/assessments/comlex-usa/' },
+      { label: 'NBOME — COMLEX-USA 2026–2027 Bulletin of Information (320/320/420-Item Formats, Scoring & 4-Attempt Cap)', url: 'https://www.nbome.org/app/uploads/2026/07/COMLEX-USA-Bulletin-of-Information-2026-2027-PDF.pdf' },
+      { label: 'NBOME — Frequently Asked Questions (US$745 Level 1/2-CE & US$950 Level 3 Fees)', url: 'https://www.nbome.org/frequently-asked-questions/' },
+      { label: 'NBOME — COMLEX-USA Eligibility & Attempt Limits', url: 'https://www.nbome.org/assessments/comlex-usa/bulletin-of-information/eligibility/' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+
+  // ── Wave 4C peer-destination entrance, language & licensure exams — verified 2 Dec 2026 ──
+  {
+    id: 'amirnet',
+    slug: 'amirnet',
+    shortName: 'AMIRNET',
+    fullName: 'English Level Placement Test (AMIRNET — NITE, Israel)',
+    region: 'middle-east',
+    domain: 'language',
+    conductingBody: 'National Institute for Testing & Evaluation (NITE), Israel',
+    frequency:
+      'Year-round computerised sittings at NITE Test Centers across Israel and periodic administrations at higher-education institutions (mandatory 35-day minimum wait between attempts)',
+    mode: 'online',
+    duration:
+      'Computerised placement sitting across Sentence Completion, Reading Comprehension, and Restatement; official scores released online within 10 business days',
+    totalMarks:
+      '50–150 uniform scale (equivalent to AMIRAM, AMIR, and the English domain of the Psychometric Entrance Test); each Israeli university sets its own course-placement and exemption cut-offs',
+    eligibility:
+      'Applicants and enrolled students at Israeli universities and academic colleges requiring English-proficiency placement or exemption (especially alongside NITE’s Two-Domain PET from December 2026 onward).',
+    websiteUrl: 'https://www.nite.org.il/other-tests/amirnet/?lang=en',
+    costUsd:
+      'ILS 315 (₪315) regular registration fee; ILS 142 (₪142) test-date change fee (45% service charge if changed after the test date)',
+    descriptionEn:
+      'Administered on computer by Israel’s National Institute for Testing & Evaluation (NITE) at NITE Test Centers and participating campuses, AMIRNET is Israel’s standardised academic English placement and exemption test. Evaluating vocabulary and reading comprehension through Sentence Completion, Reading Comprehension passages, and Restatement items on a 50–150 scale equivalent to the legacy PET English domain, AMIRNET reports scores directly to Technion, Tel Aviv University, and peer Israeli institutions within 10 business days, subject to a 35-day waiting rule between consecutive sittings. Each Israeli institution sets its own English exemption and placement thresholds — confirm current score requirements on nite.org.il and with your target faculty.',
+    collegesAccepting: ['technion', 'tel-aviv-university'],
+    sources: [
+      { label: 'NITE — English Level Placement Test (AMIRNET) Overview, 35-Day Rule & ILS 315 Fee', url: 'https://www.nite.org.il/other-tests/amirnet/?lang=en' },
+      { label: 'NITE — What Do the AMIRNET Test Scores Mean? (50–150 Scale)', url: 'https://www.nite.org.il/other-tests/amirnet/scores/significance/?lang=en' },
+      { label: 'NITE — Reporting AMIRNET Scores to Israeli Academic Institutions', url: 'https://www.nite.org.il/other-tests/amirnet/scores/reporting-to-institutions/?lang=en' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'yaelnet',
+    slug: 'yaelnet',
+    shortName: 'YAEL / YAELNET',
+    fullName: 'Hebrew Proficiency Test (YAEL & Computerized YAELNET)',
+    region: 'middle-east',
+    domain: 'language',
+    conductingBody: 'National Institute for Testing & Evaluation (NITE), Israel',
+    frequency:
+      'Year-round computerised YAELNET sittings at NITE Test Centers (Haifa, Tel Aviv, Jerusalem, Be’er Sheva) and campuses, plus paper YAEL immediately after non-Hebrew PET sittings (35-day wait between attempts)',
+    mode: 'both',
+    duration:
+      '75 minutes across 4 sections: three 20-minute multiple-choice sections of 22 questions each (Sentence Completions, Restatements, Reading Comprehension) + one 15-minute Hebrew essay task',
+    totalMarks:
+      '50–150 uniform scale: weighted average of two scored multiple-choice sections (2/3 weight) and a double-evaluated Hebrew essay graded on content, structure, richness, and correctness (1/3 weight)',
+    eligibility:
+      'Applicants to Israeli higher-education institutions whose secondary instruction or Psychometric Entrance Test sitting was in a language other than Hebrew (standalone examinees register for computerised YAELNET; non-Hebrew PET examinees sit paper YAEL automatically).',
+    websiteUrl: 'https://www.nite.org.il/other-tests/yaelnet/?lang=en',
+    costUsd:
+      'ILS 300 (₪300) regular YAELNET registration fee (ILS 135 / ₪135 date-change fee); pencil-and-paper YAEL is included automatically when registered for a non-Hebrew PET',
+    descriptionEn:
+      'Developed by Israel’s National Institute for Testing & Evaluation (NITE), YAEL (administered on paper immediately after non-Hebrew Psychometric Entrance Test sittings) and YAELNET (its year-round standalone computerised counterpart) assess academic Hebrew proficiency for admission and Hebrew-course placement across Israeli universities. Across three 20-minute multiple-choice sections (Sentence Completions, Restatements, and Reading Comprehension) and a 15-minute analytical essay scored independently by two raters, examinees receive a 50–150 composite score reported directly to Technion, Tel Aviv University, and peer Israeli institutions within 10 business days. Minimum Hebrew scores vary by university and degree programme — verify current requirements on nite.org.il and with your admitting institution.',
+    collegesAccepting: ['technion', 'tel-aviv-university'],
+    sources: [
+      { label: 'NITE — Computerized YAELNET Overview, 35-Day Retake Rule & ILS 300 Fee', url: 'https://www.nite.org.il/other-tests/yaelnet/?lang=en' },
+      { label: 'NITE — Paper YAEL Overview (Automatic Registration Alongside Non-Hebrew PET)', url: 'https://www.nite.org.il/other-tests/yael/?lang=en' },
+      { label: 'NITE — YAEL / YAELNET Test Format & Section Timings (Three 20-Min MCQ Sections + 15-Min Essay)', url: 'https://www.nite.org.il/other-tests/yael/format/?lang=en' },
+      { label: 'NITE — YAELNET Score Calculation (50–150 Scale; 2/3 MCQ & 1/3 Essay Weighting)', url: 'https://www.nite.org.il/other-tests/yaelnet/scores/calculation/?lang=en' },
+      { label: 'NITE — Reporting YAELNET Scores to Israeli Academic Institutions', url: 'https://www.nite.org.il/other-tests/yaelnet/scores/reporting-to-institutions/?lang=en' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'mitam',
+    slug: 'mitam',
+    shortName: 'MITAM',
+    fullName: 'Entrance Exam for Advanced Degrees in Psychology (MITAM)',
+    region: 'middle-east',
+    domain: 'graduate-admission',
+    conductingBody: 'National Institute for Testing & Evaluation (NITE), Israel',
+    frequency: 'Once a year (October sitting across South, Jerusalem, Center, and North Israel)',
+    mode: 'offline',
+    duration:
+      '4 hours 5 minutes of testing (245 minutes) plus a 30-minute break: Section 1 Statistics & Research Methods in Psychology (100 min, ~30 items) + Section 2 Scientific Texts in Psychology in English (145 min, ~40 MCQs)',
+    totalMarks:
+      '50–150 standardised relative scale (mean 100, SD 20), combining Section 1 Statistics & Research Methods (40% weight) and Section 2 Comprehension of Scientific Texts in Psychology (60% weight)',
+    eligibility:
+      'Bachelor’s degree holders and final-year psychology undergraduates applying to Master’s (MA) and advanced psychology programmes at Israeli universities and academic colleges.',
+    websiteUrl: 'https://www.nite.org.il/other-tests/mitam/?lang=en',
+    costUsd:
+      'ILS 770 (₪770) regular registration; ILS 1,155 late registration; ILS 1,925 test-day registration; ILS 136 date-change fee (NITE 2027 schedule)',
+    descriptionEn:
+      'Administered annually in Hebrew by Israel’s National Institute for Testing & Evaluation (NITE), MITAM is the national graduate admissions examination for Master’s degrees in clinical, experimental, and applied psychology across Israeli higher-education institutions. Section 1 (100 minutes, 40% weight) tests statistical reasoning, research design, and critical evaluation of psychological studies via multiple-choice and focused-open questions, while Section 2 (145 minutes, 60% weight) assesses comprehension of three full-length English psychological research articles (with a Hebrew glossary provided), yielding a 50–150 standardised score valid for five following academic years. Each psychology department sets its own MITAM weighting and cut-off — confirm directly on nite.org.il and with your target university.',
+    collegesAccepting: ['tel-aviv-university'],
+    sources: [
+      { label: 'NITE — MITAM Overview, Schedule & ILS 770 Fee', url: 'https://www.nite.org.il/other-tests/mitam/?lang=en' },
+      { label: 'NITE — MITAM Test Format & Components (100-Min Section 1 & 145-Min Section 2)', url: 'https://www.nite.org.il/other-tests/mitam/format/?lang=en' },
+      { label: 'NITE — MITAM Score Calculation (40%/60% Weights, 50–150 Scale & 5-Year Validity)', url: 'https://www.nite.org.il/other-tests/mitam/scores/calculation/?lang=en' },
+      { label: 'NITE — Reporting MITAM Scores to Academic Institutions', url: 'https://www.nite.org.il/other-tests/mitam/scores/reporting-to-institutions/?lang=en' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'dhp-qatar',
+    slug: 'dhp-qatar',
+    shortName: 'Qatar DHP Prometric',
+    fullName: 'Qatar Department of Healthcare Professions (DHP) Qualifying Examination',
+    region: 'middle-east',
+    domain: 'medicine',
+    conductingBody: 'Department of Healthcare Professions (DHP), Ministry of Public Health — State of Qatar',
+    frequency:
+      'Year-round computer-based (Prometric) sittings across 19 general/allied healthcare practitioner categories and 34 specialty physician exams (unlimited attempts permitted)',
+    mode: 'online',
+    duration: '3 hours (180 minutes) for the 19 general and allied practitioner papers (150 MCQs)',
+    totalMarks:
+      'Unrounded percentage cut score across 150 MCQs: 60% minimum for General Practitioner, General Dentist, and Pharmacist; 50% minimum for Registered General Nurse, Midwife, Physiotherapist, Dietician, Clinical Psychologist, and allied categories',
+    eligibility:
+      'Healthcare practitioners seeking professional registration and a licence to practise in the State of Qatar who meet DHP qualification, experience, and Primary Source Verification requirements.',
+    websiteUrl: 'https://dhp.moph.gov.qa/en/Pages/QualifyingExamination.aspx',
+    descriptionEn:
+      'Regulated by the Department of Healthcare Professions (DHP) at Qatar’s Ministry of Public Health and delivered electronically via Prometric, the DHP Qualifying Examination is the statutory licensing assessment for physicians, dentists, pharmacists, nurses, midwives, and allied healthcare professionals seeking to practise in Qatar. Across the 19 general and allied practitioner tracks, candidates sit a 3-hour, 150-MCQ computer-based paper requiring an unrounded 60% pass score for General Practitioners, Dentists, and Pharmacists and 50% for Nursing, Midwifery, Physiotherapy, and allied categories, alongside 34 separate specialty physician examinations. Professional licensing rules, Primary Source Verification, and Prometric exam fees are governed by Qatar’s Ministry of Public Health — verify current licensing procedures on dhp.moph.gov.qa before booking.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'Ministry of Public Health Qatar (DHP) — Qualifying Examination Categories, 150-MCQ / 3-Hour Format & Cut Scores', url: 'https://dhp.moph.gov.qa/en/Pages/QualifyingExamination.aspx' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'ct-kazakhstan',
+    slug: 'ct-kazakhstan',
+    shortName: 'CT (КТ Kazakhstan)',
+    fullName: 'Comprehensive Testing for Master’s Admission / Комплексное тестирование (Kazakhstan)',
+    region: 'russia',
+    domain: 'graduate-admission',
+    conductingBody: 'National Testing Center (NTC), Ministry of Science and Higher Education of the Republic of Kazakhstan',
+    frequency:
+      'Two official windows per year at regional NTC electronic testing centres: Summer session (20 July – 10 August; registration 1 June – 8 July) and Winter session (19 November – 11 December; registration 28 October – 10 November)',
+    mode: 'online',
+    duration:
+      'Research & Pedagogical Master’s track: 235 minutes (3 hours 55 minutes); Profile Master’s track: 100 minutes (1 hour 40 minutes)',
+    totalMarks:
+      'Research & Pedagogical track: 150 maximum points across 130 items — Foreign Language (50 pts), Readiness-to-Study Test (30 pts), Profile Subject 1 (30 pts), and Profile Subject 2 (40 pts). Profile track: 70 maximum points across 50 items (30-point threshold; ≥7 per profile subject)',
+    eligibility:
+      'Holders of a bachelor’s or specialist higher-education diploma applying for state educational grants or fee-paying admission to research-pedagogical (2-year) or profile (≥1-year) master’s programmes at universities in Kazakhstan.',
+    websiteUrl: 'https://testcenter.kz/?page_id=16374&lang=ru',
+    costUsd:
+      'KZT 14,693 online registration fee (payable within 1 hour of application submission via Kaspi.kz QR or Visa/MasterCard)',
+    descriptionEn:
+      'Administered in electronic format twice annually (July–August and November–December) by Kazakhstan’s National Testing Center (NTC), Comprehensive Testing (CT / Комплексное тестирование, КТ) is the national graduate entrance and state-grant examination for master’s degree admission across Kazakhstani universities. Applicants to two-year research-pedagogical master’s programmes complete a 235-minute, 130-item test worth up to 150 points across Foreign Language (English, German, or French), Academic Readiness, and two degree-group profile disciplines, whereas one-year profile master’s applicants sit a 100-minute, 50-item test across two profile disciplines (up to 70 points). Electronic QR-verified CT certificates from the summer session are valid until 1 December and winter certificates until 1 March; confirm current degree-group subject pairings on testcenter.kz.',
+    collegesAccepting: [
+      'kaznu',
+      'kazakh-national-medical-university',
+      'almaty-management-university',
+      'astana-medical-university',
+      'semey-medical-university',
+      'sdu-university',
+    ],
+    sources: [
+      { label: 'NTC Kazakhstan — Comprehensive Testing (CT / КТ) Overview, July–August & November–December Windows', url: 'https://testcenter.kz/?page_id=16374&lang=ru' },
+      { label: 'NTC Kazakhstan — Research & Pedagogical Master’s CT Format (4 Disciplines, 130 Items, 150 Points, 235 Minutes)', url: 'https://testcenter.kz/?page_id=16392&lang=ru' },
+      { label: 'NTC Kazakhstan — Profile Master’s CT Format (50 Items, 70 Points, 100 Minutes) & KZT 14,693 Fee', url: 'https://testcenter.kz/?page_id=16462&lang=ru' },
+      { label: 'NTC Kazakhstan — CT Electronic Certificate Validity (1 December / 1 March)', url: 'https://testcenter.kz/?page_id=16403&lang=ru' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'ncea-ue',
+    slug: 'ncea-ue',
+    shortName: 'NCEA University Entrance',
+    fullName: 'New Zealand NCEA University Entrance (UE)',
+    region: 'australia-nz',
+    domain: 'undergraduate-admission',
+    conductingBody: 'New Zealand Qualifications Authority (NZQA)',
+    frequency:
+      'Awarded annually upon completion of NCEA Level 3 and UE literacy/numeracy standards (credits may be accumulated across more than one academic year)',
+    mode: 'both',
+    duration:
+      'Standards-based senior secondary qualification combining internal school assessments and external NZQA end-of-year examinations (rather than a single timed sitting)',
+    totalMarks:
+      'Minimum UE award on NZQA Record of Achievement: NCEA Level 3 + 14 credits at Level 3 in each of 3 approved UE subjects + 10 Literacy credits at Level 2+ (5 reading, 5 writing) + 10 Numeracy credits at Level 1+; universities also calculate competitive rank scores for limited-entry degrees',
+    eligibility:
+      'Senior secondary students in New Zealand (primarily Year 13) completing NCEA Level 3 or Te Marautanga o Aotearoa standards; applicants under 20 without UE may apply directly to individual universities for Discretionary Entrance.',
+    websiteUrl: 'https://www2.nzqa.govt.nz/ncea/understanding-secondary-quals/university-entrance/',
+    descriptionEn:
+      'Maintained by the New Zealand Qualifications Authority (NZQA), University Entrance (UE) is the statutory minimum qualification required to progress directly from secondary school to bachelor’s degree study at all New Zealand universities and is widely recognised for overseas undergraduate entry. To earn UE on their Record of Achievement, students must achieve NCEA Level 3, at least 14 Level 3 credits in each of three approved UE subjects, 10 Level 2+ Literacy credits (5 reading and 5 writing), and 10 Level 1+ Numeracy credits. Because individual New Zealand universities set additional competitive rank-score thresholds and Level 3 subject prerequisites above minimum UE, always verify programme-specific entry criteria with each university and on nzqa.govt.nz.',
+    collegesAccepting: [
+      'u-auckland',
+      'university-of-waikato',
+      'massey-university',
+      'university-of-canterbury',
+      'northtec',
+    ],
+    sources: [
+      { label: 'NZQA — University Entrance (UE) Credit, Approved Subject, Literacy & Numeracy Requirements', url: 'https://www2.nzqa.govt.nz/ncea/understanding-secondary-quals/university-entrance/' },
+      { label: 'NZQA — Approved University Entrance Subjects List', url: 'https://www2.nzqa.govt.nz/ncea/understanding-secondary-quals/university-entrance/ue-subjects/' },
+      { label: 'NZQA — Literacy Requirements for University Entrance', url: 'https://www2.nzqa.govt.nz/ncea/understanding-secondary-quals/university-entrance/literacy-for-ue/' },
+    ],
+    lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-04',
+  },
+  {
+    id: 'amc-clinical',
+    slug: 'amc-clinical',
+    shortName: 'AMC Clinical',
+    fullName: 'Australian Medical Council (AMC) Clinical Examination',
+    region: 'australia-nz',
+    domain: 'medicine',
+    conductingBody: 'Australian Medical Council (AMC)',
+    frequency:
+      'Multiple scheduled series throughout the year via three-stage AMC placement releases (delivered both in person in Melbourne and online)',
+    mode: 'both',
+    duration:
+      '200 minutes across 20 sequential 10-minute rotations: 16 assessed stations (14 scored + 2 pilot stations; 2 minutes reading + 8 minutes assessment per station) plus 4 rest stations',
+    totalMarks:
+      'Pass/Fail determined across 14 scored stations: Pass requires passing 9 or more of the 14 scored stations (8 or fewer stations passed = Fail)',
+    eligibility:
+      'International medical graduates (IMGs) on the AMC Standard Pathway who hold an active AMC portfolio (primary source verified) and have already passed the AMC CAT MCQ Examination.',
+    websiteUrl: 'https://www.amc.org.au/pathways/standard-pathway/amc-assessments/clinical-examination/',
+    costUsd:
+      'AU$3,000 in-person clinical examination; AU$3,400 online clinical examination (AU$3,000 + AU$400 levy; GST-free, 0% card surcharge from 1 October 2026)',
+    descriptionEn:
+      'Administered by the Australian Medical Council (AMC) in person at the AMC National Test Centre and via remote online clinical sittings, the AMC Clinical Examination is the second and final examination stage of Australia’s Standard Pathway for international medical graduates after passing the AMC CAT MCQ Examination. Candidates rotate through 16 10-minute clinical stations (plus 4 rest stations) covering medicine, surgery, women’s health, paediatrics, and mental health across history taking, physical examination, diagnostic formulation, and management/counselling, requiring passes in at least 9 of the 14 scored stations to earn the AMC Certificate. Medical registration, supervised practice, and English-proficiency requirements are governed separately by the Medical Board of Australia and Ahpra — verify current rules on amc.org.au.',
+    collegesAccepting: [],
+    sources: [
+      { label: 'AMC — Clinical Examination Eligibility, 16-Station Structure & 9/14 Pass Standard', url: 'https://www.amc.org.au/pathways/standard-pathway/amc-assessments/clinical-examination/' },
+      { label: 'AMC — Assessment Pathways Fees & Charges (AU$3,000 In-Person / AU$3,400 Online)', url: 'https://www.amc.org.au/pathways/fees-and-charges/' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'tisus',
+    slug: 'tisus',
+    shortName: 'Tisus',
+    fullName: 'Test in Swedish for University Studies (Tisus)',
+    region: 'europe',
+    domain: 'language',
+    conductingBody: 'Department of Swedish Language and Multilingualism, Stockholm University',
+    frequency:
+      'Twice a year (May and October/November) across 6 Swedish cities (Linköping, Lund, Malmö, Stockholm, Umeå, Uppsala) and ~70 approved locations abroad',
+    mode: 'offline',
+    duration:
+      'About 4 hours on Tuesday morning for Sub-test 1 (Reading comprehension) and Sub-test 2 (Writing proficiency), plus an individual scheduled appointment for Sub-test 3 (Speaking proficiency) on Tuesday or Wednesday',
+    totalMarks:
+      'Qualifying two-grade scale (Pass / Fail) across Reading comprehension, Writing proficiency, and Speaking proficiency (holds the ALTE Q-mark quality indicator)',
+    eligibility:
+      'Applicants holding a completed foreign upper-secondary school diploma who plan to apply for Swedish-medium higher education in Sweden and lack an upper-secondary Swedish language qualification.',
+    websiteUrl: 'https://www.su.se/english/divisions/tisus---test-in-swedish-for-university-studies',
+    descriptionEn:
+      'Administered by the Department of Swedish Language and Multilingualism at Stockholm University and holding the ALTE Q-mark since 2016, Tisus (Test in Swedish for University Studies) is Sweden’s official advanced-level qualifying examination in Swedish for academic study. Held every May and October/November in six Swedish university cities and roughly 70 overseas embassies, consulates, and partner universities, Tisus evaluates Reading Comprehension, Writing Proficiency, and Speaking Proficiency; passing confers general Swedish-language eligibility recognised by all Swedish universities and university colleges on universityadmissions.se / antagning.se. Registration windows and domestic versus abroad fees are published per sitting via Stockholm University — confirm dates on su.se before applying.',
+    collegesAccepting: [
+      'stockholm-university',
+      'lund-university',
+      'uppsala-university',
+      'kth',
+      'karolinska',
+      'chalmers-university-of-technology',
+      'university-of-gothenburg',
+    ],
+    sources: [
+      { label: 'Stockholm University — Tisus Overview & Recognition by All Swedish Universities', url: 'https://www.su.se/english/divisions/tisus---test-in-swedish-for-university-studies' },
+      { label: 'Stockholm University — About Tisus (3 Sub-Tests, 2027–2028 Dates & Test Locations)', url: 'https://www.su.se/english/divisions/tisus---test-in-swedish-for-university-studies/about-tisus' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'yki-finland',
+    slug: 'yki-finland',
+    shortName: 'YKI',
+    fullName: 'National Certificate of Language Proficiency (Yleiset kielitutkinnot — YKI)',
+    region: 'europe',
+    domain: 'language',
+    conductingBody: 'Finnish National Agency for Education (EDUFI / Opetushallitus) & University of Jyväskylä',
+    frequency:
+      'Scheduled national test days throughout the year at authorised test centres across Finland in 9 languages (Finnish, Swedish, English, French, German, Italian, Northern Sámi, Russian, and Spanish)',
+    mode: 'both',
+    duration:
+      'Single-day examination across 4 subtests (Listening Comprehension, Speaking, Reading Comprehension, and Writing); official evaluation takes approximately 2 months',
+    totalMarks:
+      'Six-level statutory proficiency scale across Basic (Levels 1–2 / CEFR A1–A2), Intermediate (Levels 3–4 / CEFR B1–B2), and Advanced (Levels 5–6 / CEFR C1–C2), reported separately for each of the 4 subtests',
+    eligibility:
+      'Open to adults certifying functional or academic language proficiency for Finnish university/UAS study places, employment, professional qualification recognition, or Finnish citizenship/permanent residence.',
+    websiteUrl: 'https://www.oph.fi/en/national-certificates-language-proficiency-yki',
+    descriptionEn:
+      'Regulated under Finnish law by the Finnish National Agency for Education (EDUFI / Opetushallitus) in partnership with the University of Jyväskylä, the National Certificate of Language Proficiency (Yleiset kielitutkinnot, YKI) is Finland’s statutory language examination system across nine languages — led by Finnish and Swedish. Offered at Basic (1–2), Intermediate (3–4), and Advanced (5–6) levels (with digital YKI pilots rolling out from November 2026), every YKI test assesses Listening Comprehension, Speaking, Reading Comprehension, and Writing separately, with Intermediate Level 4 or Advanced Level 5–6 in Finnish or Swedish widely accepted for national-language degree admission across Finnish universities. Registration dates and statutory test fees vary by level — verify current schedules on oph.fi and studyinfo.fi.',
+    collegesAccepting: [
+      'helsinki',
+      'aalto-university',
+      'tampere-university',
+      'university-of-turku',
+      'hanken-school-of-economics',
+      'arcada-university-of-applied-sciences',
+    ],
+    sources: [
+      { label: 'Finnish National Agency for Education (EDUFI) — National Certificates of Language Proficiency (YKI)', url: 'https://www.oph.fi/en/national-certificates-language-proficiency-yki' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+  {
+    id: 'tef-etudes',
+    slug: 'tef-etudes',
+    shortName: 'TEF Études',
+    fullName: 'Test d’évaluation de français pour les études en France (TEF Études)',
+    region: 'europe',
+    regions: ['europe', 'canada'],
+    domain: 'language',
+    conductingBody: 'CCI Paris Île-de-France (Le français des affaires)',
+    frequency:
+      'Year-round sessions across 500+ approved test centres in 110+ countries (mandatory 20-day waiting period between consecutive attempts)',
+    mode: 'online',
+    duration:
+      '3 hours 10 minutes across 4 compulsory tests — Reading Comprehension (60 min, 40 MCQs), Listening Comprehension (40 min, 40 MCQs), Vocabulary & Syntax (30 min, 40 MCQs), and Written Expression (60 min, 2 tasks) — plus optional 15-minute Oral Expression (2 tasks)',
+    totalMarks:
+      '0–699 scale per test mapped to CEFR A1–C2 (+1 correct, 0 wrong/unanswered on MCQs); minimum 400/699 (CEFR B2) in the 4 written tests required under France’s DAP first-year undergraduate admission procedure',
+    eligibility:
+      'International applicants seeking admission to French-taught bachelor’s (including France’s Demande d’Admission Préliminaire, DAP) or master’s programmes in France and Francophone universities in Europe and Canada.',
+    websiteUrl: 'https://www.lefrancaisdesaffaires.fr/en/candidate/test-evaluation-francais/tef-etudes/',
+    descriptionEn:
+      'Issued by CCI Paris Île-de-France (Le français des affaires) and officially recognised by the French Ministry of Higher Education and Research since 2004 for France’s Demande d’Admission Préliminaire (DAP) undergraduate entry procedure, TEF Études certifies academic French proficiency across Francophone higher-education institutions in France, Europe, and Canada. The examination comprises four compulsory modules — Reading (60 min), Listening (40 min), Vocabulary & Syntax (30 min), and Written Expression (60 min) — plus an optional 15-minute Oral Expression test, scored from 0 to 699 per skill (400/699 = CEFR B2) with digital certificates issued within 1–10 business days and valid for two years. Registration fees are set locally by each approved test centre; confirm required modules and CEFR thresholds with Campus France or your target university.',
+    collegesAccepting: [
+      'sorbonne',
+      'psl-university',
+      'universite-paris-cite',
+      'universite-paris-saclay',
+    ],
+    sources: [
+      { label: 'Le français des affaires (CCI Paris Île-de-France) — TEF Études Overview', url: 'https://www.lefrancaisdesaffaires.fr/en/candidate/test-evaluation-francais/tef-etudes/' },
+      { label: 'Le français des affaires — TEF Études Presentation (4 Compulsory Modules, Timings & 400/699 DAP Threshold)', url: 'https://www.lefrancaisdesaffaires.fr/en/candidate/test-evaluation-francais/tef-etudes/presentation/' },
+      { label: 'Le français des affaires — TEF Études Digital Certificate, 20-Day Retake Rule & 2-Year Validity', url: 'https://www.lefrancaisdesaffaires.fr/en/candidate/test-evaluation-francais/tef-etudes/certificate/' },
+    ],
+    lastVerified: '2026-12-02',
+  },
+
+  // ── Wave 6A European & international exams — verified 4 Dec 2026 from live HTTP 200 Tier-1 sources ──
+  {
+    id: 'imat',
+    slug: 'imat',
+    shortName: 'IMAT',
+    fullName: 'International Medical Admissions Test (Italy)',
+    region: 'europe',
+    domain: 'medicine',
+    conductingBody: 'Italian Ministry of University and Research (MUR), via Universitaly and participating public universities',
+    frequency: 'Once a year in September (29 September 2026 for 2026/27 admissions; Universitaly online registration 26 August – 9 September 2026)',
+    mode: 'offline',
+    duration: 'In-person single-session paper examination regulated annually by Italian Ministerial Decree (60 five-option multiple-choice questions)',
+    totalMarks:
+      '60 five-option multiple-choice questions across General Knowledge (4), Logical Reasoning (5), Biology (23), Chemistry (15), and Physics & Mathematics (13); separate national EU/EU-equated and institutional non-EU ranking lists',
+    eligibility:
+      'Holders of an Italian five-year upper-secondary diploma (or qualifying 4-year specialist diploma) or a foreign qualification completed after at least 12 years of schooling granting university access in Italy (plus national university entrance exam where required in the home country); non-EU residents abroad also pre-enrol on Universitaly.',
+    websiteUrl: 'https://corsi.unibo.it/singlecycle/MedicineAndSurgery/how-to-enrol',
+    descriptionEn:
+      'Governed annually by Ministerial Decree of Italy’s Ministry of University and Research (MUR) with registration on the Universitaly portal, the International Medical Admissions Test (IMAT) is the compulsory English-language entrance examination for single-cycle six-year Medicine and Surgery degrees (Class LM-41) at Italian public universities. For 2026/27 admissions (held in person on 29 September 2026 following Universitaly registration from 26 August to 9 September 2026), the paper consists of 60 five-option multiple-choice items: 4 in general knowledge, 5 in logical reasoning, 23 in biology, 15 in chemistry, and 13 in physics and mathematics, simultaneously assessing B2+ English comprehension. Separate seat quotas and ranking procedures apply to EU/EU-equated candidates versus non-EU candidates residing outside Italy; confirm annual test fees, test venues, and minimum threshold scores in MUR’s annual decree and each university’s call.',
+    collegesAccepting: [
+      'university-of-bologna',
+      'sapienza-university-of-rome',
+      'university-of-padua',
+    ],
+    sources: [
+      { label: 'University of Bologna — Single-Cycle Medicine and Surgery 2026/27 Enrolment, 60-Question IMAT Breakdown & 29 Sept 2026 Date', url: 'https://corsi.unibo.it/singlecycle/MedicineAndSurgery/how-to-enrol' },
+      { label: 'University of Bologna — Single-Cycle Medicine and Surgery (LM-41, 6-Year English-Taught Programme Overview)', url: 'https://corsi.unibo.it/singlecycle/MedicineAndSurgery/overview' },
+      { label: 'University of Padua — English-Taught Medicine and Surgery Selection by Ministerial Decree & Universitaly Pre-Enrolment', url: 'https://www.unipd.it/en/studiare-inglese-come-fare-domanda' },
+    ],
+    lastVerified: '2026-12-04',
+  },
+  {
+    id: 'delf-dalf',
+    slug: 'delf-dalf',
+    shortName: 'DELF / DALF',
+    fullName: 'Diplôme d’études en langue française (DELF) & Diplôme approfondi de langue française (DALF)',
+    region: 'europe',
+    regions: ['europe', 'canada', 'middle-east'],
+    domain: 'language',
+    conductingBody: 'Official French-language diploma authorities & authorised examination centres worldwide',
+    frequency: 'Scheduled examination sessions held throughout the year at authorised test centres worldwide',
+    mode: 'offline',
+    duration:
+      'CEFR-calibrated French proficiency diploma examination (receiving universities such as HEC Montréal and Université de Montréal specify listening, reading, and writing components for admission)',
+    totalMarks:
+      'Independent CEFR-aligned French-language diplomas — DELF (including CEFR A2, B1, and B2) and DALF (CEFR C1 and C2) — where Francophone university admission commonly requires DELF B2 or DALF C1/C2',
+    eligibility:
+      'Applicants whose prior secondary or post-secondary education was not completed in French and who require recognised proof of French language proficiency for Francophone or bilingual degree programmes.',
+    websiteUrl: 'https://www.sciencespo.fr/admissions/en/graduate/language-requirements/',
+    descriptionEn:
+      'DELF (Diplôme d’études en langue française, covering intermediate levels up to CEFR B2) and DALF (Diplôme approfondi de langue française, covering advanced CEFR levels C1 and C2) are internationally recognised French-language diplomas aligned to CEFR bands (with Canadian institutions such as HEC Montréal and Université de Montréal specifying listening, reading, and writing components for admission). Unlike two-year French proficiency tests such as TCF or TEF, DELF and DALF diplomas carry lifetime validity (as confirmed by Sciences Po) and are accepted for French-taught and bilingual undergraduate and graduate admission across France, Francophone and bilingual Canadian universities (including Université de Montréal, HEC Montréal, University of Ottawa, and Laurentian University), and Sorbonne University Abu Dhabi. Session dates, registration fees, and minimum component rules (such as uOttawa’s 16/25 Production écrite requirement on DELF B2) are set locally by test centres and receiving universities — verify required levels on your target institution’s admissions page.',
+    collegesAccepting: [
+      'sorbonne',
+      'sciences-po',
+      'university-of-geneva',
+      'u-montreal',
+      'university-of-ottawa',
+      'laurentian-university',
+      'hec-montreal',
+      'sorbonne-university-abu-dhabi',
+    ],
+    sources: [
+      { label: 'Sciences Po — Graduate Language Requirements & Lifetime Validity of DELF and DALF Certificates', url: 'https://www.sciencespo.fr/admissions/en/graduate/language-requirements/' },
+      { label: 'University of Ottawa — Undergraduate French Proficiency Requirements (DELF B2 & DALF C1/C2)', url: 'https://www.uottawa.ca/study/undergraduate-studies/language-requirements' },
+      { label: 'HEC Montréal — Accepted French Language Tests, CEFR Levels & Required Listening, Reading and Writing Components', url: 'https://www.hec.ca/en/programs/admission/language-requirements/tests-programs-french' },
+      { label: 'Université de Montréal — Accepted French Tests (DELF B1/B2, DALF C1/C2 & 3 Required Components)', url: 'https://admission.umontreal.ca/futur-etudiant/article/tests-de-francais-udem/' },
+      { label: 'Laurentian University — French Program Language Requirements (DALF)', url: 'https://laurentian.ca/academics/admissions/language-requirements' },
+      { label: 'Sorbonne University Abu Dhabi — Undergraduate French Aptitude Certificate Requirements (DELF / DALF B2)', url: 'https://www.sorbonne.ae/education/apply-now/undergraduate' },
+    ],
+    lastVerified: '2026-12-04',
+  },
+  {
+    id: 'dsh',
+    slug: 'dsh',
+    shortName: 'DSH',
+    fullName: 'Deutsche Sprachprüfung für den Hochschulzugang (German Language Examination for University Entrance)',
+    region: 'europe',
+    domain: 'language',
+    conductingBody: 'Accredited German universities (aligned with KMK German language certification standards)',
+    frequency: 'Administered by accredited German universities ahead of university enrolment periods',
+    mode: 'offline',
+    duration: 'University-administered German academic language entrance examination governed by institutional examination regulations',
+    totalMarks:
+      'Certified DSH outcome levels including DSH-2 (accepted as proof of linguistic study ability for admission/enrolment across German-taught degree programmes) and DSH-1 (accepted on selected technical bachelor’s tracks)',
+    eligibility:
+      'International applicants seeking admission or enrolment in German-taught degree programmes at German and European universities who require formal proof of academic German proficiency.',
+    websiteUrl: 'https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates',
+    descriptionEn:
+      'The Deutsche Sprachprüfung für den Hochschulzugang (DSH) is Germany’s university-administered German language examination for higher-education entrance, recognised alongside KMK-listed certificates across German public universities. As documented by Technical University of Munich (TUM), passing the DSH with an overall result of at least DSH-2 serves as formal proof of linguistic study ability for admission or enrolment across German-taught degree programmes, while selected engineering bachelor’s programmes (such as TUM Aerospace and Information Engineering) also accept DSH-1 or higher. Both TUM and Sciences Po confirm that registered DSH certificates carry lifetime validity; because DSH sittings, fees, and programme-specific level thresholds are set by individual German universities, confirm current requirements directly on your target university’s admissions portal.',
+    collegesAccepting: [
+      'tu-munich',
+      'lmu-munich',
+      'heidelberg',
+      'rwth-aachen-university',
+      'technical-university-of-berlin',
+      'free-university-of-berlin',
+      'karlsruhe-institute-of-technology',
+      'university-of-freiburg',
+      'university-of-bonn',
+      'sciences-po',
+    ],
+    sources: [
+      { label: 'Technical University of Munich (TUM) — Recognized German Language Certificates (DSH-2, DSH-1 & KMK Certificate Validity)', url: 'https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates' },
+      { label: 'Sciences Po — Graduate Language Requirements (Lifetime Validity of DSH Certificates)', url: 'https://www.sciencespo.fr/admissions/en/graduate/language-requirements/' },
+    ],
+    lastVerified: '2026-12-04',
+  },
+  {
+    id: 'enem',
+    slug: 'enem',
+    shortName: 'ENEM',
+    fullName: 'Exame Nacional do Ensino Médio (INEP / Ministry of Education, Brazil)',
+    region: 'global',
+    domain: 'undergraduate-admission',
+    conductingBody: 'Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP), Ministry of Education of Brazil (MEC)',
+    frequency: 'Administered once a year across two examination days in Brazil',
+    mode: 'offline',
+    duration: 'Two-day paper examination covering four knowledge areas (180 objective multiple-choice questions in total) plus one dissertative-argumentative Portuguese essay (Redação)',
+    totalMarks:
+      'Four objective knowledge areas — Languages, Codes & Technologies; Human Sciences & Technologies; Natural Sciences & Technologies; and Mathematics & Technologies (180 items total) — plus a compulsory Redação essay',
+    eligibility:
+      'Candidates who have completed or are completing upper-secondary education (Ensino Médio) seeking undergraduate entry in Brazil (SiSU, Prouni, FIES) or partner Portuguese universities; earlier-year pupils may sit as "treineiros" for self-assessment only.',
+    websiteUrl: 'https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem',
+    descriptionEn:
+      'Instituted in 1998 and administered annually by Brazil’s Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP) under the Ministry of Education (MEC), the Exame Nacional do Ensino Médio (ENEM) evaluates upper-secondary achievement and has served since 2009 as Brazil’s primary gateway to higher education — as well as an international admission route accepted by Portuguese higher-education institutions holding formal INEP cooperation agreements (such as the University of Coimbra). Conducted over two days, ENEM tests 180 objective questions across four knowledge areas (Languages & Codes, Human Sciences, Natural Sciences, and Mathematics) alongside a compulsory dissertative-argumentative essay (Redação) responding to a problem situation. Under INEP rules, concluding public-school upper-secondary students receive automatic registration in ENEM and eligible candidates may request fee exemption (isenção) under each annual Edital; confirm current dates, fees, and accepted ENEM edition years on gov.br/inep and your target university’s portal.',
+    collegesAccepting: [
+      'university-of-coimbra',
+    ],
+    sources: [
+      { label: 'INEP (gov.br) — Exame Nacional do Ensino Médio (ENEM) Official Overview, 4 Knowledge Areas (180 Items), Essay & Portuguese University Agreements', url: 'https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem' },
+      { label: 'INEP (gov.br) — ENEM Frequently Asked Questions (Registration & Fee-Exemption Edital Rules)', url: 'https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/perguntas-frequentes' },
+      { label: 'INEP (gov.br) — ENEM Past Papers and Answer Keys (Provas e Gabaritos)', url: 'https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos' },
+      { label: 'University of Coimbra — International Bachelor & Integrated Master Admission via ENEM', url: 'https://www.uc.pt/en/studyatuc/international-students/bachelors-and-integrated-masters/outras-provas/' },
+    ],
+    lastVerified: '2026-12-04',
+  },
+  {
+    id: 'irish-leaving-certificate',
+    slug: 'irish-leaving-certificate',
+    shortName: 'Irish Leaving Certificate',
+    fullName: 'Irish Leaving Certificate & CAO Points Calculation Grid',
+    region: 'uk-ireland',
+    domain: 'undergraduate-admission',
+    conductingBody: 'Republic of Ireland national Leaving Certificate system (undergraduate points processed centrally by CAO)',
+    frequency: 'Annual national school-leaving examination sitting in the Republic of Ireland',
+    mode: 'offline',
+    duration: 'Subject-based Irish school-leaving examinations offered across Higher, Ordinary, and Foundation level papers (plus LCVP Link Modules)',
+    totalMarks:
+      'CAO Points Grid on best 6 recognised subjects from ONE sitting: Higher Level H1=100, H2=88, H3=77, H4=66, H5=56, H6=46, H7=37, H8=0; Ordinary Level O1=56, O2=46, O3=37, O4=28, O5=20, O6=12, O7–O8=0; +25 bonus points for Higher Level Maths at H6+ (up to 625 points; LCVP Distinction=66, Merit=46, Pass=28)',
+    eligibility:
+      'Candidates presenting the Irish Leaving Certificate for first-year undergraduate admission to Irish higher-education institutions through the Central Applications Office (CAO) and recognising universities.',
+    websiteUrl: 'https://www.cao.ie/index.php?page=scoring&s=lcepointsgrid',
+    descriptionEn:
+      'The Irish Leaving Certificate is the Republic of Ireland’s national school-leaving qualification and the core domestic/EU entry credential processed by the Central Applications Office (CAO) for Irish universities and technological universities. Under the CAO Points Calculation Grid, each candidate’s six best recognised subjects from a single Leaving Certificate sitting are summed using Higher Level grades (H1 = 100 down to H7 = 37) and Ordinary Level grades (O1 = 56 down to O6 = 12), with 25 bonus points added for Higher Level Mathematics at H6 or above when Maths ranks among the best six subjects after adding the bonus (for a maximum 625 CAO points). Institutional matriculation rules apply alongside points — for example, Trinity College Dublin requires six subjects (including English, mathematics, and another language) with at least three Higher Level grade 5s, allowing multi-sitting subject combinations for minimum entry (except Medicine) while scoring strictly from one sitting; confirm current rules on cao.ie.',
+    collegesAccepting: [
+      'trinity-college-dublin',
+      'university-college-dublin',
+      'ucc',
+      'galway',
+      'rcsi',
+      'dublin-city-university',
+      'university-of-limerick',
+      'technological-university-dublin',
+      'munster-technological-university',
+      'atlantic-technological-university',
+    ],
+    sources: [
+      { label: 'Central Applications Office (CAO) — Irish Leaving Certificate Examination Points Calculation Grid & +25 Bonus Maths Scheme', url: 'https://www.cao.ie/index.php?page=scoring&s=lcepointsgrid' },
+      { label: 'Central Applications Office (CAO) — About CAO Centralised First-Year Undergraduate Admissions', url: 'https://www.cao.ie/index.php?page=aboutCAO' },
+      { label: 'Trinity College Dublin — Undergraduate Irish Leaving Certificate Matriculation & Single-Sitting Scoring Rules', url: 'https://www.tcd.ie/study/apply/admission-requirements/undergraduate/' },
+    ],
+    lastVerified: '2026-12-04',
+  },
+  {
+    id: 'atar',
+    slug: 'atar',
+    shortName: 'ATAR',
+    fullName: 'Australian Tertiary Admission Rank (UAC / VTAC / QTAC / SATAC / TISC)',
+    region: 'australia-nz',
+    domain: 'undergraduate-admission',
+    conductingBody: 'Australian State & Territory Tertiary Admissions Centres (UAC, VTAC, QTAC, SATAC, TISC) & ACT BSSS',
+    frequency: 'Calculated and released annually in December upon completion of Australian Year 12 senior secondary studies',
+    mode: 'offline',
+    duration: 'Derived from scaled Australian Year 12 senior secondary subject results (including HSC, VCE, WACE, and ACT senior secondary studies) rather than a single standalone test',
+    totalMarks:
+      'Percentile rank from 0.00 to 99.95 in steps of 0.05 (highest possible ATAR is 99.95; ranks up to 30.00 are reported as "30 or less"; typical Year 12 cohort average is around 70.00)',
+    eligibility:
+      'Australian Year 12 students completing an ATAR-eligible pattern of senior secondary subjects in an Australian state or territory.',
+    websiteUrl: 'https://uac.edu.au/future-applicants/atar',
+    descriptionEn:
+      'The Australian Tertiary Admission Rank (ATAR) is Australia’s nationally comparable percentile rank — not a raw percentage mark — measuring a Year 12 student’s overall academic achievement relative to their entire Australian Year 12 school-leaving age group across different subject combinations. Reported from 0.00 to a maximum of 99.95 in steps of 0.05 (where an ATAR of 80.00 places a student in the top 20% of their age cohort, an ATAR of 70.00 represents the approximate cohort average, and ranks at or below 30.00 are reported as "30 or less"), an ATAR of 85.00 in NSW/ACT (UAC) is treated equivalently across Victoria (VTAC), Queensland (QTAC), South Australia/NT (SATAC), and Western Australia (TISC). Australian universities generally admit Year 12 school-leavers using a course-specific Selection Rank (the student’s ATAR plus any adjustment factors) alongside published subject prerequisites; confirm TAC application dates, fees, and selection ranks on uac.edu.au or your state TAC.',
+    collegesAccepting: [
+      'u-sydney',
+      'unsw',
+      'anu',
+      'university-of-queensland',
+      'university-of-western-australia',
+      'university-of-adelaide',
+      'university-of-technology-sydney',
+      'rmit-university',
+      'curtin-university',
+      'university-of-wollongong',
+      'flinders-university',
+      'swinburne-university-of-technology',
+      'western-sydney-university',
+      'university-of-canberra',
+      'university-of-southern-queensland',
+      'university-of-the-sunshine-coast',
+      'charles-darwin-university',
+      'federation-university-australia',
+      'victoria-university',
+      'murdoch-university',
+      'bond-university',
+      'southern-cross-university',
+      'torrens-university-australia',
+    ],
+    sources: [
+      { label: 'Universities Admissions Centre (UAC) — What is the ATAR? (0.00–99.95 Rank Scale, Selection Rank & Interstate Equivalence)', url: 'https://uac.edu.au/future-applicants/atar' },
+      { label: 'Victorian Tertiary Admissions Centre (VTAC) — Results, Scaling and the ATAR', url: 'https://vtac.edu.au/atar' },
+      { label: 'Queensland Tertiary Admissions Centre (QTAC) — ATAR Overview', url: 'https://www.qtac.edu.au/atar/' },
+      { label: 'South Australian Tertiary Admissions Centre (SATAC) — ATAR Information', url: 'https://www.satac.edu.au/atar' },
+      { label: 'Tertiary Institutions Service Centre (TISC Western Australia) — About the ATAR & WACE Cohort Rank', url: 'https://www.tisc.edu.au/static/guide/atar-about.tisc' },
+    ],
+    lastVerified: '2026-12-04',
+  },
+  {
+    id: 'cambridge-b2-first',
+    slug: 'cambridge-b2-first',
+    shortName: 'B2 First',
+    fullName: 'B2 First — Cambridge English Qualification (formerly FCE)',
+    region: 'global',
+    domain: 'language',
+    conductingBody: 'Cambridge University Press & Assessment (Cambridge English)',
+    frequency: 'Multiple monthly digital and paper-based exam dates year-round across authorised Cambridge English exam centres worldwide',
+    mode: 'both',
+    duration:
+      'About 3 hours 30 minutes across 4 papers: Reading and Use of English (1 hr 15 min, 7 parts / 52 questions), Writing (1 hr 20 min, 2 tasks of 140–190 words), Listening (~40 min, 4 parts / 30 questions), and paired Speaking (14 min per pair, 4 parts)',
+    totalMarks:
+      'Cambridge English Scale 160–190 passing range: Grade A (180–190, certifies CEFR C1), Grade B (173–179, CEFR B2), and Grade C (160–172, CEFR B2); scores 140–159 receive a CEFR Level B1 certificate (122–139 reported on Statement of Results only)',
+    eligibility:
+      'Open to upper-intermediate learners of English worldwide seeking CEFR B2 (or Grade A C1) certification for English-taught bachelor’s degrees in non-English-speaking countries, university pathway/foundation programmes, or employment (mandatory test-day photo for adult B2 First).',
+    websiteUrl: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/',
+    descriptionEn:
+      'Administered by Cambridge University Press & Assessment in identical digital and paper-based formats, B2 First (formerly First Certificate in English, FCE) certifies upper-intermediate CEFR B2 academic and practical English across four skill components: Reading and Use of English (75 minutes, 40% of marks), Writing (80 minutes, two 140–190-word tasks, 20%), Listening (~40 minutes), and face-to-face paired Speaking (14 minutes per pair). Reported on the Cambridge English Scale with digital results released in 5–10 working days (4–6 weeks on paper), candidates scoring 160–172 (Grade C) or 173–179 (Grade B) earn B2 First certification, while 180–190 (Grade A) certifies CEFR Level C1 — widely accepted for English-medium bachelor’s admission across European universities (including Belgium, Poland, Czechia, and Norway) and international pathway colleges. Cambridge English certificates do not expire, though individual universities set their own minimum scale scores and recency rules; exam fees are set locally by each authorised centre.',
+    collegesAccepting: [
+      'ghent-university',
+      'vrije-universiteit-brussel',
+      'medical-university-of-warsaw',
+      'sgh-warsaw-school-of-economics',
+      'agh-university-of-krakow',
+      'masaryk-university',
+      'western-norway-university-of-applied-sciences',
+      'yoobee-colleges',
+      'washington-state-university',
+    ],
+    sources: [
+      { label: 'Cambridge English — B2 First & B2 First for Schools Overview (CEFR B2, 160–179 Scale & ~3.5-Hour Length)', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/' },
+      { label: 'Cambridge English — B2 First Exam Format (4 Papers, Question Counts & Word Limits)', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/format/' },
+      { label: 'Cambridge English — Results for Qualifications (160–190 Grade A–C Scale & Non-Expiring Certificates)', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/results/' },
+    ],
+    lastVerified: '2026-12-04',
+  },
+  {
+    id: 'cambridge-c2-proficiency',
+    slug: 'cambridge-c2-proficiency',
+    shortName: 'C2 Proficiency',
+    fullName: 'C2 Proficiency — Cambridge English Qualification (formerly CPE)',
+    region: 'global',
+    domain: 'language',
+    conductingBody: 'Cambridge University Press & Assessment (Cambridge English)',
+    frequency: 'Scheduled digital and paper-based exam sittings throughout the year at authorised Cambridge English centres worldwide',
+    mode: 'both',
+    duration:
+      'About 4 hours across 4 papers: Reading and Use of English (1 hr 30 min, 7 parts / 53 questions), Writing (1 hr 30 min, compulsory 240–280-word essay + 280–320-word choice task), Listening (~40 min, 4 parts / 30 questions), and paired Speaking (16 min per pair, 3 parts)',
+    totalMarks:
+      'Cambridge English Scale 200–230 passing range (CEFR C2): Grade A (220–230), Grade B (213–219), and Grade C (200–212); scores 180–199 earn a CEFR Level C1 certificate (162–179 reported on Statement of Results only)',
+    eligibility:
+      'Open worldwide to advanced English speakers demonstrating mastery-level proficiency for selective undergraduate, postgraduate, and doctoral programmes or senior professional roles (test-day photo mandatory).',
+    websiteUrl: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/',
+    descriptionEn:
+      'C2 Proficiency (formerly Certificate of Proficiency in English, CPE) is Cambridge University Press & Assessment’s highest-level English qualification, certifying mastery-level CEFR C2 competence required for demanding undergraduate, master’s, and PhD programmes worldwide. Delivered in identical digital (results in 5–10 working days) and paper-based (4–6 weeks) formats over roughly four hours, the exam assesses Reading and Use of English (90 minutes, ~3,000 words across 53 items), Writing (90 minutes, synthesising two short texts into a discursive essay plus a second extended genre task), Listening (~40 minutes, 30 items), and paired Speaking (16 minutes). Passing scores from 200 to 230 (Grades C, B, and A) certify CEFR C2, while 180–199 certifies CEFR C1; C2 Proficiency certificates never expire, though individual universities may apply score-age rules and local test centres set registration fees.',
+    collegesAccepting: [
+      'kaust',
+      'ocad-university',
+      'thompson-rivers-university',
+      'sciences-po',
+      'vrije-universiteit-amsterdam',
+      'medical-university-of-warsaw',
+      'sgh-warsaw-school-of-economics',
+      'agh-university-of-krakow',
+      'masaryk-university',
+      'oslo-metropolitan-university',
+      'cquniversity-australia',
+      'yoobee-colleges',
+      'washington-state-university',
+    ],
+    sources: [
+      { label: 'Cambridge English — C2 Proficiency Overview (CEFR C2, 200–230 Scale & ~4-Hour Length)', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/' },
+      { label: 'Cambridge English — C2 Proficiency Exam Format (4 Papers, Question Counts & Word Limits)', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/format/' },
+      { label: 'Cambridge English — Results for Qualifications (200–230 Grade A–C Scale & Non-Expiring Certificates)', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/results/' },
+    ],
+    lastVerified: '2026-12-04',
+  },
+  {
+    id: 'ged',
+    slug: 'ged',
+    shortName: 'GED',
+    fullName: 'General Educational Development (GED) High School Equivalency Test',
+    region: 'usa',
+    regions: ['usa', 'europe'],
+    domain: 'undergraduate-admission',
+    conductingBody: 'GED Testing Service LLC (joint venture of the American Council on Education & Pearson) and participating education jurisdictions',
+    frequency: 'Year-round modular appointments in over 100 countries (plus online testing where permitted under jurisdiction rules)',
+    mode: 'online',
+    duration:
+      'About 7 hours 5 minutes across 4 separately bookable subject exams: Mathematical Reasoning (115 min), Reasoning Through Language Arts (150 min incl. 45-min extended-response essay & 10-min break), Science (90 min), and Social Studies (70 min)',
+    totalMarks:
+      '145–200 passing score bands per subject test: 145 minimum passing score on each of the 4 subjects for High School Equivalency; 165–174 GED College Ready; 175–200 GED College Ready + Credit (recommended for up to 10 college credit hours)',
+    eligibility:
+      'Candidates meeting the age, residency, and testing eligibility rules of their U.S. state or international testing jurisdiction who seek a recognised high-school equivalency credential for university admission.',
+    websiteUrl: 'https://www.ged.com/about-test/test-subjects.html',
+    descriptionEn:
+      'Operated by GED Testing Service (a joint venture between the American Council on Education and Pearson) across more than 100 countries, the GED test is a higher-secondary equivalency examination accepted by universities across the United States and internationally (such as Masaryk University in Czechia at 165+ per section). The examination comprises four modular computer-based subjects that can be scheduled whenever ready: Mathematical Reasoning (115 minutes), Reasoning Through Language Arts (150 minutes, including a 45-minute extended-response essay and 10-minute break), Science (90 minutes), and Social Studies (70 minutes). Scoring 145 or higher on all four subjects earns the high-school equivalency credential, while 165–174 indicates GED College Ready placement-waiver potential and 175–200 carries College Ready + Credit recommendations (up to 10 college credit hours). Per-subject prices, online-testing availability, and state or country eligibility rules vary; check ged.com before scheduling.',
+    collegesAccepting: [
+      'masaryk-university',
+    ],
+    sources: [
+      { label: 'GED Testing Service — Four GED Test Subjects, Formats & Section Timings (115 / 150 / 70 / 90 Minutes)', url: 'https://www.ged.com/about-test/test-subjects.html' },
+      { label: 'GED Testing Service — Test Scores (145 Passing Score, 165–174 College Ready & 175–200 College Ready + Credit)', url: 'https://www.ged.com/about-test/scores.html' },
+      { label: 'GED Testing Service — About the GED Program (ACE & Pearson Joint Venture and 100+ Country Availability)', url: 'https://www.ged.com/en/about_test/' },
+      { label: 'GED Testing Service — Price & State Rules', url: 'https://www.ged.com/about_test/price_and_state_rules/' },
+    ],
+    lastVerified: '2026-12-04',
+  },
+  {
+    id: 'accuplacer',
+    slug: 'accuplacer',
+    shortName: 'ACCUPLACER',
+    fullName: 'College Board ACCUPLACER Computer-Adaptive Placement Assessments',
+    region: 'usa',
+    regions: ['usa', 'middle-east'],
+    domain: 'undergraduate-admission',
+    conductingBody: 'College Board (administered by participating universities and colleges)',
+    frequency: 'Administered on demand year-round by participating college and university testing centres',
+    mode: 'online',
+    duration: 'Untimed computer-adaptive multiple-choice assessments plus the untimed WritePlacer electronic essay',
+    totalMarks:
+      'Computer-adaptive placement scale scores (no pass/fail outcome): Reading, Writing, Arithmetic, Quantitative Reasoning/Algebra/Statistics (QAS), and Advanced Algebra/Functions (AAF) each report on a 200–300 scale (seven Skills Insight bands), alongside 1–8 WritePlacer electronic essay scores and four ESL placement tests',
+    eligibility:
+      'Incoming undergraduate freshmen, transfer applicants, and ESL students directed by a participating college or university to complete course placement or admissions-placement testing.',
+    websiteUrl: 'https://accuplacer.collegeboard.org/students/prepare-for-accuplacer/whats-on-tests',
+    descriptionEn:
+      'Developed by the College Board, ACCUPLACER is an untimed suite of computer-adaptive assessments used by U.S. universities, community colleges, and international institutions (including UA Little Rock in the U.S. and American-track institutions such as American University of Kuwait and Qatar University in the Gulf) to evaluate course readiness and admissions placement. Every multiple-choice module adapts question difficulty dynamically to each response — spanning Reading, Writing, Arithmetic, Quantitative Reasoning/Algebra/Statistics (QAS), and Advanced Algebra and Functions (AAF), each scored from 200 to 300 across seven College Readiness Skills Insight bands — alongside the WritePlacer electronic essay (scored 1–8) and four ACCUPLACER ESL tests (Language Use, Listening, Reading Skills, and Sentence Meaning). Because nobody passes or fails ACCUPLACER, each institution sets its own cut scores, testing fees, and score-validity rules; confirm instructions on accuplacer.collegeboard.org and with your campus testing centre.',
+    collegesAccepting: [
+      'university-of-arkansas-at-little-rock',
+      'american-university-of-kuwait',
+      'qatar-university',
+    ],
+    sources: [
+      { label: 'College Board — What’s on ACCUPLACER Tests (Untimed Computer-Adaptive Reading, Writing, Arithmetic, QAS, AAF, WritePlacer & ESL)', url: 'https://accuplacer.collegeboard.org/students/prepare-for-accuplacer/whats-on-tests' },
+      { label: 'College Board — Understand My ACCUPLACER Scores (200–300 Scale, 7 Skills Insight Bands & 1–8 WritePlacer Scale)', url: 'https://accuplacer.collegeboard.org/students/scores/understanding-scores' },
+      { label: 'College Board — Getting ACCUPLACER Score Reports', url: 'https://accuplacer.collegeboard.org/students/scores/getting-scores' },
+    ],
+    lastVerified: '2026-12-04',
   },
 ];
 

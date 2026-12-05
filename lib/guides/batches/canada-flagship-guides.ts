@@ -418,7 +418,7 @@ export const CANADA_FLAGSHIP_GUIDES: Guide[] = [
     readMinutes: 6,
     sections: [
       {
-        headingEn: 'Atlantic Canada’s U15 flagship across Halifax & Truro campuses',
+        headingEn: 'Atlantic Canada’s U15 university across Halifax & Truro campuses',
         bodyEn:
           'Founded in 1818 in Halifax, Nova Scotia (with the Agricultural Campus in Truro), Dalhousie University is Atlantic Canada’s sole U15 research university. Academic divisions include the Faculty of Computer Science, Engineering (including Biomedical Engineering), Science (including Ocean Sciences), Faculty of Management (Rowe School of Business), Schulich School of Law, Medicine, Dentistry, Health, Architecture & Planning, Agriculture, and Arts & Social Sciences.\n\nCo-op and mandatory corporate residency tracks (including the Rowe MBA and Computer Science/Engineering co-op) connect students to Atlantic marine-tech, defence, financial and healthcare employers.',
         sourceUrls: [
@@ -489,6 +489,7 @@ export const CANADA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Post-Graduation Work Permit (PGWP) — IRCC (Canada.ca)', url: IRCC_PGWP },
     ],
     lastVerified: '2026-11-30',
+    contentUpdated: '2026-12-01',
     keywords: ['Dalhousie University admission', 'study in Halifax Dalhousie', 'Dalhousie Computer Science co-op', 'Schulich Law Dalhousie'],
     tags: ['canada-admissions', 'canada-universities'],
   },

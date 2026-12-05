@@ -14,8 +14,6 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const EMAIL = CONTACT_EMAIL;
-// Build-time availability only. The secret backend URL never reaches the page.
-const FEEDBACK_AVAILABLE = Boolean(process.env.FEEDBACK_SCRIPT_URL);
 
 const REASONS = [
   {
@@ -56,12 +54,12 @@ export default function ContactPage() {
           {CONTACT_UI.feedbackLabel}
         </p>
         <h2 className="font-semibold text-ink text-lg mb-2">
-          {FEEDBACK_AVAILABLE ? CONTACT_UI.availableTitle : CONTACT_UI.unavailableTitle}
+          {CONTACT_UI.availableTitle}
         </h2>
         <p className="text-stone-700 text-base leading-relaxed mb-4">
-          {FEEDBACK_AVAILABLE ? CONTACT_UI.availableBody : CONTACT_UI.unavailableBody}
+          {CONTACT_UI.availableBody}
         </p>
-        {FEEDBACK_AVAILABLE && <ContactFeedbackActions />}
+        <ContactFeedbackActions />
       </section>
 
       <section className="bg-cream-50 border border-stone-200 rounded-2xl p-6 text-center">

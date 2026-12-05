@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { Coins, ExternalLink, Landmark, Scale, ShieldCheck } from 'lucide-react';
 import { getToolBySlug } from '@/lib/tools';
 import { PUBLISHER_LD, SITE_URL, pageMetadata } from '@/lib/seo';
@@ -7,6 +6,7 @@ import { SITE_REVIEWED, formatReviewed } from '@/lib/site-meta';
 import { REGIONS_ALPHABETICAL } from '@/lib/regions';
 import { DESTINATION_BUDGETS, FUNDS_RULE_CHECKED, fundsCoverage, joinCountries, type FundsSource } from '@/lib/cost-planner';
 import BreadcrumbsView from '@/components/BreadcrumbsView';
+import IntentLink from '@/components/IntentLink';
 import LastUpdated from '@/components/LastUpdated';
 import RegionFlag from '@/components/RegionFlag';
 import CostPlannerGate from '@/app/tools/cost-planner/CostPlannerGate';
@@ -46,7 +46,7 @@ const FEATURES = [
   { icon: Landmark, title: 'Cost lines tuned to your destination', text: 'Tuition, living costs, health cover, visa fees, travel — the lines your destination actually has, with an official page or our guide linked where we have one.' },
   { icon: Scale, title: 'Costs against funding', text: 'Savings, family support, scholarships, loans and your own work estimate, totalled against your costs for the whole programme. You read the difference; we draw no conclusion.' },
   { icon: Coins, title: 'One currency, never converted', text: 'Each budget is kept in one currency you choose. We never apply an exchange rate — you enter every figure as the official page or your offer states it.' },
-  { icon: ShieldCheck, title: 'Your numbers stay yours', text: 'Amounts are private to your account, follow you to every device, are in your data download and are deleted with the account.' },
+  { icon: ShieldCheck, title: 'Your numbers stay yours', text: 'Amounts are private to your account, follow you to every device, are in your data download and are deleted with the account or after 12 months with no account activity.' },
 ];
 
 const STEPS = [
@@ -129,11 +129,11 @@ export default function CostPlannerPage() {
               qualified professional.
             </li>
             <li>
-              Your budgets are private to your account, in your data download, and deleted with the account. Please do not
+              Your budgets are private to your account, in your data download, and deleted with the account or after 12 months with no account activity. Please do not
               record bank or card details in notes. Accounts are for people aged 18 or over — see the{' '}
-              <Link href="/privacy" className="text-forest-700 underline hover:text-forest-800">
+              <IntentLink href="/privacy" className="text-forest-700 underline hover:text-forest-800">
                 Privacy Policy
-              </Link>
+              </IntentLink>
               .
             </li>
           </ul>
@@ -187,9 +187,9 @@ export default function CostPlannerPage() {
                               </a>
                             )}
                             {c.guides?.map((gl) => (
-                              <Link key={gl.slug} href={`/guides/${gl.slug}`} className="text-forest-700 underline underline-offset-2 hover:text-forest-800">
+                              <IntentLink key={gl.slug} href={`/guides/${gl.slug}`} className="text-forest-700 underline underline-offset-2 hover:text-forest-800">
                                 {gl.title}
-                              </Link>
+                              </IntentLink>
                             ))}
                           </span>
                         )}
@@ -236,9 +236,9 @@ export default function CostPlannerPage() {
                       {d.fundsRule.guides.map((gl, i) => (
                         <span key={gl.slug}>
                           {i > 0 ? ' · ' : ''}
-                          <Link href={`/guides/${gl.slug}`} className="text-forest-700 underline underline-offset-2 hover:text-forest-800">
+                          <IntentLink href={`/guides/${gl.slug}`} className="text-forest-700 underline underline-offset-2 hover:text-forest-800">
                             {gl.title}
-                          </Link>
+                          </IntentLink>
                         </span>
                       ))}
                     </p>

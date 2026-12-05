@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 import { getRegionBySlug, type RegionSlug } from '@/lib/regions';
 import { REGION_CATEGORIES, categoryLabel, regionCategoryPath } from '@/lib/region-nav';
@@ -33,31 +33,29 @@ export default function RegionExplore({ region }: { region: RegionSlug }) {
       </p>
       <div className="mb-4 flex flex-wrap gap-2">
         {REGION_CATEGORIES.map((cat) => (
-          <Link
+          <IntentLink
             key={cat}
             href={regionCategoryPath(r.slug, cat)}
-            prefetch={false}
             className="inline-flex items-center rounded-full border border-forest-300 bg-white px-3 py-1.5 text-sm font-medium text-forest-700 no-underline transition-colors hover:border-forest-400 hover:bg-forest-50"
           >
             {categoryLabel(cat, r.slug)}
-          </Link>
+          </IntentLink>
         ))}
       </div>
       <div className="flex flex-wrap gap-3">
-        <Link
+        <IntentLink
           href={`/regions/${r.slug}`}
-          prefetch={false}
           className="inline-flex items-center gap-2 rounded-full bg-forest-700 px-5 py-2.5 text-sm font-semibold text-cream-50 no-underline transition-colors hover:bg-forest-800"
         >
           Explore {r.proseName}
           <ArrowUpRight className="h-4 w-4" />
-        </Link>
-        <Link
+        </IntentLink>
+        <IntentLink
           href={askHref({ region: r.slug })}
           className="inline-flex items-center gap-2 rounded-full border border-forest-300 bg-white px-5 py-2.5 text-sm font-semibold text-forest-700 no-underline transition-colors hover:border-forest-400 hover:bg-forest-50"
         >
           Ask GSB about {r.proseName}
-        </Link>
+        </IntentLink>
       </div>
     </section>
   );

@@ -421,7 +421,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       {
         headingEn: 'Degree & diploma portfolio at the Joka campus',
         bodyEn:
-          'Established in 1961 as the first Indian Institute of Management, IIM Calcutta awards its flagship two-year full-time residential MBA (with optional CEMS Master in International Management dual-track selection for enrolled cohorts), one-year full-time residential MBA for Executives (MBAEx), PGPEX-VLM (jointly with IIT Kanpur and IIT Madras), tri-institute PGDBA (with ISI Kolkata and IIT Kharagpur), Ph.D. and Executive Ph.D.',
+          'Established in 1961 as the first Indian Institute of Management, IIM Calcutta awards its two-year full-time residential MBA (with optional CEMS Master in International Management dual-track selection for enrolled cohorts), one-year full-time residential MBA for Executives (MBAEx), PGPEX-VLM (jointly with IIT Kanpur and IIT Madras), tri-institute PGDBA (with ISI Kolkata and IIT Kharagpur), Ph.D. and Executive Ph.D.',
         sourceUrls: [
           'https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates',
         ],
@@ -486,6 +486,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['IIM Calcutta admission', 'IIM Calcutta MBA CAT', 'IIM Calcutta Overseas GMAT', 'IIM Calcutta MBAEx PGDBA'],
     tags: ['mba', 'mba-specialisations-and-schools', 'university-specific-admissions', 'foreign-nri-admission-routes'],
   },
@@ -570,7 +571,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       {
         headingEn: 'Kunnamangalam hill-top & Kochi campuses',
         bodyEn:
-          'Founded in 1996 as the fifth IIM, Indian Institute of Management Kozhikode offers its flagship two-year PGP (MBA), PGP-Finance, PGP in Liberal Studies and Management (PGP-LSM), one-year PGP in Business Leadership (PGP-BL), four-year undergraduate Bachelor of Management Studies (BMS), Kochi/interactive executive programmes, and Doctoral Programme in Management (Ph.D.).',
+          'Founded in 1996 as the fifth IIM, Indian Institute of Management Kozhikode offers its two-year PGP (MBA), PGP-Finance, PGP in Liberal Studies and Management (PGP-LSM), one-year PGP in Business Leadership (PGP-BL), four-year undergraduate Bachelor of Management Studies (BMS), Kochi/interactive executive programmes, and Doctoral Programme in Management (Ph.D.).',
         sourceUrls: ['https://www.iimk.ac.in/growth-history', 'https://iimk.ac.in/academic-programmes/pgp'],
       },
       {
@@ -618,6 +619,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       { label: 'Indian Visa Online — Official Visa Application Portal (Ministry of Home Affairs, Govt. of India)', url: 'https://indianvisaonline.gov.in/' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['IIM Kozhikode admission', 'IIMK PGP Finance LSM BL', 'IIM Kozhikode international admission SII', 'IIM Kozhikode BMS'],
     tags: ['mba', 'mba-specialisations-and-schools', 'university-specific-admissions', 'foreign-nri-admission-routes'],
   },
@@ -716,14 +718,14 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       {
         headingEn: 'One school, two integrated campuses (Hyderabad & Mohali)',
         bodyEn:
-          'Indian School of Business (ISB) operates as one unified institution across its Hyderabad and Mohali campuses — admissions, faculty, grading and placement processes are pooled across both campuses rather than separated by campus rank. Unlike IIMs, ISB’s flagship PGP is a one-year residential programme requiring prior work experience, complemented by the residential PGP for Young Leaders (PGP YL) for fresh/early-career graduates.',
+          'Indian School of Business (ISB) operates as one unified institution across its Hyderabad and Mohali campuses — admissions, faculty, grading and placement processes are pooled across both campuses rather than separated by campus rank. Unlike IIMs, ISB’s Post Graduate Programme in Management (PGP) is a one-year residential programme requiring prior work experience, complemented by the residential PGP for Young Leaders (PGP YL) for fresh/early-career graduates.',
         sourceUrls: [
           'https://www.isb.edu/about',
           'https://www.isb.edu/programmes/post-graduate-programmes/pgp-in-management',
         ],
       },
       {
-        headingEn: 'Flagship 1-year PGP vs 20-month PGP YL (GMAT, GRE & CAT)',
+        headingEn: '1-year PGP vs 20-month PGP YL (GMAT, GRE & CAT)',
         audience: 'domestic',
         bodyEn:
           'Professionals with two or more years of full-time post-graduation work experience apply to ISB’s one-year PGP in Management across multiple rounds using a valid GMAT or GRE test-centre score, essays, recommendation and holistic profile interview.\n\nFinal-year undergraduates and graduates with up to 24 months of work experience apply instead to ISB’s residential Post Graduate Programme in Management for Young Leaders (PGP YL), which accepts CAT, GMAT or GRE scores alongside essays and interviews.',
@@ -743,7 +745,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
         headingEn: 'Unified global evaluation for international & NRI applicants',
         audience: 'international',
         bodyEn:
-          'Because ISB’s flagship PGP already evaluates GMAT and GRE in a multi-round holistic admissions model, international passport holders and NRI candidates apply through the exact same online portal and round deadlines as domestic applicants, qualifying for merit and diversity scholarships. Verify Indian Student Visa documentation with ISB Admissions upon receiving an offer.',
+          'Because ISB’s one-year PGP already evaluates GMAT and GRE in a multi-round holistic admissions model, international passport holders and NRI candidates apply through the exact same online portal and round deadlines as domestic applicants, qualifying for merit and diversity scholarships. Verify Indian Student Visa documentation with ISB Admissions upon receiving an offer.',
         sourceUrls: ['https://www.isb.edu/programmes/post-graduate-programmes/pgp-in-management'],
       },
     ],
@@ -751,7 +753,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       {
         questionEn: 'Can fresh college graduates apply to ISB with a CAT score?',
         answerEn:
-          'Fresh graduates and candidates with 0–24 months of work experience apply to ISB’s PGP for Young Leaders (PGP YL), which accepts CAT, GMAT or GRE; the one-year flagship PGP requires full-time work experience and accepts GMAT or GRE.',
+          'Fresh graduates and candidates with 0–24 months of work experience apply to ISB’s PGP for Young Leaders (PGP YL), which accepts CAT, GMAT or GRE; the one-year PGP requires full-time work experience and accepts GMAT or GRE.',
         sourceUrls: ['https://www.isb.edu/programmes'],
       },
       {
@@ -770,6 +772,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       { label: 'Indian School of Business — One-Year PGP in Management', url: 'https://www.isb.edu/programmes/post-graduate-programmes/pgp-in-management' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['ISB Hyderabad admission', 'ISB PGP GMAT GRE', 'ISB PGP YL CAT', 'ISB Hyderabad vs Mohali'],
     tags: ['mba', 'mba-specialisations-and-schools', 'university-specific-admissions', 'foreign-nri-admission-routes'],
   },
@@ -1180,7 +1183,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       {
         headingEn: 'Law and management on the Shameerpet residential campus',
         bodyEn:
-          'Established under Act No. 34 of 1998 in Hyderabad, NALSAR University of Law delivers its flagship five-year Choice-Based Credit System (CBCS) B.A., LL.B. (Hons.), research-oriented one-year LL.M., Department of Management Studies (DoMS) MBA and five-year IPM, master’s programmes in Space & Telecommunication / Aviation / Criminal Justice, and Ph.D. tracks.',
+          'Established under Act No. 34 of 1998 in Hyderabad, NALSAR University of Law delivers its five-year Choice-Based Credit System (CBCS) B.A., LL.B. (Hons.), research-oriented one-year LL.M., Department of Management Studies (DoMS) MBA and five-year IPM, master’s programmes in Space & Telecommunication / Aviation / Criminal Justice, and Ph.D. tracks.',
         sourceUrls: [
           'https://nalsar.ac.in/about/history-of-nalsar/',
           'https://nalsar.ac.in/programmes/undergraduate-study-in-law/',
@@ -1231,6 +1234,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       { label: 'NALSAR Hyderabad — Postgraduate Study in Law (One-Year LL.M.)', url: 'https://nalsar.ac.in/programmes/postgraduate-study-in-law/' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['NALSAR Hyderabad admission', 'NALSAR CLAT cutoff', 'NALSAR one year LLM', 'NALSAR foreign nationals'],
     tags: ['law', 'law-entrance-preparation', 'university-specific-admissions', 'foreign-nri-admission-routes'],
   },
@@ -1529,7 +1533,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
         headingEn: 'Young India Fellowship (YIF), Master’s & Ph.D. tracks',
         audience: 'domestic',
         bodyEn:
-          'Postgraduate applicants apply directly on `ashoka.edu.in` to the flagship one-year multidisciplinary Postgraduate Diploma in Liberal Studies (Young India Fellowship — YIF), two-year M.A. (Economics, English) and M.Sc. programmes, and fully funded departmental Ph.D. tracks across sciences, economics, humanities and social sciences.',
+          'Postgraduate applicants apply directly on `ashoka.edu.in` to the one-year multidisciplinary Postgraduate Diploma in Liberal Studies (Young India Fellowship — YIF), two-year M.A. (Economics, English) and M.Sc. programmes, and fully funded departmental Ph.D. tracks across sciences, economics, humanities and social sciences.',
         sourceUrls: ['https://www.ashoka.edu.in/academics/', 'https://www.ashoka.edu.in/admissions/'],
       },
       {
@@ -1564,6 +1568,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       { label: 'Ashoka University — Merit & Need-Based Financial Aid', url: 'https://www.ashoka.edu.in/admissions/financial-aid/' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['Ashoka University admission', 'Ashoka Aptitude Assessment AAA', 'Young India Fellowship YIF', 'Ashoka financial aid'],
     tags: ['university-specific-admissions', 'foreign-nri-admission-routes'],
   },
@@ -1586,7 +1591,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
         headingEn: 'Five-year Integrated M.Sc. after Class 12 via NEST',
         audience: 'domestic',
         bodyEn:
-          'Unlike IISERs (which use IAT), NISER Bhubaneswar and UM-DAE CEBS Mumbai jointly conduct the National Entrance Screening Test (NEST) once a year for their flagship five-year Integrated M.Sc. programme.\n\nStudents spend the first year studying common foundational science courses before choosing a major school from Semester 3, with eligible students receiving DAE DISHA / INSPIRE scholarship support and summer research stipends as per DAE norms.',
+          'Unlike IISERs (which use IAT), NISER Bhubaneswar and UM-DAE CEBS Mumbai jointly conduct the National Entrance Screening Test (NEST) once a year for their five-year Integrated M.Sc. programme.\n\nStudents spend the first year studying common foundational science courses before choosing a major school from Semester 3, with eligible students receiving DAE DISHA / INSPIRE scholarship support and summer research stipends as per DAE norms.',
         sourceUrls: ['https://www.niser.ac.in/acad/admission'],
       },
       {
@@ -1626,6 +1631,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       { label: 'NISER Bhubaneswar — Academic Admission (NEST, CMRP JAM/JEST & Summer/Winter Ph.D.)', url: 'https://www.niser.ac.in/acad/admission' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['NISER Bhubaneswar admission', 'NEST Integrated MSc NISER', 'NISER Medical Radiological Physics', 'NISER PhD admission'],
     tags: ['university-specific-admissions'],
   },
@@ -1674,7 +1680,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
         sourceUrls: ['https://puchd.ac.in/pu-profile.php'],
       },
       {
-        questionEn: 'Which exam is required for UBS Chandigarh’s flagship MBA?',
+        questionEn: 'Which exam is required for UBS Chandigarh’s MBA?',
         answerEn:
           'University Business School (UBS) Chandigarh shortlists domestic MBA applicants on CAT scores plus Group Discussion and Personal Interview, requiring a separate UBS application.',
         sourceUrls: ['https://ubs.puchd.ac.in/show-courses.php'],
@@ -1690,6 +1696,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       { label: 'University Business School (UBS) — MBA Courses & Eligibility', url: 'https://ubs.puchd.ac.in/show-courses.php' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['Panjab University admission', 'PU CET UG PG', 'UIET JAC Chandigarh JEE Main', 'UBS Chandigarh MBA CAT'],
     tags: ['jee', 'mba', 'mba-specialisations-and-schools', 'university-specific-admissions', 'foreign-nri-admission-routes'],
   },
@@ -1901,7 +1908,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       {
         headingEn: 'AACSB-accredited second-generation IIM on a 300-acre campus',
         bodyEn:
-          'Operating since 2011 and governed under the IIM Act, 2017, Indian Institute of Management Udaipur (IIMU) pairs its two-year flagship residential MBA with three specialised one-year full-time residential MBAs — Global Supply Chain Management (GSCM), Digital Enterprise Management (DEM) and Investment & Wealth Management (IWM) — plus a flexible multiple-entry Executive MBA and doctoral Ph.D. / Executive Ph.D.',
+          'Operating since 2011 and governed under the IIM Act, 2017, Indian Institute of Management Udaipur (IIMU) pairs its two-year residential MBA with three specialised one-year full-time residential MBAs — Global Supply Chain Management (GSCM), Digital Enterprise Management (DEM) and Investment & Wealth Management (IWM) — plus a flexible multiple-entry Executive MBA and doctoral Ph.D. / Executive Ph.D.',
         sourceUrls: ['https://www.iimu.ac.in/about/', 'https://www.iimu.ac.in/programs/'],
       },
       {
@@ -1942,6 +1949,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       { label: 'IIM Udaipur — Two-Year MBA, One-Year MBAs, EMBA & Ph.D. Programmes', url: 'https://www.iimu.ac.in/programs/' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['IIM Udaipur admission', 'IIM Udaipur GSCM DEM 1 year MBA', 'IIM Udaipur CAT cutoff', 'IIM Udaipur PhD'],
     tags: ['mba', 'mba-specialisations-and-schools', 'university-specific-admissions', 'foreign-nri-admission-routes'],
   },
@@ -1957,7 +1965,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       {
         headingEn: 'Tiruchirappalli residential campus & Chennai executive centre',
         bodyEn:
-          'Established in 2011 and conferred statutory INI status under the IIM Act, 2017, Indian Institute of Management Tiruchirappalli (IIM Trichy) runs its residential flagship PGPM (MBA), domain-specific PGPM-HR (MBA-Human Resources) and full-time Ph.D. on its 175-acre Tiruchirappalli campus, alongside its Chennai campus PGPBM (MBA for Working Executives) and Executive Ph.D.',
+          'Established in 2011 and conferred statutory INI status under the IIM Act, 2017, Indian Institute of Management Tiruchirappalli (IIM Trichy) runs its residential PGPM (MBA), domain-specific PGPM-HR (MBA-Human Resources) and full-time Ph.D. on its 175-acre Tiruchirappalli campus, alongside its Chennai campus PGPBM (MBA for Working Executives) and Executive Ph.D.',
         sourceUrls: ['https://www.iimtrichy.ac.in/en/genesis', 'https://www.iimtrichy.ac.in/admissions/'],
       },
       {
@@ -1997,6 +2005,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       { label: 'IIM Tiruchirappalli — Admissions (PGPM, PGPM-HR, Chennai PGPBM & Ph.D.)', url: 'https://www.iimtrichy.ac.in/admissions/' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-01',
     keywords: ['IIM Trichy admission', 'IIM Tiruchirappalli PGPM MBA HR', 'IIM Trichy Chennai PGPBM', 'IIM Trichy CAT'],
     tags: ['mba', 'mba-specialisations-and-schools', 'university-specific-admissions'],
   },

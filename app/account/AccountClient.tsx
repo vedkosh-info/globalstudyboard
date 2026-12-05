@@ -920,7 +920,8 @@ export default function AccountClient() {
             </h2>
             <p className="mt-2 text-sm text-stone-700 leading-relaxed">
               Download everything we store about your account as a JSON file, sign out of this device (or of every
-              device at once), or delete the account permanently.
+              device at once), or delete the account permanently. Your saved pages and tool data are deleted
+              automatically after 12 months with no activity on your account.
             </p>
             <div className="mt-4 flex flex-wrap gap-2">
               <button type="button" onClick={() => void exportData()} disabled={exporting} className={SECONDARY}>

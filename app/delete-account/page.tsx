@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { pageMetadata } from '@/lib/seo';
 import { CONTACT_EMAIL } from '@/lib/site-meta';
 import { SCHOLARSHIP_ACCOUNT_COPY } from '@/lib/scholarship-options';
@@ -14,7 +14,7 @@ import { SCHOLARSHIP_ACCOUNT_COPY } from '@/lib/scholarship-options';
  * the sitemap, and states exactly what deletion removes, what (if anything) is
  * retained, and for how long. The Play Console "Data deletion" field points here.
  */
-const LAST_UPDATED = '24 September 2026';
+const LAST_UPDATED = '2 December 2026';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Delete your account',
@@ -49,9 +49,9 @@ export default function DeleteAccountPage() {
         <ol className="list-decimal space-y-2 pl-5">
           <li>
             Sign in and open{' '}
-            <Link href="/account" className="text-forest-700 hover:text-forest-800 underline">
+            <IntentLink href="/account" className="text-forest-700 hover:text-forest-800 underline">
               Your account
-            </Link>{' '}
+            </IntentLink>{' '}
             (in the app: tap the <strong>account icon</strong> — a person symbol in the bar just below
             the site name — then <strong>My account</strong>).
           </li>
@@ -95,6 +95,11 @@ export default function DeleteAccountPage() {
           <li>The record of when you accepted our Terms and read the Privacy Policy.</li>
         </ul>
         <p>All of this is removed at once; there is no “deactivated” state and no recovery period.</p>
+        <p>
+          Even if you never delete your account, your saved pages and everything in the tools above are
+          deleted automatically once your account has had no activity for 12 months. Your sign-in, display
+          name and remembered choices stay until you delete the account.
+        </p>
       </Section>
 
       <Section title="What is kept, and for how long">
@@ -110,9 +115,9 @@ export default function DeleteAccountPage() {
           <li>
             If you ever asked to test the Android app, that e-mail address lives on a separate list and is
             not part of your account — see the{' '}
-            <Link href="/privacy" className="text-forest-700 hover:text-forest-800 underline">
+            <IntentLink href="/privacy" className="text-forest-700 hover:text-forest-800 underline">
               Privacy Policy
-            </Link>{' '}
+            </IntentLink>{' '}
             for how to have it removed.
           </li>
           <li>
@@ -129,9 +134,9 @@ export default function DeleteAccountPage() {
             {CONTACT_EMAIL}
           </a>{' '}
           or read our{' '}
-          <Link href="/privacy" className="text-forest-700 hover:text-forest-800 underline">
+          <IntentLink href="/privacy" className="text-forest-700 hover:text-forest-800 underline">
             Privacy Policy
-          </Link>
+          </IntentLink>
           .
         </p>
       </Section>

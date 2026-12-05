@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { CONTACT_EMAIL } from '@/lib/site-meta';
 import TableScroller from '@/components/tools/TableScroller';
 import AnalyticsPreferencesButton from '@/components/analytics/AnalyticsPreferencesButton';
@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMetadata({
   path: '/cookies',
 });
 
-const LAST_UPDATED = '19 November 2026';
+const LAST_UPDATED = '2 December 2026';
 
 function Section({ id, title, children }: { id?: string; title: string; children: React.ReactNode }) {
   return (
@@ -114,9 +114,9 @@ export default function CookiesPage() {
         <p className="editorial-lede text-stone-800 text-lg leading-relaxed">
           This page explains what cookies are, which ones GlobalStudyBoard uses, and how you can
           control them. It sits alongside our{' '}
-          <Link href="/privacy" className="text-forest-700 hover:text-forest-800 underline">
+          <IntentLink href="/privacy" className="text-forest-700 hover:text-forest-800 underline">
             Privacy Policy
-          </Link>
+          </IntentLink>
           .
         </p>
       </header>
@@ -177,16 +177,19 @@ export default function CookiesPage() {
         <p>
           We do not sell your personal information for money; some privacy laws (such as
           California&rsquo;s CCPA/CPRA) treat the use of advertising cookies for personalised ads as a
-          &ldquo;sale&rdquo; or &ldquo;share&rdquo;, which you can limit using the choices below.
+          &ldquo;sale&rdquo; or &ldquo;share&rdquo;. If you visit from a US state with such a law, Google shows a
+          &ldquo;Do Not Sell or Share My Personal Information&rdquo; link on our pages that lets you opt
+          out; you can also use the choices below.
         </p>
         <p>
-          Cookie-consent requirements vary by region — for example, visitors in the EEA and the UK
-          must be able to consent to non-essential cookies before they are used.
+          Cookie-consent requirements vary by region. Visitors in the European Economic Area, the
+          United Kingdom and Switzerland see Google&rsquo;s consent message, which asks for their
+          choice before advertising cookies are used.
         </p>
         <p>
-          Where such a choice
-          applies, you can accept or decline non-essential cookies and change your decision at any
-          time.
+          Where such a choice applies, you can accept or decline these cookies and change your
+          decision at any time from the same message. We do not show ads on the sign-in, account or
+          owner pages.
         </p>
       </Section>
 
@@ -263,9 +266,9 @@ export default function CookiesPage() {
             {CONTACT_EMAIL}
           </a>{' '}
           or use the{' '}
-          <Link href="/contact" className="text-forest-700 hover:text-forest-800 underline">
+          <IntentLink href="/contact" className="text-forest-700 hover:text-forest-800 underline">
             contact page
-          </Link>
+          </IntentLink>
           .
         </p>
       </Section>

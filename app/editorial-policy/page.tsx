@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { IMAGE_COPY } from '@/lib/image-policy';
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { ShieldCheck, Search, RefreshCw, Link2, Camera, MailWarning } from 'lucide-react';
 
 import { pageMetadata } from '@/lib/seo';
@@ -124,17 +124,17 @@ export default function EditorialPolicyPage() {
           Fees, deadlines, rankings and eligibility change every academic year. Always confirm the
           current details on the official university or examination website before you act on them.
           See our{' '}
-          <Link href="/disclaimer" className="text-forest-700 underline underline-offset-2">
+          <IntentLink href="/disclaimer" className="text-forest-700 underline underline-offset-2">
             disclaimer
-          </Link>
+          </IntentLink>
           , the{' '}
-          <Link href="/sources" className="text-forest-700 underline underline-offset-2">
+          <IntentLink href="/sources" className="text-forest-700 underline underline-offset-2">
             official sources we cite
-          </Link>{' '}
+          </IntentLink>{' '}
           and{' '}
-          <Link href="/about" className="text-forest-700 underline underline-offset-2">
+          <IntentLink href="/about" className="text-forest-700 underline underline-offset-2">
             about us
-          </Link>
+          </IntentLink>
           .
         </p>
       </section>

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
-import Link from 'next/link';
+import IntentLink from '@/components/IntentLink';
 import { Landmark, ShieldAlert } from 'lucide-react';
 import { GUIDES } from '@/lib/guides';
 import { ENTRANCE_EXAMS } from '@/lib/admission-guides';
@@ -326,12 +326,12 @@ export default function SourcesPage() {
               {entries.length.toLocaleString()} official sources cited on{' '}
               {region.displayName} pages
               {govCount > 0 && <> — {govCount.toLocaleString()} government or regulator</>}.{' '}
-              <Link
+              <IntentLink
                 href={`/regions/${region.slug}`}
                 className="text-forest-700 underline underline-offset-2 hover:text-forest-800"
               >
                 Browse {region.displayName}
-              </Link>
+              </IntentLink>
             </p>
             <SourceList entries={entries} />
           </section>
@@ -352,9 +352,9 @@ export default function SourcesPage() {
             contact@globalstudyboard.com
           </a>{' '}
           and we will correct it. See also our{' '}
-          <Link href="/disclaimer" className="text-forest-700 underline underline-offset-2">
+          <IntentLink href="/disclaimer" className="text-forest-700 underline underline-offset-2">
             disclaimer
-          </Link>
+          </IntentLink>
           .
         </p>
       </section>

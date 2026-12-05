@@ -30,13 +30,14 @@ const AUTO_MIN = 5;
 export default function SiteSearch({ appearance = 'default' }: { appearance?: 'default' | 'home' }) {
   const router = useRouter();
   const pathname = usePathname();
-  const { effectiveRegion } = useRegion();
+  const { effectiveRegion, ready: regionReady } = useRegion();
   const [query, setQuery] = useState('');
   const [queued, setQueued] = useState(false);
   const [isPending, startTransition] = useTransition();
   const inputRef = useRef<HTMLInputElement>(null);
   const lastPushed = useRef('');
   const debounce = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const held = useRef<string | null>(null);
 
   // The /search page has its own larger field — don't double up the box there.
   const onSearchPage = pathname === '/search';
@@ -45,16 +46,27 @@ export default function SiteSearch({ appearance = 'default' }: { appearance?: 'd
     (q: string) => {
       const trimmed = q.trim();
       if (!trimmed) return;
+      if (!regionReady) {
+        held.current = trimmed;
+        setQueued(true);
+        return;
+      }
       if (lastPushed.current === trimmed) return;
       lastPushed.current = trimmed;
+      held.current = null;
       // Inside a transition so `isPending` stays true until the results page has
       // rendered — that is what keeps the spinner honest across the navigation.
       startTransition(() => {
         router.push(searchHref(trimmed, effectiveRegion));
       });
     },
-    [router, effectiveRegion],
+    [router, effectiveRegion, regionReady],
   );
+
+  useEffect(() => {
+    if (!regionReady || !held.current) return;
+    go(held.current);
+  }, [regionReady, go]);
 
   // As the visitor types: once past five letters, debounce-navigate to the
   // dynamic results page so relevant content appears without a popup.
@@ -81,11 +93,8 @@ export default function SiteSearch({ appearance = 'default' }: { appearance?: 'd
       inputRef.current?.focus();
       return;
     }
-    lastPushed.current = trimmed;
-    startTransition(() => {
-      router.push(searchHref(trimmed, effectiveRegion));
-    });
-  }, [query, router, effectiveRegion]);
+    go(trimmed);
+  }, [query, go]);
 
   if (onSearchPage) return null;
 

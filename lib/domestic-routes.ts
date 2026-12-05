@@ -78,11 +78,18 @@ export const DOMESTIC_REGION_GUIDANCE: Record<Exclude<RegionSlug, 'india'>, Dome
       'Citizens of EU/EEA states and Switzerland generally pay zero tuition or regulated statutory fees at European public universities and require no student visa within the EU/EEA. Domestic undergraduate applications run through national platforms — such as Parcoursup in France, Studielink in the Netherlands, Hochschulstart in Germany, or Universityadmissions.se in Sweden — while statutory living grants and loans (such as DUO in the Netherlands, SU in Denmark and CSN in Sweden) depend on citizenship or EU equal-status rules. Verify eligibility on each national portal.',
     guideSlugs: [
       'eu-and-domestic-student-finance-duo-su-and-csn-explained',
+      'bafoeg-german-federal-student-aid-grants-and-loans',
+      'crous-bcs-student-social-criteria-grants-france',
+      'nordic-domestic-student-aid-kela-finland-and-lanekassen-norway',
       'parcoursup-vs-etudes-en-france-which-applies-to-you',
       'studielink-application-process-netherlands-explained',
       'numerus-clausus-and-hochschulstart-germany-explained',
     ],
     officialLinks: [
+      { label: 'BAföG (Germany) — Federal student grants & loans', url: 'https://www.xn--bafg-7qa.de/bafoeg/de/das-bafoeg-alle-infos-auf-einen-blick/das-bafoeg-alle-infos-auf-einen-blick_node.html' },
+      { label: 'Service-Public.fr — CROUS social-criteria grants (BCS)', url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=en' },
+      { label: 'Kela (Finland) — Student financial aid', url: 'https://www.kela.fi/students' },
+      { label: 'Lånekassen (Norway) — Grants and loans', url: 'https://lanekassen.no/en-US/grants-and-loans/' },
       { label: 'DUO (Netherlands) — Student finance', url: 'https://duo.nl/particulier/student-finance/' },
       { label: 'SU (Denmark) — State Educational Grant and Loan Scheme', url: 'https://www.su.dk/english/' },
       { label: 'CSN (Sweden) — Right to Swedish student finance', url: 'https://www.csn.se/languages/english/the-right-to-swedish-student-finance.html' },
@@ -94,6 +101,8 @@ export const DOMESTIC_REGION_GUIDANCE: Record<Exclude<RegionSlug, 'india'>, Dome
       'In Australia, domestic undergraduates apply primarily via state Tertiary Admissions Centres (such as UAC, VTAC and QTAC) for Commonwealth Supported Places (CSPs) and can defer their student contribution through income-contingent HECS-HELP loans if eligible. In New Zealand, domestic students apply directly to universities and access Student Loans and Student Allowances through StudyLink (note that Inland Revenue confirmed NZ Fees Free ends on 31 December 2026). Always verify census dates and residency rules on StudyAssist and StudyLink.',
     guideSlugs: [
       'australia-and-new-zealand-domestic-admissions-csp-hecs-help-and-studylink',
+      'new-zealand-studylink-student-allowance-and-loan-explained',
+      'acer-isat-and-stat-admission-tests-australia-explained',
       'postgraduate-research-funding-australia-new-zealand',
     ],
     officialLinks: [

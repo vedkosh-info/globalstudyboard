@@ -11,6 +11,36 @@ import { UK_IRELAND_FLAGSHIP_GUIDES } from './guides/batches/uk-ireland-flagship
 import { UK_IRELAND_PROCESS_GUIDES } from './guides/batches/uk-ireland-process-guides';
 import { CANADA_FLAGSHIP_GUIDES } from './guides/batches/canada-flagship-guides';
 import { CANADA_PROCESS_GUIDES } from './guides/batches/canada-process-guides';
+import { EUROPE_FLAGSHIP_GUIDES } from './guides/batches/europe-flagship-guides';
+import { EUROPE_PROCESS_GUIDES } from './guides/batches/europe-process-guides';
+import { ANZ_FLAGSHIP_GUIDES } from './guides/batches/anz-flagship-guides';
+import { ANZ_PROCESS_GUIDES } from './guides/batches/anz-process-guides';
+import { ASIA_FLAGSHIP_GUIDES } from './guides/batches/asia-flagship-guides';
+import { MIDDLE_EAST_FLAGSHIP_GUIDES } from './guides/batches/middle-east-flagship-guides';
+import { RUSSIA_FLAGSHIP_GUIDES } from './guides/batches/russia-flagship-guides';
+import { INDIA_WAVE2_INI_GUIDES } from './guides/batches/india-wave2-ini-guides';
+import { INDIA_WAVE2_NLU_IIIT_GUIDES } from './guides/batches/india-wave2-nlu-iiit-guides';
+import { INDIA_WAVE2_STATE_CENTRAL_GUIDES } from './guides/batches/india-wave2-state-central-guides';
+import { PEER_WAVE2_AMERICAS_EUROPE_GUIDES } from './guides/batches/peer-wave2-americas-europe-guides';
+import { PEER_WAVE2_UK_ANZ_ME_RUSSIA_GUIDES } from './guides/batches/peer-wave2-uk-anz-me-russia-guides';
+import { INDIA_WAVE3A_INI_GUIDES } from './guides/batches/india-wave3a-ini-guides';
+import { INDIA_WAVE3A_AIIMS_NLU_GUIDES } from './guides/batches/india-wave3a-aiims-nlu-guides';
+import { INDIA_WAVE3A_STATE_HUBS_GUIDES } from './guides/batches/india-wave3a-state-hubs-guides';
+import { UK_IRELAND_WAVE3A_GUIDES } from './guides/batches/uk-ireland-wave3a-guides';
+import { ANZ_WAVE3A_GUIDES } from './guides/batches/anz-wave3a-guides';
+import { RUSSIA_WAVE3A_GUIDES } from './guides/batches/russia-wave3a-guides';
+import { CANADA_WAVE3B_GUIDES } from './guides/batches/canada-wave3b-guides';
+import { MIDDLE_EAST_WAVE3B_GUIDES } from './guides/batches/middle-east-wave3b-guides';
+import { EUROPE_WAVE3B_GUIDES_P1 } from './guides/batches/europe-wave3b-guides-p1';
+import { EUROPE_WAVE3B_GUIDES_P2 } from './guides/batches/europe-wave3b-guides-p2';
+import { USA_WAVE3B_GUIDES_P1 } from './guides/batches/usa-wave3b-guides-p1';
+import { USA_WAVE3B_GUIDES_P2 } from './guides/batches/usa-wave3b-guides-p2';
+import { USA_WAVE4A_GUIDES_P1 } from './guides/batches/usa-wave4a-guides-p1';
+import { USA_WAVE4A_GUIDES_P2 } from './guides/batches/usa-wave4a-guides-p2';
+import { USA_WAVE4A_GUIDES_P3 } from './guides/batches/usa-wave4a-guides-p3';
+import { WAVE6C_INTERNATIONAL_GUIDES } from './guides/batches/wave6c-international-guides';
+import { WAVE6C_INDIA_GUIDES } from './guides/batches/wave6c-india-guides';
+import { applyWave5BDifferentiation } from './guides/batches/wave5b-differentiation';
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Guides — SEO-focused, evergreen explainer content (the questions students
@@ -2460,10 +2490,12 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "relatedExamSlugs": [
+      "hsk",
       "ielts",
       "toefl"
     ],
     "relatedCollegeSlugs": [
+      "beihang-university",
       "tsinghua-university",
       "peking-university"
     ],
@@ -2491,7 +2523,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "lastVerified": "2026-07-15",
-    "contentUpdated": "2026-11-26",
+    "contentUpdated": "2026-12-01",
     "keywords": [
       "Beihang University admission",
       "BUAA international students",
@@ -2610,10 +2642,12 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "relatedExamSlugs": [
+      "hsk",
       "ielts",
       "toefl"
     ],
     "relatedCollegeSlugs": [
+      "beijing-institute-of-technology",
       "tsinghua-university",
       "peking-university"
     ],
@@ -2641,7 +2675,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "lastVerified": "2026-07-15",
-    "contentUpdated": "2026-11-26",
+    "contentUpdated": "2026-12-01",
     "keywords": [
       "Beijing Institute of Technology admission",
       "BIT international students",
@@ -3740,11 +3774,13 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "relatedExamSlugs": [
+      "tocfl",
       "ielts",
       "toefl",
       "gmat"
     ],
     "relatedCollegeSlugs": [
+      "national-chengchi-university",
       "national-taiwan-university"
     ],
     "relatedGuideSlugs": [
@@ -3771,7 +3807,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "lastVerified": "2026-07-15",
-    "contentUpdated": "2026-11-26",
+    "contentUpdated": "2026-12-01",
     "keywords": [
       "NCCU admission",
       "National Chengchi University",
@@ -3867,10 +3903,12 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "relatedExamSlugs": [
+      "tocfl",
       "ielts",
       "toefl"
     ],
     "relatedCollegeSlugs": [
+      "national-taipei-university-of-technology",
       "national-taiwan-university"
     ],
     "relatedGuideSlugs": [
@@ -3897,6 +3935,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "lastVerified": "2026-07-15",
+    "contentUpdated": "2026-12-01",
     "keywords": [
       "Taipei Tech admission",
       "NTUT",
@@ -6380,6 +6419,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       "duolingo-english-test"
     ],
     "relatedCollegeSlugs": [
+      "kmutt",
       "chulalongkorn-university"
     ],
     "relatedGuideSlugs": [
@@ -6409,7 +6449,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "lastVerified": "2026-07-15",
-    "contentUpdated": "2026-11-26",
+    "contentUpdated": "2026-12-01",
     "keywords": [
       "kmutt admission",
       "kmutt international programs",
@@ -14079,8 +14119,8 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
         "url": "https://www.schwarzmanscholars.org"
       },
       {
-        "label": "Schwarzman Scholars — Eligibility (official)",
-        "url": "https://www.schwarzmanscholars.org/admissions/eligibility/"
+        "label": "Schwarzman Scholars — Admissions & Eligibility (official)",
+        "url": "https://www.schwarzmanscholars.org/admissions/"
       },
       {
         "label": "Yenching Academy, Peking University (official)",
@@ -14092,7 +14132,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "lastVerified": "2026-07-15",
-    "contentUpdated": "2026-11-26",
+    "contentUpdated": "2026-12-02",
     "keywords": [
       "Schwarzman Scholars",
       "Yenching Academy",
@@ -16610,6 +16650,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "relatedExamSlugs": [
+      "muet",
       "ielts",
       "toefl",
       "pte-academic",
@@ -16643,7 +16684,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "lastVerified": "2026-07-15",
-    "contentUpdated": "2026-11-26",
+    "contentUpdated": "2026-12-01",
     "keywords": [
       "english-taught degrees malaysia",
       "medium of instruction malaysia",
@@ -20628,6 +20669,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P4: Guide[] = [
       "gre"
     ],
     "relatedCollegeSlugs": [
+      "hiroshima-university",
       "osaka-university",
       "kyoto-university",
       "university-of-tokyo"
@@ -20656,7 +20698,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P4: Guide[] = [
       }
     ],
     "lastVerified": "2026-07-13",
-    "contentUpdated": "2026-11-26",
+    "contentUpdated": "2026-12-01",
     "keywords": [
       "Hiroshima University admission",
       "study in Japan",
@@ -27547,6 +27589,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P4: Guide[] = [
       "duolingo-english-test"
     ],
     "relatedCollegeSlugs": [
+      "kasetsart-university",
       "chulalongkorn-university"
     ],
     "relatedGuideSlugs": [
@@ -27574,7 +27617,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P4: Guide[] = [
       }
     ],
     "lastVerified": "2026-07-13",
-    "contentUpdated": "2026-11-26",
+    "contentUpdated": "2026-12-01",
     "keywords": [
       "Kasetsart University admission",
       "KUIC",
@@ -48758,9 +48801,14 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P3: Guide[] = [
         "answerEn": "Register on the official TOCFL website (tocfl.edu.tw), which also hosts sample tests and practice resources. The same site provides the official band descriptors. Confirm current levels, fees and test dates there before booking."
       }
     ],
-    "relatedExamSlugs": [],
+    "relatedExamSlugs": [
+      "tocfl",
+      "hsk"
+    ],
     "relatedCollegeSlugs": [
-      "national-taiwan-university"
+      "national-taiwan-university",
+      "national-chengchi-university",
+      "national-taipei-university-of-technology"
     ],
     "relatedGuideSlugs": [
       "hsk-levels-and-how-to-prepare",
@@ -48779,6 +48827,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P3: Guide[] = [
       }
     ],
     "lastVerified": "2026-07-12",
+    "contentUpdated": "2026-12-01",
     "keywords": [
       "tocfl",
       "taiwan chinese proficiency test",
@@ -159004,7 +159053,7 @@ const GUIDES_BASE: Guide[] = [
   "sources": [
     {
       "label": "PM-Vidyalaxmi — official Government of India portal",
-      "url": "https://pmvidyalaxmi.co.in"
+      "url": "https://pmvidyalaxmi.co.in/"
     },
     {
       "label": "Vidya Lakshmi Portal — official education loan portal",
@@ -159016,6 +159065,7 @@ const GUIDES_BASE: Guide[] = [
     }
   ],
   "lastVerified": "2026-06-23",
+  "contentUpdated": "2026-12-02",
   "keywords": [
     "collateral free education loan",
     "education loan without collateral India",
@@ -212724,16 +212774,16 @@ const GUIDES_BASE: Guide[] = [
       {
         headingEn: 'About Qatar University',
         bodyEn:
-          'Qatar University (QU) is the national public university of Qatar, based in Doha. It offers a broad range of undergraduate and postgraduate programs across colleges such as engineering, business and economics, computing, health sciences, sciences, education, and law.\n\nMost programs at QU are taught in English, with some programs delivered in Arabic. As always, identify the specific college and program you want first, because requirements and the language of instruction can vary by program.',
+          'Qatar University (QU) is the national public university of Qatar, based in Doha. Established in 1977, it offers undergraduate and postgraduate programs across colleges spanning engineering, business and economics, arts and sciences, medicine, dental medicine, pharmacy, health sciences, nursing, sport sciences, education, and law.\n\nInstruction at QU is split by college and track between English and Arabic. Identify the specific college and track you want first, because entry requirements and the language of instruction depend on the program.',
       },
       {
         headingEn: 'Language and what it means for you',
         bodyEn:
-          'The majority of QU\'s programs are taught in English, while certain programs (for example in some humanities or law areas) are taught in Arabic. Because of the English-medium focus, English-proficiency evidence — such as IELTS or TOEFL — is commonly part of the requirements for many programs.\n\nSome applicants who do not yet meet the direct-entry English level may be routed through a foundation/preparatory program before starting their major. Confirm the exact language requirement and any foundation route for your chosen program on the official QU admission source.',
+          'Language of instruction at QU depends on the college and track: Engineering, the Health Cluster colleges (Medicine, Dental Medicine, Pharmacy, Health Sciences, and Nursing), Science tracks in Arts and Sciences, Secondary Mathematics/Science Education, and English-track business and graduate degrees require English (and Mathematics where applicable) competency, while Law and Arabic-track humanities, social-science, education, and business programs are taught in Arabic.\n\nEligible undergraduate applicants to colleges using the Foundation Program who do not yet meet direct-entry English or Mathematics scores may be placed into the Foundation Program, whereas non-Qatari applicants to Health Cluster colleges must meet English and Mathematics competency thresholds at application. Confirm the exact language requirement and any foundation route on the official QU Testing Center and admission pages.',
         bullets: [
-          'Most programs are taught in English; some are in Arabic',
-          'IELTS or TOEFL is commonly required for English-taught programs',
-          'A foundation/preparatory route may apply if you do not meet direct entry',
+          'Instruction is split between English and Arabic depending on the college and track',
+          'IELTS Academic, TOEFL iBT, or ACCUPLACER ESL applies to English-track colleges (Health Cluster colleges require IELTS or TOEFL iBT)',
+          'Foundation Program eligibility depends on both college and applicant category',
         ],
       },
       {
@@ -212773,7 +212823,7 @@ const GUIDES_BASE: Guide[] = [
       {
         questionEn: 'Is Qatar University taught in English?',
         answerEn:
-          'Most QU programs are taught in English, while some are taught in Arabic. Because of the English-medium focus, an English test such as IELTS or TOEFL is commonly required for English-taught programs. Confirm the language requirement for your program on the official source.',
+          'Instruction at QU varies by college and track: Engineering, Health Cluster colleges, Science tracks, Secondary Mathematics/Science Education, and English-track business and graduate programs are taught in English, while Law and Arabic-track humanities, social-science, education, and business programs are taught in Arabic. Confirm the language requirement for your chosen track on the official QU admission pages.',
       },
       {
         questionEn: 'Do I need the SAT or an English test for Qatar University?',
@@ -212795,17 +212845,19 @@ const GUIDES_BASE: Guide[] = [
     relatedCollegeSlugs: ['qatar-university'],
     relatedGuideSlugs: ['how-to-get-admission-in-hamad-bin-khalifa-university', 'how-to-get-admission-in-kaust'],
     sources: [
-      { label: 'Qatar University — official website', url: 'https://www.qu.edu.qa/' },
+      { label: 'Qatar University — official English portal', url: 'https://www.qu.edu.qa/en-us' },
+      { label: 'Exemption and Placement Rules — Qatar University Testing Center', url: 'https://www.qu.edu.qa/en-us/testing-center/rules' },
       { label: 'Hukoomi — Qatar government services portal', url: 'https://hukoomi.gov.qa/en' },
     ],
     lastVerified: '2026-06-14',
+    contentUpdated: '2026-12-01',
     keywords: ['how to get admission in qatar university', 'qatar university admission requirements', 'qu doha admission', 'study in qatar', 'qatar university english programs'],
     tags: ['middle-east-universities'],
     keyFacts: [
       { label: 'University', value: 'Qatar University (QU)' },
       { label: 'Location', value: 'Doha, Qatar' },
       { label: 'Type', value: 'National public university' },
-      { label: 'Language of instruction', value: 'Mostly English (some programs in Arabic)' },
+      { label: 'Language of instruction', value: 'English and Arabic (by college and track)' },
       { label: 'Levels', value: 'Undergraduate and postgraduate across many colleges' },
     ],
   },
@@ -278988,6 +279040,8 @@ const GUIDES_EUROPE_P3: Guide[] = [
     }
   ],
   "relatedExamSlugs": [
+    "cent-s",
+    "tolc",
     "ielts",
     "toefl"
   ],
@@ -279013,7 +279067,7 @@ const GUIDES_EUROPE_P3: Guide[] = [
     }
   ],
   "lastVerified": "2026-07-03",
-  "contentUpdated": "2026-11-26",
+  "contentUpdated": "2026-12-01",
   "keywords": [
     "Politecnico di Milano admission",
     "how to get into PoliMi",
@@ -279702,6 +279756,8 @@ const GUIDES_EUROPE_P3: Guide[] = [
     }
   ],
   "relatedExamSlugs": [
+    "tolc",
+    "cent-s",
     "ielts",
     "toefl"
   ],
@@ -279727,7 +279783,7 @@ const GUIDES_EUROPE_P3: Guide[] = [
     }
   ],
   "lastVerified": "2026-07-03",
-  "contentUpdated": "2026-11-26",
+  "contentUpdated": "2026-12-01",
   "keywords": [
     "University of Bologna admission",
     "UniBo application",
@@ -282865,6 +282921,8 @@ const GUIDES_EUROPE_P3: Guide[] = [
     }
   ],
   "relatedExamSlugs": [
+    "dele",
+    "siele",
     "ielts",
     "toefl"
   ],
@@ -282892,6 +282950,7 @@ const GUIDES_EUROPE_P3: Guide[] = [
     }
   ],
   "lastVerified": "2026-07-03",
+  "contentUpdated": "2026-12-01",
   "keywords": [
     "DELE vs SIELE",
     "Spanish language test",
@@ -283017,6 +283076,8 @@ const GUIDES_EUROPE_P3: Guide[] = [
     }
   ],
   "relatedExamSlugs": [
+    "cils",
+    "celi",
     "ielts",
     "toefl"
   ],
@@ -283044,6 +283105,7 @@ const GUIDES_EUROPE_P3: Guide[] = [
     }
   ],
   "lastVerified": "2026-07-03",
+  "contentUpdated": "2026-12-01",
   "keywords": [
     "CILS CELI PLIDA",
     "Italian language certificate",
@@ -314954,10 +315016,40 @@ export const GUIDES: Guide[] = [
   ...UK_IRELAND_PROCESS_GUIDES,
   ...CANADA_FLAGSHIP_GUIDES,
   ...CANADA_PROCESS_GUIDES,
+  ...EUROPE_FLAGSHIP_GUIDES,
+  ...EUROPE_PROCESS_GUIDES,
+  ...ANZ_FLAGSHIP_GUIDES,
+  ...ANZ_PROCESS_GUIDES,
+  ...ASIA_FLAGSHIP_GUIDES,
+  ...MIDDLE_EAST_FLAGSHIP_GUIDES,
+  ...RUSSIA_FLAGSHIP_GUIDES,
+  ...INDIA_WAVE2_INI_GUIDES,
+  ...INDIA_WAVE2_NLU_IIIT_GUIDES,
+  ...INDIA_WAVE2_STATE_CENTRAL_GUIDES,
+  ...PEER_WAVE2_AMERICAS_EUROPE_GUIDES,
+  ...PEER_WAVE2_UK_ANZ_ME_RUSSIA_GUIDES,
+  ...INDIA_WAVE3A_INI_GUIDES,
+  ...INDIA_WAVE3A_AIIMS_NLU_GUIDES,
+  ...INDIA_WAVE3A_STATE_HUBS_GUIDES,
+  ...UK_IRELAND_WAVE3A_GUIDES,
+  ...ANZ_WAVE3A_GUIDES,
+  ...RUSSIA_WAVE3A_GUIDES,
+  ...CANADA_WAVE3B_GUIDES,
+  ...MIDDLE_EAST_WAVE3B_GUIDES,
+  ...EUROPE_WAVE3B_GUIDES_P1,
+  ...EUROPE_WAVE3B_GUIDES_P2,
+  ...USA_WAVE3B_GUIDES_P1,
+  ...USA_WAVE3B_GUIDES_P2,
+  ...USA_WAVE4A_GUIDES_P1,
+  ...USA_WAVE4A_GUIDES_P2,
+  ...USA_WAVE4A_GUIDES_P3,
+  ...WAVE6C_INTERNATIONAL_GUIDES,
+  ...WAVE6C_INDIA_GUIDES,
   ...GUIDES_EAST_SOUTHEAST_ASIA_P5,
   ...GUIDES_EAST_SOUTHEAST_ASIA_P4,
   ...GUIDES_EAST_SOUTHEAST_ASIA_P3,
-  ...GUIDES_EAST_SOUTHEAST_ASIA_P2,...GUIDES_USA_P3, ...GUIDES_RUSSIA_P3, ...GUIDES_ME_P3, ...GUIDES_EUROPE_P3, ...GUIDES_UKIE_P3, ...GUIDES_CANADA_P3, ...GUIDES_ANZ_P3, ...GUIDES_INDIA_P3, ...GUIDES_RUSSIA_P2, ...GUIDES_ME_P2, ...GUIDES_ANZ_P2, ...GUIDES_EUROPE_P2, ...GUIDES_CANADA_P2, ...GUIDES_UKIE_P2, ...GUIDES_USA_P2, ...GUIDES_BASE];
+  ...GUIDES_EAST_SOUTHEAST_ASIA_P2,...GUIDES_USA_P3, ...GUIDES_RUSSIA_P3, ...GUIDES_ME_P3, ...GUIDES_EUROPE_P3, ...GUIDES_UKIE_P3, ...GUIDES_CANADA_P3, ...GUIDES_ANZ_P3, ...GUIDES_INDIA_P3, ...GUIDES_RUSSIA_P2, ...GUIDES_ME_P2, ...GUIDES_ANZ_P2, ...GUIDES_EUROPE_P2, ...GUIDES_CANADA_P2, ...GUIDES_UKIE_P2, ...GUIDES_USA_P2, ...GUIDES_BASE,
+].map(applyWave5BDifferentiation);
 
 
 export const getGuideBySlug = (slug: string): Guide | undefined =>
