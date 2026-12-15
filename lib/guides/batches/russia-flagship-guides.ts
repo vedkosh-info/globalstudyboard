@@ -362,7 +362,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Island campus', value: 'Russky Island, Vladivostok, Russian Pacific coast (origins 1899 Oriental Institute)' },
       { label: 'Schools & institutes', value: 'Math & Computer Tech, Polytechnic, High Tech & Materials, World Ocean, Medicine & Life Sciences, Economics, Law, Asian Studies, Humanities, Education' },
       { label: 'Degree languages', value: 'Russian & English Bachelor’s, Specialist (incl. General Medicine) & Master’s; PhD taught in Russian' },
-      { label: 'Application channels', value: 'FEFU Admissions (`dvfu.ru/en/admission/`) + Master’s portfolio & entrance exams' },
+      { label: 'Application channels', value: 'FEFU Admissions (dvfu.ru/en/admission/) + Master’s portfolio & entrance exams' },
     ],
     sections: [
       {
@@ -390,7 +390,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International English/Russian degrees, legalisation, RuID & visas',
         audience: 'international',
         bodyEn:
-          'International applicants apply online to FEFU for Russian-taught or English-taught Bachelor’s, Specialist (including English-medium General Medicine — Indian applicants must verify NEET-UG and NMC FMGL compliance before applying), and Master’s programmes; note that FEFU’s Postgraduate (PhD) programmes are delivered in Russian only. Applicants submit diplomas with grade appendices, complete consular legalisation or apostille where required plus notarized Russian translations, and pass FEFU entrance exams or Master’s portfolio evaluations (following current FEFU Admissions and RuID digital entry guidance).\n\nAdmitted foreign students receive an official visa invitation for a Russian Student Visa (`kdmid.ru`); rules change frequently, so verify current entry, RuID, and migration rules on `dvfu.ru` and official Russian government portals before acting.',
+          'International applicants apply online to FEFU for Russian-taught or English-taught Bachelor’s, Specialist (including English-medium General Medicine — Indian applicants must verify NEET-UG and NMC FMGL compliance before applying), and Master’s programmes; note that FEFU’s Postgraduate (PhD) programmes are delivered in Russian only. Applicants submit diplomas with grade appendices, complete consular legalisation or apostille where required plus notarized Russian translations, and pass FEFU entrance exams or Master’s portfolio evaluations (following current FEFU Admissions and RuID digital entry guidance).\n\nAdmitted foreign students receive an official visa invitation for a Russian Student Visa (kdmid.ru); rules change frequently, so verify current entry, RuID, and migration rules on dvfu.ru and official Russian government portals before acting.',
         sourceUrls: [
           'https://www.dvfu.ru/en/admission/undergraduate/',
           'https://www.dvfu.ru/en/admission/master-studies/',
@@ -431,6 +431,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Consular Department, Russian MFA — Official Visa Portal', url: RUSSIA_VISA_MFA_URL },
     ],
     lastVerified: '2026-12-01',
+    contentUpdated: '2026-12-13',
     keywords: ['Far Eastern Federal University admission', 'FEFU DVFU Vladivostok Russky Island', 'FEFU MBBS Master English'],
     tags: ['russia-cis-admissions', 'russia-cis-universities', 'more-russia-cis-universities'],
   },

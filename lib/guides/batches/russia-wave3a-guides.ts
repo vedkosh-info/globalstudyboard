@@ -84,7 +84,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Clinical faculties & trauma/pediatric clinics in Nizhny Novgorod (1920)',
         bodyEn:
-          'Established in 1920 on the Volga confluence in Nizhny Novgorod, Privolzhsky Research Medical University (PRMU / PIMUNN) trains clinicians across General Medicine, Pediatrics, Dentistry, Preventive Medicine, Pharmacy, Clinical Residency (`Ordinatura`), Master’s, and PhD tracks alongside its Faculty of International Medical Education.',
+          'Established in 1920 on the Volga confluence in Nizhny Novgorod, Privolzhsky Research Medical University (PRMU / PIMUNN) trains clinicians across General Medicine, Pediatrics, Dentistry, Preventive Medicine, Pharmacy, Clinical Residency (**Ordinatura**), Master’s, and PhD tracks alongside its Faculty of International Medical Education.',
         sourceUrls: [
           'https://pimunn.ru/en/university/history/',
           'https://pimunn.ru/en/faculties/',
@@ -101,7 +101,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Foreign applicant account, online/offline exams & Foundation year',
         audience: 'international',
         bodyEn:
-          'International applicants register in the **PRMU Personal Applicant Account**, upload notarized Russian translations of their passport and secondary transcripts, apostille/consular legalization, credential recognition where required, and a medical certificate, and sit PRMU’s online or in-person entrance exams (or join PRMU’s one-year Foundation Preparatory Course in Russian, Chemistry, Biology, and Physics).\n\nStudents seeking licensure in their home country must also satisfy home-regulator rules prior to enrolment (e.g., NEET-UG for Indian nationals under NMC rules). Rules change frequently — verify visa invitation and health-regulator rules on `pimunn.ru` and official government portals before acting.',
+          'International applicants register in the **PRMU Personal Applicant Account**, upload notarized Russian translations of their passport and secondary transcripts, apostille/consular legalization, credential recognition where required, and a medical certificate, and sit PRMU’s online or in-person entrance exams (or join PRMU’s one-year Foundation Preparatory Course in Russian, Chemistry, Biology, and Physics).\n\nStudents seeking licensure in their home country must also satisfy home-regulator rules prior to enrolment (e.g., NEET-UG for Indian nationals under NMC rules). Rules change frequently — verify visa invitation and health-regulator rules on **pimunn.ru** and official government portals before acting.',
         sourceUrls: [
           'https://pimunn.ru/en/admissions/foreign-applicants/',
           'https://pimunn.ru/en/foundation-preparatory-course/',
@@ -123,8 +123,10 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
       },
     ],
     relatedExamSlugs: ['torfl'],
-    relatedCollegeSlugs: ['privolzhsky-research-medical-university', 'kazan-federal-university', 'sechenov-university'],
+    relatedCollegeSlugs: ['privolzhsky-research-medical-university', 'nnstu-alekseev', 'minin-university', 'kazan-federal-university'],
     relatedGuideSlugs: [
+      'nnstu-alekseev-nizhny-novgorod-admission-guide',
+      'minin-university-nizhny-novgorod-admission-guide',
       'sechenov-university-admission-guide',
       'russia-cis-mbbs-recognition-in-india-nmc-neet-fmge-next',
     ],
@@ -135,6 +137,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
       { label: '1-Year Online Foundation Course — PRMU', url: 'https://pimunn.ru/en/foundation-preparatory-course/' },
     ],
     lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-07',
     keywords: ['PRMU Nizhny Novgorod admission', 'Privolzhsky Research Medical University MBBS', 'PIMUNN Dentistry Foundation', 'study medicine Nizhny Novgorod'],
     tags: ['russia-cis-admissions', 'russia-cis-mbbs', 'russia-cis-universities'],
   },

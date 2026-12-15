@@ -403,7 +403,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Technion International — BSc Engineering First-Year-in-English Admission', url: 'https://int.technion.ac.il/programs/bsc-in-engineering-1st-year-in-english/admission-and-costs/' },
       { label: 'Irwin & Joan Jacobs Graduate School — Technion', url: 'https://graduate.technion.ac.il/en/' },
       { label: 'Technion International — English-Taught Graduate School Tracks', url: 'https://int.technion.ac.il/programs/graduate-school/' },
-      { label: 'Israel Consular Services — Student Visas (`embassies.gov.il`)', url: ISRAEL_CONSULAR_VISA_URL },
+      { label: 'Israel Consular Services — Student Visas (embassies.gov.il)', url: ISRAEL_CONSULAR_VISA_URL },
     ],
     lastVerified: '2026-12-01',
     keywords: ['Technion admission', 'Technion International BSc SAT ACT', 'Jacobs Graduate School Technion'],
@@ -481,7 +481,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Tel Aviv University — Faculty Administration Overview', url: 'https://english.tau.ac.il/faculty-administration_2022' },
       { label: 'TAU International — English-Taught Undergraduate Degrees Overview', url: 'https://international.tau.ac.il/Undergraduate_Degrees_Overview' },
       { label: 'TAU International — Official Proof of English Proficiency Rules', url: 'https://international.tau.ac.il/english_proficiency' },
-      { label: 'Israel Consular Services — Student Visas (`embassies.gov.il`)', url: ISRAEL_CONSULAR_VISA_URL },
+      { label: 'Israel Consular Services — Student Visas (embassies.gov.il)', url: ISRAEL_CONSULAR_VISA_URL },
     ],
     lastVerified: '2026-12-01',
     keywords: ['Tel Aviv University admission', 'TAU International English degrees', 'TAU IELTS Academic TOEFL rules'],
@@ -499,7 +499,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Campus & scope', value: 'Rehovot (origins 1934 Sieff Institute, renamed 1949; postgraduate-only research university)' },
       { label: 'Five study boards', value: 'Mathematics & Computer Science, Physical Sciences, Chemical Sciences, Life Sciences, Science Teaching' },
       { label: 'Language of instruction', value: 'English across MSc & PhD research boards (Science Teaching MSc tracks taught in Hebrew only)' },
-      { label: 'Application portal', value: 'Direct online via Weizmann School of Science (`weizmann.ac.il/wsos/admissions/how-apply`)' },
+      { label: 'Application portal', value: 'Direct online via Weizmann School of Science (weizmann.ac.il/wsos/admissions/how-apply)' },
     ],
     sections: [
       {
@@ -515,7 +515,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic Israeli MSc, PhD & Science Teaching applications',
         audience: 'domestic',
         bodyEn:
-          'Domestic BSc and MSc graduates apply online directly to the Weizmann School of Science (`weizmann.ac.il/wsos/admissions/how-apply`) with official transcripts, CVs, references, and board-level scientific interviews; Hebrew-taught MSc tracks in Science Teaching are additionally open to qualified educators.',
+          'Domestic BSc and MSc graduates apply online directly to the Weizmann School of Science (weizmann.ac.il/wsos/admissions/how-apply) with official transcripts, CVs, references, and board-level scientific interviews; Hebrew-taught MSc tracks in Science Teaching are additionally open to qualified educators.',
         sourceUrls: [
           'https://www.weizmann.ac.il/wsos/admissions/how-apply',
           'https://www.weizmann.ac.il/wsos/admissions/about-msc-tracks',
@@ -525,7 +525,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International English-medium MSc/PhD selection, fellowships & visas',
         audience: 'international',
         bodyEn:
-          'International applicants holding strong BSc or MSc degrees in physics, chemistry, biology, mathematics, or computer science submit a free online application through WISsE (note that the four research boards teach entirely in English, whereas Science Teaching MSc tracks are Hebrew-only). Shortlisted MSc candidates complete scientific interviews with faculty committees and, upon admission, typically undertake laboratory rotations before choosing a thesis group, while PhD applicants secure a host Principal Investigator alongside Board approval.\n\nEnrolled MSc and PhD research students at Weizmann pay no tuition and receive a living fellowship, with WISsE assisting international researchers with A/2 Student Visa documentation; rules change frequently, so verify current fellowship terms and consular rules on `weizmann.ac.il` before acting.',
+          'International applicants holding strong BSc or MSc degrees in physics, chemistry, biology, mathematics, or computer science submit a free online application through WISsE (note that the four research boards teach entirely in English, whereas Science Teaching MSc tracks are Hebrew-only). Shortlisted MSc candidates complete scientific interviews with faculty committees and, upon admission, typically undertake laboratory rotations before choosing a thesis group, while PhD applicants secure a host Principal Investigator alongside Board approval.\n\nEnrolled MSc and PhD research students at Weizmann pay no tuition and receive a living fellowship, with WISsE assisting international researchers with A/2 Student Visa documentation; rules change frequently, so verify current fellowship terms and consular rules on weizmann.ac.il before acting.',
         sourceUrls: [
           'https://www.weizmann.ac.il/wsos/admissions/how-apply',
           'https://www.weizmann.ac.il/wsos/admissions/about-msc-tracks',
@@ -559,7 +559,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Weizmann School of Science (WISsE) — General Information', url: 'https://www.weizmann.ac.il/wsos/about/general-information' },
       { label: 'Weizmann School of Science — How to Apply (MSc & PhD)', url: 'https://www.weizmann.ac.il/wsos/admissions/how-apply' },
       { label: 'Weizmann School of Science — About MSc Tracks & English Instruction', url: 'https://www.weizmann.ac.il/wsos/admissions/about-msc-tracks' },
-      { label: 'Israel Consular Services — Student Visas (`embassies.gov.il`)', url: ISRAEL_CONSULAR_VISA_URL },
+      { label: 'Israel Consular Services — Student Visas (embassies.gov.il)', url: ISRAEL_CONSULAR_VISA_URL },
     ],
     lastVerified: '2026-12-01',
     keywords: ['Weizmann Institute of Science admission', 'Feinberg WISsE MSc PhD fellowship', 'study science in Rehovot Weizmann'],
@@ -843,7 +843,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International holistic admissions, need-blind/QF financial aid & visas',
         audience: 'international',
         bodyEn:
-          'International undergraduate candidates apply through the Common App or GU-Q Application with certified English translations of secondary transcripts, recommendations, essays, and official TOEFL iBT, IELTS Academic, or Duolingo English Test scores (waivable via qualifying SAT/ACT Reading & Writing scores under GU-Q rules). International MA applicants submit bachelor’s transcripts, statements, references, and TOEFL/IELTS scores (GRE is optional).\n\nEligible international students access GU-Q and Qatar Foundation financial aid packages, and admitted full-time students receive Qatar Educational Residence Visa sponsorship; rules change frequently, so verify current deadlines and visa rules on `qatar.georgetown.edu` and `hukoomi.gov.qa`.',
+          'International undergraduate candidates apply through the Common App or GU-Q Application with certified English translations of secondary transcripts, recommendations, essays, and official TOEFL iBT, IELTS Academic, or Duolingo English Test scores (waivable via qualifying SAT/ACT Reading & Writing scores under GU-Q rules). International MA applicants submit bachelor’s transcripts, statements, references, and TOEFL/IELTS scores (GRE is optional).\n\nEligible international students access GU-Q and Qatar Foundation financial aid packages, and admitted full-time students receive Qatar Educational Residence Visa sponsorship; rules change frequently, so verify current deadlines and visa rules on qatar.georgetown.edu and hukoomi.gov.qa.',
         sourceUrls: [
           'https://www.qatar.georgetown.edu/admissions/how-to-apply/',
           'https://guq.qatar.georgetown.edu/academics/master-of-arts-in-international-politics-and-security/',

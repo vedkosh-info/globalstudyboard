@@ -132,6 +132,11 @@ export default async function RegionCategoryPage({ params }: Props) {
     ),
     ...(unplaced.length > 0 ? [directoryGroup('more', `Also listed for ${r.proseName}`, unplaced)] : []),
   ];
+  // The place a destination's university list opens on: Delhi for India,
+  // otherwise the place with the most profiles. The others are one tap away.
+  const defaultPlaceKey =
+    placeRootsHere.find((p) => slug === 'india' && p.segments.join('-') === 'delhi')?.segments.join('-') ??
+    [...placeRootsHere].sort((a, b) => b.colleges.length - a.colleges.length)[0]?.segments.join('-');
   const placeChips = placeRootsHere
     .filter((p) => p.published || slug === 'usa')
     .map((p) => {
@@ -296,7 +301,8 @@ export default async function RegionCategoryPage({ params }: Props) {
               </a>
             </details>
           ) : (
-            <PlaceChips title={`Browse by ${placeKind(placeRootsHere).one}`} places={placeChips} />
+            // Non-USA: the place filter lives inside the university list below.
+            null
           )
         )}
 
@@ -307,6 +313,8 @@ export default async function RegionCategoryPage({ params }: Props) {
               groups={universityGroups}
               label={`${label} in ${r.displayName}`}
               filterable
+              placeKind={slug === 'usa' || placeRootsHere.length < 2 ? undefined : placeKind(placeRootsHere)}
+              defaultPlace={slug === 'usa' ? undefined : defaultPlaceKey}
             />
           </div>
         )}

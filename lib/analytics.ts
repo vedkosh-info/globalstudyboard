@@ -15,22 +15,22 @@ export interface AnalyticsConsent {
 }
 
 export const ANALYTICS_UI = {
-  title: 'Your analytics choice',
-  prompt: 'Allow Google Analytics if you are 18 or over. Browsing works either way.',
-  description: 'If you are 18 or over, you can allow Google Analytics cookies to help us understand which public pages are useful. Browsing works either way.',
-  privacy: 'We do not send your saved plans, form answers or questions to Google Analytics.',
-  allow: 'Allow analytics (18+)',
-  decline: 'Decline analytics',
-  turnOff: 'Turn off analytics',
-  preferences: 'Analytics preferences',
-  details: 'How we use cookies',
-  close: 'Close preferences',
-  on: 'Google Analytics is allowed on this browser.',
-  off: 'Google Analytics is off on this browser.',
-  signal: 'Your browser requests no tracking. Google Analytics stays off while that setting is on.',
+  title: 'Cookie preferences',
+  prompt: 'We use optional analytics cookies (18+ only).',
+  description: 'Analytics cookies show us which public pages help. Accept only if you are 18 or over. Browsing works either way.',
+  privacy: 'Your plans, answers and questions are never sent to Google Analytics.',
+  allow: 'Accept',
+  decline: 'Decline',
+  turnOff: 'Turn off',
+  preferences: 'Cookie preferences',
+  details: 'Cookie policy',
+  close: 'Close',
+  on: 'Analytics cookies are on in this browser.',
+  off: 'Analytics cookies are off in this browser.',
+  signal: 'Your browser asks sites not to track you, so analytics stays off.',
   memoryOnly: 'Your browser could not save this choice. It applies to this tab until you reload.',
-  savedOn: 'Analytics allowed. Change your choice anytime using Analytics preferences in the footer.',
-  savedOff: 'Google Analytics is off. Change your choice anytime using Analytics preferences in the footer.',
+  savedOn: 'Analytics cookies accepted. Change this anytime under Cookie preferences in the footer.',
+  savedOff: 'Analytics cookies declined. Change this anytime under Cookie preferences in the footer.',
 } as const;
 
 export function analyticsMeasurementId(value: string | undefined): string | null {

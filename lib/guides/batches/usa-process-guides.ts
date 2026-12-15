@@ -55,7 +55,7 @@ export const USA_PROCESS_GUIDES: Guide[] = [
       {
         headingEn: 'Federal Work-Study (FWS): how campus payroll subsidies work',
         bodyEn:
-          'Under **Federal Work-Study**, eligible students with FAFSA-demonstrated financial need earn part-time wages in on-campus labs, libraries, administrative offices or approved off-campus community-service roles. Federal Work-Study subsidizes a major share of the student’s hourly wage (for example, 70% at participating research universities), making FWS-eligible students attractive to campus departments.\n\nKeep two practical budgeting points in mind: receiving an FWS allotment on your aid offer does not guarantee a job — you still apply for open campus postings and earn wages biweekly/monthly as you work — and FWS earnings are excluded from need-based SAI penalization on future FAFSAs. Always confirm annual award maximums and campus priority FAFSA dates on `studentaid.gov` and your college’s financial aid portal.',
+          'Under **Federal Work-Study**, eligible students with FAFSA-demonstrated financial need earn part-time wages in on-campus labs, libraries, administrative offices or approved off-campus community-service roles. Federal Work-Study subsidizes a major share of the student’s hourly wage (for example, 70% at participating research universities), making FWS-eligible students attractive to campus departments.\n\nKeep two practical budgeting points in mind: receiving an FWS allotment on your aid offer does not guarantee a job — you still apply for open campus postings and earn wages biweekly/monthly as you work — and FWS earnings are excluded from need-based SAI penalization on future FAFSAs. Always confirm annual award maximums and campus priority FAFSA dates on studentaid.gov and your college’s financial aid portal.',
         sourceUrls: [
           'https://studentaid.gov/understand-aid/types/work-study',
           'https://finaid.cornell.edu/work-study',
@@ -99,6 +99,7 @@ export const USA_PROCESS_GUIDES: Guide[] = [
       { label: 'Cornell Financial Aid — Federal Work-Study (FWS) Mechanics', url: 'https://finaid.cornell.edu/work-study' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-13',
     keywords: ['Federal Pell Grant explained', 'FSEOG vs Pell Grant', 'Federal Work Study how it works', 'FAFSA grant amounts'],
     tags: ['financial-aid-usa', 'us-financial-aid-deep-dive', 'scholarships', 'scholarships-deep-dive-usa'],
   },

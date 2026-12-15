@@ -3,6 +3,31 @@
 import type { CheckProgramme, CheckRule } from './application-check';
 import { WAVE5A_PROGRAMMES } from './application-check-wave5a-catalogue';
 import { WAVE7A_PROGRAMMES } from './application-check-wave7a-catalogue';
+import { WAVE8A_PROGRAMMES } from './application-check-wave8a-catalogue';
+import { WAVE9A_PROGRAMMES } from './application-check-wave9a-catalogue';
+import { WAVE10A_PROGRAMMES } from './application-check-wave10a-catalogue';
+import { WAVE11A_PROGRAMMES } from './application-check-wave11a-catalogue';
+import { WAVE12A_PROGRAMMES } from './application-check-wave12a-catalogue';
+import { WAVE13A_PROGRAMMES } from './application-check-wave13a-catalogue';
+import { WAVE14A_PROGRAMMES } from './application-check-wave14a-catalogue';
+import { WAVE15A_PROGRAMMES } from './application-check-wave15a-catalogue';
+import { WAVE16A_PROGRAMMES } from './application-check-wave16a-catalogue';
+import { WAVE17A_PROGRAMMES } from './application-check-wave17a-catalogue';
+import { WAVE18A_PROGRAMMES } from './application-check-wave18a-catalogue';
+import { WAVE19A_PROGRAMMES } from './application-check-wave19a-catalogue';
+import { WAVE20A_PROGRAMMES } from './application-check-wave20a-catalogue';
+import { WAVE21A_PROGRAMMES } from './application-check-wave21a-catalogue';
+import { WAVE22A_PROGRAMMES } from './application-check-wave22a-catalogue';
+import { WAVE23A_PROGRAMMES } from './application-check-wave23a-catalogue';
+import { WAVE24A_PROGRAMMES } from './application-check-wave24a-catalogue';
+import { WAVE25A_PROGRAMMES } from './application-check-wave25a-catalogue';
+import { WAVE26A_PROGRAMMES } from './application-check-wave26a-catalogue';
+import { WAVE27A_PROGRAMMES } from './application-check-wave27a-catalogue';
+import { WAVE28A_PROGRAMMES } from './application-check-wave28a-catalogue';
+import { WAVE29A_PROGRAMMES } from './application-check-wave29a-catalogue';
+import { WAVE30A_PROGRAMMES } from './application-check-wave30a-catalogue';
+import { WAVE31A_PROGRAMMES } from './application-check-wave31a-catalogue';
+import { WAVE32A_PROGRAMMES } from './application-check-wave32a-catalogue';
 
 const reviewed = '2026-11-04';
 const freshReview = '2026-11-29';
@@ -996,4 +1021,29 @@ export const PROGRAMMES: CheckProgramme[] = [
   },
   ...WAVE5A_PROGRAMMES,
   ...WAVE7A_PROGRAMMES,
+  ...WAVE8A_PROGRAMMES,
+  ...WAVE9A_PROGRAMMES,
+  ...WAVE10A_PROGRAMMES,
+  ...WAVE11A_PROGRAMMES,
+  ...WAVE12A_PROGRAMMES,
+  ...WAVE13A_PROGRAMMES,
+  ...WAVE14A_PROGRAMMES,
+  ...WAVE15A_PROGRAMMES,
+  ...WAVE16A_PROGRAMMES,
+  ...WAVE17A_PROGRAMMES,
+  ...WAVE18A_PROGRAMMES,
+  ...WAVE19A_PROGRAMMES,
+  ...WAVE20A_PROGRAMMES,
+  ...WAVE21A_PROGRAMMES,
+  ...WAVE22A_PROGRAMMES,
+  ...WAVE23A_PROGRAMMES,
+  ...WAVE24A_PROGRAMMES,
+  ...WAVE25A_PROGRAMMES,
+  ...WAVE26A_PROGRAMMES,
+  ...WAVE27A_PROGRAMMES,
+  ...WAVE28A_PROGRAMMES,
+  ...WAVE29A_PROGRAMMES,
+  ...WAVE30A_PROGRAMMES,
+  ...WAVE31A_PROGRAMMES,
+  ...WAVE32A_PROGRAMMES,
 ];

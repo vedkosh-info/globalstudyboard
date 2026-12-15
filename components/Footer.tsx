@@ -11,6 +11,7 @@ import ToolLink from '@/components/tools/ToolLink';
 import AnalyticsPreferencesButton from '@/components/analytics/AnalyticsPreferencesButton';
 import { toolsIndexHref } from '@/lib/tool-hint';
 import IntentLink from '@/components/IntentLink';
+import RecentPages from '@/components/RecentPages';
 
 const REGION_LINKS = REGIONS_ALPHABETICAL.map((r) => ({
   label: r.displayName,
@@ -193,6 +194,9 @@ export default function Footer({
             </li>
           </FooterCol>
         </div>
+
+        {/* Recently viewed — collapsed by default, this device only. */}
+        <RecentPages />
 
         {/* Disclaimer */}
         <div className="bg-forest-800/60 border border-forest-700 rounded-lg px-5 py-4 mb-6">

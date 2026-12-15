@@ -472,7 +472,7 @@ export const INDIA_WAVE2_INI_GUIDES: Guide[] = [
         headingEn: 'DASA admission for foreign and diaspora applicants',
         audience: 'international',
         bodyEn:
-          'MNIT Jaipur’s Student Admissions page directs foreign nationals and eligible diaspora candidates for both UG and PG study to Direct Admission of Students Abroad (`dasanit.org`). Rules change frequently — verify current DASA eligibility and Indian Student Visa formalities before acting.',
+          'MNIT Jaipur’s Student Admissions page directs foreign nationals and eligible diaspora candidates for both UG and PG study to Direct Admission of Students Abroad (**dasanit.org**). Rules change frequently — verify current DASA eligibility and Indian Student Visa formalities before acting.',
         sourceUrls: ['https://mnit.ac.in/students/admissions.php'],
       },
     ],
@@ -491,8 +491,10 @@ export const INDIA_WAVE2_INI_GUIDES: Guide[] = [
       },
     ],
     relatedExamSlugs: ['jee-main', 'gate', 'iit-jam', 'cat', 'sat'],
-    relatedCollegeSlugs: ['mnit-jaipur', 'iit-jodhpur', 'nit-surathkal'],
+    relatedCollegeSlugs: ['mnit-jaipur', 'iihmr-university-jaipur', 'manipal-university-jaipur', 'iit-jodhpur'],
     relatedGuideSlugs: [
+      'iihmr-university-jaipur-admission-guide',
+      'manipal-university-jaipur-admission-guide',
       'csab-special-rounds-explained',
       'ccmn-msc-counselling-through-iit-jam-explained',
     ],
@@ -503,6 +505,7 @@ export const INDIA_WAVE2_INI_GUIDES: Guide[] = [
       { label: 'Admission Procedure (JoSAA, CSAB, CCMT, CCMN & DASA) — MNIT Jaipur', url: 'https://mnit.ac.in/students/admissions.php' },
     ],
     lastVerified: '2026-12-01',
+    contentUpdated: '2026-12-07',
     keywords: ['MNIT Jaipur admission', 'MNIT Jaipur BArch BTech', 'MNIT Jaipur AI Data Engineering', 'MNIT Jaipur DASA'],
     tags: ['jee', 'university-specific-admissions', 'foreign-nri-admission-routes'],
   },

@@ -18,7 +18,7 @@ export default function CollegeDestinationGrid({ destinations }: { destinations:
 
   // Legacy worldwide filters carry through when a visitor chooses a destination.
   useEffect(() => {
-    const sync = () => setFilterHash(collegeFiltersHash(parseCollegeFilters(window.location.hash)));
+    const sync = () => setFilterHash(collegeFiltersHash({ ...parseCollegeFilters(window.location.hash), place: 'all' }));
     sync();
     window.addEventListener('hashchange', sync);
     return () => window.removeEventListener('hashchange', sync);

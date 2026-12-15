@@ -13,7 +13,7 @@ export const metadata: Metadata = pageMetadata({
   path: '/privacy',
 });
 
-const LAST_UPDATED = '2 December 2026';
+const LAST_UPDATED = '6 December 2026';
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -53,7 +53,7 @@ export default function PrivacyPage() {
           <li>
             <strong>Usage and performance data</strong> — measurements that help us understand
             which pages are useful and how the site performs.
-            {GA_MEASUREMENT_ID && ' Optional Google Analytics starts only after an adult visitor allows it.'}
+            {GA_MEASUREMENT_ID && ' Optional Google Analytics starts only after a visitor aged 18 or over selects Accept in the cookie banner.'}
           </li>
           <li>
             <strong>Your account, only if you choose to create one</strong> — an optional, free
@@ -462,7 +462,7 @@ export default function PrivacyPage() {
           people differ by country (for example, India&rsquo;s DPDP Act treats anyone under 18 as a
           child), <strong>accounts are for people aged 18 or over</strong>: you confirm this when
           you sign in for the first time.
-          {GA_MEASUREMENT_ID && ' Choosing to allow optional Google Analytics also confirms that you are 18 or over.'}
+          {GA_MEASUREMENT_ID && ' Selecting Accept for analytics cookies also confirms that you are 18 or over.'}
         </p>
         <p>
           We do not knowingly create accounts for, or collect

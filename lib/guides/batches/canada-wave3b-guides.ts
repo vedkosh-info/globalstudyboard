@@ -134,7 +134,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Quebec CEGEP DEC entrants, rest-of-Canada Grade 12 & AFE aid',
         audience: 'domestic',
         bodyEn:
-          'Graduates of Quebec’s two-year CEGEP system enter shorter credit plans at Bishop’s than out-of-province Grade 12 graduates, who complete an extended foundation year within their degree.\n\nQuebec residents request public loans and bursaries through Aide financière aux études (AFE) on `quebec.ca`, whereas Canadians domiciled in other provinces apply through their home territorial or provincial aid plan.',
+          'Graduates of Quebec’s two-year CEGEP system enter shorter credit plans at Bishop’s than out-of-province Grade 12 graduates, who complete an extended foundation year within their degree.\n\nQuebec residents request public loans and bursaries through Aide financière aux études (AFE) on quebec.ca, whereas Canadians domiciled in other provinces apply through their home territorial or provincial aid plan.',
         sourceUrls: [
           'https://www.ubishops.ca/admissions/admission-process/',
           QUEBEC_AFE,
@@ -174,6 +174,8 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       'concordia-university-admission-guide',
       'quebec-aide-financiere-aux-etudes-afe-loans-and-bursaries-explained',
       'english-vs-french-universities-in-quebec',
+      'champlain-college-lennoxville-sherbrooke-admission-guide',
+      'cegep-de-sherbrooke-sram-admission-guide',
     ],
     sources: [
       { label: 'About Bishop’s University (Founded 1843)', url: 'https://www.ubishops.ca/about-bu/' },
@@ -186,6 +188,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       { label: 'Study Permit: About the Process — IRCC (Canada.ca)', url: IRCC_STUDY_PERMIT },
     ],
     lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-13',
     keywords: ['Bishops University Sherbrooke admission', 'Williams School of Business Quebec', 'English university Sherbrooke CAQ'],
     tags: ['canada-admissions', 'canada-universities', 'quebec-universities-and-the-cegep-system'],
   },

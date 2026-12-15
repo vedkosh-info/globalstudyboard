@@ -721,21 +721,21 @@ export const INDIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Undergraduate B.Tech., B.Arch. and Integrated B.Sc. B.Ed.',
         audience: 'domestic',
         bodyEn:
-          'National Institute of Technology Tiruchirappalli (NIT Trichy / NITT) offers nine four-year B.Tech. programmes (Chemical, Civil, Computer Science & Engineering, Electrical & Electronics, Electronics & Communication, Instrumentation & Control, Mechanical, Metallurgical & Materials, and Production Engineering) and a five-year B.Arch. programme.\n\nDomestic seat allocation runs through JoSAA (followed by CSAB special rounds for any vacant seats) based on JEE (Main) Paper 1 ranks for B.Tech. and JEE (Main) Paper 2A ranks for B.Arch., split 50% for Tamil Nadu Home State quota (candidates who completed Class XII in Tamil Nadu) and 50% for Other State quota. Separately, NIT Trichy’s four-year Integrated Teacher Education Programme (`B.Sc. B.Ed.`) admits through NTA’s National Common Entrance Test (NCET).',
+          'National Institute of Technology Tiruchirappalli (NIT Trichy / NITT) offers nine four-year B.Tech. programmes (Chemical, Civil, Computer Science & Engineering, Electrical & Electronics, Electronics & Communication, Instrumentation & Control, Mechanical, Metallurgical & Materials, and Production Engineering) and a five-year B.Arch. programme.\n\nDomestic seat allocation runs through JoSAA (followed by CSAB special rounds for any vacant seats) based on JEE (Main) Paper 1 ranks for B.Tech. and JEE (Main) Paper 2A ranks for B.Arch., split 50% for Tamil Nadu Home State quota (candidates who completed Class XII in Tamil Nadu) and 50% for Other State quota. Separately, NIT Trichy’s four-year Integrated Teacher Education Programme (B.Sc. B.Ed.) admits through NTA’s National Common Entrance Test (NCET).',
         sourceUrls: ['https://www.nitt.edu/home/about/ataglance/', 'https://www.nitt.edu/home/admissions/btech/'],
       },
       {
         headingEn: 'Postgraduate admissions: CCMT, CCMN, NIMCET, CAT and Ph.D.',
         audience: 'domestic',
         bodyEn:
-          'NIT Trichy’s postgraduate admissions follow national centralised NIT counselling portals: 26+ M.Tech. specialisations along with M.Arch. and M.Plan. admit on GATE scores via CCMT (`ccmt.admissions.nic.in`); four M.Sc. programmes (Chemistry, Computer Science, Mathematics and Physics) admit on IIT JAM scores via CCMN; the three-year MCA admits via NIMCET; MBA at the Department of Management Studies uses CAT + group discussion/personal interview; and MS (by Research) and Ph.D. run twice yearly across 17 departments.',
+          'NIT Trichy’s postgraduate admissions follow national centralised NIT counselling portals: 26+ M.Tech. specialisations along with M.Arch. and M.Plan. admit on GATE scores via CCMT (ccmt.admissions.nic.in); four M.Sc. programmes (Chemistry, Computer Science, Mathematics and Physics) admit on IIT JAM scores via CCMN; the three-year MCA admits via NIMCET; MBA at the Department of Management Studies uses CAT + group discussion/personal interview; and MS (by Research) and Ph.D. run twice yearly across 17 departments.',
         sourceUrls: ['https://www.nitt.edu/home/about/ataglance/'],
       },
       {
         headingEn: 'International, PIO/OCI and NRI undergraduate routes: DASA, ICCR and SII',
         audience: 'international',
         bodyEn:
-          'Foreign nationals, Persons of Indian Origin (PIOs), Overseas Citizens of India (OCIs) and eligible Non-Resident Indians (NRIs, including the CIWG Children of Indian Workers in Gulf Countries sub-quota with domestic-equivalent tuition) apply for undergraduate B.Tech. and B.Arch. seats at NIT Trichy through Direct Admission of Students Abroad (DASA), the Indian Council for Cultural Relations (ICCR) scholarship portal, or the Ministry of Education’s Study in India (SII) channel.\n\nVerify current DASA JEE (Main) rank requirements, CIWG documentation checklists and physical reporting dates on `dasanit.org` and `nitt.edu/home/admissions/btech/`.',
+          'Foreign nationals, Persons of Indian Origin (PIOs), Overseas Citizens of India (OCIs) and eligible Non-Resident Indians (NRIs, including the CIWG Children of Indian Workers in Gulf Countries sub-quota with domestic-equivalent tuition) apply for undergraduate B.Tech. and B.Arch. seats at NIT Trichy through Direct Admission of Students Abroad (DASA), the Indian Council for Cultural Relations (ICCR) scholarship portal, or the Ministry of Education’s Study in India (SII) channel.\n\nVerify current DASA JEE (Main) rank requirements, CIWG documentation checklists and physical reporting dates on dasanit.org and nitt.edu/home/admissions/btech/.',
         sourceUrls: ['https://www.nitt.edu/home/admissions/btech/'],
       },
     ],

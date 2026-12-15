@@ -58,6 +58,13 @@ export default function MobileMenu() {
     };
   }, [open]);
 
+  // The quick-links dock's Menu button (mobile only) opens this menu.
+  useEffect(() => {
+    const openFromDock = () => setOpen(true);
+    document.addEventListener('gsb:openMobileMenu', openFromDock);
+    return () => document.removeEventListener('gsb:openMobileMenu', openFromDock);
+  }, []);
+
   const closeKeepingFocus = () => {
     btnRef.current?.focus();
     setOpen(false);

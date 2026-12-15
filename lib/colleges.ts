@@ -22,9 +22,41 @@ import { ASIA_METRO_EXPANSION_BATCH } from './colleges/batches/asia-metro-expans
 import { CANADA_BATCH } from './colleges/batches/canada';
 import { MIDDLE_EAST_BATCH } from './colleges/batches/middle-east';
 import { RUSSIA_BATCH } from './colleges/batches/russia';
+import { WAVE7C_CITY_HUBS_BATCH } from './colleges/batches/wave7c-city-hubs';
+import { WAVE8C_UNBACKED_AND_HUBS_BATCH } from './colleges/batches/wave8c-unbacked-and-hubs';
+import { WAVE9C_CITY_HUBS_BATCH } from './colleges/batches/wave9c-city-hubs';
+import { WAVE10C_CITY_HUBS_BATCH } from './colleges/batches/wave10c-city-hubs';
+import { WAVE11C_CITY_HUBS_BATCH } from './colleges/batches/wave11c-city-hubs';
+import { WAVE12C_CITY_HUBS_BATCH } from './colleges/batches/wave12c-city-hubs';
+import { WAVE13B_CITY_HUBS_BATCH } from './colleges/batches/wave13b-city-hubs';
+import { WAVE14B_CITY_HUBS_BATCH } from './colleges/batches/wave14b-city-hubs';
+import { WAVE15B_CITY_HUBS_BATCH } from './colleges/batches/wave15b-city-hubs';
+import { WAVE16B_CITY_HUBS_BATCH } from './colleges/batches/wave16b-city-hubs';
+import { WAVE17B_CITY_HUBS_BATCH } from './colleges/batches/wave17b-city-hubs';
+import { WAVE18B_CITY_HUBS_BATCH } from './colleges/batches/wave18b-city-hubs';
+import { WAVE19B_CITY_HUBS_BATCH } from './colleges/batches/wave19b-city-hubs';
+import { WAVE20B_CITY_HUBS_BATCH } from './colleges/batches/wave20b-city-hubs';
+import { WAVE21B_CITY_HUBS_BATCH } from './colleges/batches/wave21b-city-hubs';
+import { WAVE22B_CITY_HUBS_BATCH } from './colleges/batches/wave22b-city-hubs';
+import { WAVE23B_CITY_HUBS_BATCH } from './colleges/batches/wave23b-city-hubs';
+import { WAVE24B_CITY_HUBS_BATCH } from './colleges/batches/wave24b-city-hubs';
+import { WAVE25B_CITY_HUBS_BATCH } from './colleges/batches/wave25b-city-hubs';
+import { WAVE26B_CITY_HUBS_BATCH } from './colleges/batches/wave26b-city-hubs';
+import { WAVE27B_CITY_HUBS_BATCH } from './colleges/batches/wave27b-city-hubs';
+import { WAVE28B_CITY_HUBS_BATCH } from './colleges/batches/wave28b-city-hubs';
+import { WAVE29B_CITY_HUBS_BATCH } from './colleges/batches/wave29b-city-hubs';
+import { WAVE30B_CITY_HUBS_BATCH } from './colleges/batches/wave30b-city-hubs';
+import { WAVE31B_CITY_HUBS_BATCH } from './colleges/batches/wave31b-city-hubs';
+import { WAVE32B_CITY_HUBS_BATCH } from './colleges/batches/wave32b-city-hubs';
 import { applyWave4BExamEnrichments } from './colleges/batches/wave4b-exam-enrichment';
 import { applyWave5CExamEnrichments } from './colleges/batches/wave5c-exam-enrichment';
 import { applyWave6AExamNormalization } from './colleges/batches/wave6a-exam-normalization';
+import { applyWave11CExamEnrichment } from './colleges/batches/wave11c-exam-enrichment';
+import { applyWave13CExamEnrichment } from './colleges/batches/wave13c-exam-enrichment';
+import { applyWave14CExamEnrichment } from './colleges/batches/wave14c-exam-enrichment';
+import { applyWave15CExamEnrichment } from './colleges/batches/wave15c-exam-enrichment';
+import { applyWave16CExamEnrichment } from './colleges/batches/wave16c-exam-enrichment';
+import { applyWave17CExamEnrichment } from './colleges/batches/wave17c-exam-enrichment';
 
 export type {
   CollegeCategory,
@@ -241,7 +273,7 @@ export interface College {
   lastVerified?: string;
   category?: CollegeCategory;
   /** Official institution type when the directory category is broader. */
-  institutionLabel?: 'public polytechnic university';
+  institutionLabel?: 'public polytechnic university' | 'private career college';
   system?: CollegeSystem;
   /** Only for institute / liberal-arts / specialist. See taxonomy notes. */
   control?: CollegeControl;
@@ -994,14 +1026,14 @@ const LEGACY_COLLEGES: College[] = [
       {
         audience: 'domestic',
         level: 'all',
-        text: 'Korean citizens apply for major-undeclared undergraduate admission and graduate degree programmes directly through the KAIST Admissions portal (`admission.kaist.ac.kr`).',
+        text: 'Korean citizens apply for major-undeclared undergraduate admission and graduate degree programmes directly through the KAIST Admissions portal (admission.kaist.ac.kr).',
         sourceUrl: 'https://www.kaist.ac.kr/en/html/admission/0201.html',
         readOn: '2026-11-23',
       },
       {
         audience: 'international',
         level: 'all',
-        text: 'International applicants apply online directly through KAIST’s International Undergraduate and Graduate Admissions portals (`admission.kaist.ac.kr`) for Early, Regular or Late/Fall tracks.',
+        text: 'International applicants apply online directly through KAIST’s International Undergraduate and Graduate Admissions portals (admission.kaist.ac.kr) for Early, Regular or Late/Fall tracks.',
         sourceUrl: 'https://admission.kaist.ac.kr/intl-undergraduate',
         readOn: '2026-11-23',
       },
@@ -12104,10 +12136,42 @@ export const COLLEGES: College[] = [
   ...CANADA_BATCH,
   ...MIDDLE_EAST_BATCH,
   ...RUSSIA_BATCH,
+  ...WAVE7C_CITY_HUBS_BATCH,
+  ...WAVE8C_UNBACKED_AND_HUBS_BATCH,
+  ...WAVE9C_CITY_HUBS_BATCH,
+  ...WAVE10C_CITY_HUBS_BATCH,
+  ...WAVE11C_CITY_HUBS_BATCH,
+  ...WAVE12C_CITY_HUBS_BATCH,
+  ...WAVE13B_CITY_HUBS_BATCH,
+  ...WAVE14B_CITY_HUBS_BATCH,
+  ...WAVE15B_CITY_HUBS_BATCH,
+  ...WAVE16B_CITY_HUBS_BATCH,
+  ...WAVE17B_CITY_HUBS_BATCH,
+  ...WAVE18B_CITY_HUBS_BATCH,
+  ...WAVE19B_CITY_HUBS_BATCH,
+  ...WAVE20B_CITY_HUBS_BATCH,
+  ...WAVE21B_CITY_HUBS_BATCH,
+  ...WAVE22B_CITY_HUBS_BATCH,
+  ...WAVE23B_CITY_HUBS_BATCH,
+  ...WAVE24B_CITY_HUBS_BATCH,
+  ...WAVE25B_CITY_HUBS_BATCH,
+  ...WAVE26B_CITY_HUBS_BATCH,
+  ...WAVE27B_CITY_HUBS_BATCH,
+  ...WAVE28B_CITY_HUBS_BATCH,
+  ...WAVE29B_CITY_HUBS_BATCH,
+  ...WAVE30B_CITY_HUBS_BATCH,
+  ...WAVE31B_CITY_HUBS_BATCH,
+  ...WAVE32B_CITY_HUBS_BATCH,
 ]
   .map(applyWave4BExamEnrichments)
   .map(applyWave5CExamEnrichments)
   .map(applyWave6AExamNormalization)
+  .map(applyWave11CExamEnrichment)
+  .map(applyWave13CExamEnrichment)
+  .map(applyWave14CExamEnrichment)
+  .map(applyWave15CExamEnrichment)
+  .map(applyWave16CExamEnrichment)
+  .map(applyWave17CExamEnrichment)
   .map(withDerived);
 
 /** Lookup helpers */

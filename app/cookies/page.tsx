@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMetadata({
   path: '/cookies',
 });
 
-const LAST_UPDATED = '2 December 2026';
+const LAST_UPDATED = '6 December 2026';
 
 function Section({ id, title, children }: { id?: string; title: string; children: React.ReactNode }) {
   return (
@@ -65,7 +65,7 @@ const COOKIE_TYPES: { name: string; purpose: string | string[]; consent: string;
       'Let the site load and keep it secure.',
       'Remember the study destination, any country you choose inside that destination, and the audience view you choose, on this device (kept for up to a year, or until you clear your browser data). We do not write these preference cookies until you actually make a choice — or until you sign in to an account that has a saved choice, in which case we restore it — until then the site simply shows its default view. They store only that choice, never an identifier, and are never used for tracking or advertising.',
       'If you start writing feedback, the unsent text is kept in your browser\u2019s local storage so you can finish later; it is cleared when you send or discard it, or after seven days.',
-      'The \u201cRecent pages\u201d drawer keeps a short list of the pages you opened (address, title and when you opened them) in local storage on this device only \u2014 never the sign-in, account or admin pages \u2014 which you can clear from the drawer itself.',
+      'The \u201cRecently viewed\u201d section in the footer keeps a short list of the pages you opened (address, title and when you opened them) in local storage on this device only \u2014 never the sign-in, account or admin pages \u2014 which you can clear from that section.',
       'If you mark a guide, university or exam page as \u201cHelpful\u201d, that mark \u2014 the page\u2019s address, no identifier \u2014 is kept in local storage on this device until you press the button again or clear your browser data. It is never sent to us.',
       'The notification bell remembers which notices you have read or dismissed, in local storage on this device (gsb-notifications-v1). Each entry is a notice id and the time you read or dismissed it \u2014 no account id, and nothing in it is sent to us. A visitor sees each notice again the next day. A signed-in student sees the site note and the Android early-access note again after seven days, and does not see the account note. Entries older than 90 days are removed. Clearing your browser data shows the current notices again.',
       ...(GA_MEASUREMENT_ID ? ['When you make an analytics choice, this browser remembers the choice, its version and its expiry for up to 180 days in local storage (gsb_analytics_consent). This entry contains no identifier and is separate from sign-in consent.'] : []),
@@ -88,8 +88,8 @@ const COOKIE_TYPES: { name: string; purpose: string | string[]; consent: string;
     name: 'Google Analytics',
     enabled: Boolean(GA_MEASUREMENT_ID),
     purpose: [
-      'If you allow Google Analytics, it can write first-party cookies (gsb_ga and gsb_ga_…) to distinguish visits and measure which public pages are used. These cookies can last up to 180 days.',
-      'Turning off analytics stops collection on this browser and removes the Google Analytics cookies this site can access.',
+      'If you select Accept in the cookie banner (18 or over only), Google Analytics can write first-party cookies (gsb_ga and gsb_ga_…) to distinguish visits and measure which public pages are used. These cookies can last up to 180 days.',
+      'Choosing Decline, or Turn off later under Cookie preferences, stops collection on this browser and removes the Google Analytics cookies this site can access.',
     ],
     consent: 'Optional, opt-in (18+)',
   },
@@ -120,6 +120,28 @@ export default function CookiesPage() {
           .
         </p>
       </header>
+
+      <Section title="Your choices at a glance">
+        <ul className="list-disc pl-5 space-y-2">
+          <li>
+            <strong>Essential cookies</strong> are always on. They run the site and remember choices
+            you make, such as your study destination.
+          </li>
+          {GA_MEASUREMENT_ID && (
+            <li>
+              <strong>Analytics cookies</strong> are off until you select <strong>Accept</strong> in
+              the cookie banner. Accept only if you are 18 or over. Select <strong>Decline</strong>{' '}
+              and nothing changes for you: every page and tool works the same. You can change your
+              mind at any time under <strong>Cookie preferences</strong> in the footer.
+            </li>
+          )}
+          <li>
+            <strong>Advertising cookies</strong> are set by Google AdSense. Where the law requires a
+            choice (the EEA, the UK, Switzerland and some US states), Google shows its own message
+            for them, separate from our banner.
+          </li>
+        </ul>
+      </Section>
 
       <Section title="What cookies are">
         <p>

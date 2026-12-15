@@ -1079,7 +1079,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Direct Postgraduate applications & Non-EU International Office',
         bodyEn:
-          'Taught postgraduate (NFQ Level 9) and Graduate Research School Master’s/PhD candidates apply directly online via `mtu.ie/study/postgraduate/`.\n\nNon-EU international students (both undergraduate and postgraduate) bypass the CAO and apply **directly online** through MTU’s International Office (`mtu.ie/international/non-eu/`), submitting secondary/degree transcripts and IELTS, TOEFL, or Duolingo English Test scores before applying for an Irish Study (D) visa where visa-required. Verify current Irish Immigration rules on official government portals before acting.',
+          'Taught postgraduate (NFQ Level 9) and Graduate Research School Master’s/PhD candidates apply directly online via mtu.ie/study/postgraduate/.\n\nNon-EU international students (both undergraduate and postgraduate) bypass the CAO and apply **directly online** through MTU’s International Office (mtu.ie/international/non-eu/), submitting secondary/degree transcripts and IELTS, TOEFL, or Duolingo English Test scores before applying for an Irish Study (D) visa where visa-required. Verify current Irish Immigration rules on official government portals before acting.',
         sourceUrls: [
           'https://www.mtu.ie/study/postgraduate/',
           'https://www.mtu.ie/international/non-eu/',
@@ -1114,6 +1114,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       { label: 'Non-EU International Applicants — MTU', url: 'https://www.mtu.ie/international/non-eu/' },
     ],
     lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-13',
     keywords: ['Munster Technological University admission', 'MTU Cork Kerry CAO', 'National Maritime College Ireland MTU', 'MTU Non EU international'],
     tags: ['ireland-cao-and-leaving-cert-in-depth', 'uk-ireland-admissions', 'uk-ireland-universities'],
   },

@@ -11,7 +11,8 @@ import {
 } from '@/lib/analytics-browser';
 
 const MEASUREMENT_ID = GA_MEASUREMENT_ID;
-const buttonStyle = 'min-h-11 flex-1 rounded-xl border border-forest-700 bg-white px-4 py-3 text-base font-semibold text-forest-800 hover:bg-forest-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-700 disabled:cursor-not-allowed disabled:opacity-50';
+// Two equal buttons: same size, border and weight, so neither choice is nudged.
+const buttonStyle = 'min-h-11 min-w-[6.5rem] flex-1 rounded-full border border-forest-700 bg-white px-5 py-2 text-sm font-semibold text-forest-800 hover:bg-forest-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-700 disabled:cursor-not-allowed disabled:opacity-50 sm:flex-none';
 
 /** Non-modal, optional consent; never gates the site, signs in or changes a region. */
 export default function GoogleAnalytics() {
@@ -103,14 +104,14 @@ export default function GoogleAnalytics() {
       {visible && (
         <section
           aria-labelledby="analytics-choice-title"
-          className="fixed inset-x-0 bottom-0 z-[1100] border-t border-stone-300 bg-cream-50 px-4 py-3 pr-20 text-stone-800 shadow-[0_-6px_20px_rgba(28,25,23,0.08)] print:hidden pb-[max(0.75rem,env(safe-area-inset-bottom))]"
+          className="fixed inset-x-0 bottom-0 z-[1100] border-t border-stone-300 bg-cream-50/95 px-4 py-2.5 pr-16 text-stone-800 shadow-[0_-4px_14px_rgba(28,25,23,0.06)] backdrop-blur-sm print:hidden pb-[max(0.625rem,env(safe-area-inset-bottom))] sm:pr-20"
           onKeyDown={event => {
             if (event.key === 'Escape' && preferences) closePreferences();
           }}
         >
-          <div className="mx-auto flex max-w-5xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mx-auto flex max-w-5xl flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
             <div className="min-w-0">
-              <div className="flex items-start justify-between gap-3">
+              <div className={preferences ? 'flex items-center justify-between gap-3' : 'sr-only'}>
                 <h2 id="analytics-choice-title" ref={heading} tabIndex={-1} className="m-0 text-base font-semibold text-forest-900 focus:outline-none">
                   {ANALYTICS_UI.title}
                 </h2>
@@ -120,9 +121,9 @@ export default function GoogleAnalytics() {
                   </button>
                 )}
               </div>
-              <p className="m-0 mt-1 text-sm leading-snug text-stone-700">
+              <p className="m-0 text-sm leading-snug text-stone-700">
                 {preferences ? `${ANALYTICS_UI.description} ${ANALYTICS_UI.privacy}` : ANALYTICS_UI.prompt}{' '}
-                <a href="/cookies" className="text-forest-800 underline underline-offset-4">{ANALYTICS_UI.details}</a>
+                <a href="/cookies" className="whitespace-nowrap text-forest-800 underline underline-offset-4">{ANALYTICS_UI.details}</a>
               </p>
               {preferences && <p className="my-2 text-sm font-medium">{signal ? ANALYTICS_UI.signal : choice === 'granted' ? ANALYTICS_UI.on : ANALYTICS_UI.off}</p>}
               {!saved && <p className="my-2 text-sm text-stone-600">{ANALYTICS_UI.memoryOnly}</p>}

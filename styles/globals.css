@@ -148,27 +148,17 @@ body.gsb-scroll-lock {
     animation: none;
   }
   /* The same for movement: any bare `animate-bounce` (GSB AI's "Typing…" dots
-     use `motion-safe:` already) and the quick-actions dock, whose pills slide
-     in on open. The two-class selectors outrank the single-class dock rules
-     further down, which would otherwise win on source order. Hover colours
-     still fade and the toggle still scales on hover, just without being
-     animated. The pills' hover nudge (`translateX(-2px)`) never shows for
-     anyone: the entrance animation's `both` fill holds `transform` at its last
-     keyframe, which outranks the hover rule. Removing that animation here
-     would unmask the nudge for reduced-motion visitors only, so it is held
-     off explicitly to keep the two views identical. */
-  .animate-bounce,
-  .gsb-dock .gsb-dock-item {
+     use `motion-safe:` already) and the quick links in the corner, which grow
+     on hover. Their opacity still changes, just without being animated. */
+  .animate-bounce {
     animation: none;
   }
   .gsb-dock .gsb-dock-item {
-    transition: background 0.15s ease, border-color 0.15s ease;
+    transition: none;
   }
-  .gsb-dock .gsb-dock-item:hover {
+  .gsb-dock .gsb-dock-item:hover,
+  .gsb-dock .gsb-dock-item:active {
     transform: none;
-  }
-  .gsb-dock .gsb-dock-toggle {
-    transition: box-shadow 0.18s ease, background 0.18s ease;
   }
 }
 
@@ -192,7 +182,7 @@ body:has([data-gsb-home]) {
   @apply bg-cream-50;
 }
 
-/* Full-height fixed panels (e.g. the recent-pages drawer). On iOS Safari plain
+/* Full-height fixed panels (e.g. dialogs and sheets). On iOS Safari plain
    100vh runs under the toolbar and clips the bottom; dvh tracks the visible
    viewport. The 100vh line is the fallback for browsers without dvh. */
 .gsb-full-vh {
@@ -297,114 +287,92 @@ hr {
   color: var(--color-forest);
 }
 
-/* ─── Quick-actions Dock (single expandable FAB) ────────────────────────── */
+/* ─── Quick links (bottom-right corner, always visible) ────────────────────
+   Icon-only links with no circle or pill, the same design as BharatBoard's
+   dock. Faded at rest (opacity 0.55) so they stay out of the content's way,
+   fully visible on hover, keyboard focus or tap. The white halo
+   (drop-shadow) keeps the navy lines readable over photos and dark panels. */
 
 .gsb-dock {
   position: fixed;
-  right: 16px;
+  right: 12px;
   bottom: calc(16px + env(safe-area-inset-bottom, 0px));
   z-index: 1200;
   display: flex;
   flex-direction: column;
-  align-items: flex-end;
-  gap: 10px;
+  align-items: center;
+  gap: 4px;
 }
 
-@media (min-width: 769px) {
+@media (min-width: 640px) {
   .gsb-dock {
     right: 20px;
     bottom: calc(20px + env(safe-area-inset-bottom, 0px));
   }
 }
 
-.gsb-dock-actions {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 10px;
-  /* The dock is fixed, so an action above the viewport could never be scrolled
-     into view (a phone in landscape, or 400% zoom). Cap the list at the viewport
-     − bottom offset (16) − toggle (48) − gap (10) − top clearance (16) and let
-     it scroll inside itself; the padding + negative margin keep the pills'
-     shadow and hover nudge from being clipped by the scroll box. */
-  max-height: calc(100vh - 90px - env(safe-area-inset-bottom, 0px));
-  max-height: calc(100dvh - 90px - env(safe-area-inset-bottom, 0px));
-  overflow-x: hidden;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  padding: 4px 6px 8px 12px;
-  margin: -4px -6px -8px -12px;
-}
-/* A column flex container with a max-height would otherwise squash the 44px pills. */
-.gsb-dock-actions > * {
-  flex-shrink: 0;
-}
-@media (min-width: 769px) {
-  .gsb-dock-actions {
-    max-height: calc(100vh - 94px - env(safe-area-inset-bottom, 0px));
-    max-height: calc(100dvh - 94px - env(safe-area-inset-bottom, 0px));
-  }
-}
-
-/* Primary toggle — one clear, filled round button */
-.gsb-dock-toggle {
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  border: 1.5px solid #1B3A6B;
-  background: #1B3A6B;
-  color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  box-shadow: 0 6px 18px rgba(27, 58, 107, 0.26);
-  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
-}
-
-.gsb-dock-toggle:hover {
-  background: #152e55;
-  transform: scale(1.06);
-  box-shadow: 0 8px 22px rgba(27, 58, 107, 0.32);
-}
-
-/* Expanded action items — labelled pills that never sit over content unopened */
 .gsb-dock-item {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 44px;
   height: 44px;
-  padding: 0 18px;
+  padding: 0;
+  border: 0;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.98);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border: 1.5px solid #c7d2fe;
+  background: transparent;
   color: #1B3A6B;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  white-space: nowrap;
   text-decoration: none;
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(27, 58, 107, 0.14);
-  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
-  animation: gsb-dock-in 0.16s ease-out both;
+  opacity: 0.55;
+  filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.95)) drop-shadow(0 0 1px rgba(255, 255, 255, 0.9));
+  transition: opacity 0.15s ease, transform 0.15s ease, color 0.15s ease;
+}
+
+.gsb-dock-item:hover,
+.gsb-dock-item:focus-visible,
+.gsb-dock-item:active {
+  opacity: 1;
+  color: #152e55;
+  text-decoration: none;
 }
 
 .gsb-dock-item:hover {
-  background: #fff;
-  border-color: #1B3A6B;
-  color: #1B3A6B;
-  transform: translateX(-2px);
-  text-decoration: none;
+  transform: scale(1.1);
+}
+
+.gsb-dock-item:active {
+  transform: scale(0.95);
+}
+
+/* Menu: only where the header shows the mobile menu (below lg). */
+@media (min-width: 1024px) {
+  .gsb-dock-item.gsb-dock-mobile {
+    display: none;
+  }
+}
+
+/* Prefer on Google: desktop only. */
+.gsb-dock-item.gsb-dock-desktop {
+  display: none;
+}
+@media (min-width: 768px) {
+  .gsb-dock-item.gsb-dock-desktop {
+    display: inline-flex;
+  }
 }
 
 .gsb-dock-g {
   font-family: var(--font-display, Fraunces, serif);
   font-weight: 800;
-  font-size: 1rem;
+  font-size: 1.25rem;
   line-height: 1;
-  color: #1B3A6B;
+}
+
+/* The quick links step aside while the mobile menu panel is open. */
+body:has(#mobile-menu-panel) .gsb-dock {
+  display: none;
 }
 
 /* Sign-in sheet entrance (motion-safe only; the component adds motion-reduce:animate-none). */
@@ -417,11 +385,6 @@ hr {
     opacity: 1;
     transform: translateY(0);
   }
-}
-
-@keyframes gsb-dock-in {
-  from { opacity: 0; transform: translateY(6px); }
-  to   { opacity: 1; transform: translateY(0); }
 }
 
 /* Hide interactive chrome on print */

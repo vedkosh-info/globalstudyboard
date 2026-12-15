@@ -22,10 +22,13 @@ export default function ToolsEntranceLink({
   className,
   children,
   onClick,
+  title,
 }: {
   className: string;
   children: ReactNode;
   onClick?: (event: MouseEvent<HTMLAnchorElement>) => void;
+  /** Hover tooltip, for an icon-only entrance (the quick links in the corner). */
+  title?: string;
 }) {
   const { pageRegion } = useRegion();
   // The header and strip instances render on every page, so this runs on every
@@ -36,7 +39,7 @@ export default function ToolsEntranceLink({
     notePath(pathname);
   }, [pathname]);
   return (
-    <ToolLink href={toolsIndexHref(pageRegion)} className={className} onClick={onClick}>
+    <ToolLink href={toolsIndexHref(pageRegion)} className={className} onClick={onClick} title={title}>
       {children}
     </ToolLink>
   );

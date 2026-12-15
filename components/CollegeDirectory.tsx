@@ -7,7 +7,7 @@ import { CATEGORY_ROW_LABELS, COLLEGE_CATEGORIES, SPECIALIZATION_LABELS, SPECIAL
 import { collegeFiltersHash, parseCollegeFilters, type CollegeFilters } from '@/lib/college-directory-filters';
 import type { DirectoryGroup, DirectoryRow } from '@/lib/college-directory';
 
-const allFilters: CollegeFilters = { category: 'all', field: 'all' };
+const allFilters: CollegeFilters = { category: 'all', field: 'all', place: 'all' };
 
 function matches(row: DirectoryRow, { category, field }: CollegeFilters): boolean {
   if (category !== 'all' && row.category !== category) return false;
@@ -28,14 +28,22 @@ export default function CollegeDirectory({
   groups,
   label,
   filterable,
+  placeKind,
+  defaultPlace,
 }: {
   groups: DirectoryGroup[];
   label: string;
   filterable: boolean;
+  /** "state", "province", "country"… — shows a place filter when set. */
+  placeKind?: { one: string; many: string };
+  /** The place shown first (its group key); the others are one tap away. */
+  defaultPlace?: string;
 }) {
-  const [filters, setFilters] = useState(allFilters);
+  const startPlace = defaultPlace && groups.some((g) => g.key === defaultPlace) ? defaultPlace : 'all';
+  const initialFilters: CollegeFilters = { ...allFilters, place: startPlace };
+  const [filters, setFilters] = useState(initialFilters);
   const pendingScroll = useRef<string | null>(null);
-  const { category, field } = filters;
+  const { category, field, place } = filters;
   const totalCount = useMemo(() => groups.reduce((n, g) => n + g.rows.length, 0), [groups]);
 
   // Offer only the categories and fields that occur in this list.
@@ -60,13 +68,17 @@ export default function CollegeDirectory({
     };
   }, [groups]);
 
-  const visibleGroups = useMemo(
+  // Every group stays in the HTML (crawlers and no-JS readers get the full
+  // list); groups outside the chosen place, or emptied by a filter, are hidden.
+  const renderedGroups = useMemo(
     () =>
-      groups
-        .map((g) => ({ ...g, rows: g.rows.filter((r) => matches(r, filters)) }))
-        .filter((g) => g.rows.length > 0),
-    [groups, filters],
+      groups.map((g) => {
+        const rows = g.rows.filter((r) => matches(r, filters));
+        return { ...g, rows, shown: rows.length > 0 && (place === 'all' || g.key === place) };
+      }),
+    [groups, filters, place],
   );
+  const visibleGroups = renderedGroups.filter((g) => g.shown);
   const visibleCount = visibleGroups.reduce((n, g) => n + g.rows.length, 0);
 
   useEffect(() => {
@@ -75,18 +87,23 @@ export default function CollegeDirectory({
       const hash = window.location.hash;
       if (hash.startsWith('#place-')) {
         const key = hash.slice('#place-'.length);
-        if (!document.getElementById(`place-${key}`) && groups.some((g) => g.key === key)) {
-          pendingScroll.current = `place-${key}`;
-          setFilters(allFilters);
-        }
+        if (groups.some((g) => g.key === key)) setFilters({ ...allFilters, place: key });
+        else setFilters({ ...allFilters, place: startPlace });
         return;
       }
-      setFilters(parseCollegeFilters(hash));
+      const parsed = parseCollegeFilters(hash);
+      // No place in the link: keep the default place.
+      const hasPlace = new URLSearchParams(hash.replace(/^#/, '')).has('place');
+      setFilters(
+        groups.some((g) => g.key === parsed.place)
+          ? parsed
+          : { ...parsed, place: hasPlace ? 'all' : startPlace },
+      );
     };
     syncFromHash();
     window.addEventListener('hashchange', syncFromHash);
     return () => window.removeEventListener('hashchange', syncFromHash);
-  }, [filterable, groups]);
+  }, [filterable, groups, startPlace]);
 
   useEffect(() => {
     if (!pendingScroll.current) return;
@@ -94,17 +111,23 @@ export default function CollegeDirectory({
     pendingScroll.current = null;
   }, [filters]);
 
-  function updateFilters(next: CollegeFilters) {
+  function updateFilters(next: CollegeFilters, scrollToList = false) {
     setFilters(next);
-    window.history.replaceState(null, '', window.location.pathname + window.location.search + collegeFiltersHash(next));
+    if (scrollToList) pendingScroll.current = 'college-directory-filters';
+    const hash =
+      next.place === 'all' && startPlace !== 'all'
+        ? collegeFiltersHash(next).replace(/^#?/, '#place=all&').replace(/&$/, '')
+        : collegeFiltersHash(next);
+    window.history.replaceState(null, '', window.location.pathname + window.location.search + hash);
   }
 
   const single = groups.length === 1;
   const list = (
-    <div className="space-y-8">
-      {visibleGroups.map((g) => (
+    <div className="flex flex-col gap-8">
+      {renderedGroups.map((g) => (
         <section
           key={g.key}
+          hidden={!g.shown}
           id={`place-${g.key}`}
           aria-labelledby={single ? undefined : `place-heading-${g.key}`}
           aria-label={single ? label : undefined}
@@ -150,8 +173,38 @@ export default function CollegeDirectory({
 
   return (
     <div className="space-y-8">
-      <div className="space-y-4 rounded-2xl border border-stone-200 bg-white p-5">
+      <div id="college-directory-filters" className="scroll-mt-24 space-y-4 rounded-2xl border border-stone-200 bg-white p-5">
         <div className="space-y-3">
+          {placeKind && groups.length > 1 && (
+            <div>
+              <p className="m-0 mb-2 text-xs font-semibold uppercase tracking-[0.14em] text-stone-600">
+                {placeKind.one.charAt(0).toUpperCase() + placeKind.one.slice(1)}
+              </p>
+              <div className="flex flex-wrap gap-1.5" role="group" aria-label={`Show one ${placeKind.one}`}>
+                <button
+                  type="button"
+                  aria-pressed={place === 'all'}
+                  onClick={() => updateFilters({ category, field, place: 'all' })}
+                  className={place === 'all' ? chipActive : chipIdle}
+                >
+                  All {placeKind.many}
+                </button>
+                {groups.map((g) => (
+                  <button
+                    key={g.key}
+                    type="button"
+                    aria-pressed={place === g.key}
+                    onClick={() => updateFilters({ category, field, place: g.key }, true)}
+                    className={place === g.key ? chipActive : chipIdle}
+                  >
+                    {g.heading}
+                    <span className="ml-1.5 font-normal opacity-75">{g.rows.length}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
           {categoryOptions.length > 1 && (
             <div>
               <p className="m-0 mb-2 text-xs font-semibold uppercase tracking-[0.14em] text-stone-600">Category</p>
@@ -159,7 +212,7 @@ export default function CollegeDirectory({
                 <button
                   type="button"
                   aria-pressed={category === 'all'}
-                  onClick={() => updateFilters({ category: 'all', field })}
+                  onClick={() => updateFilters({ category: 'all', field, place })}
                   className={category === 'all' ? chipActive : chipIdle}
                 >
                   All categories
@@ -169,7 +222,7 @@ export default function CollegeDirectory({
                     key={opt.value}
                     type="button"
                     aria-pressed={category === opt.value}
-                    onClick={() => updateFilters({ category: opt.value, field })}
+                    onClick={() => updateFilters({ category: opt.value, field, place })}
                     className={category === opt.value ? chipActive : chipIdle}
                   >
                     {opt.label}
@@ -186,7 +239,7 @@ export default function CollegeDirectory({
                 <button
                   type="button"
                   aria-pressed={field === 'all'}
-                  onClick={() => updateFilters({ category, field: 'all' })}
+                  onClick={() => updateFilters({ category, field: 'all', place })}
                   className={field === 'all' ? chipActive : chipIdle}
                 >
                   All fields
@@ -196,7 +249,7 @@ export default function CollegeDirectory({
                     key={opt.value}
                     type="button"
                     aria-pressed={field === opt.value}
-                    onClick={() => updateFilters({ category, field: opt.value })}
+                    onClick={() => updateFilters({ category, field: opt.value, place })}
                     className={field === opt.value ? chipActive : chipIdle}
                   >
                     {opt.label}
@@ -211,7 +264,7 @@ export default function CollegeDirectory({
           <p aria-live="polite" className="m-0 text-xs font-medium text-stone-600">
             Showing {visibleCount} of {totalCount} {totalCount === 1 ? 'university' : 'universities'}.
           </p>
-          {(category !== 'all' || field !== 'all') && (
+          {(category !== 'all' || field !== 'all' || place !== 'all') && (
             <button
               type="button"
               onClick={() => updateFilters(allFilters)}

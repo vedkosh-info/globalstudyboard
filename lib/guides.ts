@@ -40,6 +40,68 @@ import { USA_WAVE4A_GUIDES_P2 } from './guides/batches/usa-wave4a-guides-p2';
 import { USA_WAVE4A_GUIDES_P3 } from './guides/batches/usa-wave4a-guides-p3';
 import { WAVE6C_INTERNATIONAL_GUIDES } from './guides/batches/wave6c-international-guides';
 import { WAVE6C_INDIA_GUIDES } from './guides/batches/wave6c-india-guides';
+import { WAVE7C_CITY_HUB_GUIDES } from './guides/batches/wave7c-city-hub-guides';
+import { WAVE8A_SCHOLARSHIP_GUIDES } from './guides/batches/wave8a-scholarship-guides';
+import { WAVE10A_SCHOLARSHIP_GUIDES } from './guides/batches/wave10a-scholarship-guides';
+import { WAVE11A_SCHOLARSHIP_GUIDES } from './guides/batches/wave11a-scholarship-guides';
+import { WAVE12A_SCHOLARSHIP_GUIDES } from './guides/batches/wave12a-scholarship-guides';
+import { WAVE13A_SCHOLARSHIP_GUIDES } from './guides/batches/wave13a-scholarship-guides';
+import { WAVE14A_SCHOLARSHIP_GUIDES } from './guides/batches/wave14a-scholarship-guides';
+import { WAVE15A_SCHOLARSHIP_GUIDES } from './guides/batches/wave15a-scholarship-guides';
+import { WAVE16A_SCHOLARSHIP_GUIDES, applyWave16AReverseScholarshipLinks } from './guides/batches/wave16a-scholarship-guides';
+import { WAVE17A_SCHOLARSHIP_GUIDES, applyWave17AReverseScholarshipLinks } from './guides/batches/wave17a-scholarship-guides';
+import { WAVE18A_SCHOLARSHIP_GUIDES, applyWave18AReverseScholarshipLinks } from './guides/batches/wave18a-scholarship-guides';
+import { WAVE19A_SCHOLARSHIP_GUIDES, applyWave19AReverseScholarshipLinks } from './guides/batches/wave19a-scholarship-guides';
+import { WAVE20A_SCHOLARSHIP_GUIDES, applyWave20AReverseScholarshipLinks } from './guides/batches/wave20a-scholarship-guides';
+import { WAVE21A_SCHOLARSHIP_GUIDES, applyWave21AReverseScholarshipLinks } from './guides/batches/wave21a-scholarship-guides';
+import { WAVE22A_SCHOLARSHIP_GUIDES, applyWave22AReverseScholarshipLinks } from './guides/batches/wave22a-scholarship-guides';
+import { WAVE23A_SCHOLARSHIP_GUIDES, applyWave23AReverseScholarshipLinks } from './guides/batches/wave23a-scholarship-guides';
+import { WAVE24A_SCHOLARSHIP_GUIDES, applyWave24AReverseScholarshipLinks } from './guides/batches/wave24a-scholarship-guides';
+import { WAVE25A_SCHOLARSHIP_GUIDES, applyWave25AReverseScholarshipLinks } from './guides/batches/wave25a-scholarship-guides';
+import { WAVE26A_SCHOLARSHIP_GUIDES, applyWave26AReverseScholarshipLinks } from './guides/batches/wave26a-scholarship-guides';
+import { WAVE27A_SCHOLARSHIP_GUIDES, applyWave27AReverseScholarshipLinks } from './guides/batches/wave27a-scholarship-guides';
+import { WAVE28A_SCHOLARSHIP_GUIDES, applyWave28AReverseScholarshipLinks } from './guides/batches/wave28a-scholarship-guides';
+import { WAVE29A_SCHOLARSHIP_GUIDES, applyWave29AReverseScholarshipLinks } from './guides/batches/wave29a-scholarship-guides';
+import { WAVE30A_SCHOLARSHIP_GUIDES, applyWave30AReverseScholarshipLinks } from './guides/batches/wave30a-scholarship-guides';
+import { WAVE31A_SCHOLARSHIP_GUIDES, applyWave31AReverseScholarshipLinks } from './guides/batches/wave31a-scholarship-guides';
+import { WAVE32A_SCHOLARSHIP_GUIDES, applyWave32AReverseScholarshipLinks } from './guides/batches/wave32a-scholarship-guides';
+import { WAVE8C_HUB_GUIDES, applyWave8CPairedGuideLinks } from './guides/batches/wave8c-hub-guides';
+import { WAVE9C_HUB_GUIDES } from './guides/batches/wave9c-hub-guides';
+import { WAVE10C_HUB_GUIDES } from './guides/batches/wave10c-hub-guides';
+import { WAVE11C_HUB_GUIDES } from './guides/batches/wave11c-hub-guides';
+import { WAVE12C_HUB_GUIDES } from './guides/batches/wave12c-hub-guides';
+import { WAVE13B_HUB_GUIDES } from './guides/batches/wave13b-hub-guides';
+import { WAVE14B_HUB_GUIDES } from './guides/batches/wave14b-hub-guides';
+import { WAVE15B_HUB_GUIDES } from './guides/batches/wave15b-hub-guides';
+import { WAVE16B_HUB_GUIDES } from './guides/batches/wave16b-hub-guides';
+import { WAVE17B_HUB_GUIDES } from './guides/batches/wave17b-hub-guides';
+import { WAVE18B_HUB_GUIDES, applyWave18BExistingGuideLinks } from './guides/batches/wave18b-hub-guides';
+import { WAVE19B_HUB_GUIDES } from './guides/batches/wave19b-hub-guides';
+import { WAVE20B_HUB_GUIDES } from './guides/batches/wave20b-hub-guides';
+import {
+  WAVE21B_HUB_GUIDES_BATCH,
+  applyWave21BExistingGuideLinks,
+} from './guides/batches/wave21b-hub-guides';
+import {
+  WAVE22B_HUB_GUIDES_BATCH,
+  applyWave22BExistingGuideLinks,
+} from './guides/batches/wave22b-hub-guides';
+import { WAVE23B_HUB_GUIDES_BATCH } from './guides/batches/wave23b-hub-guides';
+import { WAVE24B_HUB_GUIDES_BATCH } from './guides/batches/wave24b-hub-guides';
+import {
+  WAVE25B_HUB_GUIDES_BATCH,
+  applyWave25BExistingGuideLinks,
+} from './guides/batches/wave25b-hub-guides';
+import { WAVE26B_HUB_GUIDES_BATCH } from './guides/batches/wave26b-hub-guides';
+import { WAVE27B_HUB_GUIDES_BATCH } from './guides/batches/wave27b-hub-guides';
+import { WAVE28B_HUB_GUIDES_BATCH } from './guides/batches/wave28b-hub-guides';
+import {
+  WAVE29B_HUB_GUIDES_BATCH,
+  applyWave29BExistingGuideLinks,
+} from './guides/batches/wave29b-hub-guides';
+import { WAVE30B_HUB_GUIDES_BATCH } from './guides/batches/wave30b-hub-guides';
+import { WAVE31B_HUB_GUIDES_BATCH } from './guides/batches/wave31b-hub-guides';
+import { WAVE32B_HUB_GUIDES_BATCH } from './guides/batches/wave32b-hub-guides';
 import { applyWave5BDifferentiation } from './guides/batches/wave5b-differentiation';
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -934,7 +996,9 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       "ielts"
     ],
     "relatedCollegeSlugs": [
+      "ritsumeikan-university",
       "kyoto-university",
+      "kyoto-institute-of-technology",
       "osaka-university"
     ],
     "relatedGuideSlugs": [
@@ -957,7 +1021,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "lastVerified": "2026-07-15",
-    "contentUpdated": "2026-11-26",
+    "contentUpdated": "2026-12-06",
     "keywords": [
       "Ritsumeikan University admission",
       "College of International Relations",
@@ -1357,7 +1421,9 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       "ielts"
     ],
     "relatedCollegeSlugs": [
-      "university-of-tokyo",
+      "nagoya-institute-of-technology",
+      "nagoya-university",
+      "nagoya-city-university",
       "kyoto-university"
     ],
     "relatedGuideSlugs": [
@@ -1383,7 +1449,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P5: Guide[] = [
       }
     ],
     "lastVerified": "2026-07-15",
-    "contentUpdated": "2026-11-26",
+    "contentUpdated": "2026-12-06",
     "keywords": [
       "Nagoya Institute of Technology admission",
       "NITech international students",
@@ -282054,7 +282120,7 @@ const GUIDES_EUROPE_P3: Guide[] = [
     {
       "headingEn": "What SISGP is — and what it is not",
       "id": "what-it-is",
-      "bodyEn": "The Swedish Institute Scholarships for Global Professionals (SISGP) is a competitive, government-funded scholarship for international students doing a full-time master's degree in Sweden. It is administered by the Swedish Institute (SI), a Swedish public agency, and its details are published on si.se.\n\nThe common misconception is that SISGP funds any degree for any strong student. It does not. It is aimed specifically at experienced professionals with leadership potential, and it only applies to master's programmes that are on the eligible list for the scholarship each year.\n\nBecause it is a government scholarship, eligibility is based solely on academic, professional and programme criteria — never on faith, community or personal background. Amounts, deadlines and the eligible-programme list are set each cycle, so always verify on the official SI site.",
+      "bodyEn": "The Swedish Institute Scholarships for Global Professionals (SISGP) is a competitive, government-funded scholarship for international students doing a full-time master's degree in Sweden. It is administered by the Swedish Institute (SI), a Swedish public agency, and its details are published on si.se.\n\nThe common misconception is that SISGP funds any degree for any strong student. It does not. It is aimed specifically at experienced professionals with leadership potential, and it only applies to master's programmes that are on the eligible list for the scholarship each year.\n\nBecause it is a government scholarship, eligibility is based solely on published academic, professional, leadership and eligible-country/programme criteria. Amounts, deadlines and the eligible-programme list are set each cycle, so always verify on the official SI site.",
       "bullets": [
         "Government-funded, competitive scholarship for a full-time master's in Sweden",
         "Administered by the Swedish Institute (SI); published on si.se",
@@ -282168,7 +282234,7 @@ const GUIDES_EUROPE_P3: Guide[] = [
     }
   ],
   "lastVerified": "2026-07-03",
-  "contentUpdated": "2026-11-26",
+  "contentUpdated": "2026-12-06",
   "keywords": [
     "sisgp scholarship",
     "swedish institute scholarships global professionals",
@@ -315045,11 +315111,85 @@ export const GUIDES: Guide[] = [
   ...USA_WAVE4A_GUIDES_P3,
   ...WAVE6C_INTERNATIONAL_GUIDES,
   ...WAVE6C_INDIA_GUIDES,
+  ...WAVE7C_CITY_HUB_GUIDES,
+  ...WAVE8A_SCHOLARSHIP_GUIDES,
+  ...WAVE10A_SCHOLARSHIP_GUIDES,
+  ...WAVE11A_SCHOLARSHIP_GUIDES,
+  ...WAVE12A_SCHOLARSHIP_GUIDES,
+  ...WAVE13A_SCHOLARSHIP_GUIDES,
+  ...WAVE14A_SCHOLARSHIP_GUIDES,
+  ...WAVE15A_SCHOLARSHIP_GUIDES,
+  ...WAVE16A_SCHOLARSHIP_GUIDES,
+  ...WAVE17A_SCHOLARSHIP_GUIDES,
+  ...WAVE18A_SCHOLARSHIP_GUIDES,
+  ...WAVE19A_SCHOLARSHIP_GUIDES,
+  ...WAVE20A_SCHOLARSHIP_GUIDES,
+  ...WAVE21A_SCHOLARSHIP_GUIDES,
+  ...WAVE22A_SCHOLARSHIP_GUIDES,
+  ...WAVE23A_SCHOLARSHIP_GUIDES,
+  ...WAVE24A_SCHOLARSHIP_GUIDES,
+  ...WAVE25A_SCHOLARSHIP_GUIDES,
+  ...WAVE26A_SCHOLARSHIP_GUIDES,
+  ...WAVE27A_SCHOLARSHIP_GUIDES,
+  ...WAVE28A_SCHOLARSHIP_GUIDES,
+  ...WAVE29A_SCHOLARSHIP_GUIDES,
+  ...WAVE30A_SCHOLARSHIP_GUIDES,
+  ...WAVE31A_SCHOLARSHIP_GUIDES,
+  ...WAVE32A_SCHOLARSHIP_GUIDES,
+  ...WAVE8C_HUB_GUIDES,
+  ...WAVE9C_HUB_GUIDES,
+  ...WAVE10C_HUB_GUIDES,
+  ...WAVE11C_HUB_GUIDES,
+  ...WAVE12C_HUB_GUIDES,
+  ...WAVE13B_HUB_GUIDES,
+  ...WAVE14B_HUB_GUIDES,
+  ...WAVE15B_HUB_GUIDES,
+  ...WAVE16B_HUB_GUIDES,
+  ...WAVE17B_HUB_GUIDES,
+  ...WAVE18B_HUB_GUIDES,
+  ...WAVE19B_HUB_GUIDES,
+  ...WAVE20B_HUB_GUIDES,
+  ...WAVE21B_HUB_GUIDES_BATCH,
+  ...WAVE22B_HUB_GUIDES_BATCH,
+  ...WAVE23B_HUB_GUIDES_BATCH,
+  ...WAVE24B_HUB_GUIDES_BATCH,
+  ...WAVE25B_HUB_GUIDES_BATCH,
+  ...WAVE26B_HUB_GUIDES_BATCH,
+  ...WAVE27B_HUB_GUIDES_BATCH,
+  ...WAVE28B_HUB_GUIDES_BATCH,
+  ...WAVE29B_HUB_GUIDES_BATCH,
+  ...WAVE30B_HUB_GUIDES_BATCH,
+  ...WAVE31B_HUB_GUIDES_BATCH,
+  ...WAVE32B_HUB_GUIDES_BATCH,
   ...GUIDES_EAST_SOUTHEAST_ASIA_P5,
   ...GUIDES_EAST_SOUTHEAST_ASIA_P4,
   ...GUIDES_EAST_SOUTHEAST_ASIA_P3,
   ...GUIDES_EAST_SOUTHEAST_ASIA_P2,...GUIDES_USA_P3, ...GUIDES_RUSSIA_P3, ...GUIDES_ME_P3, ...GUIDES_EUROPE_P3, ...GUIDES_UKIE_P3, ...GUIDES_CANADA_P3, ...GUIDES_ANZ_P3, ...GUIDES_INDIA_P3, ...GUIDES_RUSSIA_P2, ...GUIDES_ME_P2, ...GUIDES_ANZ_P2, ...GUIDES_EUROPE_P2, ...GUIDES_CANADA_P2, ...GUIDES_UKIE_P2, ...GUIDES_USA_P2, ...GUIDES_BASE,
-].map(applyWave5BDifferentiation);
+]
+  .map(applyWave5BDifferentiation)
+  .map(applyWave8CPairedGuideLinks)
+  .map(applyWave16AReverseScholarshipLinks)
+  .map(applyWave17AReverseScholarshipLinks)
+  .map(applyWave18AReverseScholarshipLinks)
+  .map(applyWave18BExistingGuideLinks)
+  .map(applyWave19AReverseScholarshipLinks)
+  .map(applyWave20AReverseScholarshipLinks)
+  .map(applyWave21AReverseScholarshipLinks)
+  .map(applyWave21BExistingGuideLinks)
+  .map(applyWave22AReverseScholarshipLinks)
+  .map(applyWave22BExistingGuideLinks)
+  .map(applyWave23AReverseScholarshipLinks)
+  .map(applyWave24AReverseScholarshipLinks)
+  .map(applyWave25AReverseScholarshipLinks)
+  .map(applyWave25BExistingGuideLinks)
+  .map(applyWave26AReverseScholarshipLinks)
+  .map(applyWave27AReverseScholarshipLinks)
+  .map(applyWave28AReverseScholarshipLinks)
+  .map(applyWave29AReverseScholarshipLinks)
+  .map(applyWave29BExistingGuideLinks)
+  .map(applyWave30AReverseScholarshipLinks)
+  .map(applyWave31AReverseScholarshipLinks)
+  .map(applyWave32AReverseScholarshipLinks);
 
 
 export const getGuideBySlug = (slug: string): Guide | undefined =>

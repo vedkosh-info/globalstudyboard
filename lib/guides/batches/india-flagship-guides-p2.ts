@@ -990,14 +990,14 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
       {
         headingEn: 'Four campuses, one VIT degree — and strict anti-fraud rule',
         bodyEn:
-          'Founded in 1984 and conferred Deemed-to-be-University status under Section 3 of the UGC Act in 2001, Vellore Institute of Technology awards the same university degree across Vellore, Chennai, VIT-AP (Amaravati) and VIT-Bhopal, spanning 70+ undergraduate, 58 postgraduate and 15 integrated programmes.\n\nVIT warns applicants that there is no agent-mediated “direct B.Tech. management quota” — all authentic applications run only on `vit.ac.in`.',
+          'Founded in 1984 and conferred Deemed-to-be-University status under Section 3 of the UGC Act in 2001, Vellore Institute of Technology awards the same university degree across Vellore, Chennai, VIT-AP (Amaravati) and VIT-Bhopal, spanning 70+ undergraduate, 58 postgraduate and 15 integrated programmes.\n\nVIT warns applicants that there is no agent-mediated “direct B.Tech. management quota” — all authentic applications run only on vit.ac.in.',
         sourceUrls: ['https://vit.ac.in/about-vit', 'https://vit.ac.in/admissions/overview'],
       },
       {
         headingEn: 'Undergraduate routes: VITEEE for B.Tech. vs non-VITEEE degrees',
         audience: 'domestic',
         bodyEn:
-          'All domestic four-year B.Tech. applicants must appear for the computer-based VIT Engineering Entrance Examination (VITEEE — testing Class 12 Physics, Chemistry, Mathematics or Biology, English and Aptitude) and participate in phase-wise online rank counselling across fee categories.\n\nBy contrast, VIT’s FAQ confirms that several undergraduate and integrated tracks do not use VITEEE: B.Des. (UCEED/VITDAT), B.Arch. (NATA), five-year Integrated M.Tech./M.Sc., B.Sc. (Hons.) Agriculture, BBA, B.Com. and B.Sc. admit through their own merit/aptitude portals on `vit.ac.in`.',
+          'All domestic four-year B.Tech. applicants must appear for the computer-based VIT Engineering Entrance Examination (VITEEE — testing Class 12 Physics, Chemistry, Mathematics or Biology, English and Aptitude) and participate in phase-wise online rank counselling across fee categories.\n\nBy contrast, VIT’s FAQ confirms that several undergraduate and integrated tracks do not use VITEEE: B.Des. (UCEED/VITDAT), B.Arch. (NATA), five-year Integrated M.Tech./M.Sc., B.Sc. (Hons.) Agriculture, BBA, B.Com. and B.Sc. admit through their own merit/aptitude portals on vit.ac.in.',
         sourceUrls: ['https://vit.ac.in/admissions/overview'],
       },
       {
@@ -1011,7 +1011,7 @@ export const INDIA_FLAGSHIP_GUIDES_P2: Guide[] = [
         headingEn: 'Dedicated Foreign & NRI Admissions portals (no VITEEE required)',
         audience: 'international',
         bodyEn:
-          'Foreign passport holders, OCI/PIO cardholders and Non-Resident Indian (NRI) sponsored applicants apply through VIT’s separate International Admissions portal (`vit.ac.in/admissions/international/overview`) across B.Tech., UG Science & Humanities, PG and Research streams based on qualifying Class 12 (MPC) / degree transcripts without sitting VITEEE. Always verify current fees, AIU equivalence and Indian Student Visa rules on `vit.ac.in` before applying.',
+          'Foreign passport holders, OCI/PIO cardholders and Non-Resident Indian (NRI) sponsored applicants apply through VIT’s separate International Admissions portal (vit.ac.in/admissions/international/overview) across B.Tech., UG Science & Humanities, PG and Research streams based on qualifying Class 12 (MPC) / degree transcripts without sitting VITEEE. Always verify current fees, AIU equivalence and Indian Student Visa rules on vit.ac.in before applying.',
         sourceUrls: ['https://vit.ac.in/admissions/international/overview'],
       },
     ],

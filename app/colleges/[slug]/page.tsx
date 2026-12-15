@@ -756,7 +756,11 @@ export default async function CollegeDetailPage({ params }: Props) {
             {programmeFees.map((fee) => (
               <div key={`${fee.university}-${fee.programme}-${fee.year}-${fee.appliesTo}`} className="text-sm text-stone-800">
                 <p className="m-0 font-semibold text-ink">
-                  {fee.programme} ({fee.year}): {fee.currency} {fee.amount.toLocaleString('en-US')}{' '}
+                  {fee.programme} ({fee.year}): {fee.currency}{' '}
+                  {fee.amount.toLocaleString(
+                    'en-US',
+                    Number.isInteger(fee.amount) ? undefined : { minimumFractionDigits: 2, maximumFractionDigits: 2 }
+                  )}{' '}
                   <span className="font-normal text-stone-600">
                     ({fee.period === 'year' ? 'per year' : fee.period} · {fee.appliesTo})
                   </span>

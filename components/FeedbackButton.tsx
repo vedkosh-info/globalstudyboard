@@ -18,6 +18,7 @@ export default function FeedbackButton({
   className,
   children,
   onNavigate,
+  title,
 }: {
   /**
    * Which tab the dialog opens on. Omit for a generic trigger: the dialog then
@@ -30,12 +31,15 @@ export default function FeedbackButton({
   children: React.ReactNode;
   /** Let the host close itself (menu / dock) when the control is used. */
   onNavigate?: () => void;
+  /** Hover tooltip, for an icon-only trigger. */
+  title?: string;
 }) {
   return (
     <button
       type="button"
       {...{ [FEEDBACK_TRIGGER]: '' }}
       className={className}
+      title={title}
       aria-haspopup="dialog"
       onClick={() => {
         onNavigate?.();

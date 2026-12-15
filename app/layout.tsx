@@ -14,7 +14,6 @@ import { AudienceProvider } from '@/components/AudienceProvider';
 import AudienceAnnouncer from '@/components/AudienceAnnouncer';
 import PageUtilities from '@/components/PageUtilities';
 import FabDock from '@/components/FabDock';
-import RecentPages from '@/components/RecentPages';
 import TesterInviteModal from '@/components/TesterInviteModal';
 import { AuthProvider } from '@/components/auth/AuthProvider';
 import SignInHost from '@/components/auth/SignInHost';
@@ -220,7 +219,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Footer examLabels={FOOTER_EXAM_LABELS} year={COPYRIGHT_YEAR} />
           <RegionAnnouncer />
           <AudienceAnnouncer />
-          <RecentPages />
           <TesterInviteModal />
           {/* Sign-in sheet host: a flat sibling (never inside <header>, which the
               dialogs make inert); loads its chunk on first open only. */}

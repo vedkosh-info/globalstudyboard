@@ -1,4 +1,26 @@
 import type { RegionSlug } from './regions';
+import { WAVE10C_STANDALONE_EXAMS } from './exams/batches/wave10c-standalone-exams';
+import { WAVE12C_STANDALONE_EXAMS } from './exams/batches/wave12c-standalone-exams';
+import { WAVE13C_STANDALONE_EXAMS } from './exams/batches/wave13c-standalone-exams';
+import { WAVE14C_STANDALONE_EXAMS } from './exams/batches/wave14c-standalone-exams';
+import { WAVE15C_STANDALONE_EXAMS } from './exams/batches/wave15c-standalone-exams';
+import { WAVE16C_STANDALONE_EXAMS } from './exams/batches/wave16c-standalone-exams';
+import { WAVE17C_STANDALONE_EXAMS } from './exams/batches/wave17c-standalone-exams';
+import { WAVE18C_STANDALONE_EXAMS } from './exams/batches/wave18c-standalone-exams';
+import { WAVE19C_STANDALONE_EXAMS } from './exams/batches/wave19c-standalone-exams';
+import { WAVE20C_STANDALONE_EXAMS } from './exams/batches/wave20c-standalone-exams';
+import { WAVE21C_STANDALONE_EXAMS } from './exams/batches/wave21c-standalone-exams';
+import { WAVE22C_STANDALONE_EXAMS } from './exams/batches/wave22c-standalone-exams';
+import { WAVE23C_STANDALONE_EXAMS } from './exams/batches/wave23c-standalone-exams';
+import { WAVE24C_STANDALONE_EXAMS } from './exams/batches/wave24c-standalone-exams';
+import { WAVE25C_STANDALONE_EXAMS } from './exams/batches/wave25c-standalone-exams';
+import { WAVE26C_STANDALONE_EXAMS } from './exams/batches/wave26c-standalone-exams';
+import { WAVE27C_STANDALONE_EXAMS } from './exams/batches/wave27c-standalone-exams';
+import { WAVE28C_STANDALONE_EXAMS } from './exams/batches/wave28c-standalone-exams';
+import { WAVE29C_STANDALONE_EXAMS } from './exams/batches/wave29c-standalone-exams';
+import { WAVE30C_STANDALONE_EXAMS } from './exams/batches/wave30c-standalone-exams';
+import { WAVE31C_STANDALONE_EXAMS } from './exams/batches/wave31c-standalone-exams';
+import { WAVE32C_STANDALONE_EXAMS } from './exams/batches/wave32c-standalone-exams';
 
 export type ExamRegion = RegionSlug | 'global';
 
@@ -69,7 +91,7 @@ export interface EntranceExam {
 export const examModified = (e: Pick<EntranceExam, 'lastVerified' | 'contentUpdated'>): string | undefined =>
   e.contentUpdated && (!e.lastVerified || e.contentUpdated > e.lastVerified) ? e.contentUpdated : e.lastVerified;
 
-export const ENTRANCE_EXAMS: EntranceExam[] = [
+const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
   // ─────────────────────────── USA undergraduate ───────────────────────────
   {
     id: 'sat',
@@ -259,7 +281,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     costUsd: 'US$99 per exam in the U.S., U.S. territories, Canada and DoWEA schools; US$129 per exam at schools outside the U.S. (2027 exams; College Board says the cost per exam stays the same in 2026-27). Students with significant financial need may get a US$37 College Board fee reduction per exam. Fees at authorized test centers outside the U.S. vary, and schools may charge more to cover proctoring and administration.',
     descriptionEn:
       'AP Exams are College Board’s assessments in 42 AP subjects, each scored on a 1–5 scale. Many U.S. colleges grant credit, advanced placement or both for scores of 3 and above, and universities outside the U.S. also recognize AP scores. Oxford, Cambridge and Imperial College London, for example, publish AP-based entry requirements. Each college sets its own policy, so check the ones you are applying to. The 2027 AP Exams are held in schools over two weeks in May (3–7 and 10–14 May); some are fully digital in the Bluebook app, others hybrid with handwritten free responses.',
-    collegesAccepting: ['mit', 'harvard', 'stanford', 'caltech', 'princeton', 'yale', 'columbia', 'cornell', 'oxford', 'cambridge', 'imperial'],
+    collegesAccepting: ['mit', 'harvard', 'stanford', 'caltech', 'princeton', 'yale', 'columbia', 'cornell', 'oxford', 'cambridge', 'imperial', 'kapiolani-community-college'],
     sources: [
       // Per-cycle pages: the 2027 fee and exam-date pages — re-check when College Board posts the 2028 figures.
       { label: 'College Board — 2027 AP exam fees (US$99 / US$129; US$37 fee reduction; cost unchanged in 2026-27)', url: 'https://apstudents.collegeboard.org/exam-policies-guidelines/exam-fees' },
@@ -285,7 +307,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'Cornell — does Cornell require AP exam scores?', url: 'https://faq.enrollment.cornell.edu/kb/article/412-does-cornell-university-require-advanced-placement-ap-exam-scores/' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-28',
+    contentUpdated: '2026-12-06',
   },
 
   // ─────────────────────────── USA graduate ───────────────────────────
@@ -307,7 +329,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     costUsd: 'US$249 in most of the world from 1 Aug 2026 (US$231.30 in China; ₹25,522 in India); the final charge includes a 4% online service fee, plus local tax in some countries',
     descriptionEn:
       "ETS says the GRE General Test is accepted at thousands of graduate, business and law schools worldwide; some programs make it optional, so check each program's own admission requirements. It is computer-delivered, at a test centre or at home, and since 22 September 2023 takes about 1 hour 58 minutes. ETS reports scores for five years after the test date.",
-    collegesAccepting: ['mit', 'harvard', 'stanford', 'caltech', 'cornell', 'umich', 'cmu', 'duke', 'georgia-tech', 'kaust'],
+    collegesAccepting: ['mit', 'harvard', 'stanford', 'caltech', 'cornell', 'umich', 'cmu', 'duke', 'georgia-tech', 'kaust', 'turku-university-of-applied-sciences'],
     sources: [
       { label: 'ETS — GRE General Test fees (effective 1 Aug 2026)', url: 'https://www.ets.org/gre/test-takers/general-test/register/fees.html' },
       { label: 'ETS India — GRE General Test fees (INR)', url: 'https://www.in.ets.org/gre/test-takers/general-test/register/fees.html' },
@@ -318,6 +340,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'ETS — GRE home (availability, test-optional programs)', url: 'https://www.ets.org/gre' },
     ],
     lastVerified: '2026-09-29',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'gmat',
@@ -339,7 +362,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     costUsd: 'US$250–US$310 by location and delivery (e.g. USA, India: US$275 test centre / US$300 online); UK £250/£275; Germany, France, Ireland and most other euro-area countries €275/€300 (Croatia and Bulgaria US$285/US$310); local taxes may apply (Sep 2026)',
     descriptionEn:
       'According to GMAC, the GMAT exam is accepted by over 7,700 programs at about 2,400 business schools worldwide. It is taken on computer at a test centre or, in most locations, online, in three 45-minute sections (64 questions in total) answered in any order: Quantitative Reasoning, Verbal Reasoning and Data Insights. Scores are valid for five years and can be reported for up to ten.',
-    collegesAccepting: ['harvard', 'stanford', 'upenn', 'mit', 'columbia', 'uchicago', 'northwestern', 'oxford', 'cambridge', 'bocconi'],
+    collegesAccepting: ['harvard', 'stanford', 'upenn', 'mit', 'columbia', 'uchicago', 'northwestern', 'oxford', 'cambridge', 'bocconi', 'turku-university-of-applied-sciences'],
     sources: [
       { label: 'GMAC — the GMAT exam (programs and schools accepting)', url: 'https://www.mba.com/exams/gmat-exam' },
       { label: 'GMAC — GMAT exam structure', url: 'https://www.mba.com/exams/gmat-exam/about/exam-structure' },
@@ -351,6 +374,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'mba.com — how long are my GMAT scores valid?', url: 'https://support.mba.com/hc/en-us/articles/13894860085531-GMAT-How-Long-Are-My-Scores-Valid' },
     ],
     lastVerified: '2026-09-29',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'mcat',
@@ -496,7 +520,27 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     websiteUrl: 'https://www.ibo.org/programmes/diploma-programme/',
     descriptionEn:
       'The IB Diploma Programme (DP) is a pre-university programme for students aged 16 to 19 at IB-authorized schools. Students take six subjects, at least three and at most four at higher level (HL) and the rest at standard level (SL), plus the DP core: theory of knowledge (TOK), the extended essay and creativity, activity, service (CAS). Each subject is graded 1–7, TOK and the extended essay add up to 3 points, and the diploma needs at least 24 points with the core completed. Most courses end with written exams in the May or November session, alongside coursework; the IB began digital exams in a small number of subjects in 2026. Each university sets its own IB requirements, and the IB notes that a published recognition policy does not guarantee admission.',
-    collegesAccepting: ['oxford', 'cambridge', 'imperial', 'ucl', 'lse', 'harvard', 'mit', 'yale', 'u-toronto', 'mcgill', 'eth-zurich', 'stanford', 'princeton', 'columbia', 'caltech', 'edinburgh', 'st-andrews'],
+    collegesAccepting: [
+      'oxford',
+      'cambridge',
+      'imperial',
+      'ucl',
+      'lse',
+      'harvard',
+      'mit',
+      'yale',
+      'u-toronto',
+      'mcgill',
+      'eth-zurich',
+      'stanford',
+      'princeton',
+      'columbia',
+      'caltech',
+      'edinburgh',
+      'st-andrews',
+      'ritsumeikan-university',
+      'kapiolani-community-college',
+    ],
     sources: [
       { label: 'IB — Diploma Programme (students aged 16 to 19 at authorized schools)', url: 'https://www.ibo.org/programmes/diploma-programme/' },
       { label: 'IB — DP curriculum (six subject groups; 3–4 HL; 150/240 teaching hours; DP core)', url: 'https://www.ibo.org/programmes/diploma-programme/curriculum/' },
@@ -523,7 +567,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'University of St Andrews — standard qualifications accepted (IB)', url: 'https://www.st-andrews.ac.uk/subjects/entry/' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-28',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'ucat',
@@ -652,7 +696,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     costUsd: 'In Germany: €215 (paper-based) or €210 (digital). Elsewhere the price depends on which of three country price groups applies; the test centre or online registration shows it. In China the fee is paid to the NEEA.',
     descriptionEn:
       'TestDaF (Test Deutsch als Fremdsprache) is the German-language test for international applicants to German universities, run by the TestDaF-Institut of g.a.s.t. It has four parts (Reading, Listening, Writing and Speaking). Each part is rated separately at TDN 3, 4 or 5 (levels mapped to CEFR B2–C1), with no overall grade. It is taken on computer or on paper at licensed test centres. The TestDaF-Institut states that all German universities recognize the certificate. Under the German universities’ language-test framework (RO-DT), TDN 4 in all four parts counts as proof of German for unrestricted admission to all degree programmes. Some programmes accept lower levels, so check your course. Other accepted proofs include DSH-2, telc Deutsch C1 Hochschule and Goethe-Zertifikat C2. The certificate does not expire, though some universities accept only recent proof.',
-    collegesAccepting: ['tu-munich', 'lmu-munich', 'heidelberg', 'charite-berlin', 'university-of-innsbruck'],
+    collegesAccepting: ['tu-munich', 'lmu-munich', 'heidelberg', 'charite-berlin', 'university-of-innsbruck', 'graz-university-of-technology'],
     sources: [
       // testdaf.de/en answered HTTP 500 on 30 Sep 2026, so the German pages are cited. The g.a.s.t. schedule lists the 2027 dates — re-check it each year.
       { label: 'TestDaF (g.a.s.t. / TestDaF-Institut) — official site', url: 'https://www.testdaf.de/de/' },
@@ -672,7 +716,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'Heidelberg University — language requirements for international students (TestDaF TDN 4; DSH-2; Goethe C2)', url: 'https://www.uni-heidelberg.de/en/study/advisory-services/learning-languages/language-requirements-for-international-students' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-12-02',
+    contentUpdated: '2026-12-06',
   },
 
   // ─────────────────────────── Global English tests ───────────────────────────
@@ -699,7 +743,33 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     costUsd: 'IELTS Academic and General Training: set by country and centre, e.g. USA USD 325–330 from 1 Oct 2026 (USD 285 before), India INR 19,000 and most Australian centres AUD 490 (2026), UK GBP 235 (Bristol); IELTS for UKVI is priced separately (e.g. India INR 19,250)',
     descriptionEn:
       'IELTS Academic is accepted for university admission in the UK, Australia, Canada, New Zealand, the USA and Europe; each university sets its own English-language requirement and minimum band score, so check its official admissions page. At a test centre it is taken on computer — the paper-based test is being withdrawn from mid-2026, with timing varying by market — and some countries offer a handwritten Writing on Paper option. In some countries IELTS Academic can also be taken as IELTS Online, at home with remote proctoring; each university decides whether to accept an online result, and IELTS Online is not accepted for immigration purposes. The IELTS partners recommend that institutions accept a result for a maximum of two years.',
-    collegesAccepting: ['oxford', 'cambridge', 'imperial', 'u-toronto', 'mcgill', 'u-melbourne', 'eth-zurich', 'tu-delft', 'uc-berkeley', 'ucla', 'uc-davis', 'uc-santa-barbara', 'uc-santa-cruz', 'uc-riverside', 'uc-merced', 'san-diego-state-university', 'cal-state-long-beach', 'cal-poly-san-luis-obispo'],
+    collegesAccepting: [
+      'oxford',
+      'cambridge',
+      'imperial',
+      'u-toronto',
+      'mcgill',
+      'u-melbourne',
+      'eth-zurich',
+      'tu-delft',
+      'uc-berkeley',
+      'ucla',
+      'uc-davis',
+      'uc-santa-barbara',
+      'uc-santa-cruz',
+      'uc-riverside',
+      'uc-merced',
+      'san-diego-state-university',
+      'cal-state-long-beach',
+      'cal-poly-san-luis-obispo',
+      'abo-akademi-university',
+      'turku-university-of-applied-sciences',
+      'graz-university-of-technology',
+      'royal-roads-university',
+      'astana-it-university',
+      'ritsumeikan-university',
+      'kapiolani-community-college',
+    ],
     sources: [
       { label: 'IELTS — Academic test format', url: 'https://ielts.org/take-a-test/test-types/ielts-academic-test' },
       { label: 'IELTS — verifying IELTS results (validity period)', url: 'https://ielts.org/organisations/ielts-for-organisations/verifying-ielts-results' },
@@ -724,7 +794,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     lastVerified: '2026-09-29',
     // uc-berkeley and ucla added to collegesAccepting on 30 Sep 2026 from the UC
     // Admissions source above; the rest of the record was not re-checked (§5).
-    contentUpdated: '2026-11-25',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'toefl',
@@ -743,7 +813,32 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     costUsd: 'US$170–US$475 by test location (e.g. USA US$270, UK US$260, Canada US$249, India US$173), as listed on ets.org in September 2026, during the 2026–27 testing year; local taxes may be added in some locations',
     descriptionEn:
       'ETS says TOEFL iBT scores are accepted by more than 13,500 universities and other institutions in over 160 countries, including every university in the United States, Canada, the UK, Australia, New Zealand and Ireland. It is taken on computer at a test centre or as the TOEFL iBT Home Edition, the same test at home with a live human proctor. Check availability for your location on ets.org. Each university sets its own score requirement. ETS notes that a school which asked for 100 on the old 0–120 scale may now ask for 5 on the 1–6 scale. One that asked for 80 may ask for 4. Scores are valid for two years from the test date.',
-    collegesAccepting: ['mit', 'harvard', 'stanford', 'u-toronto', 'mcgill', 'oxford', 'eth-zurich', 'uc-berkeley', 'ucla', 'uc-davis', 'uc-santa-barbara', 'uc-santa-cruz', 'uc-riverside', 'uc-merced', 'san-diego-state-university', 'cal-state-long-beach', 'cal-poly-san-luis-obispo'],
+    collegesAccepting: [
+      'mit',
+      'harvard',
+      'stanford',
+      'u-toronto',
+      'mcgill',
+      'oxford',
+      'eth-zurich',
+      'uc-berkeley',
+      'ucla',
+      'uc-davis',
+      'uc-santa-barbara',
+      'uc-santa-cruz',
+      'uc-riverside',
+      'uc-merced',
+      'san-diego-state-university',
+      'cal-state-long-beach',
+      'cal-poly-san-luis-obispo',
+      'abo-akademi-university',
+      'turku-university-of-applied-sciences',
+      'graz-university-of-technology',
+      'royal-roads-university',
+      'astana-it-university',
+      'ritsumeikan-university',
+      'kapiolani-community-college',
+    ],
     sources: [
       { label: 'ETS — TOEFL iBT test content', url: 'https://www.ets.org/toefl/test-takers/ibt/about/content.html' },
       { label: 'ETS — TOEFL iBT score scale update (Jan 2026)', url: 'https://www.ets.org/toefl/institutions/ibt/score-scale-update.html' },
@@ -757,7 +852,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     lastVerified: '2026-09-29',
     // uc-berkeley and ucla added to collegesAccepting on 30 Sep 2026 from the UC
     // Admissions source above; the rest of the record was not re-checked (§5).
-    contentUpdated: '2026-11-26',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'duolingo',
@@ -784,7 +879,26 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     // for undergraduate admission only — the description says so; cmu's graduate CS
     // programmes treat it as supplementary. uc-berkeley and ucla: UC Admissions'
     // first-year (undergraduate) English-proficiency page lists it (30 Sep 2026).
-    collegesAccepting: ['nyu', 'cmu', 'georgia-tech', 'u-toronto', 'ubc', 'uc-berkeley', 'ucla', 'uc-davis', 'uc-santa-barbara', 'uc-santa-cruz', 'uc-riverside', 'uc-merced', 'san-diego-state-university', 'cal-state-long-beach', 'cal-poly-san-luis-obispo'],
+    collegesAccepting: [
+      'nyu',
+      'cmu',
+      'georgia-tech',
+      'u-toronto',
+      'ubc',
+      'uc-berkeley',
+      'ucla',
+      'uc-davis',
+      'uc-santa-barbara',
+      'uc-santa-cruz',
+      'uc-riverside',
+      'uc-merced',
+      'san-diego-state-university',
+      'cal-state-long-beach',
+      'cal-poly-san-luis-obispo',
+      'royal-roads-university',
+      'ritsumeikan-university',
+      'kapiolani-community-college',
+    ],
     sources: [
       { label: 'Duolingo English Test — Understand scoring', url: 'https://englishtest.duolingo.com/scores' },
       { label: 'Duolingo English Test — Test takers', url: 'https://englishtest.duolingo.com/test_takers' },
@@ -806,7 +920,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     lastVerified: '2026-09-29',
     // uc-berkeley and ucla added to collegesAccepting on 30 Sep 2026 from the UC
     // Admissions source above; the rest of the record was not re-checked (§5).
-    contentUpdated: '2026-11-26',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'pte',
@@ -828,7 +942,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     costUsd: 'Set by country, e.g. USA US$265, UK £230, Canada CA$360, Australia AU$499, India ₹18,900, Germany €270 (Pearson list prices, Sep 2026)',
     descriptionEn:
       "A computer-based English test taken only at an authorised PTE test centre — it cannot be taken at home — with results typically within two business days (sometimes up to five). According to Pearson, it is accepted by 4,000+ universities and colleges worldwide. These include virtually all universities in Australia, Canada, New Zealand and the UK, and widely across the US. It is also accepted by Australia's Department of Home Affairs and Immigration New Zealand for visas that require an English test. For UK visas for study below degree level, or at places that are not Higher Education Institutions, Pearson points to the separate PTE Academic UKVI. Each university and visa authority sets its own minimum score. The Score Report is valid for two years from the test date.",
-    collegesAccepting: ['u-melbourne', 'u-sydney', 'unsw', 'imperial', 'manchester'],
+    collegesAccepting: ['u-melbourne', 'u-sydney', 'unsw', 'imperial', 'manchester', 'abo-akademi-university', 'turku-university-of-applied-sciences', 'graz-university-of-technology', 'royal-roads-university', 'ritsumeikan-university'],
     sources: [
       { label: 'Pearson — PTE Academic', url: 'https://www.pearsonpte.com/pte-academic' },
       { label: 'Pearson PTE — help centre, scoring', url: 'https://www.pearsonpte.com/help-center/scoring/' },
@@ -840,7 +954,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'GOV.UK — Student visa: knowledge of English', url: 'https://www.gov.uk/student-visa/knowledge-of-english' },
     ],
     lastVerified: '2026-09-29',
-    contentUpdated: '2026-11-26',
+    contentUpdated: '2026-12-06',
   },
 
   // ─────────────────────────── India ───────────────────────────
@@ -1138,6 +1252,8 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'daiict-gandhinagar',
       'iiser-bhopal',
       'iit-bhubaneswar',
+      'cept-university',
+      'andhra-university',
     ],
     sources: [
       // Per-cycle: the organising IIT and its site change each cycle — re-check the site, brochure, fee and dates for GATE 2028.
@@ -1148,7 +1264,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'GATE 2027 — important dates', url: 'https://gate2027.iitm.ac.in/important_dates' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'cuet-ug',
@@ -1812,6 +1928,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'isi-kolkata',
       'cmi-chennai',
       'iiser-bhopal',
+      'andhra-university',
     ],
     sources: [
       // Per-cycle document: the December 2026 bulletin replaces it.
@@ -1820,7 +1937,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'NTA — press release: declaration of UGC-NET June 2026 results (28 Aug 2026)', url: 'https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/08/20260828605740344.pdf' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'csir-net',
@@ -3041,12 +3158,14 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'purdue-university',
       'umass-boston',
       'cal-state-los-angeles',
+      'kapiolani-community-college',
     ],
     sources: [
       { label: 'College Board — CLEP Exam Topics & US$97 Per-Exam Fee', url: 'https://clep.collegeboard.org/clep-exams' },
       { label: 'College Board — Send CLEP Scores and Transcripts (10-Year / 20-Year Retention)', url: 'https://clep.collegeboard.org/scores/send-scores-transcripts' },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'praxis',
@@ -3904,12 +4023,14 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'astana-medical-university',
       'semey-medical-university',
       'sdu-university',
+      'eurasian-national-university',
     ],
     sources: [
       { label: 'National Testing Center (NTC) Kazakhstan — Unified National Testing (UNT / ЕНТ) Overview & Validity', url: 'https://testcenter.kz/?page_id=14510&lang=en' },
       { label: 'Ministry of Science and Higher Education of the Republic of Kazakhstan', url: 'https://www.gov.kz/org/sci?lang=en' },
     ],
     lastVerified: '2026-12-01',
+    contentUpdated: '2026-12-06',
   },
   // ── Wave 3C standalone entrance, language & licensure exams — verified 2 Dec 2026 ──
   {
@@ -4290,6 +4411,11 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'wageningen-university',
       'copenhagen-business-school',
       'pompeu-fabra-university',
+      'abo-akademi-university',
+      'turku-university-of-applied-sciences',
+      'graz-university-of-technology',
+      'ritsumeikan-university',
+      'kapiolani-community-college',
     ],
     sources: [
       { label: 'Cambridge English — C1 Advanced Overview', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/' },
@@ -4298,6 +4424,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'Cambridge English — Accept and Verify Exams (Institutional Recognition)', url: 'https://www.cambridgeenglish.org/educators-organisations/accept-verify-exams/' },
     ],
     lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'oet',
@@ -4371,6 +4498,8 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'medical-university-of-warsaw',
       'sgh-warsaw-school-of-economics',
       'agh-university-of-krakow',
+      'kyoto-institute-of-technology',
+      'kapiolani-community-college',
     ],
     sources: [
       { label: 'ETS — About the TOEIC Listening and Reading Test (200 Items & 45/75-Minute Sections)', url: 'https://www.ets.org/toeic/about/listening-reading.html' },
@@ -4379,7 +4508,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'ETS — TOEIC Score Reports (Public vs Institutional Sessions)', url: 'https://www.ets.org/toeic/resources/scores.html' },
     ],
     lastVerified: '2026-12-02',
-    contentUpdated: '2026-12-04',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'pce-unedasiss',
@@ -4443,6 +4572,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'university-of-bonn',
       'eth-zurich',
       'university-of-zurich',
+      'graz-university-of-technology',
     ],
     sources: [
       { label: 'ÖSD — Overview of All CEFR A1–C2 Examinations', url: 'https://osd.at/en/osd-exams/' },
@@ -4451,6 +4581,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'ÖSD — Frequently Asked Questions (Q18: Unlimited Certificate Validity)', url: 'https://osd.at/en/faq-en/' },
     ],
     lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'csat-suneung',
@@ -4747,6 +4878,8 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'astana-medical-university',
       'semey-medical-university',
       'sdu-university',
+      'eurasian-national-university',
+      'astana-it-university',
     ],
     sources: [
       { label: 'NTC Kazakhstan — Comprehensive Testing (CT / КТ) Overview, July–August & November–December Windows', url: 'https://testcenter.kz/?page_id=16374&lang=ru' },
@@ -4755,6 +4888,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'NTC Kazakhstan — CT Electronic Certificate Validity (1 December / 1 March)', url: 'https://testcenter.kz/?page_id=16403&lang=ru' },
     ],
     lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'ncea-ue',
@@ -4882,11 +5016,13 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'university-of-turku',
       'hanken-school-of-economics',
       'arcada-university-of-applied-sciences',
+      'abo-akademi-university',
     ],
     sources: [
       { label: 'Finnish National Agency for Education (EDUFI) — National Certificates of Language Proficiency (YKI)', url: 'https://www.oph.fi/en/national-certificates-language-proficiency-yki' },
     ],
     lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'tef-etudes',
@@ -5023,12 +5159,14 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'university-of-freiburg',
       'university-of-bonn',
       'sciences-po',
+      'graz-university-of-technology',
     ],
     sources: [
       { label: 'Technical University of Munich (TUM) — Recognized German Language Certificates (DSH-2, DSH-1 & KMK Certificate Validity)', url: 'https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates' },
       { label: 'Sciences Po — Graduate Language Requirements (Lifetime Validity of DSH Certificates)', url: 'https://www.sciencespo.fr/admissions/en/graduate/language-requirements/' },
     ],
     lastVerified: '2026-12-04',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'enem',
@@ -5177,6 +5315,9 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'western-norway-university-of-applied-sciences',
       'yoobee-colleges',
       'washington-state-university',
+      'turku-university-of-applied-sciences',
+      'ritsumeikan-university',
+      'kapiolani-community-college',
     ],
     sources: [
       { label: 'Cambridge English — B2 First & B2 First for Schools Overview (CEFR B2, 160–179 Scale & ~3.5-Hour Length)', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/' },
@@ -5184,6 +5325,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'Cambridge English — Results for Qualifications (160–190 Grade A–C Scale & Non-Expiring Certificates)', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/results/' },
     ],
     lastVerified: '2026-12-04',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'cambridge-c2-proficiency',
@@ -5218,6 +5360,10 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       'cquniversity-australia',
       'yoobee-colleges',
       'washington-state-university',
+      'abo-akademi-university',
+      'turku-university-of-applied-sciences',
+      'graz-university-of-technology',
+      'ritsumeikan-university',
     ],
     sources: [
       { label: 'Cambridge English — C2 Proficiency Overview (CEFR C2, 200–230 Scale & ~4-Hour Length)', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/' },
@@ -5225,6 +5371,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'Cambridge English — Results for Qualifications (200–230 Grade A–C Scale & Non-Expiring Certificates)', url: 'https://www.cambridgeenglish.org/exams-and-tests/qualifications/results/' },
     ],
     lastVerified: '2026-12-04',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'ged',
@@ -5288,7 +5435,938 @@ export const ENTRANCE_EXAMS: EntranceExam[] = [
     ],
     lastVerified: '2026-12-04',
   },
+  ...WAVE10C_STANDALONE_EXAMS,
+  ...WAVE12C_STANDALONE_EXAMS,
+  ...WAVE13C_STANDALONE_EXAMS,
+  ...WAVE14C_STANDALONE_EXAMS,
+  ...WAVE15C_STANDALONE_EXAMS,
+  ...WAVE16C_STANDALONE_EXAMS,
+  ...WAVE17C_STANDALONE_EXAMS,
+  ...WAVE18C_STANDALONE_EXAMS,
+  ...WAVE19C_STANDALONE_EXAMS,
+  ...WAVE20C_STANDALONE_EXAMS,
+  ...WAVE21C_STANDALONE_EXAMS,
+  ...WAVE22C_STANDALONE_EXAMS,
+  ...WAVE23C_STANDALONE_EXAMS,
+  ...WAVE24C_STANDALONE_EXAMS,
+  ...WAVE25C_STANDALONE_EXAMS,
+  ...WAVE26C_STANDALONE_EXAMS,
+  ...WAVE27C_STANDALONE_EXAMS,
+  ...WAVE28C_STANDALONE_EXAMS,
+  ...WAVE29C_STANDALONE_EXAMS,
+  ...WAVE30C_STANDALONE_EXAMS,
+  ...WAVE31C_STANDALONE_EXAMS,
+  ...WAVE32C_STANDALONE_EXAMS,
 ];
+
+const WAVE8C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  hkdse: ['education-university-of-hong-kong'],
+  'international-baccalaureate': [
+    'education-university-of-hong-kong',
+    'fudan-university',
+    'robert-gordon-university',
+    'university-of-brighton',
+    'bimm-university',
+  ],
+  ielts: [
+    'education-university-of-hong-kong',
+    'kobe-university',
+    'kanazawa-university',
+    'okayama-university',
+    'tokyo-metropolitan-university',
+    'hitotsubashi-university',
+    'kyung-hee-university',
+    'chung-ang-university',
+    'sejong-university',
+    'konkuk-university',
+    'hongik-university',
+    'kyungpook-national-university',
+    'ajou-university',
+    'national-taiwan-university-of-science-and-technology',
+    'national-sun-yat-sen-university',
+    'national-chung-hsing-university',
+    'fudan-university',
+    'sun-yat-sen-university',
+    'medical-university-of-innsbruck',
+    'mci-the-entrepreneurial-school',
+    'hogent-university-of-applied-sciences-and-arts',
+    'artevelde-university-of-applied-sciences',
+    'robert-gordon-university',
+    'north-east-scotland-college',
+    'university-of-brighton',
+    'bimm-university',
+    'ipu-new-zealand',
+    'university-of-nebraska-medical-center',
+    'new-brunswick-community-college',
+    'city-university-ajman',
+  ],
+  toefl: [
+    'education-university-of-hong-kong',
+    'kobe-university',
+    'kanazawa-university',
+    'okayama-university',
+    'tokyo-metropolitan-university',
+    'hitotsubashi-university',
+    'kyung-hee-university',
+    'chung-ang-university',
+    'sejong-university',
+    'konkuk-university',
+    'hongik-university',
+    'kyungpook-national-university',
+    'ajou-university',
+    'national-taiwan-university-of-science-and-technology',
+    'national-sun-yat-sen-university',
+    'national-chung-hsing-university',
+    'fudan-university',
+    'sun-yat-sen-university',
+    'medical-university-of-innsbruck',
+    'mci-the-entrepreneurial-school',
+    'hogent-university-of-applied-sciences-and-arts',
+    'artevelde-university-of-applied-sciences',
+    'robert-gordon-university',
+    'university-of-brighton',
+    'bimm-university',
+    'ipu-new-zealand',
+    'university-of-nebraska-medical-center',
+    'new-brunswick-community-college',
+    'city-university-ajman',
+  ],
+  eju: [
+    'kobe-university',
+    'kanazawa-university',
+    'okayama-university',
+    'tokyo-metropolitan-university',
+    'hitotsubashi-university',
+  ],
+  jlpt: [
+    'kobe-university',
+    'kanazawa-university',
+    'okayama-university',
+    'tokyo-metropolitan-university',
+    'hitotsubashi-university',
+  ],
+  gmat: [
+    'kobe-university',
+    'hitotsubashi-university',
+    'national-sun-yat-sen-university',
+    'iim-shillong',
+  ],
+  gre: [
+    'hitotsubashi-university',
+    'university-of-nebraska-medical-center',
+    'iim-shillong',
+  ],
+  'csat-suneung': [
+    'kyung-hee-university',
+    'chung-ang-university',
+    'sejong-university',
+    'konkuk-university',
+    'hongik-university',
+    'kyungpook-national-university',
+    'ajou-university',
+  ],
+  topik: [
+    'kyung-hee-university',
+    'chung-ang-university',
+    'sejong-university',
+    'konkuk-university',
+    'hongik-university',
+    'kyungpook-national-university',
+    'ajou-university',
+  ],
+  'pte-academic': [
+    'sejong-university',
+    'konkuk-university',
+    'kyungpook-national-university',
+    'robert-gordon-university',
+    'university-of-brighton',
+    'bimm-university',
+    'ipu-new-zealand',
+    'new-brunswick-community-college',
+  ],
+  'duolingo-english-test': ['sejong-university', 'new-brunswick-community-college'],
+  tocfl: [
+    'national-taiwan-university-of-science-and-technology',
+    'national-sun-yat-sen-university',
+    'national-chung-hsing-university',
+  ],
+  toeic: [
+    'national-taiwan-university-of-science-and-technology',
+    'national-sun-yat-sen-university',
+    'national-chung-hsing-university',
+  ],
+  hsk: ['fudan-university', 'sun-yat-sen-university'],
+  osd: ['medical-university-of-innsbruck', 'mci-the-entrepreneurial-school'],
+  testdaf: ['medical-university-of-innsbruck', 'mci-the-entrepreneurial-school'],
+  dsh: ['medical-university-of-innsbruck'],
+  'cambridge-c1-advanced': [
+    'medical-university-of-innsbruck',
+    'mci-the-entrepreneurial-school',
+    'hogent-university-of-applied-sciences-and-arts',
+    'artevelde-university-of-applied-sciences',
+  ],
+  'cambridge-b2-first': [
+    'hogent-university-of-applied-sciences-and-arts',
+    'artevelde-university-of-applied-sciences',
+  ],
+  'scottish-highers': [
+    'robert-gordon-university',
+    'north-east-scotland-college',
+    'university-of-brighton',
+  ],
+  'a-levels': [
+    'robert-gordon-university',
+    'north-east-scotland-college',
+    'university-of-brighton',
+    'bimm-university',
+  ],
+  ucat: ['university-of-brighton'],
+  'ncea-ue': ['ipu-new-zealand'],
+  mcat: ['university-of-nebraska-medical-center'],
+  dat: ['university-of-nebraska-medical-center'],
+  cael: ['new-brunswick-community-college'],
+  emsat: ['city-university-ajman'],
+  cat: ['iim-shillong', 'nfsu-gandhinagar'],
+  ipmat: ['iim-shillong'],
+  gate: ['iim-shillong', 'nfsu-gandhinagar'],
+  'ugc-net': ['iim-shillong'],
+  'jee-main': ['nfsu-gandhinagar'],
+  clat: ['nfsu-gandhinagar'],
+  'cuet-ug': ['nfsu-gandhinagar'],
+  'cuet-pg': ['nfsu-gandhinagar'],
+};
+
+const WAVE9C_EXAM_ACCEPTING: Record<string, readonly string[]> = {
+  'a-levels': [
+    'the-sheffield-college',
+    'newcastle-college',
+    'cambridge-school-of-visual-and-performing-arts',
+  ],
+  'international-baccalaureate': ['cambridge-school-of-visual-and-performing-arts'],
+  'irish-leaving-certificate': ['galway-business-school'],
+  ielts: [
+    'bristol-old-vic-theatre-school',
+    'newcastle-college',
+    'cambridge-school-of-visual-and-performing-arts',
+    'galway-business-school',
+    'academy-canada',
+  ],
+  toefl: [
+    'newcastle-college',
+    'cambridge-school-of-visual-and-performing-arts',
+    'galway-business-school',
+    'academy-canada',
+  ],
+  'pte-academic': [
+    'newcastle-college',
+    'cambridge-school-of-visual-and-performing-arts',
+    'galway-business-school',
+  ],
+  'duolingo-english-test': ['galway-business-school'],
+  toeic: ['galway-business-school'],
+  'cambridge-b2-first': [
+    'newcastle-college',
+    'cambridge-school-of-visual-and-performing-arts',
+  ],
+  'cambridge-c1-advanced': [
+    'newcastle-college',
+    'cambridge-school-of-visual-and-performing-arts',
+  ],
+  cael: ['academy-canada'],
+  'cuet-ug': ['university-of-allahabad', 'devi-ahilya-vishwavidyalaya'],
+  'cuet-pg': ['devi-ahilya-vishwavidyalaya'],
+  gate: ['government-engineering-college-kozhikode'],
+  'ugc-net': ['devi-ahilya-vishwavidyalaya', 'university-of-allahabad'],
+  'csir-net': ['devi-ahilya-vishwavidyalaya', 'university-of-allahabad'],
+  keam: ['government-engineering-college-kozhikode'],
+};
+
+const WAVE10C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  sat: ['rochester-institute-of-technology'],
+  act: ['rochester-institute-of-technology'],
+  gre: ['rochester-institute-of-technology'],
+  accuplacer: ['monroe-community-college'],
+  'a-levels': ['euro-university-of-bahrain'],
+  'international-baccalaureate': ['euro-university-of-bahrain', 'southern-cross-university'],
+  ielts: [
+    'rochester-institute-of-technology',
+    'monroe-community-college',
+    'rotterdam-university-of-applied-sciences',
+    'codarts-rotterdam',
+    'hu-university-of-applied-sciences-utrecht',
+    'hku-university-of-the-arts-utrecht',
+    'national-kaohsiung-university-of-science-and-technology',
+    'national-university-of-kaohsiung',
+    'samarkand-state-university',
+    'samarkand-institute-of-economics-and-service',
+    'arabian-gulf-university',
+    'euro-university-of-bahrain',
+  ],
+  toefl: [
+    'rochester-institute-of-technology',
+    'monroe-community-college',
+    'rotterdam-university-of-applied-sciences',
+    'codarts-rotterdam',
+    'hu-university-of-applied-sciences-utrecht',
+    'hku-university-of-the-arts-utrecht',
+    'national-kaohsiung-university-of-science-and-technology',
+    'national-university-of-kaohsiung',
+    'samarkand-state-university',
+    'samarkand-institute-of-economics-and-service',
+    'arabian-gulf-university',
+    'euro-university-of-bahrain',
+  ],
+  'pte-academic': [
+    'rochester-institute-of-technology',
+    'euro-university-of-bahrain',
+  ],
+  'duolingo-english-test': [
+    'rochester-institute-of-technology',
+    'euro-university-of-bahrain',
+  ],
+  'cambridge-c1-advanced': [
+    'rotterdam-university-of-applied-sciences',
+    'hu-university-of-applied-sciences-utrecht',
+    'euro-university-of-bahrain',
+  ],
+  tocfl: [
+    'national-kaohsiung-university-of-science-and-technology',
+    'national-university-of-kaohsiung',
+  ],
+  toeic: [
+    'national-kaohsiung-university-of-science-and-technology',
+    'national-university-of-kaohsiung',
+  ],
+};
+
+const WAVE11C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  'international-baccalaureate': [
+    'university-of-basel',
+    'universite-libre-de-bruxelles',
+    'rak-medical-and-health-sciences-university',
+    'university-of-stirling-ras-al-khaimah',
+    'osaka-seikei-university',
+  ],
+  tisus: ['royal-danish-academy'],
+  'a-levels': ['ruskin-college'],
+  'btec-nationals': ['ruskin-college'],
+  emsat: ['rak-medical-and-health-sciences-university'],
+  ielts: [
+    'rak-medical-and-health-sciences-university',
+    'university-of-stirling-ras-al-khaimah',
+    'st-lawrence-college',
+  ],
+  toefl: [
+    'rak-medical-and-health-sciences-university',
+    'university-of-stirling-ras-al-khaimah',
+    'st-lawrence-college',
+  ],
+  sat: [
+    'rak-medical-and-health-sciences-university',
+    'university-of-stirling-ras-al-khaimah',
+  ],
+  'pte-academic': [
+    'university-of-stirling-ras-al-khaimah',
+    'st-lawrence-college',
+  ],
+  'cambridge-c1-advanced': ['university-of-stirling-ras-al-khaimah'],
+  cael: ['st-lawrence-college'],
+  'duolingo-english-test': ['st-lawrence-college'],
+  eju: ['osaka-university-of-economics', 'osaka-seikei-university'],
+  jlpt: ['osaka-seikei-university'],
+  clat: ['icfai-university-sikkim'],
+  mat: ['icfai-university-sikkim'],
+};
+
+const WAVE12C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  'a-levels': ['arden-university'],
+  'btec-nationals': ['arden-university'],
+  ielts: [
+    'arden-university',
+    'cambrian-college',
+    'college-boreal',
+    'buffalo-state-university',
+    'suny-erie-community-college',
+    'geneva-graduate-institute',
+    'hes-so-geneve',
+    'chung-hua-university',
+    'knrtu-kai',
+  ],
+  toefl: [
+    'arden-university',
+    'cambrian-college',
+    'buffalo-state-university',
+    'suny-erie-community-college',
+    'geneva-graduate-institute',
+    'chung-hua-university',
+    'knrtu-kai',
+  ],
+  'pte-academic': ['cambrian-college'],
+  'duolingo-english-test': ['cambrian-college', 'buffalo-state-university'],
+  'tef-canada': ['college-boreal'],
+  'delf-dalf': ['college-boreal', 'hes-so-geneve'],
+  sat: ['buffalo-state-university'],
+  act: ['buffalo-state-university'],
+  ged: ['suny-erie-community-college'],
+  accuplacer: ['suny-erie-community-college'],
+  'cambridge-c1-advanced': ['geneva-graduate-institute'],
+  'cambridge-c2-proficiency': ['geneva-graduate-institute'],
+  'international-baccalaureate': ['hes-so-geneve'],
+  'ncea-ue': ['te-wananga-o-aotearoa'],
+  tocfl: ['chung-hua-university'],
+  toeic: ['chung-hua-university'],
+  torfl: ['knrtu-kai', 'kazan-state-medical-university'],
+  'jee-advanced': ['iist-thiruvananthapuram'],
+  gate: ['iist-thiruvananthapuram'],
+  'ugc-net': ['iist-thiruvananthapuram', 'university-of-kerala'],
+  'csir-net': ['iist-thiruvananthapuram', 'university-of-kerala'],
+  jest: ['iist-thiruvananthapuram'],
+  keam: ['university-of-kerala'],
+  cat: ['university-of-kerala', 'cusat-kochi'],
+  cmat: ['university-of-kerala', 'cusat-kochi'],
+};
+
+const WAVE13B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  'a-levels': ['bath-spa-university', 'bath-college'],
+  'btec-nationals': ['bath-spa-university', 'bath-college'],
+  'international-baccalaureate': [
+    'bath-spa-university',
+    'university-of-lausanne',
+    'ehl-hospitality-business-school',
+    'fraser-international-college',
+    'griffith-college-australia',
+  ],
+  ielts: [
+    'bath-spa-university',
+    'bath-college',
+    'university-of-lausanne',
+    'ehl-hospitality-business-school',
+    'fraser-international-college',
+    'perimeter-institute',
+    'minneapolis-college',
+    'dunwoody-college-of-technology',
+    'griffith-college-australia',
+    'envirotech-education',
+    'chungnam-national-university',
+    'hanbat-national-university',
+  ],
+  toefl: [
+    'bath-spa-university',
+    'university-of-lausanne',
+    'ehl-hospitality-business-school',
+    'fraser-international-college',
+    'perimeter-institute',
+    'minneapolis-college',
+    'dunwoody-college-of-technology',
+    'griffith-college-australia',
+    'chungnam-national-university',
+    'hanbat-national-university',
+  ],
+  'pte-academic': [
+    'bath-spa-university',
+    'fraser-international-college',
+    'griffith-college-australia',
+  ],
+  'duolingo-english-test': ['fraser-international-college'],
+  'delf-dalf': ['university-of-lausanne', 'ehl-hospitality-business-school'],
+  'tef-etudes': ['university-of-lausanne'],
+  'cambridge-c1-advanced': ['ehl-hospitality-business-school'],
+  gmat: [
+    'ehl-hospitality-business-school',
+    'iihmr-university-jaipur',
+    'manipal-university-jaipur',
+  ],
+  gre: ['perimeter-institute'],
+  ged: ['minneapolis-college', 'dunwoody-college-of-technology'],
+  accuplacer: ['minneapolis-college'],
+  act: ['minneapolis-college', 'dunwoody-college-of-technology'],
+  sat: ['minneapolis-college', 'dunwoody-college-of-technology'],
+  atar: ['griffith-college-australia'],
+  'csat-suneung': ['chungnam-national-university', 'hanbat-national-university'],
+  topik: ['chungnam-national-university', 'hanbat-national-university'],
+  torfl: ['nnstu-alekseev', 'minin-university'],
+  cat: ['iihmr-university-jaipur', 'manipal-university-jaipur'],
+  xat: ['iihmr-university-jaipur', 'manipal-university-jaipur'],
+  cmat: ['iihmr-university-jaipur', 'manipal-university-jaipur'],
+  mat: ['iihmr-university-jaipur', 'manipal-university-jaipur'],
+  'ugc-net': ['iihmr-university-jaipur', 'manipal-university-jaipur'],
+  'manipal-met': ['manipal-university-jaipur'],
+  'jee-main': ['manipal-university-jaipur'],
+  nata: ['manipal-university-jaipur'],
+  clat: ['manipal-university-jaipur'],
+  gate: ['manipal-university-jaipur'],
+  'cuet-ug': ['manipal-university-jaipur'],
+};
+
+const WAVE13C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  'btec-nationals': ['university-of-brighton'],
+  'cambridge-c1-advanced': ['university-of-saskatchewan', 'sait'],
+};
+
+const WAVE14B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  'irish-leaving-certificate': ['griffith-college-cork'],
+  ielts: [
+    'fontys-university-of-applied-sciences',
+    'columbus-state-community-college',
+    'franklin-university',
+  ],
+  toefl: [
+    'oiart-london',
+    'fontys-university-of-applied-sciences',
+    'columbus-state-community-college',
+    'franklin-university',
+  ],
+  toeic: ['fontys-university-of-applied-sciences'],
+  'pte-academic': [
+    'oiart-london',
+    'fontys-university-of-applied-sciences',
+    'franklin-university',
+  ],
+  'duolingo-english-test': ['franklin-university'],
+  accuplacer: ['franklin-university'],
+  'cambridge-c1-advanced': [
+    'oiart-london',
+    'fontys-university-of-applied-sciences',
+    'franklin-university',
+  ],
+  act: ['columbus-state-community-college'],
+  sat: ['columbus-state-community-college'],
+  'ege-russia': ['vladivostok-state-university', 'pacific-state-medical-university'],
+  torfl: ['vladivostok-state-university', 'pacific-state-medical-university'],
+  'jee-main': ['iiit-lucknow'],
+  gate: ['iiit-lucknow'],
+  'cuet-pg': ['iiit-lucknow'],
+};
+
+const WAVE14C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  ged: ['nevada-state-university'],
+  testdaf: ['hm-munich'],
+  dsh: ['hm-munich'],
+  osd: ['hm-munich'],
+  ielts: ['hm-munich'],
+  toefl: ['hm-munich'],
+  toeic: ['hm-munich'],
+  'pte-academic': ['hm-munich'],
+  'cambridge-b2-first': ['hm-munich'],
+  'international-baccalaureate': ['first-nations-university-of-canada'],
+  'ap-exams': ['first-nations-university-of-canada'],
+};
+
+const WAVE15B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  'a-levels': ['york-college-university-centre'],
+  'jee-main': ['dit-university'],
+  nata: ['dit-university'],
+  gate: ['dit-university'],
+  cat: ['dit-university'],
+  mat: ['dit-university'],
+  cmat: ['dit-university'],
+  'cuet-ug': ['dit-university'],
+};
+
+const WAVE16B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  'a-levels': ['norwich-university-of-the-arts', 'city-college-norwich'],
+  'german-abitur': ['university-of-education-freiburg'],
+  sat: ['texas-a-and-m-university-san-antonio'],
+  act: ['texas-a-and-m-university-san-antonio'],
+  gate: ['bit-sindri'],
+  'ugc-net': ['binod-bihari-mahto-koyalanchal-university'],
+};
+
+const WAVE17B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  'german-abitur': ['heidelberg-university-of-education'],
+  sat: ['harvey-mudd-college'],
+  act: ['harvey-mudd-college'],
+  toefl: ['harvey-mudd-college'],
+  ielts: ['harvey-mudd-college'],
+  'duolingo-english-test': ['harvey-mudd-college'],
+  'cuet-ug': ['hbtu-kanpur'],
+};
+
+const WAVE18B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  enem: ['instituto-superior-miguel-torga'],
+  ielts: ['universiti-kuala-lumpur'],
+  toefl: ['universiti-kuala-lumpur'],
+  'common-test-japan': ['kanazawa-college-of-art', 'kanazawa-gakuin-university'],
+  'jee-main': ['mmmut-gorakhpur'],
+  'cuet-ug': ['mmmut-gorakhpur'],
+  'cuet-pg': ['mmmut-gorakhpur'],
+  gate: ['mmmut-gorakhpur'],
+};
+
+const WAVE19B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  'a-levels': ['nottingham-college', 'zuyd-university-of-applied-sciences'],
+  'btec-nationals': ['nottingham-college'],
+  'international-baccalaureate': ['zuyd-university-of-applied-sciences'],
+  'german-abitur': ['zuyd-university-of-applied-sciences'],
+  ossd: ['st-clair-college-windsor'],
+  toefl: ['san-diego-miramar-college', 'north-carolina-central-university'],
+  ielts: ['north-carolina-central-university'],
+  'pte-academic': ['north-carolina-central-university'],
+  'duolingo-english-test': ['north-carolina-central-university'],
+  sat: ['north-carolina-central-university'],
+  'neet-ug': ['srinivas-university-mangaluru'],
+  'neet-pg': ['srinivas-university-mangaluru'],
+  kcet: ['srinivas-university-mangaluru'],
+};
+
+const WAVE20B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  ielts: [
+    'ihe-delft-institute-for-water-education',
+    'inholland-university-of-applied-sciences-delft',
+    'lawson-state-community-college',
+    'southern-university-and-am-college',
+  ],
+  toefl: [
+    'ihe-delft-institute-for-water-education',
+    'inholland-university-of-applied-sciences-delft',
+    'lawson-state-community-college',
+  ],
+  toeic: [
+    'ihe-delft-institute-for-water-education',
+    'inholland-university-of-applied-sciences-delft',
+  ],
+  'pte-academic': [
+    'ihe-delft-institute-for-water-education',
+    'inholland-university-of-applied-sciences-delft',
+  ],
+  'cambridge-b2-first': [
+    'ihe-delft-institute-for-water-education',
+    'inholland-university-of-applied-sciences-delft',
+  ],
+  'cambridge-c1-advanced': [
+    'ihe-delft-institute-for-water-education',
+    'inholland-university-of-applied-sciences-delft',
+  ],
+  'cambridge-c2-proficiency': [
+    'ihe-delft-institute-for-water-education',
+    'inholland-university-of-applied-sciences-delft',
+  ],
+  'international-baccalaureate': ['inholland-university-of-applied-sciences-delft'],
+  'staatsexamen-nt2': ['inholland-university-of-applied-sciences-delft'],
+  ossd: ['durham-college'],
+  ged: ['jefferson-state-community-college', 'lawson-state-community-college'],
+  lsat: ['southern-university-law-center'],
+  jlpt: ['okayama-university-of-science', 'shujitsu-university'],
+  eju: ['okayama-university-of-science'],
+  'bjt-japanese': ['okayama-university-of-science'],
+  'j-test-japanese': ['okayama-university-of-science'],
+  'nat-test-japanese': ['okayama-university-of-science'],
+};
+
+const WAVE21B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  ielts: [
+    'university-of-cumbria',
+    'higher-colleges-of-technology-al-ain',
+    'essex-county-college',
+    'san-jose-city-college',
+    'shanghai-jiao-tong-university',
+  ],
+  toefl: [
+    'essex-county-college',
+    'san-jose-city-college',
+    'shanghai-jiao-tong-university',
+  ],
+  'duolingo-english-test': ['shanghai-jiao-tong-university'],
+  sat: ['shanghai-jiao-tong-university'],
+  act: ['shanghai-jiao-tong-university'],
+  'a-levels': ['shanghai-jiao-tong-university'],
+  hsk: ['shanghai-jiao-tong-university'],
+  emsat: ['higher-colleges-of-technology-al-ain'],
+  'finnish-matriculation-exam': ['laurea-university-of-applied-sciences'],
+  'yki-finland': ['laurea-university-of-applied-sciences'],
+};
+
+const WAVE22B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  atar: ['uow-college-australia'],
+  'nsw-hsc': ['uow-college-australia'],
+  'international-baccalaureate': ['uow-college-australia'],
+  gmat: ['vlerick-business-school-leuven'],
+  gre: ['vlerick-business-school-leuven'],
+  clat: ['dharmashastra-national-law-university-jabalpur'],
+};
+
+const WAVE23B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  sat: ['salt-lake-community-college', 'westminster-university-utah', 'meredith-college', 'bml-munjal-university'],
+  act: ['salt-lake-community-college', 'westminster-university-utah', 'meredith-college'],
+  toefl: ['westminster-university-utah'],
+  ielts: ['westminster-university-utah'],
+  'pte-academic': ['westminster-university-utah'],
+  'duolingo-english-test': ['westminster-university-utah'],
+  gre: ['westminster-university-utah', 'bml-munjal-university'],
+  cat: ['bml-munjal-university'],
+  gmat: ['bml-munjal-university'],
+  cmat: ['bml-munjal-university'],
+  xat: ['bml-munjal-university'],
+  clat: ['bml-munjal-university'],
+  'cuet-ug': ['bml-munjal-university', 'lnipe-gwalior'],
+  'cuet-pg': ['lnipe-gwalior'],
+};
+
+const WAVE24B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  'a-levels': ['performance-preparation-academy-guildford'],
+  'btec-nationals': ['performance-preparation-academy-guildford'],
+  ged: ['cleveland-institute-of-art'],
+  toefl: ['cleveland-institute-of-art'],
+  ielts: ['cleveland-institute-of-art'],
+  'duolingo-english-test': ['cleveland-institute-of-art'],
+  sat: ['cleveland-institute-of-art'],
+  act: ['cleveland-institute-of-art', 'florida-a-and-m-university'],
+};
+
+const WAVE25B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  mcat: ['medical-university-of-south-carolina'],
+  dat: ['medical-university-of-south-carolina'],
+  gre: ['medical-university-of-south-carolina'],
+  gmat: ['medical-university-of-south-carolina'],
+  toefl: [
+    'medical-university-of-south-carolina',
+    'south-college-knoxville',
+    'college-for-creative-studies',
+  ],
+  sat: [
+    'medical-university-of-south-carolina',
+    'art-academy-of-cincinnati',
+    'south-college-knoxville',
+  ],
+  act: [
+    'medical-university-of-south-carolina',
+    'art-academy-of-cincinnati',
+    'south-college-knoxville',
+  ],
+  clep: ['medical-university-of-south-carolina'],
+  'ap-exams': [
+    'art-academy-of-cincinnati',
+    'wayne-county-community-college-district',
+  ],
+  'international-baccalaureate': ['art-academy-of-cincinnati'],
+  ged: [
+    'south-college-knoxville',
+    'college-for-creative-studies',
+    'wayne-county-community-college-district',
+  ],
+  ielts: ['college-for-creative-studies'],
+  'duolingo-english-test': ['college-for-creative-studies'],
+  'pte-academic': ['college-for-creative-studies'],
+  accuplacer: ['wayne-county-community-college-district'],
+  nata: ['thiagarajar-college-of-engineering-madurai'],
+};
+
+const WAVE26B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  ged: [
+    'central-new-mexico-community-college',
+    'maine-college-of-art-and-design',
+    'tulsa-community-college',
+  ],
+  hiset: [
+    'central-new-mexico-community-college',
+    'southwestern-indian-polytechnic-institute',
+    'maine-college-of-art-and-design',
+    'tulsa-community-college',
+  ],
+  lsat: ['university-of-maine-school-of-law'],
+  toefl: ['university-of-maine-school-of-law'],
+  ielts: ['university-of-maine-school-of-law'],
+  act: ['tulsa-community-college'],
+  sat: ['tulsa-community-college'],
+  'ap-eapcet': ['spmvv-tirupati'],
+};
+
+const WAVE27B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  'a-levels': ['gower-college-swansea'],
+  ielts: ['gower-college-swansea'],
+  ged: ['metropolitan-state-university', 'saint-paul-college'],
+  'ap-exams': ['metropolitan-state-university'],
+  toefl: ['ua-clinton-school-of-public-service'],
+  ojee: ['vssut-burla-sambalpur'],
+  'jee-main': ['vssut-burla-sambalpur'],
+  gate: ['vssut-burla-sambalpur', 'kits-warangal'],
+  'ts-eamcet': ['kits-warangal'],
+};
+
+const WAVE28B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  sat: ['university-of-advancing-technology'],
+  act: ['university-of-advancing-technology'],
+  ged: ['university-of-advancing-technology'],
+  'jee-main': ['parala-maharaja-engineering-college-berhampur'],
+  ojee: ['parala-maharaja-engineering-college-berhampur'],
+};
+
+const WAVE29B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  toefl: ['asia-university-taiwan', 'russell-sage-college', 'bryan-college-of-health-sciences'],
+  ielts: ['asia-university-taiwan'],
+  toeic: ['asia-university-taiwan'],
+  sat: ['russell-sage-college', 'southeast-community-college'],
+  act: ['southeast-community-college'],
+  accuplacer: ['southeast-community-college'],
+  ged: ['russell-sage-college', 'southeast-community-college', 'bryan-college-of-health-sciences'],
+  'cuet-ug': ['assam-university-silchar'],
+  'cuet-pg': ['assam-university-silchar'],
+  mat: ['arka-jain-university-jamshedpur'],
+};
+
+const WAVE30B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  ged: [
+    'austin-community-college-district',
+    'pima-medical-institute-tucson',
+    'alaska-pacific-university',
+    'charter-college-anchorage',
+  ],
+  sat: ['transylvania-university'],
+  act: ['pima-medical-institute-tucson', 'transylvania-university'],
+  toefl: ['texas-health-and-science-university', 'transylvania-university', 'alaska-pacific-university'],
+  ielts: ['texas-health-and-science-university', 'transylvania-university', 'alaska-pacific-university'],
+  'duolingo-english-test': ['texas-health-and-science-university'],
+  'cuet-pg': ['central-university-of-punjab-bathinda'],
+  'cuet-ug': ['central-university-of-punjab-bathinda'],
+  'ap-eapcet': ['g-pulla-reddy-engineering-college-kurnool'],
+  gate: ['g-pulla-reddy-engineering-college-kurnool'],
+};
+
+const WAVE31B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  accuplacer: ['wsu-tech', 'western-dakota-technical-college'],
+  clep: ['wsu-tech'],
+  mcat: ['kansas-health-science-university'],
+  act: ['western-dakota-technical-college'],
+  sat: ['western-dakota-technical-college'],
+  ged: [
+    'western-dakota-technical-college',
+    'mountwest-community-and-technical-college',
+    'amerion-college',
+  ],
+  toefl: [
+    'western-dakota-technical-college',
+    'bau-international-university-batumi',
+    'avicenna-batumi-medical-university',
+  ],
+  ielts: [
+    'western-dakota-technical-college',
+    'bau-international-university-batumi',
+    'avicenna-batumi-medical-university',
+  ],
+  'pte-academic': ['bau-international-university-batumi'],
+  'une-georgia': [
+    'bau-international-university-batumi',
+    'avicenna-batumi-medical-university',
+  ],
+  'neet-ug': ['bau-international-university-batumi'],
+  'jee-main': ['coer-university-roorkee'],
+};
+
+const WAVE32B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  ielts: ['abdullah-al-salem-university'],
+  toefl: ['abdullah-al-salem-university'],
+  topik: ['taegu-science-university'],
+  cat: ['sir-padampat-singhania-university-udaipur'],
+  xat: ['sir-padampat-singhania-university-udaipur'],
+  gmat: ['sir-padampat-singhania-university-udaipur'],
+  gate: ['sir-padampat-singhania-university-udaipur'],
+  'ugc-net': ['sir-padampat-singhania-university-udaipur'],
+  'csir-net': ['sir-padampat-singhania-university-udaipur'],
+  'neet-ug': ['government-medical-college-amritsar'],
+  'neet-pg': ['government-medical-college-amritsar'],
+};
+
+export const ENTRANCE_EXAMS: EntranceExam[] = RAW_ENTRANCE_EXAMS.map((exam) => {
+  const pre11 = [
+    ...(WAVE8C_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE9C_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE10C_EXAM_ACCEPTING[exam.slug] ?? []),
+  ];
+  const w11 = [
+    ...(WAVE11C_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE12C_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE13B_EXAM_ACCEPTING[exam.slug] ?? []),
+  ];
+  const w14 = [
+    ...(WAVE13C_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE14B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE14C_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE15B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE16B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE17B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE18B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE19B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE20B_EXAM_ACCEPTING[exam.slug] ?? []),
+  ];
+  const w21 = [
+    ...(WAVE21B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE22B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE23B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE24B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE25B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE26B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE27B_EXAM_ACCEPTING[exam.slug] ?? []),
+  ];
+  const w28 = [
+    ...(WAVE28B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE29B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE30B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE31B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE32B_EXAM_ACCEPTING[exam.slug] ?? []),
+  ];
+  if (
+    pre11.length === 0 &&
+    w11.length === 0 &&
+    w14.length === 0 &&
+    w21.length === 0 &&
+    w28.length === 0
+  ) {
+    return exam;
+  }
+  const merged = [...exam.collegesAccepting];
+  let preChanged = false;
+  let w11Changed = false;
+  let w14Changed = false;
+  let w21Changed = false;
+  let w28Changed = false;
+  for (const id of pre11) {
+    if (!merged.includes(id)) {
+      merged.push(id);
+      preChanged = true;
+    }
+  }
+  for (const id of w11) {
+    if (!merged.includes(id)) {
+      merged.push(id);
+      w11Changed = true;
+    }
+  }
+  for (const id of w14) {
+    if (!merged.includes(id)) {
+      merged.push(id);
+      w14Changed = true;
+    }
+  }
+  for (const id of w21) {
+    if (!merged.includes(id)) {
+      merged.push(id);
+      w21Changed = true;
+    }
+  }
+  for (const id of w28) {
+    if (!merged.includes(id)) {
+      merged.push(id);
+      w28Changed = true;
+    }
+  }
+  if (!preChanged && !w11Changed && !w14Changed && !w21Changed && !w28Changed) return exam;
+  const targetDate = w28Changed
+    ? '2026-12-15'
+    : w21Changed
+      ? '2026-12-14'
+      : w14Changed
+        ? '2026-12-13'
+        : w11Changed
+          ? '2026-12-07'
+          : '2026-12-06';
+  return {
+    ...exam,
+    collegesAccepting: merged,
+    ...(exam.lastVerified && exam.lastVerified < targetDate
+      ? { contentUpdated: targetDate }
+      : {}),
+  };
+});
 
 export const getExamBySlug = (slug: string) =>
   ENTRANCE_EXAMS.find((e) => e.slug === slug);

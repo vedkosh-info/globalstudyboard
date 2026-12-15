@@ -814,32 +814,32 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Three funding channels across Aotearoa New Zealand’s universities',
         bodyEn:
-          'International funding for study across New Zealand’s eight public universities (Auckland, Otago, Canterbury, Victoria University of Wellington, Waikato, Massey, Lincoln, and AUT) and polytechnics splits across three channels (`studywithnewzealand.govt.nz` / `enz.govt.nz`): **Manaaki New Zealand Scholarships** funded by the NZ Government for eligible partner countries, **institutional university awards** (entrance fee-discounts and doctoral stipends), and **PhD domestic-tuition fee parity**.\n\nEvery scheme sets its own nationality list, GPA cut-off, and closing date — verify current rules on official `.ac.nz` and `.govt.nz` pages.',
+          'International funding for study across New Zealand’s eight public universities (Auckland, Otago, Canterbury, Victoria University of Wellington, Waikato, Massey, Lincoln, and AUT) and polytechnics splits across three channels (studywithnewzealand.govt.nz / enz.govt.nz): **Manaaki New Zealand Scholarships** funded by the NZ Government for eligible partner countries, **institutional university awards** (entrance fee-discounts and doctoral stipends), and **PhD domestic-tuition fee parity**.\n\nEvery scheme sets its own nationality list, GPA cut-off, and closing date — verify current rules on official .ac.nz and .govt.nz pages.',
         bullets: [
           'New Zealand Government awards — Manaaki New Zealand Scholarships (eligible developing/partner countries only)',
-          'NZD tuition-credit entrance awards across New Zealand’s eight `.ac.nz` universities',
+          'NZD tuition-credit entrance awards across New Zealand’s eight .ac.nz universities',
           'Doctoral policy & doctoral scholarships — international PhD candidates often qualify for domestic NZD tuition rates plus competitive stipends',
         ],
       },
       {
         headingEn: 'University entrance awards vs competitive Doctoral scholarships (.ac.nz)',
         bodyEn:
-          'For coursework **bachelor’s and taught master’s** students from non-Manaaki countries (such as India, China, North America, or Europe), the primary scholarships are **partial NZD tuition-fee awards** offered directly by each `.ac.nz` university (typically partial NZD tuition-fee credits toward first-year fees, some assessed automatically on offer and others requiring a separate online application — verify current amounts and academic-year regulations on each university’s official `.ac.nz` site).\n\nAt **PhD** level, New Zealand offers a major structural advantage: eligible international PhD students conducting supervised research in New Zealand generally pay **domestic PhD tuition rates** rather than international rates, and can compete for university Doctoral Scholarships covering full tuition plus a tax-free NZD living stipend.',
+          'For coursework **bachelor’s and taught master’s** students from non-Manaaki countries (such as India, China, North America, or Europe), the primary scholarships are **partial NZD tuition-fee awards** offered directly by each .ac.nz university (typically partial NZD tuition-fee credits toward first-year fees, some assessed automatically on offer and others requiring a separate online application — verify current amounts and academic-year regulations on each university’s official .ac.nz site).\n\nAt **PhD** level, New Zealand offers a major structural advantage: eligible international PhD students conducting supervised research in New Zealand generally pay **domestic PhD tuition rates** rather than international rates, and can compete for university Doctoral Scholarships covering full tuition plus a tax-free NZD living stipend.',
       },
       {
         headingEn: 'Manaaki New Zealand Scholarships and external/home-country fellowships',
         bodyEn:
-          'The New Zealand Government’s flagship **Manaaki New Zealand Scholarships** (administered via MFAT / Education New Zealand channels linked from `studywithnewzealand.govt.nz`) provide full tuition, living allowance, establishment grant, medical/travel insurance, and airfares — **strictly for citizens of listed Pacific, Asian, African, Caribbean, and Latin American partner countries** studying development-aligned subjects, usually with a post-study home-country return condition.\n\nAlways check the official Manaaki country-eligibility checker first before counting on government funding.',
+          'The New Zealand Government’s flagship **Manaaki New Zealand Scholarships** (administered via MFAT / Education New Zealand channels linked from studywithnewzealand.govt.nz) provide full tuition, living allowance, establishment grant, medical/travel insurance, and airfares — **strictly for citizens of listed Pacific, Asian, African, Caribbean, and Latin American partner countries** studying development-aligned subjects, usually with a post-study home-country return condition.\n\nAlways check the official Manaaki country-eligibility checker first before counting on government funding.',
       },
       {
         headingEn: 'Searching Study with New Zealand’s official database and timing applications',
         bodyEn:
-          'Start on Education New Zealand’s official **Study with New Zealand Scholarships Search (`studywithnewzealand.govt.nz/en/study-options/scholarships`)**, filtering by your citizenship and study level, then open each shortlisted university’s `.ac.nz/scholarships` regulations PDF.\n\nRemember that partial NZD fee waivers do not satisfy Immigration New Zealand’s **Fee Paying Student Visa** living-funds requirement on their own — you must still evidence remaining tuition plus mandatory annual NZD living maintenance.',
+          'Start on Education New Zealand’s official **Study with New Zealand Scholarships Search (studywithnewzealand.govt.nz/en/study-options/scholarships)**, filtering by your citizenship and study level, then open each shortlisted university’s .ac.nz/scholarships regulations PDF.\n\nRemember that partial NZD fee waivers do not satisfy Immigration New Zealand’s **Fee Paying Student Visa** living-funds requirement on their own — you must still evidence remaining tuition plus mandatory annual NZD living maintenance.',
       },
       {
         headingEn: 'Zero-fee application rule and scholarship-fraud safeguards',
         bodyEn:
-          'Legitimate New Zealand universities and government agencies (`enz.govt.nz`, `studywithnewzealand.govt.nz`) never charge "scholarship processing fees" or sell guaranteed awards through agents.\n\nSubmit scholarship forms exclusively through official `.ac.nz` and `.govt.nz` portals, and verify all current Student Visa financial rules on Immigration New Zealand’s official website before acting.',
+          'Legitimate New Zealand universities and government agencies (enz.govt.nz, studywithnewzealand.govt.nz) never charge "scholarship processing fees" or sell guaranteed awards through agents.\n\nSubmit scholarship forms exclusively through official .ac.nz and .govt.nz portals, and verify all current Student Visa financial rules on Immigration New Zealand’s official website before acting.',
       },
     ],
     faqs: [

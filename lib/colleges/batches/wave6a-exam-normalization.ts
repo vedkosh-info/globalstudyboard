@@ -204,6 +204,7 @@ export const WAVE6A_COMPOUND_TOKEN_SPLITS: Readonly<Record<string, readonly stri
 
   // ── Australia & New Zealand ATAR / NCEA / GAMSAT / UCAT ANZ strings ───────
   'ATAR / HSC / IB (UAC)': ['ATAR (UAC)', 'IB (UAC)', 'HSC (UAC)'],
+  'ATAR / HSC / IB (UAC / QTAC)': ['ATAR (UAC / QTAC)', 'IB (UAC / QTAC)', 'HSC (UAC / QTAC)'],
   'ATAR / IB (TISC)': ['ATAR (TISC)', 'IB (TISC)'],
   'ATAR / IB (SATAC)': ['ATAR (SATAC)', 'IB (SATAC)'],
   'ATAR / IB (UAC)': ['ATAR (UAC)', 'IB (UAC)'],
@@ -654,9 +655,10 @@ export function applyWave6AExamNormalization(college: College): College {
   if (!changed) return college;
 
   const needsContentUpdated = Boolean(college.lastVerified && college.lastVerified < '2026-12-04');
+  const updatedDate = college.id === 'southern-cross-university' ? '2026-12-06' : '2026-12-04';
   return {
     ...college,
     admissionExams: nextExams,
-    ...(needsContentUpdated ? { contentUpdated: '2026-12-04' } : {}),
+    ...(needsContentUpdated ? { contentUpdated: updatedDate } : {}),
   };
 }

@@ -5496,7 +5496,7 @@ export const INDIA_BATCH: College[] = [
     websiteUrl: 'https://www.cusat.ac.in',
     descriptionEn:
       'Cochin University of Science and Technology is a public research university in Kochi, Kerala, India, established in 1971.',
-    admissionExams: ['CUSAT CAT', 'GATE', 'CAT', 'CMAT', 'KMAT'],
+    admissionExams: ['CUSAT CAT', 'GATE', 'CAT', 'CMAT', 'CEE KMAT Kerala (MBA)'],
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: true,
     courses: [],
@@ -5559,6 +5559,7 @@ export const INDIA_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-12-07',
   },
   {
     id: 'daiict-gandhinagar',
@@ -6824,7 +6825,7 @@ export const INDIA_BATCH: College[] = [
     websiteUrl: 'https://www.manipal.edu',
     descriptionEn:
       'Manipal Academy of Higher Education is a private research university in Manipal, Karnataka, India, established in 1953.',
-    admissionExams: ['MET', 'NEET UG', 'NEET PG'],
+    admissionExams: ['Manipal MET', 'NEET UG', 'NEET PG'],
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
     englishTaught: true,
     courses: [],
@@ -6904,6 +6905,7 @@ export const INDIA_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-12-06',
   },
   {
     id: 'christ-university-bengaluru',

@@ -1,296 +1,144 @@
 "use client";
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { Clock, BookOpen, GraduationCap, Map, Award, Globe, Home, Menu, X, Trash2 } from 'lucide-react';
+import { ChevronDown, Clock, Trash2 } from 'lucide-react';
 import { useHistory, type HistoryItem } from '@/hooks/useHistory';
 import IntentLink from '@/components/IntentLink';
-
-function PathIcon({ path }: { path: string }) {
-  const cls = "text-[#1B3A6B]";
-  const size = 15;
-  if (path.startsWith('/colleges')) return <GraduationCap size={size} className={cls} />;
-  if (path.startsWith('/exams')) return <BookOpen size={size} className={cls} />;
-  if (path.startsWith('/guides')) return <Map size={size} className={cls} />;
-  if (path.startsWith('/scholarships')) return <Award size={size} className={cls} />;
-  if (path.startsWith('/regions')) return <Globe size={size} className={cls} />;
-  return <Clock size={size} className={cls} />;
-}
 
 function pathType(path: string): string {
   if (path.startsWith('/colleges')) return 'University';
   if (path.startsWith('/exams')) return 'Exam';
   if (path.startsWith('/guides')) return 'Guide';
   if (path.startsWith('/scholarships')) return 'Scholarship';
-  if (path.startsWith('/regions')) return 'Region';
-  if (path.startsWith('/ask') || path.startsWith('/gsb-ai')) return 'Ask GSB';
+  if (path.startsWith('/regions')) return 'Destination';
+  if (path.startsWith('/tools')) return 'Tool';
+  if (path.startsWith('/ask')) return 'Ask GSB';
   return 'Page';
 }
 
 function relativeTime(ts: number): string {
-  const diff = Date.now() - ts;
-  const sec = Math.floor(diff / 1000);
+  const sec = Math.floor((Date.now() - ts) / 1000);
   if (sec < 60) return 'just now';
   const min = Math.floor(sec / 60);
   if (min < 60) return `${min} min ago`;
   const hr = Math.floor(min / 60);
   if (hr < 24) return `${hr}h ago`;
   const days = Math.floor(hr / 24);
-  if (days === 1) return 'yesterday';
-  return `${days} days ago`;
+  return days === 1 ? 'yesterday' : `${days} days ago`;
 }
 
 function getPageTitle(): string {
   if (typeof document === 'undefined') return '';
   const h1 = document.querySelector('h1');
-  if (h1?.textContent) return h1.textContent.trim().substring(0, 55);
+  if (h1?.textContent) return h1.textContent.trim().substring(0, 80);
   const title = document.title.replace(/\s*[·|–—]\s*GlobalStudyBoard.*$/i, '').trim();
   return title || 'Page';
 }
 
 /**
- * Applied to the recent-pages drawer while it is closed. `inert` removes it from
- * the tab order AND the accessibility tree; `aria-hidden` covers browsers without
- * `inert`. It must be `inert={true}` — React 18 treats `inert` as a boolean
- * attribute and silently drops `inert=""` as false — and React 18's typings don't
- * declare it, hence the cast.
+ * "Recently viewed" — a footer section on every page, collapsed by default
+ * (December 2026; it replaces the slide-in drawer the quick-links dock used to
+ * open). The list lives in localStorage on this device only (hooks/useHistory,
+ * disclosed on /cookies) and never records the account pages.
+ *
+ * A native <details>: closed by default, keyboard-operable, and its links are
+ * not rendered while it is closed, so IntentLink prefetches nothing until the
+ * visitor opens it. The list loads after hydration, so the server HTML is the
+ * same on every page.
  */
-const CLOSED_TO_ASSISTIVE_TECH = { inert: true, 'aria-hidden': true } as unknown as
-  React.HTMLAttributes<HTMLDivElement>;
-
 export default function RecentPages() {
   const pathname = usePathname();
-  const [isOpen, setIsOpen] = useState(false);
-  const [, setTick] = useState(0);
-  // Focus: into the drawer when it opens, back to the control that opened it
-  // (the dock toggle, which hands itself focus first) when it closes — unless a
-  // navigation closed it, where restoring would yank the new page's viewport.
-  const closeRef = useRef<HTMLButtonElement>(null);
-  const returnRef = useRef<HTMLElement | null>(null);
-  const closedByNavigation = useRef(false);
-  const [cleared, setCleared] = useState(false);
   const { history, addToHistory, clearHistory } = useHistory();
+  const [cleared, setCleared] = useState(false);
+  const [, setTick] = useState(0);
+  const [open, setOpen] = useState(false);
 
-  // Record visit on each navigation
+  // Record the visit after each navigation.
   useEffect(() => {
     if (!pathname || pathname === '/') return;
-    // Account surfaces are per-person and noindex; recording them would make
-    // the drawer prefetch /login, /account and /admin on every later page
-    // (live IQA, 19 Sep) and show "Your account" to whoever uses the device next.
+    // Account surfaces are per-person and noindex: never list them.
     if (/^\/(login|account|admin|auth)(\/|$)/.test(pathname)) return;
     const title = getPageTitle();
     if (title) addToHistory(pathname, title);
   }, [pathname, addToHistory]);
 
-  // Refresh relative timestamps every 60s while open
+  // Keep "x min ago" current while the section is open.
   useEffect(() => {
-    if (!isOpen) return;
+    if (!open) return;
     const id = setInterval(() => setTick((t) => t + 1), 60_000);
     return () => clearInterval(id);
-  }, [isOpen]);
+  }, [open]);
 
-  // Close on Escape
-  useEffect(() => {
-    if (!isOpen) return;
-    const fn = (e: KeyboardEvent) => { if (e.key === 'Escape') setIsOpen(false); };
-    document.addEventListener('keydown', fn);
-    return () => document.removeEventListener('keydown', fn);
-  }, [isOpen]);
-
-  // Close on navigation
-  useEffect(() => {
-    setIsOpen((wasOpen) => {
-      if (wasOpen) closedByNavigation.current = true;
-      return false;
-    });
-  }, [pathname]);
-
-  useEffect(() => {
-    if (!isOpen) return;
-    closeRef.current?.focus({ preventScroll: true });
-    return () => {
-      if (closedByNavigation.current) {
-        closedByNavigation.current = false;
-        return;
-      }
-      const back = returnRef.current;
-      if (back && back.isConnected && back.getClientRects().length > 0) back.focus({ preventScroll: true });
-    };
-  }, [isOpen]);
-
-  // Open when the quick-actions dock asks for it.
-  useEffect(() => {
-    const open = () => {
-      const opener = document.activeElement;
-      returnRef.current = opener instanceof HTMLElement && opener !== document.body ? opener : null;
-      closedByNavigation.current = false;
-      setIsOpen(true);
-    };
-    document.addEventListener('gsb:openRecent', open as EventListener);
-    return () => document.removeEventListener('gsb:openRecent', open as EventListener);
-  }, []);
+  const items = history.filter((p: HistoryItem) => p.path !== '/');
 
   const handleClear = () => {
     clearHistory();
     setCleared(true);
-    setTimeout(() => setCleared(false), 2000);
+    window.setTimeout(() => setCleared(false), 2000);
   };
 
-  const items = history.filter((p: HistoryItem) => p.path !== '/');
-  const hasRecent = items.length > 0;
-
   return (
-    <>
-      {/* Backdrop */}
-      {isOpen && (
-        <div
-          style={{ position: 'fixed', inset: 0, zIndex: 1300, backgroundColor: 'rgba(0,0,0,0.25)' }}
-          onClick={() => setIsOpen(false)}
+    <details
+      className="group mb-6 rounded-lg border border-forest-700 bg-forest-800/40"
+      onToggle={(e) => setOpen((e.currentTarget as HTMLDetailsElement).open)}
+    >
+      <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 rounded-lg px-5 py-3 text-sm font-semibold text-cream-50/90 hover:text-cream-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream-50 [&::-webkit-details-marker]:hidden">
+        <span className="flex items-center gap-2">
+          <Clock className="h-4 w-4" aria-hidden="true" />
+          Recently viewed
+          {items.length > 0 && (
+            <span className="text-xs font-normal text-cream-50/60">({items.length})</span>
+          )}
+        </span>
+        <ChevronDown
+          className="h-4 w-4 transition-transform group-open:rotate-180 motion-reduce:transition-none"
           aria-hidden="true"
         />
-      )}
+      </summary>
 
-      {/*
-        Drawer. When closed it stays mounted just off-screen (that is what makes the
-        slide animate), so it MUST be taken out of the tab order and the a11y tree:
-        `pointer-events: none` alone stopped the mouse but left six links and buttons
-        tabbable inside an invisible panel, and screen readers still announced a
-        dialog that was not on screen.
-      */}
-      <div
-        role="dialog"
-        aria-label="Recently visited pages"
-        {...(isOpen ? {} : CLOSED_TO_ASSISTIVE_TECH)}
-        onClick={(e) => e.stopPropagation()}
-        className="gsb-full-vh"
-        style={{
-          position: 'fixed',
-          right: 0,
-          top: 0,
-          width: '18rem',
-          zIndex: 1400,
-          display: 'flex',
-          flexDirection: 'column',
-          transform: isOpen ? 'translateX(0)' : 'translateX(100%)',
-          pointerEvents: isOpen ? 'auto' : 'none',
-          transition: 'transform 0.4s ease-in-out',
-          background: '#ffffff',
-          borderLeft: '1px solid #e2e8f0',
-          boxShadow: '-16px 0 40px rgba(0,0,0,0.08)',
-        }}
-      >
-        {/* Header */}
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '1.5rem 1.5rem 1rem', borderBottom: '1px solid #f1f5f9' }}>
-          <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: 700, color: '#1B3A6B', fontFamily: 'var(--font-display, Fraunces, serif)', letterSpacing: '-0.01em' }}>
-            Recent Activity
-          </h3>
-          <button
-            ref={closeRef}
-            type="button"
-            onClick={() => setIsOpen(false)}
-            aria-label="Close"
-            style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#94a3b8', padding: '0.25rem', borderRadius: '0.5rem', display: 'flex', alignItems: 'center' }}
-            onMouseEnter={(e) => { (e.currentTarget as HTMLButtonElement).style.color = '#1B3A6B'; (e.currentTarget as HTMLButtonElement).style.background = '#f0f4ff'; }}
-            onMouseLeave={(e) => { (e.currentTarget as HTMLButtonElement).style.color = '#94a3b8'; (e.currentTarget as HTMLButtonElement).style.background = 'none'; }}
-          >
-            <X size={18} />
-          </button>
-        </div>
-
-        {/* Home + Menu row */}
-        <div style={{ display: 'flex', gap: '0.5rem', margin: '0.75rem 1rem 0' }}>
-          <button
-            type="button"
-            onClick={() => {
-              setIsOpen(false);
-              document.dispatchEvent(new CustomEvent('gsb:openMobileMenu'));
-            }}
-            style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.375rem', padding: '0.75rem', borderRadius: '1rem', border: '1px solid #e2e8f0', background: '#f8fafc', cursor: 'pointer', transition: 'all 0.15s' }}
-            onMouseEnter={(e) => { (e.currentTarget as HTMLButtonElement).style.background = '#f0f4ff'; (e.currentTarget as HTMLButtonElement).style.borderColor = '#c7d2fe'; }}
-            onMouseLeave={(e) => { (e.currentTarget as HTMLButtonElement).style.background = '#f8fafc'; (e.currentTarget as HTMLButtonElement).style.borderColor = '#e2e8f0'; }}
-          >
-            <span style={{ padding: '0.5rem', background: '#fff', borderRadius: '0.625rem', color: '#1B3A6B', boxShadow: '0 1px 3px rgba(0,0,0,0.08)', display: 'flex' }}>
-              <Menu size={15} />
-            </span>
-            <p style={{ margin: 0, fontWeight: 700, color: '#1e293b', fontSize: '0.75rem' }}>Menu</p>
-          </button>
-          <IntentLink
-            href="/"
-            onClick={() => setIsOpen(false)}
-            style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.375rem', padding: '0.75rem', borderRadius: '1rem', border: `1px solid ${pathname === '/' ? '#a5b4fc' : '#e2e8f0'}`, background: pathname === '/' ? '#eef2ff' : '#f8fafc', textDecoration: 'none', transition: 'all 0.15s' }}
-            onMouseEnter={(e) => { (e.currentTarget as HTMLAnchorElement).style.background = '#f0f4ff'; (e.currentTarget as HTMLAnchorElement).style.borderColor = '#c7d2fe'; }}
-            onMouseLeave={(e) => { (e.currentTarget as HTMLAnchorElement).style.background = pathname === '/' ? '#eef2ff' : '#f8fafc'; (e.currentTarget as HTMLAnchorElement).style.borderColor = pathname === '/' ? '#a5b4fc' : '#e2e8f0'; }}
-          >
-            <span style={{ padding: '0.5rem', background: '#fff', borderRadius: '0.625rem', color: '#1B3A6B', boxShadow: '0 1px 3px rgba(0,0,0,0.08)', display: 'flex' }}>
-              <Home size={15} />
-            </span>
-            <p style={{ margin: 0, fontWeight: 700, color: '#1e293b', fontSize: '0.75rem' }}>Home</p>
-          </IntentLink>
-        </div>
-
-        {/* Section label */}
-        <p style={{ margin: '1rem 1.5rem 0.25rem', fontSize: '0.6875rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.12em', color: '#94a3b8' }}>
-          {hasRecent ? 'Recently visited' : 'Start exploring'}
-        </p>
-
-        {/* History cards */}
-        <div style={{ flex: 1, overflowY: 'auto', padding: '0 1rem 1rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-          {hasRecent ? items.map((item: HistoryItem) => (
-            <IntentLink
-              key={item.path}
-              href={item.path}
-              onClick={() => setIsOpen(false)}
-              style={{
-                display: 'flex',
-                alignItems: 'flex-start',
-                gap: '0.75rem',
-                padding: '0.875rem 1rem',
-                borderRadius: '0.875rem',
-                border: `1px solid ${pathname === item.path ? '#a5b4fc' : '#f1f5f9'}`,
-                background: pathname === item.path ? '#eef2ff' : '#f8fafc',
-                textDecoration: 'none',
-                transition: 'all 0.15s',
-                cursor: 'pointer',
-              }}
-              onMouseEnter={(e) => { (e.currentTarget as HTMLAnchorElement).style.background = '#f0f4ff'; (e.currentTarget as HTMLAnchorElement).style.borderColor = '#c7d2fe'; }}
-              onMouseLeave={(e) => { (e.currentTarget as HTMLAnchorElement).style.background = pathname === item.path ? '#eef2ff' : '#f8fafc'; (e.currentTarget as HTMLAnchorElement).style.borderColor = pathname === item.path ? '#a5b4fc' : '#f1f5f9'; }}
-            >
-              <span style={{ padding: '0.5rem', background: '#fff', borderRadius: '0.625rem', boxShadow: '0 1px 3px rgba(0,0,0,0.08)', display: 'flex', flexShrink: 0 }}>
-                <PathIcon path={item.path} />
-              </span>
-              <div style={{ minWidth: 0 }}>
-                <p style={{ margin: 0, fontWeight: 600, color: '#1e293b', fontSize: '0.8125rem', lineHeight: 1.3, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                  {item.title}
-                </p>
-                <p style={{ margin: '0.25rem 0 0', fontSize: '0.6875rem', color: '#94a3b8', fontWeight: 500, textTransform: 'uppercase', letterSpacing: '0.08em' }}>
-                  {pathType(item.path)}
-                  {item.visitedAt > 0 ? ` · ${relativeTime(item.visitedAt)}` : ''}
-                </p>
-              </div>
-            </IntentLink>
-          )) : (
-            <p style={{ margin: '0.5rem 0', fontSize: '0.8125rem', color: '#94a3b8', textAlign: 'center', padding: '2rem 0' }}>
-              Pages you visit will appear here
+      <div className="border-t border-forest-700 px-5 pb-4 pt-3">
+        {items.length > 0 ? (
+          <>
+            <ul className="grid list-none gap-x-6 gap-y-1 p-0 sm:grid-cols-2 lg:grid-cols-3">
+              {items.map((item) => (
+                <li key={item.path} className="min-w-0">
+                  <IntentLink
+                    href={item.path}
+                    aria-current={pathname === item.path ? 'page' : undefined}
+                    className="block rounded px-1 py-1.5 no-underline hover:bg-forest-800"
+                  >
+                    <span className="block truncate text-sm text-cream-50/90">{item.title}</span>
+                    <span className="block text-[11px] uppercase tracking-wide text-cream-50/60">
+                      {pathType(item.path)}
+                      {pathname === item.path
+                        ? ' · this page'
+                        : item.visitedAt > 0
+                          ? ` · ${relativeTime(item.visitedAt)}`
+                          : ''}
+                    </span>
+                  </IntentLink>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-cream-50/60">
+              <span>Saved on this device only.</span>
+              <button
+                type="button"
+                onClick={handleClear}
+                className="inline-flex min-h-11 items-center gap-1.5 border-0 bg-transparent px-0 text-cream-50/80 underline underline-offset-4 hover:text-cream-50"
+              >
+                <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+                Clear list
+              </button>
             </p>
-          )}
-        </div>
-
-        {/* Footer */}
-        <div style={{ padding: '0 1rem 1.25rem', flexShrink: 0 }}>
-          {hasRecent && (
-            <button
-              type="button"
-              onClick={handleClear}
-              style={{ width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.375rem', padding: '0.625rem', borderRadius: '0.875rem', border: '1px solid #e2e8f0', background: 'none', color: '#94a3b8', cursor: 'pointer', fontSize: '0.75rem', fontWeight: 600, transition: 'all 0.15s' }}
-              onMouseEnter={(e) => { const el = e.currentTarget as HTMLButtonElement; el.style.color = '#ef4444'; el.style.borderColor = '#fecaca'; el.style.background = '#fff5f5'; }}
-              onMouseLeave={(e) => { const el = e.currentTarget as HTMLButtonElement; el.style.color = '#94a3b8'; el.style.borderColor = '#e2e8f0'; el.style.background = 'none'; }}
-            >
-              <Trash2 size={13} />
-              {cleared ? 'History cleared ✓' : 'Clear History'}
-            </button>
-          )}
-        </div>
+          </>
+        ) : (
+          <p className="text-sm text-cream-50/70" role="status">
+            {cleared ? 'List cleared.' : 'Pages you open will appear here. Saved on this device only.'}
+          </p>
+        )}
       </div>
-    </>
+    </details>
   );
 }
