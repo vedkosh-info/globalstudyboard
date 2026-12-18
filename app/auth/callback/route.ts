@@ -7,6 +7,8 @@ import { createRateLimiter, clientIp, UUID_RE } from '@/lib/security/request';
 import { CONSENT_COOKIE, CONSENT_VERSION, isConsentVersion } from '@/lib/consent';
 import { getRegionBySlug, type RegionSlug } from '@/lib/regions';
 import { AUDIENCE_CHOICES, type AudienceChoice } from '@/lib/audience';
+import { SHARED_IDENTITY_ENABLED } from '@/lib/identity/config';
+import { touchSite } from '@/lib/identity/server';
 
 /**
  * Auth callback — every redirect-based sign-in lands here with a `?code=`:
@@ -68,6 +70,19 @@ export async function GET(request: NextRequest) {
     // be exchanged. /login explains the same-device rule.
     console.warn('[auth-callback] failed: code-exchange-rejected');
     return toLogin('link');
+  }
+
+  if (SHARED_IDENTITY_ENABLED) {
+    // Shared login: bind this session to GSB and record the visit once, then the
+    // Join screen checks age, membership and the notice (members pass straight
+    // through). The profile row is created there, after joining: RLS refuses it
+    // before (identity.is_member).
+    await touchSite(supabase);
+    const join = new URL('/account/join', url.origin);
+    if (safeNext !== '/') join.searchParams.set('next', safeNext);
+    const res = NextResponse.redirect(join, { headers: NO_STORE });
+    res.cookies.set(CONSENT_COOKIE, '', { path: '/', maxAge: 0 });
+    return res;
   }
 
   // First sign-in via a redirect door never passes through the form's

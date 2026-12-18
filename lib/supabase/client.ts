@@ -21,6 +21,7 @@
 import { createBrowserClient } from '@supabase/ssr';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, isAuthConfigured } from './config';
+import { SHARED_IDENTITY_ENABLED, SITE_DB_SCHEMA } from '@/lib/identity/config';
 
 let browserClient: SupabaseClient | null = null;
 
@@ -32,7 +33,12 @@ export function getSupabaseBrowserClient(): SupabaseClient | null {
       // `secure`. Production is HTTPS-only (HSTS preload), so mark the session
       // cookie Secure there; `next dev` on http://localhost could not set it.
       cookieOptions: { secure: process.env.NODE_ENV === 'production' },
-    });
+      // Shared login: GSB's tables live in the `globalstudyboard` schema of the
+      // shared project, so every .from()/.rpc() targets it; identity calls use
+      // .schema('identity') explicitly (lib/identity/client.ts).
+      ...(SHARED_IDENTITY_ENABLED ? { db: { schema: SITE_DB_SCHEMA } } : {}),
+      // Typed as the default client: the tables are identical in either schema.
+    }) as unknown as SupabaseClient;
   }
   return browserClient;
 }

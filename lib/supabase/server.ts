@@ -24,12 +24,17 @@ import { createServerClient } from '@supabase/ssr';
 import { createClient } from '@supabase/supabase-js';
 import type { SupabaseClient, User } from '@supabase/supabase-js';
 import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, isAuthConfigured } from './config';
+import { SHARED_IDENTITY_ENABLED, SITE_DB_SCHEMA } from '@/lib/identity/config';
+
+/** Shared login: GSB's tables live in the `globalstudyboard` schema (see lib/identity/config.ts). */
+const DB_OPTIONS = SHARED_IDENTITY_ENABLED ? { db: { schema: SITE_DB_SCHEMA } } : {};
 
 export async function getSupabaseServerClient(): Promise<SupabaseClient | null> {
   if (!isAuthConfigured()) return null;
   const cookieStore = await cookies();
   return createServerClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, {
     cookieOptions: { secure: process.env.NODE_ENV === 'production' },
+    ...DB_OPTIONS,
     cookies: {
       getAll() {
         return cookieStore.getAll();
@@ -44,7 +49,8 @@ export async function getSupabaseServerClient(): Promise<SupabaseClient | null> 
         }
       },
     },
-  });
+    // Typed as the default client: the tables are identical in either schema.
+  }) as unknown as SupabaseClient;
 }
 
 /** Privileged client. `SUPABASE_SECRET_KEY` (new scheme) or the legacy service-role key. */
@@ -53,7 +59,8 @@ export function getSupabaseServiceClient(): SupabaseClient | null {
   if (!SUPABASE_URL || !secret) return null;
   return createClient(SUPABASE_URL, secret, {
     auth: { persistSession: false, autoRefreshToken: false },
-  });
+    ...DB_OPTIONS,
+  }) as unknown as SupabaseClient;
 }
 
 /**

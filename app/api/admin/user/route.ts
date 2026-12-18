@@ -2,6 +2,7 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { isAdminEmail, requireAdmin } from '@/lib/admin/auth';
 import { isSameOriginRequest } from '@/lib/security/same-origin';
 import { createRateLimiter, clientIp, NO_STORE, UUID_RE } from '@/lib/security/request';
+import { SHARED_IDENTITY_ENABLED } from '@/lib/identity/config';
 
 /**
  * POST /api/admin/user — one mutation on one account.
@@ -34,6 +35,12 @@ const EMAIL_LIKE = /[^\s@]+@[^\s@]+\.[^\s@]+/g;
 const isRateLimited = createRateLimiter(30, 60_000);
 
 export async function POST(request: NextRequest) {
+  if (SHARED_IDENTITY_ENABLED) {
+    // Shared login: auth.admin.* would list, ban or delete users of every site
+    // on the shared account system (design D8). GSB's console is off there;
+    // per-site moderation belongs to identity.suspend_member (MFA staff).
+    return NextResponse.json({ error: 'The owner console is not available on the shared sign-in.' }, { status: 503, headers: NO_STORE });
+  }
   if (!isSameOriginRequest(request)) {
     return NextResponse.json({ error: 'Request rejected.' }, { status: 403, headers: NO_STORE });
   }

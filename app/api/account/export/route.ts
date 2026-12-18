@@ -2,6 +2,8 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { getSupabaseServerClient, getSupabaseServiceClient } from '@/lib/supabase/server';
 import { isPasswordlessSession } from '@/lib/supabase/session-guard';
 import { createRateLimiter, clientIp, NO_STORE } from '@/lib/security/request';
+import { SHARED_IDENTITY_ENABLED } from '@/lib/identity/config';
+import { myAccountForSite } from '@/lib/identity/server';
 
 /**
  * GET /api/account/export — the signed-in visitor's data as a JSON download
@@ -176,6 +178,10 @@ export async function GET(request: NextRequest) {
         : Promise.resolve([] as Array<{ action: string; at: string; reason: string | null }>),
     ]);
 
+    // Shared sign-in: the account itself (year of birth, which sites it has
+    // joined, the notice versions accepted) lives in the shared identity schema.
+    const sharedAccount = SHARED_IDENTITY_ENABLED ? await myAccountForSite(supabase) : null;
+
     const payload = {
       exported_at: new Date().toISOString(),
       site: 'https://www.globalstudyboard.com',
@@ -186,6 +192,7 @@ export async function GET(request: NextRequest) {
         last_sign_in_at: user.last_sign_in_at ?? null,
         sign_in_methods: (user.identities ?? []).map((i) => i.provider),
       },
+      ...(SHARED_IDENTITY_ENABLED ? { shared_account: sharedAccount } : {}),
       profile,
       saved_items: savedItems,
       application_planner: { applications: plannerApplications, tasks: plannerTasks },

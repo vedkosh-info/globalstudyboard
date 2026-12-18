@@ -28,6 +28,9 @@ import { SAVED_KIND_LABEL, savedItemHref, type SavedItemRow } from '@/lib/saved-
 import LastUpdated from '@/components/LastUpdated';
 import { SITE_REVIEWED } from '@/lib/site-meta';
 import { closeDownloadHold, openDownloadHold, saveBlob } from '@/lib/download-file';
+import { SHARED_IDENTITY_ENABLED } from '@/lib/identity/config';
+import { getAccountStatus } from '@/lib/identity/client';
+import { DELETE_ALL_SUMMARY, LEAVE_SITE_SUMMARY } from '@/lib/identity/strings';
 
 /**
  * The account page body — modelled on VedKosh's /account: an identity row
@@ -129,6 +132,9 @@ export default function AccountClient() {
   const [savedFailed, setSavedFailed] = useState(false);
   const [deleteOpen, setDeleteOpen] = useState(false);
   const [deleteWord, setDeleteWord] = useState('');
+  // Shared login: 'site' = leave GlobalStudyBoard, 'all' = delete the whole account.
+  const [deleteScope, setDeleteScope] = useState<'site' | 'all'>('all');
+  const [leftNote, setLeftNote] = useState<string | null>(null);
   const [deleting, setDeleting] = useState(false);
   const [deleteMsg, setDeleteMsg] = useState('');
   const [signingOut, setSigningOut] = useState(false);
@@ -211,6 +217,18 @@ export default function AccountClient() {
       }
       const u = check.user;
       if (loadedFor.current === u.id) return 'ready';
+      if (SHARED_IDENTITY_ENABLED) {
+        // Shared login: a signed-in account that has not joined GSB (or must
+        // accept a new notice) goes to the Join screen first.
+        try {
+          if (!(await getAccountStatus()).member) {
+            window.location.replace('/account/join?next=%2Faccount');
+            return 'ready';
+          }
+        } catch {
+          /* the profile load below reports the failure */
+        }
+      }
       loadedFor.current = u.id;
       setUser(u);
       setSignedOutNote(null);
@@ -349,11 +367,10 @@ export default function AccountClient() {
     return (
       <div className={CARD} role="status">
         <h2 ref={deletedHeadingRef} tabIndex={-1} className={`${H2} outline-none`}>
-          Your account has been deleted
+          {leftNote ? 'You have left GlobalStudyBoard' : 'Your account has been deleted'}
         </h2>
         <p className="mt-2 text-sm text-stone-700 leading-relaxed">
-          Your sign-in, display name, remembered preferences and saved pages are gone, and you are signed out on
-          this device. Every guide stays free to read without an account — and you are welcome to create a new one
+          {leftNote ? `${leftNote} Everything GlobalStudyBoard stored for you is gone, and you are signed out on this device.` : 'Your sign-in, display name, remembered preferences and saved pages are gone, and you are signed out on this device.'} Every guide stays free to read without an account — and you are welcome to create a new one
           any time.
         </p>
         <div className="mt-4 flex flex-wrap gap-2">
@@ -625,9 +642,17 @@ export default function AccountClient() {
       const res = await fetch('/api/account/delete', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ confirm: deleteWord }),
+        body: JSON.stringify(SHARED_IDENTITY_ENABLED ? { confirm: deleteWord, scope: deleteScope } : { confirm: deleteWord }),
       });
       if (res.ok) {
+        if (SHARED_IDENTITY_ENABLED && deleteScope === 'site') {
+          const body = (await res.clone().json().catch(() => null)) as { accountDeletionAfter?: string | null } | null;
+          setLeftNote(
+            body?.accountDeletionAfter
+              ? `You have left GlobalStudyBoard. As it was the only site you had joined, your sign-in account will be deleted after ${new Date(body.accountDeletionAfter).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })} unless you sign in and join a site again.`
+              : 'You have left GlobalStudyBoard. Your sign-in account stays for the other sites you joined.',
+          );
+        }
         // The server already revoked every session; the local sign-out only
         // clears this device's cookies. Confirm HERE (an irreversible action
         // deserves a confirmation, and a home-page query parameter nothing
@@ -662,7 +687,7 @@ export default function AccountClient() {
   // Only once the profile row is known: while it is still loading `profile`
   // is null and consentNeedsRefresh(undefined) is true, which flashed the
   // consent card on every load (independent review).
-  const needsConsent = !profileFailed && profile !== null && consentNeedsRefresh(profile.consent_version);
+  const needsConsent = !SHARED_IDENTITY_ENABLED && !profileFailed && profile !== null && consentNeedsRefresh(profile.consent_version);
 
   return (
     <div className="space-y-5">
@@ -948,7 +973,17 @@ export default function AccountClient() {
               >
                 <LogOut className="h-4 w-4" aria-hidden="true" /> {signingOutAll ? 'Signing out everywhere…' : 'Sign out everywhere'}
               </button>
-              {!deleteOpen && (
+              {!deleteOpen && SHARED_IDENTITY_ENABLED && (
+                <>
+                  <button type="button" onClick={() => { setDeleteScope('site'); setDeleteOpen(true); }} className={DANGER}>
+                    <Trash2 className="h-4 w-4" aria-hidden="true" /> Leave GlobalStudyBoard
+                  </button>
+                  <button type="button" onClick={() => { setDeleteScope('all'); setDeleteOpen(true); }} className={DANGER}>
+                    <Trash2 className="h-4 w-4" aria-hidden="true" /> Delete my whole account
+                  </button>
+                </>
+              )}
+              {!deleteOpen && !SHARED_IDENTITY_ENABLED && (
                 <button type="button" onClick={() => setDeleteOpen(true)} className={DANGER}>
                   <Trash2 className="h-4 w-4" aria-hidden="true" /> Delete account
                 </button>
@@ -963,10 +998,16 @@ export default function AccountClient() {
 
             {deleteOpen && (
               <form onSubmit={deleteAccount} className="mt-4 rounded-xl border border-red-200 bg-red-50 p-4">
-                <h3 className="text-sm font-bold text-red-800">Delete your account permanently?</h3>
+                <h3 className="text-sm font-bold text-red-800">
+                  {SHARED_IDENTITY_ENABLED && deleteScope === 'site' ? 'Leave GlobalStudyBoard?' : 'Delete your account permanently?'}
+                </h3>
                 <p className="mt-1 text-xs text-stone-700 leading-relaxed">
-                  This removes your sign-in, display name, remembered preferences and saved pages immediately. It
-                  cannot be undone. Type <strong>DELETE</strong> to confirm.
+                  {SHARED_IDENTITY_ENABLED
+                    ? deleteScope === 'site'
+                      ? LEAVE_SITE_SUMMARY
+                      : DELETE_ALL_SUMMARY
+                    : 'This removes your sign-in, display name, remembered preferences and saved pages immediately. It cannot be undone.'}{' '}
+                  Type <strong>DELETE</strong> to confirm.
                 </p>
                 <label htmlFor="acct-delete-word" className="sr-only">
                   Type DELETE to confirm
@@ -991,7 +1032,15 @@ export default function AccountClient() {
                     disabled={deleting || deleteWord.trim().toUpperCase() !== 'DELETE'}
                     className="rounded-xl bg-red-700 px-4 py-2.5 text-sm font-medium text-white hover:bg-red-800 disabled:cursor-not-allowed disabled:bg-stone-200 disabled:text-stone-500"
                   >
-                    {deleting ? 'Deleting…' : 'Delete my account'}
+                    {deleting
+                      ? SHARED_IDENTITY_ENABLED && deleteScope === 'site'
+                        ? 'Leaving…'
+                        : 'Deleting…'
+                      : SHARED_IDENTITY_ENABLED
+                        ? deleteScope === 'site'
+                          ? 'Leave GlobalStudyBoard'
+                          : 'Delete my whole account'
+                        : 'Delete my account'}
                   </button>
                   <button
                     type="button"

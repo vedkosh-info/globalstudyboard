@@ -3,6 +3,8 @@ import { getSupabaseServerClient, getSupabaseServiceClient } from '@/lib/supabas
 import { isPasswordlessSession } from '@/lib/supabase/session-guard';
 import { isSameOriginRequest } from '@/lib/security/same-origin';
 import { createRateLimiter, clientIp, NO_STORE } from '@/lib/security/request';
+import { SHARED_IDENTITY_ENABLED } from '@/lib/identity/config';
+import { deleteWholeAccount, leaveSite } from '@/lib/identity/server';
 
 /**
  * POST /api/account/delete — permanently delete the signed-in visitor's account.
@@ -41,14 +43,47 @@ export async function POST(request: NextRequest) {
   }
 
   let confirm = '';
+  // Shared login only: 'site' = leave GlobalStudyBoard (erases GSB's data, the
+  // sign-in account stays for other sites); 'all' = delete the whole account on
+  // every site (design §7). Ignored on GSB's own project.
+  let scope: 'site' | 'all' | null = null;
   try {
-    const body = (await request.json()) as { confirm?: unknown };
+    const body = (await request.json()) as { confirm?: unknown; scope?: unknown };
     confirm = typeof body.confirm === 'string' ? body.confirm.trim().toUpperCase() : '';
+    if (body.scope === 'site' || body.scope === 'all') scope = body.scope;
   } catch {
     return NextResponse.json({ error: 'Invalid request.' }, { status: 400, headers: NO_STORE });
   }
   if (confirm !== 'DELETE') {
     return NextResponse.json({ error: 'Type DELETE to confirm.' }, { status: 400, headers: NO_STORE });
+  }
+
+  if (SHARED_IDENTITY_ENABLED) {
+    if (!scope) {
+      return NextResponse.json({ error: 'Choose to leave GlobalStudyBoard or delete your whole account.' }, { status: 400, headers: NO_STORE });
+    }
+    if (scope === 'site') {
+      const left = await leaveSite(supabase);
+      if (!left.ok) {
+        return NextResponse.json({ error: 'Could not leave GlobalStudyBoard. Please try again or email us.' }, { status: 500, headers: NO_STORE });
+      }
+      try {
+        await supabase.auth.signOut({ scope: 'local' });
+      } catch {
+        /* ignore */
+      }
+      return NextResponse.json({ ok: true, left: true, accountDeletionAfter: left.accountDeletionAfter }, { headers: NO_STORE });
+    }
+    const svc = getSupabaseServiceClient();
+    if (!svc || !(await deleteWholeAccount(svc, user.id))) {
+      return NextResponse.json({ error: 'Could not delete your account. Please try again or email us.' }, { status: 500, headers: NO_STORE });
+    }
+    try {
+      await supabase.auth.signOut({ scope: 'local' });
+    } catch {
+      /* ignore */
+    }
+    return NextResponse.json({ ok: true }, { headers: NO_STORE });
   }
 
   const service = getSupabaseServiceClient();

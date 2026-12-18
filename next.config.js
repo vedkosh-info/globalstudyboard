@@ -79,6 +79,23 @@ if (/^G-[A-Z0-9]{6,16}$/.test(process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? '')) 
   connectSrcParts.push('https://*.google-analytics.com');
 }
 
+// Cloudflare Turnstile (the shared sign-in requires it; owner approved 18 Dec
+// 2026). Its script and challenge iframe load from challenges.cloudflare.com.
+// Added only when a site key is set, so without one the header is unchanged.
+const frameSrcParts = [
+  "'self'",
+  'https://*.googlesyndication.com',
+  'https://googleads.g.doubleclick.net',
+  'https://www.google.com',
+  'https://*.adtrafficquality.google',
+  'https://adtrafficquality.google',
+  'https://fundingchoicesmessages.google.com',
+];
+if (process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY) {
+  scriptSrcParts.push('https://challenges.cloudflare.com');
+  frameSrcParts.push('https://challenges.cloudflare.com');
+}
+
 const cspDirectives = [
   "default-src 'self'",
   `script-src ${scriptSrcParts.join(' ')}`,
@@ -86,7 +103,7 @@ const cspDirectives = [
   "img-src 'self' data: https: blob:",
   "font-src 'self' data: https://fonts.gstatic.com",
   `connect-src ${connectSrcParts.join(' ')}`,
-  "frame-src 'self' https://*.googlesyndication.com https://googleads.g.doubleclick.net https://www.google.com https://*.adtrafficquality.google https://adtrafficquality.google https://fundingchoicesmessages.google.com",
+  `frame-src ${frameSrcParts.join(' ')}`,
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",

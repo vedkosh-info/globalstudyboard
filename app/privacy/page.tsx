@@ -5,6 +5,8 @@ import { CONTACT_EMAIL } from '@/lib/site-meta';
 import { SCHOLARSHIP_ACCOUNT_COPY } from '@/lib/scholarship-options';
 import { ANALYTICS_POLICY } from '@/lib/analytics-policy';
 import { GA_MEASUREMENT_ID } from '@/lib/analytics';
+import { SHARED_IDENTITY_ENABLED } from '@/lib/identity/config';
+import SharedAccountPrivacy from '@/components/privacy/SharedAccountPrivacy';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Privacy Policy',
@@ -13,7 +15,7 @@ export const metadata: Metadata = pageMetadata({
   path: '/privacy',
 });
 
-const LAST_UPDATED = '6 December 2026';
+const LAST_UPDATED = SHARED_IDENTITY_ENABLED ? '18 December 2026' : '6 December 2026';
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -72,6 +74,8 @@ export default function PrivacyPage() {
         </ul>
       </Section>
 
+      {SHARED_IDENTITY_ENABLED ? <SharedAccountPrivacy /> : null}
+
       <Section title="Your account">
         <p>
           You never need an account to read GlobalStudyBoard. If you create one, it is
@@ -103,10 +107,9 @@ export default function PrivacyPage() {
             registration numbers, dates of birth and ID numbers out of it);
             {SCHOLARSHIP_ACCOUNT_COPY.stored} For every entry in these tools, we store
             when you first saved it and when you last changed it;
-            the date and time you accepted our Terms and read this policy; and, only if we ever had
-            to suspend your account, a short note explaining why (see &ldquo;How long we keep
-            it&rdquo;). We never ask for a password, your date of birth, your nationality, a phone
-            number or a photo.
+            {SHARED_IDENTITY_ENABLED
+              ? 'The sign-in system records which notice version you accepted when you joined (see "Your sign-in account" above). We never ask for a password, your nationality, a phone number or a photo.'
+              : 'the date and time you accepted our Terms and read this policy; and, only if we ever had to suspend your account, a short note explaining why (see “How long we keep it”). We never ask for a password, your date of birth, your nationality, a phone number or a photo.'}
           </li>
           <li>
             <strong>Application Check.</strong> Your answers stay in this page&rsquo;s memory while
@@ -170,9 +173,11 @@ export default function PrivacyPage() {
           <li>
             <strong>Cookies</strong> — signing in sets a first-party session cookie on your device
             so you stay signed in; it is strictly necessary, is never used for tracking or
-            advertising, and is removed when you sign out or delete your account. While you start
-            a sign-in, a short-lived first-party cookie records only that you ticked the consent
-            box. See our{' '}
+            advertising, and is removed when you sign out or delete your account.
+            {SHARED_IDENTITY_ENABLED
+              ? ' '
+              : ' While you start a sign-in, a short-lived first-party cookie records only that you ticked the consent box. '}
+            See our{' '}
             <IntentLink href="/cookies" className="text-forest-700 hover:text-forest-800 underline">
               Cookie Policy
             </IntentLink>
@@ -202,6 +207,16 @@ export default function PrivacyPage() {
             provider&rsquo;s data-processing agreement and standard contractual clauses.
           </li>
           <li>
+            {SHARED_IDENTITY_ENABLED ? (
+              <>
+                <strong>How long we keep it</strong> — your account and everything you save in our
+                tools are kept until you delete them. &ldquo;Leave GlobalStudyBoard&rdquo; erases
+                everything listed above at once; &ldquo;Delete my whole account&rdquo; also erases
+                your sign-in account on every site. There is no deactivated state and no recovery
+                period. Provider security logs are kept by the provider for days, as described above.
+              </>
+            ) : (
+              <>
             <strong>How long we keep it</strong> — your account, display name and remembered
             choices are kept for as long as the account exists. What you save in our tools (the
             Application Planner, Cost &amp; Funding Planner, Compare Universities, Test Score Tracker
@@ -217,6 +232,8 @@ export default function PrivacyPage() {
             e-mail address — for up to 12 months for safety and dispute purposes; a scheduled job
             removes older records automatically. Provider security logs are kept by the provider
             for days, as described above.
+              </>
+            )}
           </li>
           <li>
             <strong>Your controls</strong> — from{' '}
@@ -224,7 +241,10 @@ export default function PrivacyPage() {
               Your account
             </IntentLink>{' '}
             you can download everything we hold about you as a file, change your display name,
-            remove saved pages, sign out, or delete the account permanently. The{' '}
+            remove saved pages, sign out,{' '}
+            {SHARED_IDENTITY_ENABLED
+              ? 'leave GlobalStudyBoard, or delete your whole account on every site.'
+              : 'or delete the account permanently.'} The{' '}
             <IntentLink href="/delete-account" className="text-forest-700 hover:text-forest-800 underline">
               Delete your account
             </IntentLink>{' '}

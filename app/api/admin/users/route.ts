@@ -4,6 +4,7 @@ import { requireAdmin } from '@/lib/admin/auth';
 import { isSameOriginRequest } from '@/lib/security/same-origin';
 import { createRateLimiter, clientIp, NO_STORE, UUID_RE } from '@/lib/security/request';
 import type { AdminUser } from '@/lib/admin/types';
+import { SHARED_IDENTITY_ENABLED } from '@/lib/identity/config';
 
 /**
  * GET  /api/admin/users           → { total, recent: AdminUser[] }  (last 50 sign-ups)
@@ -74,6 +75,12 @@ function denied(status: 401 | 503) {
 }
 
 export async function GET(request: NextRequest) {
+  if (SHARED_IDENTITY_ENABLED) {
+    // Shared login: auth.admin.* would list, ban or delete users of every site
+    // on the shared account system (design D8). GSB's console is off there;
+    // per-site moderation belongs to identity.suspend_member (MFA staff).
+    return NextResponse.json({ error: 'The owner console is not available on the shared sign-in.' }, { status: 503, headers: NO_STORE });
+  }
   const ctx = await requireAdmin();
   if (!ctx.ok) return denied(ctx.status);
   if (isRateLimited(clientIp(request))) {
@@ -102,6 +109,12 @@ export async function GET(request: NextRequest) {
 }
 
 export async function POST(request: NextRequest) {
+  if (SHARED_IDENTITY_ENABLED) {
+    // Shared login: auth.admin.* would list, ban or delete users of every site
+    // on the shared account system (design D8). GSB's console is off there;
+    // per-site moderation belongs to identity.suspend_member (MFA staff).
+    return NextResponse.json({ error: 'The owner console is not available on the shared sign-in.' }, { status: 503, headers: NO_STORE });
+  }
   if (!isSameOriginRequest(request)) {
     return NextResponse.json({ error: 'Request rejected.' }, { status: 403, headers: NO_STORE });
   }

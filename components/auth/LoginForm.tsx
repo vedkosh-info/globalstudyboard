@@ -18,6 +18,22 @@ import {
 } from '@/lib/auth-events';
 import { CONSENT_VERSION, clearConsentMarker, markConsentGiven } from '@/lib/consent';
 import { safeNextPath } from '@/lib/security/safe-next';
+import TurnstileWidget from '@/components/auth/TurnstileWidget';
+import { TURNSTILE_SITE_KEY } from '@/lib/supabase/config';
+import { SHARED_IDENTITY_ENABLED, IDENTITY_SITE_ID } from '@/lib/identity/config';
+import { checkBirthDate, checkBirthYear, isoDate } from '@/lib/identity/age';
+import {
+  blockAgeAttempts,
+  holdPendingBirth,
+  isAgeBlocked,
+  isReturningDevice,
+  markReturningDevice,
+  type PendingBirth,
+} from '@/lib/identity/device';
+import { getAccountStatus } from '@/lib/identity/client';
+import { FULL_DATE_PROMPT, UNDER_18_MESSAGE } from '@/lib/identity/strings';
+
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
 /**
  * LoginForm — the ONE sign-in / sign-up implementation, shared by the /login page
@@ -41,6 +57,14 @@ import { safeNextPath } from '@/lib/security/safe-next';
  *  - Modal variant never navigates on success (cookies are already written
  *    client-side, so the caller's next fetch carries them); the page variant does
  *    a full navigation so the destination page starts from the fresh cookies.
+ *  - SHARED LOGIN (NEXT_PUBLIC_SHARED_IDENTITY=true, off by default): the
+ *    consent checkbox is replaced by a neutral year-of-birth field (hidden on a
+ *    device that signed in before; a full date only for someone who turns 18
+ *    this year). Under 18 → the adults-only message, nothing is sent, and new
+ *    attempts on this device wait 24 hours. The year rides the e-mail sign-up as
+ *    user metadata (the shared before-user-created hook requires it) or, for
+ *    Google, waits in session storage for /account/join. Consent is given on
+ *    the Join screen, against the version the server returns.
  */
 
 // Same validator as the tester-invite form (one rule for the whole site).
@@ -128,6 +152,22 @@ export default function LoginForm({ variant, next, onSuccess, resumeIntent, head
   const [emailTouched, setEmailTouched] = useState(false);
   /** Seconds left before "Resend" re-enables (0 = enabled). */
   const [resendIn, setResendIn] = useState(0);
+  // Turnstile token (shared login has Supabase CAPTCHA protection on). Single
+  // use: renewed after every send attempt.
+  const [captchaToken, setCaptchaToken] = useState('');
+  const [captchaRound, setCaptchaRound] = useState(0);
+  // Shared login only: neutral year-of-birth gate (design §5.1).
+  const [birthYear, setBirthYear] = useState('');
+  const [needDate, setNeedDate] = useState(false);
+  const [birthDay, setBirthDay] = useState('');
+  const [birthMonth, setBirthMonth] = useState('');
+  const [returning, setReturning] = useState(false);
+  const [ageBlocked, setAgeBlocked] = useState(false);
+  useEffect(() => {
+    if (!SHARED_IDENTITY_ENABLED) return;
+    setReturning(isReturningDevice());
+    setAgeBlocked(isAgeBlocked());
+  }, []);
   const codeRef = useRef<HTMLInputElement>(null);
   const emailRef = useRef<HTMLInputElement>(null);
   const sentHeadingRef = useRef<HTMLHeadingElement>(null);
@@ -179,6 +219,17 @@ export default function LoginForm({ variant, next, onSuccess, resumeIntent, head
     );
   }
 
+  if (SHARED_IDENTITY_ENABLED && ageBlocked) {
+    return (
+      <div role="status">
+        <p className="text-sm text-stone-800 leading-relaxed">{UNDER_18_MESSAGE}</p>
+        <Link href="/guides" className="mt-4 inline-flex rounded-xl bg-forest-700 px-4 py-2 text-sm font-medium text-cream-50 hover:bg-forest-800">
+          Browse the guides
+        </Link>
+      </div>
+    );
+  }
+
   // The page shell owns the <h1> ("Sign in"), so on /login the step heading is
   // an h2. In the sheet the frame already provides an sr-only h2 as the dialog's
   // accessible name; a second h2 with the same text read as a duplicate heading
@@ -188,7 +239,77 @@ export default function LoginForm({ variant, next, onSuccess, resumeIntent, head
   const callbackUrl = () =>
     `${window.location.origin}/auth/callback${next ? `?next=${encodeURIComponent(next)}` : ''}`;
 
+  /** Shared login: null = stop (an error or the under-18 screen is shown); no `birth` = nothing to send. */
+  const checkAge = (): { birth?: PendingBirth } | null => {
+    if (!SHARED_IDENTITY_ENABLED) return {};
+    if (isAgeBlocked()) {
+      setAgeBlocked(true);
+      return null;
+    }
+    const yearText = birthYear.trim();
+    // A returning device skips the year; the hook asks for it if a new account would be created.
+    if (returning && !yearText) return {};
+    const year = Number(yearText);
+    const byYear = /^\d{4}$/.test(yearText) ? checkBirthYear(year) : 'invalid';
+    if (byYear === 'invalid') {
+      setError('Enter your year of birth as four digits.');
+      return null;
+    }
+    if (byYear === 'minor') {
+      blockAgeAttempts();
+      setAgeBlocked(true);
+      return null;
+    }
+    if (byYear === 'adult') return { birth: { birthYear: year } };
+    if (!needDate || !birthDay || !birthMonth) {
+      setNeedDate(true);
+      setError(FULL_DATE_PROMPT);
+      return null;
+    }
+    const byDate = checkBirthDate(year, Number(birthMonth), Number(birthDay));
+    if (byDate === 'invalid') {
+      setError('Enter a real date of birth.');
+      return null;
+    }
+    if (byDate === 'minor') {
+      blockAgeAttempts();
+      setAgeBlocked(true);
+      return null;
+    }
+    return { birth: { birthYear: year, birthDate: isoDate(year, Number(birthMonth), Number(birthDay)) } };
+  };
+
+  /** The shared before-user-created hook's refusals (sites-identity 0002). True = handled. */
+  const handleSignUpRefusal = (message: string): boolean => {
+    if (message.includes('birth_year_required')) {
+      setReturning(false); // a device marked "returning", used by someone without an account yet
+      setError('Enter your year of birth to create your account.');
+      return true;
+    }
+    if (message.includes('birth_date_required')) {
+      setReturning(false);
+      setNeedDate(true);
+      setError(FULL_DATE_PROMPT);
+      return true;
+    }
+    if (message.includes('birth_date_invalid')) {
+      setError('Enter a real date of birth.');
+      return true;
+    }
+    if (message.includes('signups_closed')) {
+      setError('New accounts are paused for the moment. Everything else on the site works without one.');
+      return true;
+    }
+    if (message.includes('Accounts are for adults')) {
+      blockAgeAttempts();
+      setAgeBlocked(true);
+      return true;
+    }
+    return false;
+  };
+
   const guardConsent = (): boolean => {
+    if (SHARED_IDENTITY_ENABLED) return true; // consent is given on the Join screen
     if (!consent) {
       setError('Please confirm you are 18 or older and agree to the terms to continue.');
       return false;
@@ -206,6 +327,13 @@ export default function LoginForm({ variant, next, onSuccess, resumeIntent, head
       return;
     }
     if (!guardConsent()) return;
+    const age = checkAge();
+    if (!age) return;
+    if (TURNSTILE_SITE_KEY && !captchaToken) {
+      setError('Please wait a moment while we run a quick security check, then try again.');
+      return;
+    }
+    if (age.birth) holdPendingBirth(age.birth);
     // The e-mail may be used as a LINK (a redirect through /auth/callback that
     // discards in-memory state) even in code mode, so treat this door like
     // Google: stash the pending action for the landing page and mark the
@@ -214,12 +342,28 @@ export default function LoginForm({ variant, next, onSuccess, resumeIntent, head
     setBusy(true);
     if (variant === 'modal' && resumeIntent) stashResumeIntent(resumeIntent, next ?? window.location.pathname);
     markSignInPending();
-    markConsentGiven();
+    if (!SHARED_IDENTITY_ENABLED) markConsentGiven();
     const { error: err } = await supabase.auth.signInWithOtp({
       email: cleanEmail,
-      options: { shouldCreateUser: true, emailRedirectTo: callbackUrl() },
+      options: {
+        shouldCreateUser: true,
+        // The shared Send Email hook brands the e-mail from this URL's host.
+        emailRedirectTo: callbackUrl(),
+        ...(captchaToken ? { captchaToken } : {}),
+        ...(SHARED_IDENTITY_ENABLED && age.birth
+          ? { data: { birth_year: age.birth.birthYear, birth_date: age.birth.birthDate ?? null, signup_site: IDENTITY_SITE_ID } }
+          : {}),
+      },
     });
     setBusy(false);
+    // Turnstile tokens are single use: fetch a fresh one for any next attempt.
+    setCaptchaToken('');
+    setCaptchaRound((n) => n + 1);
+    if (err && /captcha/i.test(err.message)) {
+      setError('The security check did not go through. Please try again in a moment.');
+      return;
+    }
+    if (err && SHARED_IDENTITY_ENABLED && handleSignUpRefusal(err.message)) return;
     if (err) {
       const status = (err as { status?: number }).status;
       const errCode = (err as { code?: string }).code ?? '';
@@ -276,12 +420,31 @@ export default function LoginForm({ variant, next, onSuccess, resumeIntent, head
       codeRef.current?.focus();
       return;
     }
+    if (SHARED_IDENTITY_ENABLED) {
+      markReturningDevice();
+      // A member with current consent finishes here; anyone else (new account,
+      // age details missing, a new notice to accept) goes to the Join screen.
+      let member = false;
+      try {
+        member = (await getAccountStatus()).member;
+      } catch {
+        member = false;
+      }
+      if (!member) {
+        // The sign-in-pending marker stays: the page after the Join screen picks it up.
+        const target = safeNextPath(next ?? window.location.pathname, window.location.origin);
+        window.location.href = `/account/join${target && target !== '/' ? `?next=${encodeURIComponent(target)}` : ''}`;
+        return;
+      }
+    }
     let profile: ProfileRow | null = null;
     try {
       profile = await ensureProfile(supabase, data.user, {
         preferredRegion: region,
         preferredAudience: chosenAudience,
-        consentVersion: CONSENT_VERSION, // this door is consent-gated (guardConsent above)
+        // Old login: this door is consent-gated (guardConsent above). Shared
+        // login: consent lives in identity (Join screen), not in the profile.
+        consentVersion: SHARED_IDENTITY_ENABLED ? null : CONSENT_VERSION,
       });
     } catch {
       // Not fatal — /account retries profile creation on load. Sign-in succeeded.
@@ -293,10 +456,14 @@ export default function LoginForm({ variant, next, onSuccess, resumeIntent, head
     if (busyRef.current) return;
     setError('');
     if (!guardConsent()) return;
+    // Google cannot carry the year: hold it in session storage for /account/join.
+    const age = checkAge();
+    if (!age) return;
+    if (age.birth) holdPendingBirth(age.birth);
     if (variant === 'modal' && resumeIntent) stashResumeIntent(resumeIntent, next ?? window.location.pathname);
     // The redirect discards in-memory state: leave the consent signal for the
     // callback (cookie) and a "fresh sign-in" marker for the landing page.
-    markConsentGiven();
+    if (!SHARED_IDENTITY_ENABLED) markConsentGiven();
     markSignInPending();
     setBusy(true);
     const { error: err } = await supabase.auth.signInWithOAuth({
@@ -370,28 +537,91 @@ export default function LoginForm({ variant, next, onSuccess, resumeIntent, head
             className={`${INPUT} ${showEmailError ? INPUT_ERR : INPUT_OK}`}
           />
 
-          <label className="mt-4 flex items-start gap-2 text-xs text-stone-700 leading-relaxed">
-            <input
-              type="checkbox"
-              checked={consent}
-              onChange={(e) => {
-                setConsent(e.target.checked);
-                if (e.target.checked) setError('');
-              }}
-              className="mt-0.5 h-4 w-4 shrink-0 accent-forest-700"
-            />
-            <span>
-              I am 18 or older, I agree to the{' '}
-              <PolicyLink href="/terms" modal={variant === 'modal'}>
-                Terms of Use
-              </PolicyLink>{' '}
-              and I have read the{' '}
-              <PolicyLink href="/privacy" modal={variant === 'modal'}>
-                Privacy Policy
-              </PolicyLink>
-              .
-            </span>
-          </label>
+          {SHARED_IDENTITY_ENABLED ? (
+            <>
+              {!returning && (
+                <div className="mt-4">
+                  <label htmlFor={`${uid}-year`} className={LABEL}>
+                    Year of birth
+                  </label>
+                  <input
+                    id={`${uid}-year`}
+                    inputMode="numeric"
+                    autoComplete="bday-year"
+                    value={birthYear}
+                    onChange={(e) => {
+                      setBirthYear(e.target.value.replace(/\D/g, '').slice(0, 4));
+                      setNeedDate(false);
+                    }}
+                    placeholder="YYYY"
+                    aria-describedby={statusId}
+                    className={`${INPUT} ${INPUT_OK}`}
+                  />
+                </div>
+              )}
+              {needDate && (
+                <fieldset className="mt-4">
+                  <legend className={LABEL}>Date of birth</legend>
+                  <div className="mt-1.5 flex gap-2">
+                    <input
+                      aria-label="Day"
+                      inputMode="numeric"
+                      autoComplete="bday-day"
+                      value={birthDay}
+                      onChange={(e) => setBirthDay(e.target.value.replace(/\D/g, '').slice(0, 2))}
+                      placeholder="DD"
+                      className={`${INPUT} ${INPUT_OK} mt-0 w-20`}
+                    />
+                    <select
+                      aria-label="Month"
+                      autoComplete="bday-month"
+                      value={birthMonth}
+                      onChange={(e) => setBirthMonth(e.target.value)}
+                      className={`${INPUT} ${INPUT_OK} mt-0 flex-1`}
+                    >
+                      <option value="">Month</option>
+                      {MONTHS.map((m, i) => (
+                        <option key={m} value={String(i + 1)}>
+                          {m}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                </fieldset>
+              )}
+              <p className="mt-3 text-xs text-stone-600 leading-relaxed">
+                Accounts are for adults (18+). We use your year of birth only to check that. Read the{' '}
+                <PolicyLink href="/privacy" modal={variant === 'modal'}>
+                  Privacy Policy
+                </PolicyLink>
+                .
+              </p>
+              <TurnstileWidget onToken={setCaptchaToken} resetKey={captchaRound} />
+            </>
+          ) : (
+            <label className="mt-4 flex items-start gap-2 text-xs text-stone-700 leading-relaxed">
+              <input
+                type="checkbox"
+                checked={consent}
+                onChange={(e) => {
+                  setConsent(e.target.checked);
+                  if (e.target.checked) setError('');
+                }}
+                className="mt-0.5 h-4 w-4 shrink-0 accent-forest-700"
+              />
+              <span>
+                I am 18 or older, I agree to the{' '}
+                <PolicyLink href="/terms" modal={variant === 'modal'}>
+                  Terms of Use
+                </PolicyLink>{' '}
+                and I have read the{' '}
+                <PolicyLink href="/privacy" modal={variant === 'modal'}>
+                  Privacy Policy
+                </PolicyLink>
+                .
+              </span>
+            </label>
+          )}
 
           <p id={statusId} role="status" aria-live="polite" className="mt-2 min-h-[1rem] text-xs leading-relaxed">
             {error ? (

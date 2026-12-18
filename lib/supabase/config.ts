@@ -22,6 +22,13 @@ export const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL ?? '';
 export const SUPABASE_PUBLISHABLE_KEY =
   process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? '';
 
+/**
+ * Cloudflare Turnstile site key (public). The shared login project has CAPTCHA
+ * protection on, so every e-mail sign-in must carry a Turnstile token. Unset =
+ * no widget and no token (GSB's own project has CAPTCHA off).
+ */
+export const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? '';
+
 /** True when a Supabase project is wired up (accounts active). */
 export function isAuthConfigured(): boolean {
   return Boolean(SUPABASE_URL && SUPABASE_PUBLISHABLE_KEY);

@@ -3,6 +3,7 @@ import IntentLink from '@/components/IntentLink';
 import { pageMetadata } from '@/lib/seo';
 import { CONTACT_EMAIL } from '@/lib/site-meta';
 import { SCHOLARSHIP_ACCOUNT_COPY } from '@/lib/scholarship-options';
+import { SHARED_IDENTITY_ENABLED } from '@/lib/identity/config';
 
 /**
  * Public account-deletion page.
@@ -14,7 +15,7 @@ import { SCHOLARSHIP_ACCOUNT_COPY } from '@/lib/scholarship-options';
  * the sitemap, and states exactly what deletion removes, what (if anything) is
  * retained, and for how long. The Play Console "Data deletion" field points here.
  */
-const LAST_UPDATED = '2 December 2026';
+const LAST_UPDATED = SHARED_IDENTITY_ENABLED ? '18 December 2026' : '2 December 2026';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Delete your account',
@@ -56,7 +57,17 @@ export default function DeleteAccountPage() {
             the site name — then <strong>My account</strong>).
           </li>
           <li>
-            Open the <strong>Data &amp; account</strong> tab and choose <strong>Delete account</strong>.
+            {SHARED_IDENTITY_ENABLED ? (
+              <>
+                Open the <strong>Data &amp; account</strong> tab and choose <strong>Leave GlobalStudyBoard</strong> (erases
+                everything GlobalStudyBoard holds; your sign-in account stays for the other sites you use) or{' '}
+                <strong>Delete my whole account</strong> (erases your sign-in account on every site too).
+              </>
+            ) : (
+              <>
+                Open the <strong>Data &amp; account</strong> tab and choose <strong>Delete account</strong>.
+              </>
+            )}
           </li>
           <li>
             Type <strong>DELETE</strong> to confirm. Your account is removed straight away and you are signed out.
@@ -92,14 +103,20 @@ export default function DeleteAccountPage() {
           <li>Your university comparisons — every comparison, criterion, weight, score and note in them.</li>
           <li>Your Test Score Tracker — every recorded attempt, its section scores and note.</li>
           <li>{SCHOLARSHIP_ACCOUNT_COPY.deleted}</li>
-          <li>The record of when you accepted our Terms and read the Privacy Policy.</li>
+          <li>
+            {SHARED_IDENTITY_ENABLED
+              ? 'Your GlobalStudyBoard membership and the notice version you accepted. If you leave every site, the sign-in account itself is deleted 30 days later; "Delete my whole account" deletes it at once.'
+              : 'The record of when you accepted our Terms and read the Privacy Policy.'}
+          </li>
         </ul>
         <p>All of this is removed at once; there is no “deactivated” state and no recovery period.</p>
+        {SHARED_IDENTITY_ENABLED ? null : (
         <p>
           Even if you never delete your account, your saved pages and everything in the tools above are
           deleted automatically once your account has had no activity for 12 months. Your sign-in, display
           name and remembered choices stay until you delete the account.
         </p>
+        )}
       </Section>
 
       <Section title="What is kept, and for how long">
