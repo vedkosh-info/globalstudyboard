@@ -31,25 +31,28 @@ Database: `supabase/shared-identity/globalstudyboard_site_schema.sql`, generated
 
 ## Steps (in order)
 
-### 1. Shared project — done by the sites-identity session
-1. Back up, then run `globalstudyboard_site_schema.sql` as `postgres`.
-2. API settings → Exposed schemas: add `globalstudyboard`.
-3. `update identity.sites set notice_version = '2026-12-18' where id = 'globalstudyboard';`
-4. Auth → Redirect URLs: `https://www.globalstudyboard.com/auth/callback`,
-   `https://globalstudyboard.com/auth/callback`, `http://localhost:5000/auth/callback`,
-   `http://localhost:5050/auth/callback`, plus the Preview host once known.
-5. Google OAuth client `318917374238-…`: JavaScript origins `https://www.globalstudyboard.com`,
-   `https://globalstudyboard.com`; authorised domain `globalstudyboard.com`.
-6. API keys: create secret key `globalstudyboard` (owner copies it into Vercel).
+### Status, 18 Dec 2026
+Done (shared project, verified):
+- `globalstudyboard` schema applied (backup first), exposed in the Data API, `notice_version` 2026-12-18.
+- Redirect URLs: www and apex `/auth/callback`, plus `localhost:5000` and `localhost:5050`.
+- Google OAuth client `318917374238-…`: JavaScript origins www and apex added.
+- Secret API key `globalstudyboard` created. Not revealed or copied; the owner copies it.
 
-### 2. GSB side — each needs the owner's OK
-1. **CSP — approved and coded (18 Dec).** `next.config.js` adds `https://challenges.cloudflare.com` to
-   `script-src` and `frame-src` only when `NEXT_PUBLIC_TURNSTILE_SITE_KEY` is set; without it the header is
-   unchanged. The Supabase origin in `connect-src` follows `NEXT_PUBLIC_SUPABASE_URL` automatically.
-2. Turnstile widget hostnames: add `globalstudyboard.com`, `www.globalstudyboard.com` and the Preview host.
-3. Resend: verify `globalstudyboard.com` with the `send.` subdomain records only. Do not touch the Google
-   Workspace MX records on the root.
-4. Vercel env — Preview (branch-scoped) first, then Production. Write down the old values for rollback.
+Done (GSB side):
+- CSP for Turnstile coded and live in `ba10cfe` (only active when the Turnstile key is set).
+- Resend: domain `globalstudyboard.com` verified (Tokyo region; DKIM `resend._domainkey`, `send` and
+  `rsend` CNAMEs at GoDaddy). Google Workspace MX records untouched; no receiving MX added.
+- Turnstile widget "VedKosh Login": `globalstudyboard.com` and `www.globalstudyboard.com` added.
+  Vercel Preview hosts are not listed, so CAPTCHA (and e-mail sign-in) will fail on a Preview URL unless
+  its host is added too.
+- Play Console Data safety: Personal info → Other info (year of birth): collected, not shared, not
+  ephemeral, optional (only for people who create an account), purpose account management. **Saved, not
+  sent for review** — send it from Publishing overview at the switch.
+
+Still to do (owner):
+1. Vercel env values (table below). Production still holds the old-project values; note them first for
+   rollback. The two keys are pasted by the owner.
+2. Redeploy, run the checks below, then send the Play change for review.
 
 | Variable | New value |
 | --- | --- |
@@ -61,9 +64,6 @@ Database: `supabase/shared-identity/globalstudyboard_site_schema.sql`, generated
 | `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | `0x4AAAAAAEJ9NkVhjO0wzylx` |
 | `NEXT_PUBLIC_SHARED_IDENTITY` | `true` |
 | `NEXT_PUBLIC_IDENTITY_NOTICE_VERSION` | `2026-12-18` |
-
-5. Redeploy. Play Console Data safety: add year of birth (account management, required) before or at the
-   switch.
 
 ### 3. Checks after the switch
 - E-mail code sign-up with an adult year → join step → `/account`; e-mail shows GlobalStudyBoard branding.
@@ -82,3 +82,10 @@ project still has its data.
 - Owner console off under the flag; per-site suspension would need the identity staff tools.
 - Preview e-mails are not branded unless the Preview host is in the Send Email hook allow-list.
 - Google consent screen shows the Supabase domain until the shared Google app's branding is verified.
+
+### Live, 18 Dec 2026
+- Production redeployed with the shared-project values; `/account/join` live, CSP includes Turnstile and the shared project.
+- Google sign-in and e-mail code sign-in confirmed by the owner on www.
+- Fix applied: the shared project's redirect list needed `https://www.globalstudyboard.com/auth/callback**` and `https://globalstudyboard.com/auth/callback**` (the site adds `?next=`); without them the code e-mail fell back to the VedKosh brand. Confirmed branded GlobalStudyBoard after the fix.
+- Rollback values: `~/Documents/supabase-backups/gsb-vercel-prod-env-2026-12-18.env`.
+- Pending: send the Play Data safety change for review.
