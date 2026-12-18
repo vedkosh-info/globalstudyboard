@@ -28,6 +28,12 @@ import { WAVE29A_PROGRAMMES } from './application-check-wave29a-catalogue';
 import { WAVE30A_PROGRAMMES } from './application-check-wave30a-catalogue';
 import { WAVE31A_PROGRAMMES } from './application-check-wave31a-catalogue';
 import { WAVE32A_PROGRAMMES } from './application-check-wave32a-catalogue';
+import { WAVE33A_PROGRAMMES } from './application-check-wave33a-catalogue';
+import { WAVE34A_PROGRAMMES } from './application-check-wave34a-catalogue';
+import { WAVE35A_PROGRAMMES } from './application-check-wave35a-catalogue';
+import { WAVE36A_PROGRAMMES } from './application-check-wave36a-catalogue';
+import { WAVE37A_PROGRAMMES } from './application-check-wave37a-catalogue';
+import { WAVE38A_PROGRAMMES } from './application-check-wave38a-catalogue';
 
 const reviewed = '2026-11-04';
 const freshReview = '2026-11-29';
@@ -1046,4 +1052,10 @@ export const PROGRAMMES: CheckProgramme[] = [
   ...WAVE30A_PROGRAMMES,
   ...WAVE31A_PROGRAMMES,
   ...WAVE32A_PROGRAMMES,
+  ...WAVE33A_PROGRAMMES,
+  ...WAVE34A_PROGRAMMES,
+  ...WAVE35A_PROGRAMMES,
+  ...WAVE36A_PROGRAMMES,
+  ...WAVE37A_PROGRAMMES,
+  ...WAVE38A_PROGRAMMES,
 ];

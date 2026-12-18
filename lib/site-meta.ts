@@ -49,9 +49,9 @@ export const DESTINATION_LINE =
 export const CONTACT_EMAIL = 'contact@globalstudyboard.com';
 
 /** Month the catalogue was last broadly reviewed (ISO 'YYYY-MM'). */
-// 2026-12: 9-region catalogue & Wave 2 / Wave 3A–3C / Wave 4A–4C / Wave 5–32C
-// expansion and independent QA review across 1,271 colleges, 279 exams, 451 place
-// directories, 3,982 guides, 9 regions and 6 tools (see the audit log).
+// 2026-12: 9-region catalogue & Wave 2 / Wave 3A–3C / Wave 4A–4C / Wave 5–38C
+// expansion and independent QA review across 1,376 colleges, 315 exams, 489 place
+// directories, 4,140 guides, 9 regions and 6 tools (see the audit log).
 export const SITE_REVIEWED = '2026-12';
 
 /**
@@ -65,7 +65,7 @@ export const SITE_REVIEWED = '2026-12';
  * `contentUpdated` when their content changed without a full re-check
  * (`guideModified()` / `examModified()`).
  */
-export const SITE_LASTMOD = '2026-12-15';
+export const SITE_LASTMOD = '2026-12-18';
 
 /**
  * The publisher logo for Organization / Article structured data. Google's

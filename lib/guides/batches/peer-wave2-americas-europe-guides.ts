@@ -897,7 +897,7 @@ export const PEER_WAVE2_AMERICAS_EUROPE_GUIDES: Guide[] = [
     region: 'canada',
     titleEn: 'Thompson Rivers Admission Guide: Kamloops & Open Learning',
     descriptionEn:
-      'Guide to Thompson Rivers University (TRU) in Kamloops, BC: EducationPlannerBC campus entry, TRU Open Learning distance degrees, Law JD, StudentAid BC, TRU World English rules, and IRCC study permits.',
+      'Thompson Rivers University (TRU) Kamloops admissions: EducationPlannerBC, TRU Open Learning, Law JD, StudentAid BC, English rules, and IRCC permits.',
     readMinutes: 6,
     keyFacts: [
       { label: 'BC statutory mandate', value: 'Kamloops & Williams Lake campuses + TRU Open Learning (est. 1970)' },

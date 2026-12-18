@@ -15,12 +15,12 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
     region: 'russia',
     titleEn: 'Sechenov University (Moscow) Admission: Medicine, Dentistry & PhD',
     descriptionEn:
-      'Step-by-step admissions guide to Sechenov University (First Moscow State Medical University): General Medicine, Dentistry & Pharmacy Specialist degrees, abiturient.sechenov.ru competition, Preparatory Department, and visas.',
+      'Sechenov University (Moscow) admissions guide: General Medicine, Dentistry & Pharmacy Specialist degrees, abiturient.sechenov.ru, Prep Dept, and visas.',
     readMinutes: 6,
     keyFacts: [
       { label: 'Moscow medical hub', value: 'Moscow (origins 1758; federal medical research university under Russia’s Ministry of Health)' },
       { label: 'Core clinical tracks', value: 'Specialist degrees in General Medicine, Dentistry & Pharmacy + Institutes of Molecular/Translational Medicine & Bionic Engineering' },
-      { label: 'Admissions portal', value: '`abiturient.sechenov.ru` (domestic EGE/internal track vs separate foreign-citizen competition)' },
+      { label: 'Admissions portal', value: 'abiturient.sechenov.ru (domestic EGE/internal track vs separate foreign-citizen competition)' },
       { label: 'Teaching languages', value: 'English-taught & Russian-taught Specialist degrees + Russian/English Clinical Medicine PhD' },
     ],
     sections: [
@@ -38,7 +38,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic Russian EGE, Specialist & Residency admission',
         audience: 'domestic',
         bodyEn:
-          'Russian Federation citizens apply via `abiturient.sechenov.ru` or the federal Gosuslugi VuzOnline service using Unified State Examination (EGE / GIA-11) results in chemistry, biology, and Russian language (plus targeted Sechenov Olympiad or internal tests where eligible), and apply through the applicant personal account for Master’s, Clinical Residency (Ordinatura), and PhD programmes.',
+          'Russian Federation citizens apply via abiturient.sechenov.ru or the federal Gosuslugi VuzOnline service using Unified State Examination (EGE / GIA-11) results in chemistry, biology, and Russian language (plus targeted Sechenov Olympiad or internal tests where eligible), and apply through the applicant personal account for Master’s, Clinical Residency (Ordinatura), and PhD programmes.',
         sourceUrls: [
           'https://www.sechenov.ru/eng/education-study/admission/',
           'https://www.sechenov.ru/eng/education-study/postgraduate/',
@@ -50,7 +50,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Foreign-citizen competition, Preparatory Year, licensing & Russian visas',
         audience: 'international',
         bodyEn:
-          'International applicants apply online through `abiturient.sechenov.ru` under Sechenov’s dedicated competition for foreign citizens, sitting Sechenov’s entrance examinations (typically chemistry and biology/language according to the chosen English-taught or Russian-taught track); students choosing Russian-medium study without prior fluency can first complete Sechenov’s Preparatory Department (`sechenov.ru`) covering Russian, biology, chemistry, and physics. Doctoral candidates can pursue and defend a Clinical Medicine PhD in either Russian or English.\n\nBefore enrolling in any overseas medical degree, verify home-country medical council licensing rules (for example, Indian citizens must hold a valid qualifying NEET-UG score and verify NMC FMGL regulations). Admitted students receive an official visa invitation for a Russian Student Visa (`kdmid.ru`) and complete migration registration after arrival; rules change frequently, so verify current requirements on official portals before acting.',
+          'International applicants apply online through abiturient.sechenov.ru under Sechenov’s dedicated competition for foreign citizens, sitting Sechenov’s entrance examinations (typically chemistry and biology/language according to the chosen English-taught or Russian-taught track); students choosing Russian-medium study without prior fluency can first complete Sechenov’s Preparatory Department (sechenov.ru) covering Russian, biology, chemistry, and physics. Doctoral candidates can pursue and defend a Clinical Medicine PhD in either Russian or English.\n\nBefore enrolling in any overseas medical degree, verify home-country medical council licensing rules (for example, Indian citizens must hold a valid qualifying NEET-UG score and verify NMC FMGL regulations). Admitted students receive an official visa invitation for a Russian Student Visa (kdmid.ru) and complete migration registration after arrival; rules change frequently, so verify current requirements on official portals before acting.',
         sourceUrls: [
           'https://www.sechenov.ru/eng/education-study/undergraduate/',
           'https://www.sechenov.ru/eng/education-study/admission/',
@@ -90,7 +90,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Sechenov University — About (Origins in 1758)', url: 'https://www.sechenov.ru/eng/about/' },
       { label: 'Sechenov University — Academic Institutes & Degree Levels', url: 'https://www.sechenov.ru/eng/study/' },
       { label: 'Sechenov University — English & Russian Specialist Medical Degrees', url: 'https://www.sechenov.ru/eng/education-study/undergraduate/' },
-      { label: 'Sechenov University — Admissions Portal (`abiturient.sechenov.ru`)', url: 'https://www.sechenov.ru/eng/education-study/admission/' },
+      { label: 'Sechenov University — Admissions Portal (abiturient.sechenov.ru)', url: 'https://www.sechenov.ru/eng/education-study/admission/' },
       { label: 'Sechenov University — Postgraduate & Clinical Medicine PhD', url: 'https://www.sechenov.ru/eng/education-study/postgraduate/' },
       { label: 'Sechenov University — Preparatory Department for Foreign Citizens', url: 'https://www.sechenov.ru/eng/education-study/preparatory-department/preparatory-department.php' },
       { label: 'Rosobrnadzor — State Final Attestation (GIA-11 / EGE)', url: ROSOBRNADZOR_GIA11_URL },
@@ -281,7 +281,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Campus & roots', value: 'Tomsk, Western Siberia (founded 1896 as Tomsk Technological Institute)' },
       { label: 'Research schools', value: 'CS & Robotics, Nuclear Science & Engineering, Advanced Manufacturing, Non-Destructive Testing, Chemistry & Biomedical, High-Energy Physics, Business' },
       { label: 'Scholarship track', value: 'International Olympiad of Global Universities Association (Open Doors) & Russian Government Quota' },
-      { label: 'Language pathway', value: 'Pre-university Russian & STEM courses (`tpu.ru/en`) for Russian-medium engineering & science degrees' },
+      { label: 'Language pathway', value: 'Pre-university Russian & STEM courses (tpu.ru/en) for Russian-medium engineering & science degrees' },
     ],
     sections: [
       {
@@ -308,7 +308,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International online submission, legalisation, Open Doors & visas',
         audience: 'international',
         bodyEn:
-          'International applicants complete TPU’s online application form (`tpu.ru/en/education/admission/`), submit scanned passport and educational transcripts in English or Russian to TPU Admissions for initial evaluation and entrance testing, and complete consular legalisation or apostille plus notarized Russian translation prior to enrolment. Non-Russian speakers entering Russian-taught engineering tracks start with TPU’s Pre-University Russian and STEM profile courses (`tpu.ru`), while graduate candidates can compete for tuition-free places through the International Olympiad of Global Universities Association (Open Doors).\n\nTPU issues official student visa invitations for Russian embassies (`kdmid.ru`); rules change frequently, so verify current legalisation and migration deadlines on `tpu.ru` before acting.',
+          'International applicants complete TPU’s online application form (tpu.ru/en/education/admission/), submit scanned passport and educational transcripts in English or Russian to TPU Admissions for initial evaluation and entrance testing, and complete consular legalisation or apostille plus notarized Russian translation prior to enrolment. Non-Russian speakers entering Russian-taught engineering tracks start with TPU’s Pre-University Russian and STEM profile courses (tpu.ru), while graduate candidates can compete for tuition-free places through the International Olympiad of Global Universities Association (Open Doors).\n\nTPU issues official student visa invitations for Russian embassies (kdmid.ru); rules change frequently, so verify current legalisation and migration deadlines on tpu.ru before acting.',
         sourceUrls: [
           'https://tpu.ru/en/education/admission/',
           'https://tpu.ru/en/education/pre-university-language-courses/',

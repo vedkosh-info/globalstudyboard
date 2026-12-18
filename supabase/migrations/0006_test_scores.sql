@@ -166,7 +166,19 @@ alter table public.test_scores add constraint test_scores_exam_slug_check check 
     'mrcem-frcem-uk', 'nbeo-usa', 'ndaeb-canada',
     'fracgp-australia', 'edir-europe', 'icmai-cma-india',
     'mrcpi-ireland', 'apmle-usa', 'copr-paramedic-canada',
-    'facem-acem-anz', 'febu-urology-europe', 'dchk-le-hong-kong'
+    'facem-acem-anz', 'febu-urology-europe', 'dchk-le-hong-kong',
+    'frcophth-uk', 'nbdhe-usa', 'cmre-canada',
+    'franzcr-anz', 'ebo-febo-europe', 'icai-ca-india',
+    'icaew-aca-uk', 'vtne-usa-canada', 'ccaa-anesthesia-canada',
+    'fracs-racs-anz', 'edrm-hermes-europe', 'iai-acet-india',
+    'ifoa-actuary-uk', 'mblex-usa', 'sonography-canada-exam',
+    'franzcp-anz', 'ebn-neurology-europe', 'upsc-ese-india',
+    'acca-uk', 'nbce-chiropractic-usa', 'cia-actuary-canada',
+    'ccea-chiropractic-anz', 'ebsq-surgery-europe', 'upsc-cge-india',
+    'optometry-sfr-uk', 'ncees-fs-ps-usa', 'nca-exams-canada',
+    'cpa-australia-anz', 'edic-esicm-europe', 'upsc-ies-iss-india',
+    'danb-usa', 'nacor-optician-canada', 'frcs-jcie-uk',
+    'facrrm-acrrm-australia', 'ebeem-eusem-europe', 'upsc-ifos-india'
   ));
 
 alter table public.test_scores enable row level security;

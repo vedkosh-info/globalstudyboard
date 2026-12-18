@@ -48,6 +48,12 @@ import { WAVE29B_CITY_HUBS_BATCH } from './colleges/batches/wave29b-city-hubs';
 import { WAVE30B_CITY_HUBS_BATCH } from './colleges/batches/wave30b-city-hubs';
 import { WAVE31B_CITY_HUBS_BATCH } from './colleges/batches/wave31b-city-hubs';
 import { WAVE32B_CITY_HUBS_BATCH } from './colleges/batches/wave32b-city-hubs';
+import { WAVE33B_CITY_HUBS_BATCH } from './colleges/batches/wave33b-city-hubs';
+import { WAVE34B_CITY_HUBS_BATCH } from './colleges/batches/wave34b-city-hubs';
+import { WAVE35B_CITY_HUBS_BATCH } from './colleges/batches/wave35b-city-hubs';
+import { WAVE36B_CITY_HUBS_BATCH } from './colleges/batches/wave36b-city-hubs';
+import { WAVE37B_CITY_HUBS_BATCH } from './colleges/batches/wave37b-city-hubs';
+import { WAVE38B_CITY_HUBS_BATCH } from './colleges/batches/wave38b-city-hubs';
 import { applyWave4BExamEnrichments } from './colleges/batches/wave4b-exam-enrichment';
 import { applyWave5CExamEnrichments } from './colleges/batches/wave5c-exam-enrichment';
 import { applyWave6AExamNormalization } from './colleges/batches/wave6a-exam-normalization';
@@ -12162,6 +12168,12 @@ export const COLLEGES: College[] = [
   ...WAVE30B_CITY_HUBS_BATCH,
   ...WAVE31B_CITY_HUBS_BATCH,
   ...WAVE32B_CITY_HUBS_BATCH,
+  ...WAVE33B_CITY_HUBS_BATCH,
+  ...WAVE34B_CITY_HUBS_BATCH,
+  ...WAVE35B_CITY_HUBS_BATCH,
+  ...WAVE36B_CITY_HUBS_BATCH,
+  ...WAVE37B_CITY_HUBS_BATCH,
+  ...WAVE38B_CITY_HUBS_BATCH,
 ]
   .map(applyWave4BExamEnrichments)
   .map(applyWave5CExamEnrichments)

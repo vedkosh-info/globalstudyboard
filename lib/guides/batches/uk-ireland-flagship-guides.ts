@@ -1400,7 +1400,7 @@ export const UK_IRELAND_FLAGSHIP_GUIDES: Guide[] = [
     region: 'uk-ireland',
     titleEn: 'How to Get into Bangor University: Ocean Sciences, Medicine & PG',
     descriptionEn:
-      'Bangor University admissions guide covering North Wales Medical School, Ocean & Environmental Sciences, UCAS code B06, Direct Application Portal and UK visas.',
+      'Bangor University admissions guide: North Wales Medical School, Ocean & Environmental Sciences, UCAS code B06, Direct Portal, and UK student visas.',
     readMinutes: 6,
     sections: [
       {

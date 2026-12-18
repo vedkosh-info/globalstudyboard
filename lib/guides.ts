@@ -65,6 +65,12 @@ import { WAVE29A_SCHOLARSHIP_GUIDES, applyWave29AReverseScholarshipLinks } from 
 import { WAVE30A_SCHOLARSHIP_GUIDES, applyWave30AReverseScholarshipLinks } from './guides/batches/wave30a-scholarship-guides';
 import { WAVE31A_SCHOLARSHIP_GUIDES, applyWave31AReverseScholarshipLinks } from './guides/batches/wave31a-scholarship-guides';
 import { WAVE32A_SCHOLARSHIP_GUIDES, applyWave32AReverseScholarshipLinks } from './guides/batches/wave32a-scholarship-guides';
+import { WAVE33A_SCHOLARSHIP_GUIDES, applyWave33AReverseScholarshipLinks } from './guides/batches/wave33a-scholarship-guides';
+import { WAVE34A_SCHOLARSHIP_GUIDES, applyWave34AReverseScholarshipLinks } from './guides/batches/wave34a-scholarship-guides';
+import { WAVE35A_SCHOLARSHIP_GUIDES, applyWave35AReverseScholarshipLinks } from './guides/batches/wave35a-scholarship-guides';
+import { WAVE36A_SCHOLARSHIP_GUIDES, applyWave36AReverseScholarshipLinks } from './guides/batches/wave36a-scholarship-guides';
+import { WAVE37A_SCHOLARSHIP_GUIDES, applyWave37AReverseScholarshipLinks } from './guides/batches/wave37a-scholarship-guides';
+import { WAVE38A_SCHOLARSHIP_GUIDES, applyWave38AReverseScholarshipLinks } from './guides/batches/wave38a-scholarship-guides';
 import { WAVE8C_HUB_GUIDES, applyWave8CPairedGuideLinks } from './guides/batches/wave8c-hub-guides';
 import { WAVE9C_HUB_GUIDES } from './guides/batches/wave9c-hub-guides';
 import { WAVE10C_HUB_GUIDES } from './guides/batches/wave10c-hub-guides';
@@ -102,6 +108,12 @@ import {
 import { WAVE30B_HUB_GUIDES_BATCH } from './guides/batches/wave30b-hub-guides';
 import { WAVE31B_HUB_GUIDES_BATCH } from './guides/batches/wave31b-hub-guides';
 import { WAVE32B_HUB_GUIDES_BATCH } from './guides/batches/wave32b-hub-guides';
+import { WAVE33B_HUB_GUIDES_BATCH } from './guides/batches/wave33b-hub-guides';
+import { WAVE34B_HUB_GUIDES_BATCH } from './guides/batches/wave34b-hub-guides';
+import { WAVE35B_HUB_GUIDES_BATCH } from './guides/batches/wave35b-hub-guides';
+import { WAVE36B_HUB_GUIDES_BATCH } from './guides/batches/wave36b-hub-guides';
+import { WAVE37B_HUB_GUIDES_BATCH } from './guides/batches/wave37b-hub-guides';
+import { WAVE38B_HUB_GUIDES_BATCH, applyWave38BExistingGuideLinks } from './guides/batches/wave38b-hub-guides';
 import { applyWave5BDifferentiation } from './guides/batches/wave5b-differentiation';
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -244467,7 +244479,9 @@ const GUIDES_INDIA_P3: Guide[] = [
       "answerEn": "No. Selection depends on your performance across the written papers and viva-voce and on the officially notified vacancies; no course or preparation method can guarantee selection. This guide does not state vacancies or cut-offs — check the official notification."
     }
   ],
-  "relatedExamSlugs": [],
+  "relatedExamSlugs": [
+    "upsc-ies-iss-india"
+  ],
   "relatedCollegeSlugs": [],
   "relatedGuideSlugs": [
     "how-to-prepare-for-upsc",
@@ -244476,12 +244490,16 @@ const GUIDES_INDIA_P3: Guide[] = [
   ],
   "sources": [
     {
-      "label": "Union Public Service Commission (UPSC) — official site",
-      "url": "https://upsc.gov.in"
+      "label": "UPSC — IES/ISS Examination 2026 Official Notice No. 07/2026-IES/ISS (PDF)",
+      "url": "https://www.upsc.gov.in/uploads/2026/05/Indian-Economic-Service-Indian-Statistical-Service-Examination-2026-Notice-E.pdf"
+    },
+    {
+      "label": "UPSC — Examination Calendar Portal (IES/ISS 2027 Schedule)",
+      "url": "https://www.upsc.gov.in/examination-calendar/"
     }
   ],
   "lastVerified": "2026-07-01",
-  "contentUpdated": "2026-11-26",
+  "contentUpdated": "2026-12-16",
   "keywords": [
     "upsc ies iss exam",
     "indian economic service exam",
@@ -244504,11 +244522,11 @@ const GUIDES_INDIA_P3: Guide[] = [
     },
     {
       "label": "Broad eligibility",
-      "value": "PG in Economics (IES); a bachelor's or PG with Statistics (or Mathematics / an approved subject) as prescribed (ISS) — verify on the official notification"
+      "value": "Post-Graduate degree in Economics/Econometrics (IES); Bachelor’s degree with Statistics, Mathematical Statistics, or Applied Statistics as a subject, or Master’s in those fields (ISS) — verify on the official notification"
     },
     {
       "label": "Selection",
-      "value": "Descriptive written examination + viva-voce (personality test)"
+      "value": "Written examination (descriptive for IES; objective MCQ + descriptive for ISS) + viva-voce (personality test)"
     },
     {
       "label": "Subject papers",
@@ -315136,6 +315154,12 @@ export const GUIDES: Guide[] = [
   ...WAVE30A_SCHOLARSHIP_GUIDES,
   ...WAVE31A_SCHOLARSHIP_GUIDES,
   ...WAVE32A_SCHOLARSHIP_GUIDES,
+  ...WAVE33A_SCHOLARSHIP_GUIDES,
+  ...WAVE34A_SCHOLARSHIP_GUIDES,
+  ...WAVE35A_SCHOLARSHIP_GUIDES,
+  ...WAVE36A_SCHOLARSHIP_GUIDES,
+  ...WAVE37A_SCHOLARSHIP_GUIDES,
+  ...WAVE38A_SCHOLARSHIP_GUIDES,
   ...WAVE8C_HUB_GUIDES,
   ...WAVE9C_HUB_GUIDES,
   ...WAVE10C_HUB_GUIDES,
@@ -315161,6 +315185,12 @@ export const GUIDES: Guide[] = [
   ...WAVE30B_HUB_GUIDES_BATCH,
   ...WAVE31B_HUB_GUIDES_BATCH,
   ...WAVE32B_HUB_GUIDES_BATCH,
+  ...WAVE33B_HUB_GUIDES_BATCH,
+  ...WAVE34B_HUB_GUIDES_BATCH,
+  ...WAVE35B_HUB_GUIDES_BATCH,
+  ...WAVE36B_HUB_GUIDES_BATCH,
+  ...WAVE37B_HUB_GUIDES_BATCH,
+  ...WAVE38B_HUB_GUIDES_BATCH,
   ...GUIDES_EAST_SOUTHEAST_ASIA_P5,
   ...GUIDES_EAST_SOUTHEAST_ASIA_P4,
   ...GUIDES_EAST_SOUTHEAST_ASIA_P3,
@@ -315189,7 +315219,14 @@ export const GUIDES: Guide[] = [
   .map(applyWave29BExistingGuideLinks)
   .map(applyWave30AReverseScholarshipLinks)
   .map(applyWave31AReverseScholarshipLinks)
-  .map(applyWave32AReverseScholarshipLinks);
+  .map(applyWave32AReverseScholarshipLinks)
+  .map(applyWave33AReverseScholarshipLinks)
+  .map(applyWave34AReverseScholarshipLinks)
+  .map(applyWave35AReverseScholarshipLinks)
+  .map(applyWave36AReverseScholarshipLinks)
+  .map(applyWave37AReverseScholarshipLinks)
+  .map(applyWave38AReverseScholarshipLinks)
+  .map(applyWave38BExistingGuideLinks);
 
 
 export const getGuideBySlug = (slug: string): Guide | undefined =>

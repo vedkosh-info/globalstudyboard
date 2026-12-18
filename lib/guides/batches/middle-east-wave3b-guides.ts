@@ -790,7 +790,7 @@ export const MIDDLE_EAST_WAVE3B_GUIDES: Guide[] = [
     region: 'middle-east',
     titleEn: 'Curtin University Dubai Guide: Built Environment, STEM & PhD',
     descriptionEn:
-      'Curtin University Dubai (opened 2018; KHDA & UAE CAA accredited): Foundation, Bachelor’s, Master’s & PhD in Engineering, IT, Built Environment, Arts/Design & Business.',
+      'Curtin University Dubai (KHDA & UAE CAA accredited): Foundation, Bachelor’s, Master’s & PhD admissions in Engineering, IT, Built Environment & Business.',
     readMinutes: 5,
     keyFacts: [
       { label: 'Campus & start year', value: 'Dubai, UAE (began operating 2018; KHDA & UAE CAA accredited)' },

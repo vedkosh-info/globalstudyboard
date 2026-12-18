@@ -261,7 +261,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Island campus', value: 'Al Reem Island, Abu Dhabi, UAE (established 2006; dual French Hcéres & UAE CAA/ADEK accreditation)' },
       { label: 'Three schools', value: 'Data, Science & Engineering; Law, Economics & Business; Arts & Humanities' },
       { label: 'Language tracks', value: 'English-taught sciences/records/masters + French-taught degrees (DELF/DALF/TCF/TEF B2 or 1-year Intensive French)' },
-      { label: 'Application portals', value: 'SUAD Online Portal (`sorbonne.ae`) or UAE NAPO for Emirati citizens' },
+      { label: 'Application portals', value: 'SUAD Online Portal (sorbonne.ae) or UAE NAPO for Emirati citizens' },
     ],
     sections: [
       {
@@ -278,7 +278,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'UAE national (NAPO) and local resident admission pathways',
         audience: 'domestic',
         bodyEn:
-          'Emirati citizens apply to undergraduate bachelor’s programmes via the UAE National Admissions and Placement Office (NAPO) or SUAD’s portal, while UAE-resident expatriates apply directly online through `sorbonne.ae`.\n\nApplicants targeting French-medium bachelor’s degrees without a French Baccalaureate either present B2 French certification (DELF, DALF, SELFEE, TCF, or TEF) or enrol first in SUAD’s one-year Intensive French Foundation track.',
+          'Emirati citizens apply to undergraduate bachelor’s programmes via the UAE National Admissions and Placement Office (NAPO) or SUAD’s portal, while UAE-resident expatriates apply directly online through sorbonne.ae.\n\nApplicants targeting French-medium bachelor’s degrees without a French Baccalaureate either present B2 French certification (DELF, DALF, SELFEE, TCF, or TEF) or enrol first in SUAD’s one-year Intensive French Foundation track.',
         sourceUrls: [
           'https://www.sorbonne.ae/education/apply-now/undergraduate',
           'https://www.sorbonne.ae/education/apply-now/postgraduate',
@@ -288,7 +288,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International English & French tracks, scholarships & Abu Dhabi visas',
         audience: 'international',
         bodyEn:
-          'International undergraduate and postgraduate candidates apply directly through SUAD’s online application portals, submitting secondary diplomas (IB, A-Levels, French Baccalaureate, American, CBSE, or national equivalents) or recognized bachelor’s transcripts, a CV and personal statement, and IELTS/TOEFL (for English-taught degrees such as Physics, Data Science, Records Management, or English-medium master’s) or B2 French proof.\n\nSUAD awards academic-excellence scholarships across semesters and facilitates Abu Dhabi Student Residence Visas for admitted international students; rules change frequently, so verify current requirements on `sorbonne.ae` and `u.ae`.',
+          'International undergraduate and postgraduate candidates apply directly through SUAD’s online application portals, submitting secondary diplomas (IB, A-Levels, French Baccalaureate, American, CBSE, or national equivalents) or recognized bachelor’s transcripts, a CV and personal statement, and IELTS/TOEFL (for English-taught degrees such as Physics, Data Science, Records Management, or English-medium master’s) or B2 French proof.\n\nSUAD awards academic-excellence scholarships across semesters and facilitates Abu Dhabi Student Residence Visas for admitted international students; rules change frequently, so verify current requirements on sorbonne.ae and u.ae.',
         sourceUrls: [
           'https://www.sorbonne.ae/education/apply-now/undergraduate',
           'https://www.sorbonne.ae/education/apply-now/postgraduate',
@@ -420,7 +420,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'Campus & roots', value: 'Ramat Aviv campus, Tel Aviv (established 1956; comprehensive public research university)' },
       { label: 'Academic units', value: 'Engineering, Exact Sciences, AI & Data Science, Life Sciences, Medicine, Management, Law, Social Sciences, Humanities, Arts' },
-      { label: 'International BA/BSc', value: 'Direct via The Lowy International School (`international.tau.ac.il`) — no Israeli psychometric exam required' },
+      { label: 'International BA/BSc', value: 'Direct via The Lowy International School (international.tau.ac.il) — no Israeli psychometric exam required' },
       { label: 'Accepted English tests', value: 'IELTS Academic, TOEFL iBT, or Cambridge English only (IELTS General, TOEFL ITP & Essentials not accepted)' },
     ],
     sections: [
@@ -446,7 +446,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'TAU International English degrees, accepted English tests & A/2 visas',
         audience: 'international',
         bodyEn:
-          'International students apply directly through TAU International (The Lowy International School, `international.tau.ac.il`) for four full English-taught undergraduate programmes — a BA in Liberal Arts, a Dual Degree Liberal Arts BA with Columbia University, a BA in Management and Liberal Arts, and a B.Mus. at the Buchmann-Mehta School of Music — alongside English-to-Hebrew engineering integration tracks for eligible New Olim, plus English-taught MA, MSc, MBA, and PhD degrees; TAU International notes that its English-taught international undergraduate tracks do not require the Israeli Psychometric Entrance Test.\n\nWatch TAU’s strict English-proficiency rule: non-exempt applicants must submit IELTS Academic, TOEFL iBT, or Cambridge English — IELTS General Training, TOEFL ITP, and TOEFL Essentials are not accepted. Admitted international students obtain an A/2 Student Visa prior to travel (`embassies.gov.il`); rules change frequently, so verify current criteria on official university and consular portals before acting.',
+          'International students apply directly through TAU International (The Lowy International School, international.tau.ac.il) for four full English-taught undergraduate programmes — a BA in Liberal Arts, a Dual Degree Liberal Arts BA with Columbia University, a BA in Management and Liberal Arts, and a B.Mus. at the Buchmann-Mehta School of Music — alongside English-to-Hebrew engineering integration tracks for eligible New Olim, plus English-taught MA, MSc, MBA, and PhD degrees; TAU International notes that its English-taught international undergraduate tracks do not require the Israeli Psychometric Entrance Test.\n\nWatch TAU’s strict English-proficiency rule: non-exempt applicants must submit IELTS Academic, TOEFL iBT, or Cambridge English — IELTS General Training, TOEFL ITP, and TOEFL Essentials are not accepted. Admitted international students obtain an A/2 Student Visa prior to travel (embassies.gov.il); rules change frequently, so verify current criteria on official university and consular portals before acting.',
         sourceUrls: [
           'https://international.tau.ac.il/Undergraduate_Degrees_Overview',
           'https://international.tau.ac.il/english_proficiency',

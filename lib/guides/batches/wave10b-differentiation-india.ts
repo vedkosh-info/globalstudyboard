@@ -511,17 +511,17 @@ export const WAVE10B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = 
 
   'upsc-ies-iss-exam-guide': {
     descriptionEn:
-      'UPSC Indian Economic Service (IES) & Indian Statistical Service (ISS) guide: Group A economic-policy vs official-statistics cadres, postgraduate Economics vs Statistics eligibility, descriptive papers, and viva-voce.',
+      'UPSC IES/ISS guide: Junior Time Scale economic and statistical cadres, PG Economics vs Statistics eligibility, written papers, and viva-voce.',
     sections: [
       {
-        headingEn: 'Group A Specialist Cadres: Economic Policy (IES) vs Official Statistics (ISS)',
+        headingEn: 'Specialist Cadres: Economic Policy (IES) vs Official Statistics (ISS)',
         bodyEn:
-          'Unlike UPSC’s Combined Geo-Scientist or Engineering Services exams, the combined IES/ISS Examination recruits Group A central-service officers into two quantitative policy cadres: the Indian Economic Service (advising ministries on fiscal, trade, industrial, and regulatory economics) and the Indian Statistical Service (designing national sample surveys, price indices, and official statistical systems).\n\nApplicants compete strictly within the single cadre — IES or ISS — matching their university degree.',
+          'Unlike UPSC’s Combined Geo-Scientist or Engineering Services exams, the combined IES/ISS Examination recruits Junior Time Scale central-service officers into two quantitative policy cadres: the Indian Economic Service (advising ministries on fiscal, trade, industrial, and regulatory economics) and the Indian Statistical Service (designing national sample surveys, price indices, and official statistical systems).\n\nApplicants compete strictly within the single cadre — IES or ISS — matching their university degree.',
       },
       {
         headingEn: 'Constitutional Conduct by the Union Public Service Commission (UPSC)',
         bodyEn:
-          'UPSC issues the annual combined IES/ISS notification, manages One-Time Registration (OTR) and online applications, conducts the three-day written examination, and convenes Personality Test boards on upsc.gov.in.\n\nTreat the current year’s UPSC Gazette/notification PDF as the sole binding authority on vacancies, paper weights, and eligibility.',
+          'UPSC issues the annual combined IES/ISS notification, manages online registration and applications (via lifetime Universal Registration Number [URN], Common Application Form [CAF], and Examination Specific Module on upsconline.nic.in), conducts the three-day written examination, and convenes Personality Test boards on upsc.gov.in.\n\nTreat the current year’s UPSC Gazette/notification PDF as the sole binding authority on vacancies, paper weights, and eligibility.',
       },
       {
         headingEn: 'Asymmetric Degree Rules: Postgraduate Economics (IES) vs UG/PG Statistics (ISS)',
@@ -530,7 +530,7 @@ export const WAVE10B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = 
         bullets: [
           'Indian Economic Service (IES): requires a Master’s / postgraduate degree in Economics, Applied Economics, Business Economics, or Econometrics from a recognised university.',
           'Indian Statistical Service (ISS): accepts a Bachelor’s degree with Statistics / Mathematical Statistics / Applied Statistics as a subject OR a Master’s degree in one of those statistical disciplines.',
-          'Citizenship/nationality clauses follow standard UPSC Group A central-service rules in the notice.',
+          'Citizenship/nationality clauses follow standard UPSC central-service rules in the notice.',
           'Age limits (and category relaxations) plus final-year provisional appearance deadlines are notified yearly on upsc.gov.in.',
         ],
       },
@@ -548,7 +548,7 @@ export const WAVE10B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = 
       {
         headingEn: 'Postgraduate-Depth Derivations, Econometrics & Timed Answer Structuring',
         bodyEn:
-          'IES candidates drill postgraduate micro/macro derivations, welfare/trade models, econometrics, and empirical Indian economic policy essays with clean diagrams under three-hour time caps. ISS candidates balance high-speed objective probability/inference accuracy on Statistics I–II with full step-marked mathematical derivations on Statistics III–IV.\n\nPast UPSC IES/ISS papers on upsc.gov.in are indispensable benchmarks; no coaching institute can guarantee a Group A cadre berth.',
+          'IES candidates drill postgraduate micro/macro derivations, welfare/trade models, econometrics, and empirical Indian economic policy essays with clean diagrams under three-hour time caps. ISS candidates balance high-speed objective probability/inference accuracy on Statistics I–II with full step-marked mathematical derivations on Statistics III–IV.\n\nPast UPSC IES/ISS papers on upsc.gov.in are indispensable benchmarks; no coaching institute can guarantee a cadre berth.',
       },
       {
         headingEn: 'Checking Cadre Vacancies, ISS Paper Splits & Syllabus on upsc.gov.in',
@@ -566,7 +566,7 @@ export const WAVE10B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = 
       {
         questionEn: 'How do the Indian Economic Service (IES) and Indian Statistical Service (ISS) differ?',
         answerEn:
-          'IES places Group A economists across economic and regulatory ministries (requiring a postgraduate Economics/Econometrics degree), while ISS places Group A statisticians across national statistical agencies (accepting a bachelor’s or master’s with Statistics); check upsc.gov.in.',
+          'IES places Junior Time Scale economists across economic and regulatory ministries (requiring a postgraduate Economics/Econometrics degree), while ISS places Junior Time Scale statisticians across national statistical agencies (accepting a bachelor’s or master’s with Statistics); check upsc.gov.in.',
       },
       {
         questionEn: 'Which authority conducts the IES / ISS examination?',

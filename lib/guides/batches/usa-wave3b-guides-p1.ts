@@ -464,7 +464,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Doctoral & master’s selection at the UI Graduate College',
         bodyEn:
-          'Postgraduate study at Iowa City runs through `grad.uiowa.edu`, where departmental admissions committees assess university mark sheets, statements of research motivation, academic referee letters, and discipline-specific writing samples or test scores.',
+          'Postgraduate study at Iowa City runs through grad.uiowa.edu, where departmental admissions committees assess university mark sheets, statements of research motivation, academic referee letters, and discipline-specific writing samples or test scores.',
         sourceUrls: [
           'https://grad.uiowa.edu/prospective-students/admissions',
         ],
@@ -473,7 +473,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Hawkeye overseas checklist: term forms, IELTS & SEVIS I-20',
         audience: 'international',
         bodyEn:
-          'Non-U.S. undergraduate entrants pick the term-specific international form on `admissions.uiowa.edu` and arrange official secondary records alongside English-language scores such as IELTS where schooling was outside approved English-medium systems.\n\nFinancial backing covering non-resident study and Iowa City living costs is reviewed prior to Form I-20 issuance for F-1 visa interviews. Federal student-visa rules shift — double-check current policies on admissions.uiowa.edu and studyinthestates.dhs.gov before acting.',
+          'Non-U.S. undergraduate entrants pick the term-specific international form on admissions.uiowa.edu and arrange official secondary records alongside English-language scores such as IELTS where schooling was outside approved English-medium systems.\n\nFinancial backing covering non-resident study and Iowa City living costs is reviewed prior to Form I-20 issuance for F-1 visa interviews. Federal student-visa rules shift — double-check current policies on admissions.uiowa.edu and studyinthestates.dhs.gov before acting.',
         sourceUrls: [
           'https://admissions.uiowa.edu/apply/international-application-process',
           'https://grad.uiowa.edu/prospective-students/admissions',

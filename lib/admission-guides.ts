@@ -21,6 +21,12 @@ import { WAVE29C_STANDALONE_EXAMS } from './exams/batches/wave29c-standalone-exa
 import { WAVE30C_STANDALONE_EXAMS } from './exams/batches/wave30c-standalone-exams';
 import { WAVE31C_STANDALONE_EXAMS } from './exams/batches/wave31c-standalone-exams';
 import { WAVE32C_STANDALONE_EXAMS } from './exams/batches/wave32c-standalone-exams';
+import { WAVE33C_STANDALONE_EXAMS } from './exams/batches/wave33c-standalone-exams';
+import { WAVE34C_STANDALONE_EXAMS } from './exams/batches/wave34c-standalone-exams';
+import { WAVE35C_STANDALONE_EXAMS } from './exams/batches/wave35c-standalone-exams';
+import { WAVE36C_STANDALONE_EXAMS } from './exams/batches/wave36c-standalone-exams';
+import { WAVE37C_STANDALONE_EXAMS } from './exams/batches/wave37c-standalone-exams';
+import { WAVE38C_STANDALONE_EXAMS } from './exams/batches/wave38c-standalone-exams';
 
 export type ExamRegion = RegionSlug | 'global';
 
@@ -5457,6 +5463,12 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
   ...WAVE30C_STANDALONE_EXAMS,
   ...WAVE31C_STANDALONE_EXAMS,
   ...WAVE32C_STANDALONE_EXAMS,
+  ...WAVE33C_STANDALONE_EXAMS,
+  ...WAVE34C_STANDALONE_EXAMS,
+  ...WAVE35C_STANDALONE_EXAMS,
+  ...WAVE36C_STANDALONE_EXAMS,
+  ...WAVE37C_STANDALONE_EXAMS,
+  ...WAVE38C_STANDALONE_EXAMS,
 ];
 
 const WAVE8C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -6266,6 +6278,93 @@ const WAVE32B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   'neet-pg': ['government-medical-college-amritsar'],
 };
 
+const WAVE33B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  'ap-eapcet': ['sasi-institute-of-technology-and-engineering-tadepalligudem'],
+  gate: ['sasi-institute-of-technology-and-engineering-tadepalligudem'],
+  'jee-main': ['bkbiet-pilani'],
+  niftee: ['nift-raebareli'],
+};
+
+const WAVE34B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  sat: ['university-of-colorado-denver', 'university-of-denver', 'university-of-richmond'],
+  act: ['university-of-colorado-denver', 'university-of-denver', 'university-of-richmond'],
+  ged: ['metropolitan-state-university-of-denver'],
+  'common-test-japan': ['kanagawa-university'],
+  'jee-main': ['jiit-noida'],
+  'gat-b': ['jiit-noida'],
+  'cuet-ug': ['amity-university-noida', 'fddi-noida'],
+  'cuet-pg': ['fddi-noida'],
+  uceed: ['fddi-noida'],
+  ceed: ['fddi-noida'],
+  cat: ['fddi-noida'],
+  mat: ['fddi-noida'],
+};
+
+const WAVE35B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  sat: ['clark-university', 'worcester-state-university', 'university-of-south-florida', 'university-of-tampa'],
+  act: ['clark-university', 'worcester-state-university', 'university-of-south-florida', 'university-of-tampa'],
+  clt: ['university-of-south-florida'],
+  ged: ['university-of-tampa'],
+  gre: ['worcester-polytechnic-institute'],
+  gmat: ['worcester-polytechnic-institute'],
+  'german-abitur': ['university-of-cologne', 'th-koln', 'german-sport-university-cologne'],
+  topik: ['pusan-national-university'],
+  toefl: ['worcester-polytechnic-institute', 'clark-university', 'worcester-state-university', 'pusan-national-university'],
+  ielts: ['worcester-polytechnic-institute', 'clark-university', 'worcester-state-university', 'pusan-national-university'],
+  'duolingo-english-test': ['worcester-polytechnic-institute', 'clark-university'],
+  'pte-academic': ['clark-university'],
+  'jee-main': ['gati-shakti-vishwavidyalaya'],
+  'cuet-ug': ['central-university-of-gujarat'],
+  'cuet-pg': ['gati-shakti-vishwavidyalaya', 'central-university-of-gujarat'],
+  cat: ['gati-shakti-vishwavidyalaya'],
+  xat: ['gati-shakti-vishwavidyalaya'],
+  mat: ['gati-shakti-vishwavidyalaya'],
+};
+
+const WAVE36B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  sat: ['syracuse-university', 'university-of-texas-at-el-paso'],
+  act: ['syracuse-university', 'university-of-texas-at-el-paso'],
+  ged: ['onondaga-community-college', 'university-of-texas-at-el-paso', 'el-paso-community-college'],
+  toefl: ['university-of-texas-at-el-paso', 'el-paso-community-college'],
+  'pte-academic': ['university-of-texas-at-el-paso'],
+  mcat: ['texas-tech-health-el-paso'],
+  'german-abitur': ['university-of-hohenheim'],
+  testdaf: ['hft-stuttgart'],
+  eju: ['prefectural-university-of-kumamoto'],
+};
+
+const WAVE37B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  toefl: ['albany-law-school', 'suny-korea'],
+  ielts: ['albany-law-school', 'suny-korea'],
+  mcat: ['ut-southwestern-medical-center'],
+  casper: ['ut-southwestern-medical-center'],
+  sat: ['university-of-north-texas-at-dallas', 'dallas-college'],
+  act: ['university-of-north-texas-at-dallas', 'dallas-college'],
+  ged: ['university-of-north-texas-at-dallas'],
+  gre: ['suny-korea'],
+  kcet: ['nie-mysuru', 'vvce-mysuru'],
+  'comedk-uget': ['nie-mysuru', 'vvce-mysuru'],
+  'jee-main': ['nie-mysuru'],
+  gate: ['nie-mysuru', 'vvce-mysuru'],
+  cmat: ['vvce-mysuru'],
+  gmat: ['nie-mysuru'],
+  'neet-ug': ['dyp-education-society-kolhapur'],
+};
+
+const WAVE38B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  gmat: ['hhl-leipzig'],
+  gre: ['hhl-leipzig'],
+  topik: ['chonnam-national-university'],
+  'neet-pg': ['bims-belagavi'],
+  gate: ['sastra-deemed-university-thanjavur', 'pmist-thanjavur'],
+  'jee-main': ['pmist-thanjavur'],
+  nata: ['pmist-thanjavur'],
+  'cuet-ug': ['pmist-thanjavur'],
+  cat: ['pmist-thanjavur'],
+  mat: ['pmist-thanjavur'],
+  tancet: ['pmist-thanjavur'],
+};
+
 export const ENTRANCE_EXAMS: EntranceExam[] = RAW_ENTRANCE_EXAMS.map((exam) => {
   const pre11 = [
     ...(WAVE8C_EXAM_ACCEPTING[exam.slug] ?? []),
@@ -6303,13 +6402,22 @@ export const ENTRANCE_EXAMS: EntranceExam[] = RAW_ENTRANCE_EXAMS.map((exam) => {
     ...(WAVE30B_EXAM_ACCEPTING[exam.slug] ?? []),
     ...(WAVE31B_EXAM_ACCEPTING[exam.slug] ?? []),
     ...(WAVE32B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE33B_EXAM_ACCEPTING[exam.slug] ?? []),
+  ];
+  const w34 = [
+    ...(WAVE34B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE35B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE36B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE37B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE38B_EXAM_ACCEPTING[exam.slug] ?? []),
   ];
   if (
     pre11.length === 0 &&
     w11.length === 0 &&
     w14.length === 0 &&
     w21.length === 0 &&
-    w28.length === 0
+    w28.length === 0 &&
+    w34.length === 0
   ) {
     return exam;
   }
@@ -6319,6 +6427,7 @@ export const ENTRANCE_EXAMS: EntranceExam[] = RAW_ENTRANCE_EXAMS.map((exam) => {
   let w14Changed = false;
   let w21Changed = false;
   let w28Changed = false;
+  let w34Changed = false;
   for (const id of pre11) {
     if (!merged.includes(id)) {
       merged.push(id);
@@ -6349,16 +6458,24 @@ export const ENTRANCE_EXAMS: EntranceExam[] = RAW_ENTRANCE_EXAMS.map((exam) => {
       w28Changed = true;
     }
   }
-  if (!preChanged && !w11Changed && !w14Changed && !w21Changed && !w28Changed) return exam;
-  const targetDate = w28Changed
-    ? '2026-12-15'
-    : w21Changed
-      ? '2026-12-14'
-      : w14Changed
-        ? '2026-12-13'
-        : w11Changed
-          ? '2026-12-07'
-          : '2026-12-06';
+  for (const id of w34) {
+    if (!merged.includes(id)) {
+      merged.push(id);
+      w34Changed = true;
+    }
+  }
+  if (!preChanged && !w11Changed && !w14Changed && !w21Changed && !w28Changed && !w34Changed) return exam;
+  const targetDate = w34Changed
+    ? '2026-12-16'
+    : w28Changed
+      ? '2026-12-15'
+      : w21Changed
+        ? '2026-12-14'
+        : w14Changed
+          ? '2026-12-13'
+          : w11Changed
+            ? '2026-12-07'
+            : '2026-12-06';
   return {
     ...exam,
     collegesAccepting: merged,

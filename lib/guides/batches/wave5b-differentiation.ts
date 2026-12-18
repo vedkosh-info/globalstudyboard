@@ -149,11 +149,16 @@ export function applyWave5BDifferentiation(guide: Guide): Guide {
         ? '2026-12-06'
         : '2026-12-04';
 
+  const effectiveUpdated =
+    guide.contentUpdated && guide.contentUpdated > contentUpdated
+      ? guide.contentUpdated
+      : contentUpdated;
+
   return {
     ...guide,
     descriptionEn: patch.descriptionEn,
     sections: nextSections,
     faqs: nextFaqs,
-    ...(contentUpdated > guide.lastVerified ? { contentUpdated } : {}),
+    ...(effectiveUpdated > guide.lastVerified ? { contentUpdated: effectiveUpdated } : {}),
   };
 }

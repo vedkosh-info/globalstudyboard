@@ -618,7 +618,7 @@ export const EUROPE_FLAGSHIP_GUIDES: Guide[] = [
     region: 'europe',
     titleEn: 'DTU Denmark Admission Guide: General Engineering BSc, MSc Portal & SIRI',
     descriptionEn:
-      'Admissions guide to the Technical University of Denmark (DTU) in Kongens Lyngby: nine engineering departments, English-taught BSc in General Engineering via Optagelse.dk, MSc Ansøgningsportalen, and SU/SIRI.',
+      'Technical University of Denmark (DTU) admissions: nine engineering departments, English BSc General Engineering via Optagelse.dk, MSc portal, and SIRI.',
     readMinutes: 5,
     keyFacts: [
       { label: 'English-taught undergraduate', value: 'BSc in General Engineering via Optagelse.dk' },

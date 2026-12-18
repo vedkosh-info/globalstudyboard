@@ -322,7 +322,7 @@ export const PEER_WAVE2_UK_ANZ_ME_RUSSIA_GUIDES: Guide[] = [
     region: 'australia-nz',
     titleEn: 'Southern Institute of Technology (SIT) Admission Guide',
     descriptionEn:
-      'Applying to Southern Institute of Technology (SIT) in Invercargill, Queenstown, Telford & SIT Online: domestic Zero Fees Scheme, StudyLink, and NZ student visas.',
+      'Southern Institute of Technology (SIT) admissions in Invercargill, Queenstown, Telford & Online: Zero Fees Scheme, StudyLink, and NZ student visas.',
     readMinutes: 6,
     sections: [
       {
