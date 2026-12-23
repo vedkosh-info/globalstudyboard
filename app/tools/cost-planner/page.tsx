@@ -29,7 +29,7 @@ const PATH = '/tools/cost-planner';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Cost & Funding Planner — Budget Your Tuition, Living Costs and Funding',
-  description: tool.tagline + ' Free, for all nine study destinations.',
+  description: tool.tagline + ' Free, for all eight study destinations.',
   descriptionMax: 160,
   path: PATH,
   keywords: [

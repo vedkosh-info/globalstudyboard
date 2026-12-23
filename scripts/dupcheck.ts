@@ -101,7 +101,7 @@ for (const { gs } of concepts) {
       const b = gs[j];
       const dsim = jaccard(descTok.get(a.slug)!, descTok.get(b.slug)!);
       if (dsim >= DESC_SIM && !isPairResolved(resolved, a.slug, b.slug, dsim)) {
-        highDesc.push({ a: a.slug, b: b.slug, sim: dsim, ra: a.region, rb: b.region, sameRegion: a.region === b.region });
+        highDesc.push({ a: a.slug, b: b.slug, sim: dsim, ra: (a.region ?? "none"), rb: (b.region ?? "none"), sameRegion: a.region === b.region });
       }
     }
   }
@@ -114,8 +114,9 @@ for (const { gs } of concepts) {
 const bodySame: Pair[] = [];
 const byRegionAll = new Map<string, typeof GUIDES>();
 for (const g of GUIDES) {
-  if (!byRegionAll.has(g.region)) byRegionAll.set(g.region, []);
-  byRegionAll.get(g.region)!.push(g);
+  const key = g.region ?? 'none';
+  if (!byRegionAll.has(key)) byRegionAll.set(key, []);
+  byRegionAll.get(key)!.push(g);
 }
 for (const gs of byRegionAll.values()) {
   for (let i = 0; i < gs.length; i++) {
@@ -124,7 +125,7 @@ for (const gs of byRegionAll.values()) {
       const b = gs[j];
       const bsim = jaccard(bodyTok.get(a.slug)!, bodyTok.get(b.slug)!);
       if (bsim >= BODY_SIM_SAME_REGION && !isPairResolved(resolved, a.slug, b.slug, bsim)) {
-        bodySame.push({ a: a.slug, b: b.slug, sim: bsim, ra: a.region, rb: b.region, sameRegion: true });
+        bodySame.push({ a: a.slug, b: b.slug, sim: bsim, ra: (a.region ?? "none"), rb: (b.region ?? "none"), sameRegion: true });
       }
     }
   }
@@ -140,7 +141,7 @@ for (const { gs } of concepts) {
       if (a.region === b.region) continue; // same-region handled above
       const bsim = jaccard(bodyTok.get(a.slug)!, bodyTok.get(b.slug)!);
       if (bsim >= BODY_SIM_CROSS_REGION && !isPairResolved(resolved, a.slug, b.slug, bsim)) {
-        bodyCross.push({ a: a.slug, b: b.slug, sim: bsim, ra: a.region, rb: b.region, sameRegion: false });
+        bodyCross.push({ a: a.slug, b: b.slug, sim: bsim, ra: (a.region ?? "none"), rb: (b.region ?? "none"), sameRegion: false });
       }
     }
   }

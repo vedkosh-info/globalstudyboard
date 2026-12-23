@@ -55,7 +55,6 @@ export const REGION_COUNTRY_NAME: Record<CollegeCountry, string | null> = {
   china: 'China',
   philippines: 'Philippines',
   thailand: 'Thailand',
-  india: 'India',
 };
 
 /**

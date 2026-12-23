@@ -12,7 +12,7 @@
 import { getRegionBySlug, type RegionSlug } from '@/lib/regions';
 import { todayIso } from '@/lib/planner';
 import { validityFor, validityStatus } from '@/lib/test-validity';
-import { DOMESTIC_READINESS_CAVEAT, readiness, readinessIntro, sortAttempts, type CollegeTests, type ExamPick, type ShortlistApplication, type TestScore, type TestScoreSection } from '@/lib/test-scores';
+import { DOMESTIC_READINESS_CAVEAT, examFallbackName, readiness, readinessIntro, sortAttempts, type CollegeTests, type ExamPick, type ShortlistApplication, type TestScore, type TestScoreSection } from '@/lib/test-scores';
 import { DASH, cell, fileSlug, hostOf, mergeSubjectLinks, type Cell, type ReportDocument, type ReportSection, type SubjectLink } from '@/lib/reports/model';
 
 export interface ScoresReportInput {
@@ -54,7 +54,7 @@ export function buildScoresReport(input: ScoresReportInput): ReportDocument {
   const regionName = region?.displayName ?? input.region;
   const prose = region?.proseName ?? regionName;
   const attempts = sortAttempts(input.scores);
-  const nameOf = (slug: string) => input.exams.get(slug)?.shortName ?? slug;
+  const nameOf = (slug: string) => input.exams.get(slug)?.shortName ?? examFallbackName(slug);
   const sectionsOf = (id: string) =>
     input.sections
       .filter((x) => x.score_id === id)

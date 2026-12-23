@@ -45,8 +45,8 @@ export function generateStaticParams() {
   return publishedRegionFields();
 }
 
-function regionFieldTitle(fieldTitle: string, proseName: string, isIndia: boolean): string {
-  const inst = isIndia ? 'Colleges' : 'Universities';
+function regionFieldTitle(fieldTitle: string, proseName: string): string {
+  const inst = 'Universities';
   const withExams = `${fieldTitle} in ${proseName}: ${inst} & Exams`;
   if (withExams.length <= 70) return withExams;
   const compact = `${fieldTitle} in ${proseName}: ${inst}`;
@@ -66,8 +66,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return { title: 'Not found', robots: { index: false, follow: false } };
   }
   const meta = FIELD_META[field];
-  const title = regionFieldTitle(meta.titleLabel, r.proseName, r.slug === 'india');
-  const noun = r.slug === 'india' ? 'colleges' : 'universities';
+  const title = regionFieldTitle(meta.titleLabel, r.proseName);
+  const noun = 'universities';
 
   return pageMetadata({
     title,
@@ -96,10 +96,9 @@ export default async function RegionFieldHubPage({ params }: Props) {
   const exams = examsForRegionField(field, r.slug);
   const guides = guidesForField(field, r.slug, 6);
   const pageDefault = defaultAudienceFor(r.slug);
-  const isIndia = r.slug === 'india';
-  const instPlural = isIndia ? 'colleges' : 'universities';
-  const instSingular = isIndia ? 'college' : 'university';
-  const pageTitle = regionFieldTitle(meta.titleLabel, r.proseName, isIndia);
+  const instPlural = 'universities';
+  const instSingular = 'university';
+  const pageTitle = regionFieldTitle(meta.titleLabel, r.proseName);
   const pagePath = regionFieldHref(r.slug, field);
 
   const otherRegionsWithField = REGIONS_ALPHABETICAL.filter(
@@ -239,7 +238,7 @@ export default async function RegionFieldHubPage({ params }: Props) {
                 id="region-field-colleges-heading"
                 className="m-0 mb-1 font-display text-3xl font-bold tracking-editorial text-ink"
               >
-                {isIndia ? 'Colleges & institutes' : 'Universities'} for {meta.label} in{' '}
+                Universities for {meta.label} in{' '}
                 {r.proseName}
               </h2>
               <p className="m-0 text-sm text-stone-600">
@@ -252,7 +251,7 @@ export default async function RegionFieldHubPage({ params }: Props) {
               prefetch={false}
               className="inline-flex items-center gap-1 text-sm font-semibold text-forest-700 no-underline hover:text-forest-800"
             >
-              Filter in full {categoryLabel('universities', r.slug).toLowerCase()} directory{' '}
+              Filter in full {categoryLabel('universities').toLowerCase()} directory{' '}
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>

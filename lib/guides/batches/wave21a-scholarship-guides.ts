@@ -657,78 +657,6 @@ export const WAVE21A_SCHOLARSHIP_GUIDES: Guide[] = [
       'Moscow Polytech paid-basis international scholarship',
     ],
   },
-
-  // ── 9. India — IISc Bangalore Scholarships & Fellowships ──────────────────
-  {
-    slug: 'iisc-bangalore-scholarships-and-fellowships-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'common',
-    titleEn: 'IISc Bangalore Scholarships & Fellowships Guide',
-    descriptionEn:
-      'IISc Bangalore fellowships: INR 37,000/42,000 JRF/SRF (Ph.D., 5 yrs), INR 12,400/mo M.Tech/M.Des (2 yrs), IIT CFTI 8.0 CGPA rule, and refund policy.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & location', value: 'Indian Institute of Science (IISc), Bengaluru, Karnataka, India' },
-      { label: 'Published monthly rates', value: 'Ph.D.: INR 37,000 (JRF) / INR 42,000 (SRF); Int. Ph.D.: INR 16,000 / 37,000 / 42,000; M.Tech / M.Des / M.Tech (Res): INR 12,400' },
-      { label: 'Maximum tenure', value: 'Up to 2 years for M.Tech / M.Des / M.Tech (Research); up to 5 years for Ph.D.' },
-      { label: 'Key exclusions & exception', value: 'BS (Res), B.Tech, M.Sc., M.Mgt., 1-yr M.Engg., Joint M.Tech & employer-salaried excluded (IIT B.Tech ≥8.0 CGPA CFTI exception)' },
-    ],
-    sections: [
-      {
-        headingEn: 'Monthly JRF/SRF, Integrated Ph.D., and M.Tech/M.Des fellowship rates and duration limits',
-        bodyEn:
-          'The **Indian Institute of Science (IISc), Bengaluru** awards institutional and national-agency scholarships and fellowships from the **date of joining** across its core postgraduate coursework and research degrees:\n\n- **Ph.D. Fellowship:** **INR 37,000/month (JRF)** rising to **INR 42,000/month (SRF)** for a maximum period of **5 years**.\n- **Integrated Ph.D. Fellowship:** **INR 16,000/month** initially, progressing to **INR 37,000/month (JRF)** and **INR 42,000/month (SRF)**.\n- **M.Tech., M.Des. & M.Tech. (Research) Scholarship:** **INR 12,400/month** for a maximum period of **2 years**.\n- **Funding agencies & corporate fellowships:** Depending on entry mode, eligible students draw funding via **CSIR, UGC, DBT, ICMR, MHRD/MoE, AICTE, DAE (NBHM), or DST** and must submit their joining report immediately upon enrolment to activate payment. Deserving students may also access industry/agency scholarships from **GE, Infosys, IBM, HP, Tata, Philips, Bell Lab, Microsoft, and DeitY**.',
-        sourceUrls: [
-          'https://www.iisc.ac.in/admissions/fees-and-scholarships/',
-        ],
-      },
-      {
-        headingEn: 'Excluded degrees, IIT CFTI 8.0 CGPA exception, midway-exit refund rule, and tuition context',
-        bodyEn:
-          'IISc defines strict eligibility boundaries, a midway-withdrawal repayment rule, and transparent annual fee context on its official fees and scholarships page:\n\n- **Ordinarily excluded programmes:** Students admitted to **BS (Research), B.Tech., M.Sc., M.Mgt., M.Tech. via CFTI mode, Joint M.Tech. in Semiconductor Technology, and the 1-year M.Engg.** are ordinarily **not entitled** to Institute-funded fellowships (though they may avail external-agency scholarships under those agencies’ terms). Students receiving a salary from an employer or sponsor are also **ineligible**.\n- **IIT CFTI ≥8.0 CGPA exception:** B.E./B.Tech. graduates from IITs with a **CGPA of 8.0 or above** (10-point scale) admitted to M.Tech. through the **CFTI mode** may be considered for the **INR 12,400/month** assistantship under Ministry of Education guidelines; IIT graduates with ≥8.0 CGPA admitted to M.Tech. (Research) in project mode may similarly switch to an Institute/MoE fellowship.\n- **Midway-exit refund & annual fee context:** M.Tech. and M.Des. entrants automatically agree not to leave midway; leaving midway requires **refunding the entire scholarship drawn** before departure. For GN/OBC/EWS entrants, published annual tuition is **INR 20,000** (Ph.D.) and **INR 15,000** (M.Tech., M.Des., M.Tech. Res, and Int. Ph.D. for the first two years, thereafter on par with Ph.D. at INR 20,000), with tuition **fully waived for SC/ST/PwD** (compulsory institute medical insurance applies; non-deposit fees escalate 5% annually).\n\nThis guide provides general educational information, not financial advice — verify active fellowship orders, MoE circulars, and annual fee schedules directly on iisc.ac.in.',
-        sourceUrls: [
-          'https://www.iisc.ac.in/admissions/fees-and-scholarships/',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'Are IISc Bangalore B.Tech., BS (Research), M.Sc., and M.Mgt. students eligible for Institute-funded fellowships?',
-        answerEn:
-          'No. IISc states that BS (Research), B.Tech., M.Sc., M.Mgt., Joint M.Tech., 1-year M.Engg., and non-IIT CFTI M.Tech. students are ordinarily not entitled to Institute-funded scholarships, though they may apply for external-agency scholarships if eligible.',
-        sourceUrls: [
-          'https://www.iisc.ac.in/admissions/fees-and-scholarships/',
-        ],
-      },
-      {
-        questionEn: 'What happens if an IISc M.Tech. or M.Des. student leaves the programme midway after receiving scholarship payments?',
-        answerEn:
-          'IISc specifies that M.Tech. and M.Des. students assure upon joining that they will not leave midway; if forced to withdraw midway due to unavoidable circumstances, they must refund the entire scholarship amount drawn before leaving the Institute.',
-        sourceUrls: [
-          'https://www.iisc.ac.in/admissions/fees-and-scholarships/',
-        ],
-      },
-    ],
-    relatedExamSlugs: ['gate', 'jee-advanced', 'iit-jam', 'cat'],
-    relatedCollegeSlugs: ['iisc-bangalore'],
-    relatedGuideSlugs: [
-      'how-to-get-admission-in-iisc-bangalore',
-      'national-scholarship-portal-guide',
-    ],
-    sources: [
-      {
-        label: 'IISc Bangalore — Fee Structure and Scholarships/Fellowships (JRF/SRF, M.Tech/M.Des, CFTI Exception & Refund Rule)',
-        url: 'https://www.iisc.ac.in/admissions/fees-and-scholarships/',
-      },
-    ],
-    lastVerified: '2026-12-14',
-    keywords: [
-      'IISc Bangalore fellowships JRF SRF 37000 42000',
-      'IISc M.Tech scholarship 12400',
-      'IISc Bangalore Integrated PhD stipend',
-    ],
-  },
 ];
 
 /**
@@ -760,9 +688,6 @@ const WAVE21A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'moscow-polytechnic-university-admission-guide': [
     'moscow-polytechnic-university-international-and-state-scholarships-guide',
-  ],
-  'how-to-get-admission-in-iisc-bangalore': [
-    'iisc-bangalore-scholarships-and-fellowships-guide',
   ],
 };
 

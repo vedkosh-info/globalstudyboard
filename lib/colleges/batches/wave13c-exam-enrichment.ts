@@ -57,7 +57,7 @@ export function applyWave13CExamEnrichment(college: College): College {
         readOn: '2026-12-07',
         section: 'admission-tests',
       }),
-      ...(!college.lastVerified || college.lastVerified < '2026-12-07' ? { contentUpdated: '2026-12-07' } : {}),
+      ...((!college.lastVerified || college.lastVerified < '2026-12-07') && !(college.contentUpdated && college.contentUpdated > '2026-12-07') ? { contentUpdated: '2026-12-07' } : {}),
     };
   }
 
@@ -71,7 +71,7 @@ export function applyWave13CExamEnrichment(college: College): College {
     return {
       ...college,
       admissionExams: nextExams,
-      ...(!college.lastVerified || college.lastVerified < '2026-12-07' ? { contentUpdated: '2026-12-07' } : {}),
+      ...((!college.lastVerified || college.lastVerified < '2026-12-07') && !(college.contentUpdated && college.contentUpdated > '2026-12-07') ? { contentUpdated: '2026-12-07' } : {}),
     };
   }
 
@@ -92,7 +92,7 @@ export function applyWave13CExamEnrichment(college: College): College {
         readOn: '2026-12-07',
         section: 'admission-tests',
       }),
-      ...(!college.lastVerified || college.lastVerified < '2026-12-07' ? { contentUpdated: '2026-12-07' } : {}),
+      ...((!college.lastVerified || college.lastVerified < '2026-12-07') && !(college.contentUpdated && college.contentUpdated > '2026-12-07') ? { contentUpdated: '2026-12-07' } : {}),
     };
   }
 
@@ -114,7 +114,7 @@ export function applyWave13CExamEnrichment(college: College): College {
         readOn: '2026-12-07',
         section: 'admission-tests',
       }),
-      ...(!college.lastVerified || college.lastVerified < '2026-12-07' ? { contentUpdated: '2026-12-07' } : {}),
+      ...((!college.lastVerified || college.lastVerified < '2026-12-07') && !(college.contentUpdated && college.contentUpdated > '2026-12-07') ? { contentUpdated: '2026-12-07' } : {}),
     };
   }
 
@@ -131,7 +131,7 @@ export function applyWave13CExamEnrichment(college: College): College {
         readOn: '2026-12-07',
         section: 'admission-tests',
       }),
-      ...(!college.lastVerified || college.lastVerified < '2026-12-07' ? { contentUpdated: '2026-12-07' } : {}),
+      ...((!college.lastVerified || college.lastVerified < '2026-12-07') && !(college.contentUpdated && college.contentUpdated > '2026-12-07') ? { contentUpdated: '2026-12-07' } : {}),
     };
   }
 
@@ -148,7 +148,7 @@ export function applyWave13CExamEnrichment(college: College): College {
         readOn: '2026-12-07',
         section: 'admission-tests',
       }),
-      ...(!college.lastVerified || college.lastVerified < '2026-12-07' ? { contentUpdated: '2026-12-07' } : {}),
+      ...((!college.lastVerified || college.lastVerified < '2026-12-07') && !(college.contentUpdated && college.contentUpdated > '2026-12-07') ? { contentUpdated: '2026-12-07' } : {}),
     };
   }
 

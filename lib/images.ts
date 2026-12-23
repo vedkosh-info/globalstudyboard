@@ -2,7 +2,6 @@ import { PHOTO_REGISTRY, type PhotoAsset } from './photo-registry';
 import type { RegionSlug } from './regions';
 
 const REGION_PHOTOS: Partial<Record<RegionSlug, string>> = {
-  india: 'regions/india/campus-quad-golden-hour',
   usa: 'regions/usa/collegiate-brick-autumn',
   canada: 'regions/canada/maple-campus-autumn',
   'uk-ireland': 'regions/uk-ireland/honey-stone-quad',

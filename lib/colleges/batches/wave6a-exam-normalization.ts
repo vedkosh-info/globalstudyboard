@@ -654,8 +654,11 @@ export function applyWave6AExamNormalization(college: College): College {
 
   if (!changed) return college;
 
-  const needsContentUpdated = Boolean(college.lastVerified && college.lastVerified < '2026-12-04');
   const updatedDate = college.id === 'southern-cross-university' ? '2026-12-06' : '2026-12-04';
+  // Never move a later partial-edit date backwards.
+  const needsContentUpdated = Boolean(
+    college.lastVerified && college.lastVerified < '2026-12-04' && !(college.contentUpdated && college.contentUpdated > updatedDate),
+  );
   return {
     ...college,
     admissionExams: nextExams,

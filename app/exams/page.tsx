@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
-import { ENTRANCE_EXAMS } from '@/lib/admission-guides';
+import { LISTED_EXAMS } from '@/lib/admission-guides';
 import { resolveDisplayRegions } from '@/lib/regions';
 import ExamsView, { type ExamCard } from '@/components/ExamsView';
 import LastUpdated from '@/components/LastUpdated';
@@ -55,17 +55,17 @@ export default function ExamsIndexPage() {
     '@type': 'ItemList',
     '@id': 'https://www.globalstudyboard.com/exams',
     name: 'University Entrance Exams — GlobalStudyBoard',
-    description: 'University entrance exams worldwide — SAT, ACT, GRE, GMAT, IELTS, JEE, NEET and more.',
-    numberOfItems: ENTRANCE_EXAMS.length,
+    description: 'University entrance exams worldwide — SAT, ACT, GRE, GMAT, IELTS, TOEFL and more.',
+    numberOfItems: LISTED_EXAMS.length,
     itemListOrder: 'https://schema.org/ItemListUnordered',
-    itemListElement: ENTRANCE_EXAMS.map((e, i) => ({
+    itemListElement: LISTED_EXAMS.map((e, i) => ({
       '@type': 'ListItem',
       position: i + 1,
       name: itemName(e),
       url: `https://www.globalstudyboard.com/exams/${e.slug}`,
     })),
   });
-  const items: ExamCard[] = ENTRANCE_EXAMS.map((e) => ({
+  const items: ExamCard[] = LISTED_EXAMS.map((e) => ({
     id: e.id,
     slug: e.slug,
     shortName: e.shortName,

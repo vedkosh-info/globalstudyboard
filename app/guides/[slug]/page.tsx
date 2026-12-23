@@ -212,7 +212,7 @@ export default async function GuideDetailPage({ params }: Props) {
   return (
     <article className="max-w-3xl mx-auto space-y-10">
       <BreadcrumbsView crumbs={breadcrumbsFor(`/guides/${guide.slug}`)} />
-      <PageRegion slug={guide.region} />
+      {guide.region && <PageRegion slug={guide.region} />}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }}
@@ -293,11 +293,11 @@ export default async function GuideDetailPage({ params }: Props) {
         <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-2">
           <LastUpdated date={guideModified(guide)} />
           {/* Shortlist — renders nothing until accounts are configured. */}
-          <SaveButton kind="guide" slug={guide.slug} title={guide.titleEn} region={guide.region} />
+          <SaveButton kind="guide" slug={guide.slug} title={guide.titleEn} region={guide.region ?? undefined} />
         </div>
         {guide.category === 'scholarships' && (
           <div className="mt-4">
-            <TrackScholarshipLink award={scholarshipForGuide(guide.slug)} region={guide.region} />
+            <TrackScholarshipLink award={scholarshipForGuide(guide.slug)} region={guide.region ?? undefined} />
           </div>
         )}
       </header>
@@ -557,19 +557,19 @@ export default async function GuideDetailPage({ params }: Props) {
         </h2>
         <p className="text-cream-50/85 mb-5">Find related guidance in the GlobalStudyBoard catalogue.</p>
         <IntentLink
-          href={askHref({ q: guide.titleEn, region: guide.region })}
+          href={askHref({ q: guide.titleEn, region: guide.region ?? undefined })}
           className="inline-flex items-center justify-center bg-cream-50 hover:bg-cream-100 text-forest-900 font-semibold px-6 py-3 rounded-full no-underline transition-colors"
         >
           Ask GSB →
         </IntentLink>
       </section>
 
-      <RegionExplore region={guide.region} />
+      {guide.region && <RegionExplore region={guide.region} />}
 
       {/* Quick links — popular topics & guides */}
       <PageQuickLinks
         currentPath={`/guides/${guide.slug}`}
-        region={guide.region}
+        region={guide.region ?? undefined}
         hubSlugs={topics.map((t) => t.slug)}
       />
     </article>

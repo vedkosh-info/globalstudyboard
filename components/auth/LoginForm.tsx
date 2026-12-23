@@ -7,7 +7,7 @@ import { useRegion } from '@/components/RegionProvider';
 import { useAudience } from '@/components/AudienceProvider';
 import { getSupabaseBrowserClient } from '@/lib/supabase/client';
 import { emailDeliversCode, isGoogleAuthEnabled } from '@/lib/supabase/config';
-import { ensureProfile, type ProfileRow } from '@/lib/supabase/profile';
+import { ensureProfile, usablePreferences, type ProfileRow } from '@/lib/supabase/profile';
 import {
   announceAuthChanged,
   clearResumeIntent,
@@ -387,8 +387,9 @@ export default function LoginForm({ variant, next, onSuccess, resumeIntent, head
     // remembered one; a device with a choice keeps it (ensureProfile already
     // seeded a brand-new account from this device's cookies).
     if (profile) {
-      if (!region && profile.preferred_region) setRegion(profile.preferred_region);
-      if (!chosenAudience && profile.preferred_audience) setAudience(profile.preferred_audience);
+      const saved = usablePreferences(profile);
+      if (!region && saved.region) setRegion(saved.region);
+      if (!chosenAudience && saved.audience) setAudience(saved.audience);
     }
     void userId;
     clearConsentMarker(); // the code door recorded consent directly; the cookie was for the redirect doors

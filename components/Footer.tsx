@@ -176,7 +176,17 @@ export default function Footer({
           )}
 
           {studyLinks.length > 0 && (
-            <FooterCol heading="Study by Destination" links={studyLinks} />
+            <FooterCol heading="Study by Destination" links={studyLinks}>
+              {/* The site's one link to its separate sister site for colleges in India. */}
+              <li>
+                <a
+                  href="https://www.bharatgrad.com"
+                  className="inline-flex items-center gap-2 py-1 text-cream-50/60 text-sm hover:text-terracotta-300 no-underline transition-colors"
+                >
+                  Colleges in India: BharatGrad
+                </a>
+              </li>
+            </FooterCol>
           )}
 
           <FooterCol heading="Site" links={SITE_LINKS.map((l) => (l.href === '/tools' ? { ...l, href: toolsIndexHref(pageRegion) } : l))}>

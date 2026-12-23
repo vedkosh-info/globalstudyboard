@@ -24,29 +24,6 @@ export interface PhotoAsset {
   provenance: PhotoImageProvenance;
 }
 export const PHOTO_REGISTRY: Readonly<Record<string, PhotoAsset>> = {
-  "regions/india/campus-quad-golden-hour": {
-    "src": "/images/regions/india/campus-quad-golden-hour-photo-f5680e90.avif",
-    "srcWebp": "/images/regions/india/campus-quad-golden-hour-photo-f5680e90.webp",
-    "srcSm": "/images/regions/india/campus-quad-golden-hour-photo-f5680e90-sm.avif",
-    "srcSmWebp": "/images/regions/india/campus-quad-golden-hour-photo-f5680e90-sm.webp",
-    "width": 1400,
-    "height": 788,
-    "widthSm": 560,
-    "heightSm": 315,
-    "alt": "Academic buildings, tree cover and campus roads at IIT Hyderabad in Telangana, India.",
-    "provenance": {
-      "kind": "photo",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IIT_Hyderabad_Campus,_Sanga_Reddy_District,_Telangana.jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/IIT_Hyderabad_Campus%2C_Sanga_Reddy_District%2C_Telangana.jpg",
-      "author": "Rohitjahnavi",
-      "license": "CC0-1.0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "evidence": "File-specific licensing checked via Commons original page source, revision 1256024501, and imageinfo extmetadata on 2026-10-23. The photographer marks the source as own work and explicitly applies {{self|cc-zero}}, with the CC0 1.0 dedication linked for this individual photograph.",
-      "verifiedAt": "2026-10-23",
-      "subject": "IIT Hyderabad campus, Sangareddy district, Telangana, India.",
-      "institutionSlug": "iit-hyderabad"
-    }
-  },
   "regions/usa/collegiate-brick-autumn": {
     "src": "/images/regions/usa/collegiate-brick-autumn-photo-54034a1b.avif",
     "srcWebp": "/images/regions/usa/collegiate-brick-autumn-photo-54034a1b.webp",

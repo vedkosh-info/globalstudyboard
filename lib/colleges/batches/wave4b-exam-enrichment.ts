@@ -536,86 +536,6 @@ export const WAVE4B_EXAM_ENRICHMENTS: Record<string, ExamEnrichmentSpec> = {
     ],
   },
 
-  // ── 5. Wave 3C Bidirectional Exam-Token Sync on Categorized Profiles ─────
-  // India — INI-CET (AIIMS PG)
-  'aiims-jodhpur': { addExams: ['INI-CET'], extraSources: [INICET_SOURCE] },
-  'aiims-bhubaneswar': { addExams: ['INI-CET'], extraSources: [INICET_SOURCE] },
-  'aiims-rishikesh': { addExams: ['INI-CET'], extraSources: [INICET_SOURCE] },
-
-  // India — IISER IAT (all 7 IISERs normalized to 'IISER IAT' for findExam())
-  'iiser-pune': { addExams: ['IISER IAT'], extraSources: [IISER_IAT_SOURCE] },
-  'iiser-kolkata': { addExams: ['IISER IAT'], extraSources: [IISER_IAT_SOURCE] },
-  'iiser-mohali': {
-    addExams: [],
-    replaceTokens: { IAT: 'IISER IAT' },
-    extraSources: [IISER_IAT_SOURCE],
-  },
-  'iiser-bhopal': {
-    addExams: [],
-    replaceTokens: { 'IISER Aptitude Test (IAT)': 'IISER IAT' },
-    extraSources: [IISER_IAT_SOURCE],
-  },
-  'iiser-thiruvananthapuram': {
-    addExams: [],
-    replaceTokens: { IAT: 'IISER IAT' },
-    extraSources: [IISER_IAT_SOURCE],
-  },
-  'iiser-tirupati': {
-    addExams: [],
-    replaceTokens: { IAT: 'IISER IAT' },
-    extraSources: [IISER_IAT_SOURCE],
-  },
-  'iiser-berhampur': {
-    addExams: [],
-    replaceTokens: { IAT: 'IISER IAT' },
-    extraSources: [IISER_IAT_SOURCE],
-  },
-
-  // India — NIMCET (participating NITs for MCA)
-  'nit-trichy': { addExams: ['NIMCET'], extraSources: [NIMCET_SOURCE] },
-  'mnnit-allahabad': { addExams: ['NIMCET'], extraSources: [NIMCET_SOURCE] },
-  'nit-kurukshetra': { addExams: ['NIMCET'], extraSources: [NIMCET_SOURCE] },
-  'nit-patna': { addExams: ['NIMCET'], extraSources: [NIMCET_SOURCE] },
-  'nit-delhi': { addExams: ['NIMCET'], extraSources: [NIMCET_SOURCE] },
-  'nit-meghalaya': { addExams: ['NIMCET'], extraSources: [NIMCET_SOURCE] },
-
-  // India — NCET / GAT-B / ICAR AIEEA (PG) / CMAT / MAT
-  'university-of-delhi': { addExams: ['NCET', 'GAT-B'], extraSources: [NCET_SOURCE, GATB_SOURCE] },
-  'jamia-millia-islamia': { addExams: ['NCET'], extraSources: [NCET_SOURCE] },
-  'panjab-university': { addExams: ['NCET'], extraSources: [NCET_SOURCE] },
-  'rajiv-gandhi-university': { addExams: ['NCET'], extraSources: [NCET_SOURCE] },
-  'mizoram-university': { addExams: ['NCET'], extraSources: [NCET_SOURCE] },
-  'nagaland-university': { addExams: ['NCET', 'ICAR AIEEA (PG)'], extraSources: [NCET_SOURCE, ICAR_PG_SOURCE] },
-  'banaras-hindu-university': { addExams: ['GAT-B', 'ICAR AIEEA (PG)'], extraSources: [GATB_SOURCE, ICAR_PG_SOURCE] },
-  'aligarh-muslim-university': { addExams: ['ICAR AIEEA (PG)'], extraSources: [ICAR_PG_SOURCE] },
-  'university-of-hyderabad': { addExams: ['GAT-B'], extraSources: [GATB_SOURCE] },
-  'pondicherry-university': { addExams: ['GAT-B'], extraSources: [GATB_SOURCE] },
-  'tezpur-university': {
-    addExams: ['NCET', 'GAT-B', 'MAT'],
-    extraSources: [
-      NCET_SOURCE,
-      GATB_SOURCE,
-      {
-        url: 'https://www.tezu.ernet.in/academic/admission2025/',
-        label: 'Admissions Portal (MBA via CAT / MAT / XAT / CMAT) — Tezpur University',
-        readOn: '2026-12-02',
-        section: 'admission-tests',
-      },
-    ],
-  },
-  'university-of-kashmir': { addExams: ['NCET', 'GAT-B'], extraSources: [NCET_SOURCE, GATB_SOURCE] },
-  'vit-vellore': {
-    addExams: ['MAT', 'XAT'],
-    extraSources: [
-      {
-        url: 'https://vit.ac.in/all-courses/pg/master-of-business-administration',
-        label: 'MBA Programme Admission (CAT / XAT / MAT / GMAT / NMAT) — Vellore Institute of Technology',
-        readOn: '2026-12-02',
-        section: 'admission-tests',
-      },
-    ],
-  },
-
   // Europe — PCE (UNEDasiss) & ÖSD on existing Spanish/Austrian/German/Swiss categorized profiles
   'universidad-complutense': { addExams: ['PCE (UNEDasiss)'], extraSources: [UNEDASISS_PCE_SOURCE] },
   'universidad-carlos-iii-de-madrid': { addExams: ['PCE (UNEDasiss)'], extraSources: [UNEDASISS_PCE_SOURCE] },
@@ -878,7 +798,10 @@ export function applyWave4BExamEnrichments(college: College): College {
     }
   }
 
-  const needsContentUpdated = Boolean(college.lastVerified && college.lastVerified < '2026-12-02');
+  // Never move a later partial-edit date backwards.
+  const needsContentUpdated = Boolean(
+    college.lastVerified && college.lastVerified < '2026-12-02' && !(college.contentUpdated && college.contentUpdated > '2026-12-02'),
+  );
   return {
     ...college,
     admissionExams: currentExams,

@@ -298,7 +298,7 @@ export const WAVE35C_STANDALONE_EXAMS: EntranceExam[] = [
     shortName: 'UPSC ESE',
     fullName:
       'UPSC Engineering Services Examination (ESE — Preliminary, Main & Personality Test)',
-    region: 'india',
+    region: null,
     domain: 'engineering',
     conductingBody: 'Union Public Service Commission (UPSC)',
     frequency:

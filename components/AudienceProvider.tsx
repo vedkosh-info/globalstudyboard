@@ -20,8 +20,8 @@ const REMEMBER_SECONDS = 60 * 60 * 24 * 365;
 interface AudienceContextValue {
   /**
    * The student's EXPLICIT choice, remembered on this device, or null if they haven't
-   * toggled. When null, each page falls back to its own default (domestic for
-   * India, international elsewhere) — computed at the block via `pageDefault`,
+   * toggled. When null, each page falls back to its own default (international for
+   * every destination today) — computed at the block via `pageDefault`,
    * so the static HTML is correct and there is no hydration flash.
    */
   chosenAudience: AudienceChoice | null;
@@ -49,7 +49,13 @@ export function AudienceProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const stored = readCookie(AUDIENCE_KEY);
-    if (isAudienceChoice(stored)) setChosen(stored);
+    // India moved to bharatgrad.com. A home-student choice made for India must not
+    // turn into "home student of" the default destination, so both are forgotten.
+    if (readCookie('gsb_region') === 'india') {
+      for (const name of ['gsb_region', AUDIENCE_KEY]) {
+        document.cookie = `${name}=; path=/; max-age=0; SameSite=Lax`;
+      }
+    } else if (isAudienceChoice(stored)) setChosen(stored);
     setReady(true);
   }, []);
 

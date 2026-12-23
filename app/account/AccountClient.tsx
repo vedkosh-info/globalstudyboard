@@ -17,13 +17,14 @@ import {
   ensureProfile,
   fetchOwnProfile,
   updateOwnProfile,
+  usablePreferences,
   DISPLAY_NAME_MAX,
   type ProfileRow,
 } from '@/lib/supabase/profile';
 import { CONSENT_VERSION, consentNeedsRefresh } from '@/lib/consent';
 import { OFFLINE_TITLE, announceAuthChanged } from '@/lib/auth-events';
 import { checkToolSession } from '@/lib/tools-shared';
-import { getRegionBySlug } from '@/lib/regions';
+import { DEFAULT_REGION, getRegionBySlug } from '@/lib/regions';
 import { SAVED_KIND_LABEL, savedItemHref, type SavedItemRow } from '@/lib/saved-items';
 import LastUpdated from '@/components/LastUpdated';
 import { SITE_REVIEWED } from '@/lib/site-meta';
@@ -250,8 +251,9 @@ export default function AccountClient() {
         const now = prefs.current;
         if (row && !appliedPrefs.current && now.regionReady && now.audienceReady) {
           appliedPrefs.current = true;
-          if (!now.region && row.preferred_region) setRegion(row.preferred_region);
-          if (!now.chosenAudience && row.preferred_audience) setAudience(row.preferred_audience);
+          const saved = usablePreferences(row);
+          if (!now.region && saved.region) setRegion(saved.region);
+          if (!now.chosenAudience && saved.audience) setAudience(saved.audience);
         }
       } catch {
         // Never render an empty editable form over a real profile.
@@ -838,7 +840,7 @@ export default function AccountClient() {
             <dl className="mt-5 grid gap-3 border-t border-stone-200 pt-4 sm:grid-cols-2">
               <div>
                 <dt className="text-xs font-semibold uppercase tracking-wide text-stone-600">Remembered destination</dt>
-                <dd className="mt-0.5 text-sm text-stone-800">{rememberedRegion ?? 'Not set — showing India by default'}</dd>
+                <dd className="mt-0.5 text-sm text-stone-800">{rememberedRegion ?? `Not set — showing ${getRegionBySlug(DEFAULT_REGION)!.displayName} by default`}</dd>
               </div>
               <div>
                 <dt className="text-xs font-semibold uppercase tracking-wide text-stone-600">Studying as</dt>

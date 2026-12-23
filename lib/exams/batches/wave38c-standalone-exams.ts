@@ -308,7 +308,7 @@ export const WAVE38C_STANDALONE_EXAMS: EntranceExam[] = [
     slug: 'upsc-ifos-india',
     shortName: 'UPSC IFoS',
     fullName: 'UPSC Indian Forest Service (IFoS) Examination',
-    region: 'india',
+    region: null,
     domain: 'general',
     conductingBody: 'Union Public Service Commission (UPSC)',
     frequency:

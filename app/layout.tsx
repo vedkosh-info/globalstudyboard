@@ -84,7 +84,6 @@ export const metadata: Metadata = {
     'study in Japan',
     'study in Singapore',
     'study in the Middle East',
-    'study in India',
     'SAT ACT GRE GMAT IELTS TOEFL',
   ],
   authors: [{ name: SITE_NAME }],
@@ -146,7 +145,7 @@ const websiteJsonLd = JSON.stringify({
         height: ORG_LOGO.height,
       },
       description:
-        'Independent, official-source guides to universities, entrance exams, scholarships and student visas across nine study destinations.',
+        'Independent, official-source guides to universities, entrance exams, scholarships and student visas across eight study destinations.',
       email: CONTACT_EMAIL,
       publishingPrinciples: 'https://www.globalstudyboard.com/editorial-policy',
       contactPoint: {
@@ -163,7 +162,7 @@ const websiteJsonLd = JSON.stringify({
       url: 'https://www.globalstudyboard.com',
       inLanguage: 'en',
       description:
-        'Independent, official-source guides to universities, entrance exams, scholarships and student visas across nine study destinations.',
+        'Independent, official-source guides to universities, entrance exams, scholarships and student visas across eight study destinations.',
       publisher: { '@id': 'https://www.globalstudyboard.com/#organization' },
     },
   ],

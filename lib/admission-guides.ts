@@ -27,8 +27,16 @@ import { WAVE35C_STANDALONE_EXAMS } from './exams/batches/wave35c-standalone-exa
 import { WAVE36C_STANDALONE_EXAMS } from './exams/batches/wave36c-standalone-exams';
 import { WAVE37C_STANDALONE_EXAMS } from './exams/batches/wave37c-standalone-exams';
 import { WAVE38C_STANDALONE_EXAMS } from './exams/batches/wave38c-standalone-exams';
+import { WAVE39C_STANDALONE_EXAMS } from './exams/batches/wave39c-standalone-exams';
+import { WAVE40C_STANDALONE_EXAMS } from './exams/batches/wave40c-standalone-exams';
+import { WAVE41C_STANDALONE_EXAMS } from './exams/batches/wave41c-standalone-exams';
+import { WAVE42C_STANDALONE_EXAMS } from './exams/batches/wave42c-standalone-exams';
+import { WAVE43C_STANDALONE_EXAMS } from './exams/batches/wave43c-standalone-exams';
+import { WAVE44C_STANDALONE_EXAMS } from './exams/batches/wave44c-standalone-exams';
+import { WAVE45C_STANDALONE_EXAMS } from './exams/batches/wave45c-standalone-exams';
 
-export type ExamRegion = RegionSlug | 'global';
+/** `null` = reachable at its own URL, listed under no destination. */
+export type ExamRegion = RegionSlug | 'global' | null;
 
 export type ExamDomain =
   | 'undergraduate-admission'
@@ -60,7 +68,7 @@ export interface EntranceExam {
    * subset (e.g. SAT → USA + Middle East). Leave unset for single-region exams;
    * use `region: 'global'` for tests accepted everywhere. See `resolveDisplayRegions()`.
    */
-  regions?: RegionSlug[];
+  regions?: readonly RegionSlug[];
   domain: ExamDomain;
   conductingBody: string;
   frequency: string;
@@ -962,646 +970,12 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
     lastVerified: '2026-09-29',
     contentUpdated: '2026-12-06',
   },
-
-  // ─────────────────────────── India ───────────────────────────
-  {
-    id: 'jee-main',
-    slug: 'jee-main',
-    shortName: 'JEE Main',
-    fullName: 'Joint Entrance Examination Main',
-    region: 'india',
-    domain: 'engineering',
-    conductingBody: 'National Testing Agency (NTA)',
-    frequency: 'Two sessions a year (JEE (Main) 2026: 21–30 January and 2–9 April 2026)',
-    mode: 'online',
-    duration: '3 hours (Paper 1, B.E./B.Tech.)',
-    totalMarks: '300 (Paper 1: 75 questions; +4 for a correct answer, −1 for a wrong one)',
-    eligibility: 'For JEE (Main) 2026: passed Class 12 (or equivalent) in 2024 or 2025, or sitting it in 2026; no age limit. Admission rules are separate — for Paper 1 programmes at the NITs, IIITs and other GFTIs (through JoSAA/CSAB), Class 12 with Physics, Mathematics, a language, one of Chemistry, Biotechnology, Biology or a technical vocational subject, and one other subject, plus at least 75% aggregate (65% for SC, ST and PwD) or a place in the category-wise top 20 percentile of the board.',
-    websiteUrl: 'https://jeemain.nta.nic.in',
-    costUsd: 'JEE (Main) 2026, per session, one paper, centres in India: ₹1,000 (General, male); ₹900 (Gen-EWS/OBC-NCL, male); ₹800 (female, General/Gen-EWS/OBC-NCL); ₹500 (SC, ST, PwD/PwBD, third gender). Centres outside India: ₹5,000 (General, male). Processing charges and GST are extra',
-    descriptionEn:
-      'JEE (Main) is the NTA\'s entrance test for undergraduate engineering at the NITs, IIITs, other centrally funded technical institutions and institutions in participating states (Paper 1, B.E./B.Tech.). Paper 2 is for B.Arch. and B.Planning. It is also the eligibility test for JEE (Advanced), the route to the IITs. It runs in two sessions a year, and the better of a candidate\'s two total NTA scores counts for the rank. Paper 1 is a three-hour computer-based test in Physics, Chemistry and Mathematics — 75 questions for 300 marks — offered in 13 languages at centres in India and abroad; seats are then allocated through JoSAA and CSAB.',
-    collegesAccepting: [
-      'nit-trichy',
-      'nit-surathkal',
-      'nit-rourkela',
-      'nit-calicut',
-      'mnnit-allahabad',
-      'mnit-jaipur',
-      'iiit-hyderabad',
-      'iiit-allahabad',
-      'iiit-delhi',
-      'iiit-bangalore',
-      'iiitdm-jabalpur',
-      'nsut-delhi',
-      'coep-pune',
-      'daiict-gandhinagar',
-      'jamia-millia-islamia',
-    ],
-    sources: [
-      // Per-cycle document: the JEE (Main) 2027 bulletin replaces it — re-check dates, fee, eligibility and the admission criteria then.
-      { label: 'NTA — JEE (Main) official portal', url: 'https://jeemain.nta.nic.in/' },
-      { label: 'NTA — JEE (Main) 2026 Information Bulletin (dates at a glance, fee table, §2.4 pattern, §2.5 duration, §3 eligibility, §5.8.1 NIT+ admission criteria) (PDF)', url: 'https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/11/202511021649722475.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
-  },
-  {
-    id: 'jee-advanced',
-    slug: 'jee-advanced',
-    shortName: 'JEE Advanced',
-    fullName: 'Joint Entrance Examination Advanced',
-    region: 'india',
-    domain: 'engineering',
-    // The 2026 brochure names IIT Roorkee as organising institute, with seven
-    // zonal coordinating IITs; it does not describe a rotation, so none is claimed.
-    conductingBody: 'IITs (organising institute for 2026: IIT Roorkee)',
-    frequency: 'Once a year (2026: 17 May, both papers the same day)',
-    mode: 'online',
-    duration: '6 hours (2 papers × 3 hours)',
-    // Not fixed in advance — the brochure says the marking scheme is given in the
-    // paper's instructions. 360 is the 2026 total: the section maxima printed in
-    // the two published papers add up to 180 each (read 30 Sep 2026).
-    totalMarks: '360 in 2026 (180 per paper); the marking scheme is set in each year’s papers',
-    eligibility:
-      'Indian nationals and OCI/PIO (I) candidates must be among the top 2,50,000 in the JEE (Main) B.E./B.Tech. paper and meet the other conditions (age, the year they first sat Class 12 with Physics, Chemistry and Mathematics, and no earlier IIT admission); foreign nationals and OCI/PIO (F) candidates register directly, without JEE (Main), subject to their own age and Class 12 conditions. A maximum of two attempts, in two consecutive years.',
-    websiteUrl: 'https://jeeadv.ac.in',
-    costUsd: 'JEE (Advanced) 2026, centres in India: ₹3,200 for Indian nationals and OCI/PIO (I) candidates (₹1,600 for female, SC, ST and PwD candidates); foreign nationals USD 100 if residing in a SAARC country, USD 200 otherwise. Centres outside India: USD 200–300. Bank and gateway charges are extra',
-    descriptionEn:
-      'JEE (Advanced) is the entrance exam for undergraduate programmes at the 23 IITs, with seats allocated through JoSAA. Indian candidates must first rank among the top 2,50,000 in JEE (Main); foreign nationals register directly and compete for supernumerary seats, up to 10% of each programme’s seats. It is a computer-based test of two compulsory three-hour papers, each with Physics, Chemistry and Mathematics sections.',
-    collegesAccepting: [
-      'iit-bombay',
-      'iit-delhi',
-      'iit-madras',
-      'iit-kanpur',
-      'iit-kharagpur',
-      'iisc-bangalore',
-      'iit-roorkee',
-      'iit-guwahati',
-      'iit-hyderabad',
-      'iit-indore',
-      'iit-bhu-varanasi',
-      'iit-bhubaneswar',
-    ],
-    sources: [
-      { label: 'JEE Advanced — official site (organising IIT)', url: 'https://jeeadv.ac.in/' },
-      // Per-cycle document: the 2026 brochure moved to the official archive when the 2027 portal opened.
-      { label: 'JEE (Advanced) — Official Archive (2026 Information Brochure and question papers)', url: 'https://jeeadv.ac.in/archive.html' },
-      { label: 'JEE (Advanced) 2026 — Paper 1 (section maximum marks) (PDF)', url: 'https://jeeadv.ac.in/documents/p1_english.pdf' },
-      { label: 'JEE (Advanced) 2026 — Paper 2 (section maximum marks) (PDF)', url: 'https://jeeadv.ac.in/documents/p2_english.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-28',
-  },
-  {
-    id: 'neet-ug',
-    slug: 'neet-ug',
-    shortName: 'NEET UG',
-    fullName: 'National Eligibility cum Entrance Test (Undergraduate)',
-    region: 'india',
-    domain: 'medicine',
-    conductingBody: 'National Testing Agency (NTA)',
-    frequency: 'Once a year, in a single shift (NEET (UG) 2026: scheduled for 3 May; NTA cancelled that sitting and held the examination again on 21 June 2026)',
-    mode: 'offline',
-    duration: '3 hours',
-    totalMarks: '720 (180 questions × 4 marks; −1 for a wrong answer)',
-    eligibility: 'At least 17 years old on or before 31 December of the exam year; no upper age limit. Class 12 (or equivalent) with Physics, Chemistry, Biology/Biotechnology and English — candidates still sitting Class 12 may take the test but must pass before the first counselling round. To be eligible for admission, a candidate must score at or above the 50th percentile (40th for SC, ST and OBC; 45th for general and Gen-EWS candidates with benchmark disabilities, 40th for SC/ST/OBC candidates with benchmark disabilities).',
-    websiteUrl: 'https://neet.nta.nic.in',
-    costUsd: 'NEET (UG) 2026: ₹1,700 (General); ₹1,600 (General-EWS/OBC-NCL); ₹1,000 (SC, ST, PwBD/PwD, third gender) for centres in India; ₹9,500 for centres outside India. Processing charges and GST are extra',
-    descriptionEn:
-      'NEET (UG) is the single uniform entrance test, required by law, for admission to MBBS, BDS, BAMS, BUMS, BSMS and BHMS courses at all medical institutions in India. This includes AIIMS and JIPMER. Its results are also used for B.Sc. (Hons) Nursing and for veterinary (BVSc & AH) seats under the VCI\'s 15% quota. Indian citizens and OCI cardholders who intend to study undergraduate medicine or dentistry abroad must also qualify in it. It is a three-hour pen-and-paper test in a single shift: 180 multiple-choice questions (Physics 45, Chemistry 45, Biology 90) for 720 marks, in 13 languages. The NTA publishes ranks; the MCC counsels for MBBS and BDS seats in the All India quota, AIIMS, JIPMER and central and deemed universities, AACCC for the AYUSH All India quota, and state authorities for state-quota seats.',
-    collegesAccepting: [
-      'aiims-delhi',
-      'aiims-jodhpur',
-      'aiims-bhubaneswar',
-      'aiims-rishikesh',
-      'banaras-hindu-university',
-      'jipmer-puducherry',
-      'jamia-millia-islamia',
-      'aligarh-muslim-university',
-      'manipal-academy-of-higher-education',
-    ],
-    sources: [
-      // Per-cycle documents: the NEET (UG) 2027 bulletin replaces them — re-check fee, dates, eligibility and percentiles then.
-      { label: 'NTA — NEET (UG) official portal', url: 'https://neet.nta.nic.in/' },
-      { label: 'NTA — NEET (UG) 2026 Information Bulletin (dates, fee, pattern, mode, eligibility Ch. 6, counselling Ch. 7, qualifying percentiles Ch. 8) (PDF)', url: 'https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf' },
-      { label: 'NTA — press release, 12 May 2026: decision on the examination of 3 May 2026 (PDF)', url: 'https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/05/202605122066418251.pdf' },
-      { label: 'NTA — press release, 16 July 2026: NEET (UG) 2026 result, examination held on 21 June 2026 (PDF)', url: 'https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/20260716477215762.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
-  },
-  {
-    id: 'cat',
-    slug: 'cat',
-    shortName: 'CAT',
-    fullName: 'Common Admission Test',
-    region: 'india',
-    domain: 'management',
-    // The 2026 bulletin says the IIMs conduct CAT, and the 2026 press release names
-    // IIM Indore as this year's conducting IIM; neither describes a rotation, so none is claimed.
-    conductingBody: 'IIMs (CAT 2026 conducted by IIM Indore)',
-    frequency: 'Once a year (CAT 2026: 29 November, in three sessions)',
-    // Computer-based at a test centre — CAT's FAQ stresses it is not taken over the internet.
-    mode: 'online',
-    duration: '2 hours (40 minutes per section)',
-    // CAT publishes no maximum in advance: its FAQ gives the marks per question and
-    // says the number of non-MCQ questions cannot be disclosed (read 30 Sep 2026).
-    totalMarks: 'Not published in advance — each question carries 3 marks, and a wrong multiple-choice answer costs 1',
-    eligibility:
-      "Bachelor's degree with at least 50% marks or equivalent CGPA (45% for SC, ST and PwBD candidates), or a CA, CS, CMA or FIAI qualification with the required percentage; final-year students can apply",
-    websiteUrl: 'https://iimcat.ac.in',
-    costUsd: '₹2,700 (₹1,350 for SC, ST and PwBD candidates) — CAT 2026; paid once, whatever the number of institutes',
-    descriptionEn:
-      'CAT is the admission test for the management programmes of the 22 Indian Institutes of Management (IIMs). Non-IIM institutions registered for CAT may also use its scores. It has three sections, 40 minutes each: Verbal Ability and Reading Comprehension, Data Interpretation and Logical Reasoning, and Quantitative Ability. It is computer-based and taken at test centres in about 170 cities. Each IIM sets its own cut-offs and selection process, which can also weigh academic record and work experience.',
-    collegesAccepting: [
-      'iim-ahmedabad',
-      'iim-bangalore',
-      'iim-calcutta',
-      'iim-lucknow',
-      'iim-kozhikode',
-      'iim-indore',
-      'tiss-mumbai',
-    ],
-    sources: [
-      { label: 'IIM CAT — official site (CAT 2026 dates; FAQs: fee, computer-based test, sections, marking)', url: 'https://iimcat.ac.in/' },
-      // Per-cycle documents: the CAT 2027 bulletin replaces them — re-check the fee, eligibility and dates then.
-      { label: 'IIMs — CAT 2026 Information Bulletin (participating IIMs, eligibility, fee, test cities) (PDF)', url: 'https://cdn.digialm.com/per/g06/pub/32842/EForms/image/CAT2026/CAT2026InformationBulletin_26-07-2026_V2.pdf' },
-      { label: 'IIMs — CAT 2026 press release (IIM Indore conducting; 120 minutes, 40 per section) (PDF)', url: 'https://cdn.digialm.com/per/g06/pub/32842/EForms/image/CAT2026/CAT_2026_Press_Release_26-07-2026.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
-  },
-  {
-    id: 'clat',
-    slug: 'clat',
-    shortName: 'CLAT',
-    fullName: 'Common Law Admission Test',
-    region: 'india',
-    domain: 'law',
-    conductingBody: 'Consortium of National Law Universities',
-    frequency: 'Once a year (CLAT 2027: Sunday 6 December 2026, 2–4 p.m.)',
-    mode: 'offline',
-    duration: '2 hours',
-    totalMarks: '120 (UG and PG papers: 120 one-mark questions; 0.25 deducted per wrong answer)',
-    eligibility: 'UG: 10+2 or equivalent with at least 45% marks (40% for SC, ST and PwD); candidates sitting the qualifying exam in March/April 2027 may apply. PG: LL.B. or equivalent with at least 50% marks (45% for SC, ST and PwD); candidates sitting the qualifying exam in 2027 may apply. No upper age limit. Open to Indian nationals, NRIs and OCI/PIO cardholders; foreign nationals are not eligible to sit CLAT (CLAT 2027).',
-    websiteUrl: 'https://consortiumofnlus.ac.in',
-    costUsd: 'CLAT 2027: ₹4,000 for General and OBC candidates; ₹3,500 for SC, ST, BPL and PwD candidates. Bank charges are extra; the fee is non-refundable',
-    descriptionEn:
-      'CLAT is the Consortium of National Law Universities\' admission test for the five-year integrated LL.B. and the LL.M. programmes at its participating universities — 26 NLUs for CLAT 2027. It is a two-hour pen-and-paper test of 120 one-mark multiple-choice questions, with 0.25 marks deducted for a wrong answer; the UG paper covers English Language, Current Affairs including General Knowledge, Legal Reasoning, Logical Reasoning and Quantitative Techniques. Indian nationals, NRIs and OCI/PIO cardholders can sit it; foreign nationals cannot and apply to each NLU directly. NLU Delhi is not a participating university — it admits through its own test, AILET.',
-    collegesAccepting: [
-      'nlsiu-bengaluru',
-      'nalsar-hyderabad',
-      'wbnujs-kolkata',
-      'nlu-jodhpur',
-      'gnlu-gandhinagar',
-      'nmims-mumbai',
-    ],
-    sources: [
-      // Per-cycle pages: the Consortium rebuilds under a new /clat-YYYY/ path each year and deletes old trees — repoint them for CLAT 2028.
-      { label: 'Consortium of NLUs — official site (members; CLAT 2027 notices)', url: 'https://consortiumofnlus.ac.in/' },
-      { label: 'Consortium of NLUs — CLAT 2027 press release, 22 July 2026 (date and application window) (PDF)', url: 'https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/clat2027.consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_720cecc826d8402ab20d3772002b5c77_36562.pdf' },
-      { label: 'CLAT 2027 — UG general instructions (mode, date, nationality, application fee)', url: 'https://consortiumofnlus.ac.in/clat-2027/ug-instructions.html' },
-      { label: 'CLAT 2027 — UG eligibility', url: 'https://consortiumofnlus.ac.in/clat-2027/ug-eligibility.html' },
-      { label: 'CLAT 2027 — PG eligibility', url: 'https://consortiumofnlus.ac.in/clat-2027/pg-eligibility.html' },
-      { label: 'CLAT 2027 — UG question paper format', url: 'https://consortiumofnlus.ac.in/clat-2027/ug-question-format.html' },
-      { label: 'CLAT 2027 — PG question paper format', url: 'https://consortiumofnlus.ac.in/clat-2027/pg-question-format.html' },
-      { label: 'CLAT 2027 — participating universities', url: 'https://consortiumofnlus.ac.in/clat-2027/participating_universities.html' },
-      { label: 'CLAT 2027 — FAQs (programmes covered)', url: 'https://consortiumofnlus.ac.in/clat-2027/FAQs.html' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
-  },
-  {
-    id: 'ailet',
-    slug: 'ailet',
-    shortName: 'AILET',
-    fullName: 'All India Law Entrance Test',
-    region: 'india',
-    domain: 'law',
-    conductingBody: 'National Law University Delhi',
-    frequency: 'Once a year (AILET 2027: Sunday 13 December 2026, 2–4 p.m.)',
-    mode: 'offline',
-    duration: '2 hours',
-    totalMarks: '150 for B.A.LL.B. (Hons.); 100 for LL.M. (one-mark questions; 0.25 deducted per wrong answer)',
-    eligibility: 'B.A.LL.B. (Hons.): 10+2 or equivalent with 45% marks (42% for OBC, 40% for SC/ST); candidates sitting Class 12 in 2027 may apply. LL.M.: LL.B. or equivalent with 50% marks (45% for SC/ST and persons with disabilities); final-year LL.B. candidates in 2027 may apply. No minimum or maximum age. Foreign nationals and OCI/PIO candidates are exempt from AILET and are admitted directly on merit (65% in the qualifying examination for B.A.LL.B.).',
-    websiteUrl: 'https://nationallawuniversitydelhi.in',
-    costUsd: 'AILET 2027: ₹3,000; ₹1,000 for SC/ST candidates and persons with disabilities; SC/ST and women candidates below the poverty line pay no fee',
-    descriptionEn:
-      'AILET is National Law University Delhi\'s own admission test for its five-year B.A.LL.B. (Hons.) and one-year LL.M. programmes; NLU Delhi is not among the universities that admit through CLAT. For 2027–28 it fills 110 B.A.LL.B. (Hons.) and 70 LL.M. seats on AILET merit, plus 5 seats per programme each for foreign nationals and OCI/PIO candidates, who are admitted directly on merit without the test. It is a two-hour pen-and-paper (OMR) test: the B.A.LL.B. paper has 150 one-mark multiple-choice questions (English Language 50, Current Affairs and General Knowledge 30, Logical Reasoning 70) and the LL.M. paper 100 questions on law.',
-    collegesAccepting: ['nlu-delhi'],
-    sources: [
-      // Per-cycle documents: all are AILET 2027 — re-check for AILET 2028 (older cycles move to year subdomains).
-      { label: 'NLU Delhi — AILET 2027 admission portal (important dates)', url: 'https://nationallawuniversitydelhi.in/' },
-      { label: 'NLU Delhi — AILET 2027 Notification, 23 July 2026 (programmes, date) (PDF)', url: 'https://nationallawuniversitydelhi.in/notification/AILET_2027.pdf' },
-      { label: 'NLU Delhi — AILET 2027 Admission Notice, 7 Aug 2026 (eligibility, seats, fee) (PDF)', url: 'https://nationallawuniversitydelhi.in/notification/Admision%20Notice_AILET%202027.pdf' },
-      { label: 'NLU Delhi — AILET 2027 FAQ (mode, duration, age, fee)', url: 'https://nationallawuniversitydelhi.in/faq.html' },
-      { label: 'NLU Delhi — AILET 2027 B.A.LL.B. (Hons.) test pattern', url: 'https://nationallawuniversitydelhi.in/ballb/exam-details.html' },
-      { label: 'NLU Delhi — AILET 2027 LL.M. test pattern', url: 'https://nationallawuniversitydelhi.in/llm/exam-details.html' },
-      { label: 'National Law University Delhi — official site (links Admissions to the AILET portal)', url: 'https://nludelhi.ac.in/' },
-      { label: 'Consortium of NLUs — CLAT 2027 participating universities (NLU Delhi not listed)', url: 'https://consortiumofnlus.ac.in/clat-2027/participating_universities.html' },
-    ],
-    lastVerified: '2026-09-30',
-  },
-  {
-    id: 'gate',
-    slug: 'gate',
-    shortName: 'GATE',
-    fullName: 'Graduate Aptitude Test in Engineering',
-    region: 'india',
-    domain: 'engineering',
-    conductingBody: 'IISc and seven IITs, for the National Coordination Board (Ministry of Education); GATE 2027 organising institute: IIT Madras',
-    frequency: 'Once a year (GATE 2027: 6, 7, 13, 14, 20 and 21 February 2027, in forenoon and afternoon sessions)',
-    mode: 'online',
-    duration: '3 hours',
-    totalMarks: '100 per test paper (65 questions); the scorecard also reports a GATE score computed from the marks',
-    eligibility: 'Currently in the third or a higher year of any undergraduate degree, or holding any government-approved degree, in Engineering, Technology, Architecture, Science, Commerce, Arts or Humanities; applicants with degrees from outside India must be in the third or a higher year of, or have completed, a bachelor\'s degree of at least three years (GATE 2027).',
-    websiteUrl: 'https://gate2027.iitm.ac.in',
-    costUsd: 'GATE 2027, per test paper: ₹2,000 for all other candidates, including foreign nationals (₹2,500 in the extended period); ₹1,000 for female, SC, ST and PwD candidates (₹1,500 in the extended period). Two papers cost twice as much; bank charges are extra',
-    descriptionEn:
-      'GATE tests undergraduate-level subjects in Engineering, Technology, Architecture, Science, Commerce, Arts and Humanities across 30 test papers. Qualified candidates can seek admission, with possible financial assistance, to master\'s and direct doctoral programmes in Engineering, Technology and Architecture. They can also seek admission to doctoral programmes at institutions supported by the Ministry of Education. Some institutions also use GATE scores for admission without that assistance. Several public sector undertakings, BHEL, NTPC and ONGC among them, have used them for recruitment. Admission and hiring follow each institution\'s and employer\'s own criteria. It is a three-hour computer-based test held only at centres in India (GATE 2027 has no international centres), and a score is valid for three years from the date the results are announced.',
-    collegesAccepting: [
-      'iit-bombay',
-      'iit-delhi',
-      'iit-madras',
-      'iit-kanpur',
-      'iit-kharagpur',
-      'nit-trichy',
-      'iisc-bangalore',
-      'iit-roorkee',
-      'iit-guwahati',
-      'iit-hyderabad',
-      'iit-indore',
-      'iit-bhu-varanasi',
-      'nit-surathkal',
-      'nit-rourkela',
-      'nit-calicut',
-      'mnnit-allahabad',
-      'mnit-jaipur',
-      'iiser-pune',
-      'iiser-kolkata',
-      'bits-pilani',
-      'iiit-allahabad',
-      'iiit-delhi',
-      'iiit-bangalore',
-      'iiitdm-jabalpur',
-      'nsut-delhi',
-      'isi-kolkata',
-      'cmi-chennai',
-      'jadavpur-university',
-      'anna-university-chennai',
-      'coep-pune',
-      'vjti-mumbai',
-      'bmsce-bengaluru',
-      'jntu-hyderabad',
-      'cusat-kochi',
-      'daiict-gandhinagar',
-      'iiser-bhopal',
-      'iit-bhubaneswar',
-      'cept-university',
-      'andhra-university',
-    ],
-    sources: [
-      // Per-cycle: the organising IIT and its site change each cycle — re-check the site, brochure, fee and dates for GATE 2028.
-      { label: 'GATE 2027 — official site (organising institute: IIT Madras)', url: 'https://gate2027.iitm.ac.in/' },
-      { label: 'GATE 2027 Information Brochure, revised 27 Sep 2026 (§4 pattern, §5 about GATE and administration, §6.4.1 fee and centres, §8 score and validity) (PDF)', url: 'https://gate2027ib.iitm.ac.in/GATE2027-IB.pdf' },
-      { label: 'GATE 2027 — eligibility criteria', url: 'https://gate2027.iitm.ac.in/eligibility_criteria' },
-      { label: 'GATE 2027 — application fees', url: 'https://gate2027.iitm.ac.in/application_fees' },
-      { label: 'GATE 2027 — important dates', url: 'https://gate2027.iitm.ac.in/important_dates' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-12-06',
-  },
-  {
-    id: 'cuet-ug',
-    slug: 'cuet-ug',
-    shortName: 'CUET UG',
-    fullName: 'Common University Entrance Test (Undergraduate)',
-    region: 'india',
-    domain: 'undergraduate-admission',
-    conductingBody: 'National Testing Agency (NTA)',
-    // The /exams cards cut frequency at the first '(' — the cycle detail stays inside it.
-    frequency: 'One test window for each academic year (CUET (UG) 2026 was held from 11 to 31 May and on 6–7 June 2026)',
-    mode: 'online',
-    duration: '60 minutes per test paper; a candidate may take up to five papers (CUET (UG) 2026)',
-    totalMarks: '50 compulsory multiple-choice questions per test paper: +5 for each correct answer, −1 for each incorrect answer, 0 if unanswered. Marks from different shifts are converted to NTA scores (CUET (UG) 2026)',
-    eligibility:
-      'Passed Class 12 (or equivalent) or appearing in it in 2026; there is no age limit for the test. Each university applies its own age, subject, minimum-mark and year-of-passing rules for its programmes.',
-    websiteUrl: 'https://cuet.nta.nic.in',
-    costUsd: '₹1,000 for up to three subjects plus ₹400 for each additional subject (General/UR, CUET (UG) 2026); ₹900 + ₹375 (OBC-NCL/EWS); ₹800 + ₹350 (SC/ST/PwD/PwBD/third gender); ₹4,500 + ₹1,800 at centres outside India. Bank processing charges and GST are extra.',
-    descriptionEn:
-      'CUET (UG) is a computer-based entrance test conducted by the National Testing Agency (NTA) for admission to undergraduate programmes at India\'s central universities and at participating state, deemed-to-be and private universities. For CUET (UG) 2026 a candidate could choose up to five of 37 subjects — 13 languages, 23 domain subjects and a General Aptitude Test. Domain subjects follow the NCERT syllabus, and question papers were offered in 13 languages at centres in India and in 15 cities abroad. NTA runs the test and publishes scores; each university sets its own programme eligibility and subject requirements and draws up its own merit list. The NTA score is valid for admission in that academic year only. Subjects, pattern, fees and dates are set afresh in each year\'s information bulletin.',
-    collegesAccepting: [
-      'university-of-delhi',
-      'jawaharlal-nehru-university',
-      'banaras-hindu-university',
-      'university-of-hyderabad',
-      'tiss-mumbai',
-      'jamia-millia-islamia',
-      'aligarh-muslim-university',
-    ],
-    sources: [
-      // Per-cycle documents: the CUET (UG) 2027 bulletin replaces them — re-check the fee, pattern and dates then.
-      { label: 'NTA — CUET (UG) official site', url: 'https://cuet.nta.nic.in' },
-      { label: 'NTA — CUET (UG) 2026 Information Bulletin (fees, pattern, eligibility, §12 scores)', url: 'https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf' },
-      { label: 'NTA — press release on the conduct of CUET (UG) 2026 (7 June 2026)', url: 'https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/06/20260608323708178.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
-  },
-  {
-    id: 'mht-cet',
-    slug: 'mht-cet',
-    shortName: 'MHT CET',
-    fullName: 'Common Entrance Test (State CET Cell, Maharashtra)',
-    region: 'india',
-    domain: 'engineering',
-    conductingBody: 'State Common Entrance Test Cell, Government of Maharashtra',
-    frequency: 'Two attempts per admission year: in 2026 the PCM group was held 11–20 April and 12–21 May (excluding 16–17 May), and the PCB group 21–26 April and 10–11 May. A candidate who sits both attempts is ranked on the better total percentile.',
-    mode: 'online',
-    duration: '180 minutes per group: 90 minutes for Physics and Chemistry, then 90 minutes for Mathematics (PCM) or Biology (PCB)',
-    totalMarks: 'Three 100-mark papers: Mathematics (50 questions, 2 marks each), Physics & Chemistry (100 questions, 1 mark each) and Biology (100 questions, 1 mark each). The PCM group sits Mathematics plus Physics & Chemistry; the PCB group sits Physics & Chemistry plus Biology. No negative marking; results are published as percentiles.',
-    eligibility:
-      'Indian nationality; passed or appearing in HSC/Class 12 (or equivalent); no age limit. Candidates apply under a Maharashtra State, All India or minority candidature type. NRI, OCI/PIO and foreign-national candidates are exempt from the test. All India candidates may use a JEE (Main) score for B.E./B.Tech, which the CET Cell prefers over MHT-CET. Subject and minimum-mark rules for each course are set in the CET Cell\'s admission (CAP) information brochure.',
-    websiteUrl: 'https://cetcell.mahacet.org',
-    costUsd: '₹1,300 per group for one attempt (General/Open, Outside Maharashtra State and J&K migrant candidates) or ₹1,000 (Maharashtra reserved categories, PwD, orphan and transgender candidates); ₹2,600 / ₹2,000 for both attempts (MHT-CET 2026; payment service charges extra)',
-    descriptionEn:
-      'MHT-CET is the computer-based common entrance test conducted by Maharashtra\'s State Common Entrance Test Cell for first-year admission to engineering and technology, pharmacy (B.Pharm and Pharm.D), planning and agriculture-education degree courses in the state. Candidates take the PCM group (Physics, Chemistry, Mathematics), the PCB group (Physics, Chemistry, Biology) or both, with questions in English, Marathi or Urdu. Engineering admission generally needs the PCM group; a PCB score qualifies only for a short list of courses such as agricultural engineering and biotechnology. Questions follow Maharashtra SCERT syllabi, with about 20% weightage for Class 11 and 80% for Class 12. There is no negative marking, and results are published as percentiles. In 2026 each group could be taken twice, and the better total percentile was used in the 2026–27 admission process. Seats are allotted through the CET Cell\'s Centralised Admission Process (CAP). Pattern, dates and fees are set in each year\'s information brochure.',
-    collegesAccepting: ['coep-pune', 'vjti-mumbai'],
-    sources: [
-      // Per-cycle documents: re-check them against the MHT-CET 2027 brochures (the two-attempt system may change).
-      { label: 'State Common Entrance Test Cell, Maharashtra — official site', url: 'https://cetcell.mahacet.org' },
-      { label: 'MHT-CET 2026 Information Brochure (Technical Education courses, updated 11 Apr 2026)', url: 'https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-11.04.2026.pdf' },
-      { label: 'MHT-CET 2026 syllabus and marking scheme', url: 'https://cetcell.mahacet.org/wp-content/uploads/2023/12/Syllabus-Technical-2026.pdf' },
-      { label: 'MHT-CET 2026 Information Brochure (Agriculture Education courses)', url: 'https://cetcell.mahacet.org/wp-content/uploads/2023/12/AGRI_MHT_CET_2026_IB.pdf' },
-      { label: 'State CET Cell — final CET 2026 schedule (16 Mar 2026)', url: 'https://cetcell.mahacet.org/wp-content/uploads/2023/12/Technical-Education-CET-final-dates_2026.pdf' },
-      { label: 'State CET Cell — second-attempt exam dates (26 Apr 2026)', url: 'https://cetcell.mahacet.org/wp-content/uploads/2026/04/PUBLIC-NOTICE-for-MBA_MHT_Second-Attmp.-Exam-Date-1.pdf' },
-      { label: 'State CET Cell — CAP information brochure, UG and PG technical courses 2026-27', url: 'https://cappublicdocs2026.blob.core.windows.net/documents/PublicPages/Information_Brochure_UG_PG_2026_27_dt_2_7_2026_DHG_1_Display.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
-  },
-  {
-    id: 'kcet',
-    slug: 'kcet',
-    shortName: 'KCET',
-    fullName: 'Karnataka Common Entrance Test',
-    region: 'india',
-    domain: 'engineering',
-    conductingBody: 'Karnataka Examinations Authority (KEA)',
-    frequency: 'Once a year — CET-2026 was scheduled for 23–24 April 2026, with a Kannada language test on 22 April for Horanadu and Gadinadu Kannadiga candidates',
-    mode: 'offline',
-    duration: '80 minutes per subject paper (Physics, Chemistry, Mathematics, Biology), over two days',
-    totalMarks: '60 marks per subject paper: 60 one-mark multiple-choice questions, no negative marking. Candidates take the subjects their course needs — Physics, Chemistry and Mathematics for engineering.',
-    eligibility:
-      'Government seats are open only to citizens of India who have passed or are appearing in 2nd PUC/Class 12 (or equivalent). For engineering, English must be one of the languages, with at least 45% aggregate in Physics and Mathematics plus one of Chemistry, Biotechnology, Biology, Electronics or Computer (40% for Karnataka SC, ST and Category-1, 2A, 2B, 3A and 3B candidates). Government seats are for candidates who meet a \'Karnataka candidate\' clause of the CET-2006 Admission Rules — for example, at least seven academic years of study in Karnataka between 1st standard and 2nd PUC/12th — and for wards of Jammu & Kashmir migrants.',
-    websiteUrl: 'https://cetonline.karnataka.gov.in/kea',
-    descriptionEn:
-      'KCET (the Karnataka Common Entrance Test, listed by KEA as UGCET) is conducted by the Karnataka Examinations Authority (KEA). It determines eligibility and merit for government-quota seats in first-year engineering and technology, farm science (agriculture and allied), veterinary science, B.Sc. Nursing, naturopathy & yoga, B.Pharm and Pharm.D courses. These are at government, university, aided and private institutions in Karnataka. It is a pen-and-paper (OMR) test of four 60-mark papers — Physics, Chemistry, Mathematics and Biology — held over two days, with no negative marking and questions based on Karnataka\'s first- and second-year PUC syllabi. The engineering rank gives equal weight to CET and Class 12 marks in Physics, Chemistry and Mathematics. Architecture seats use NATA scores and medical, dental and AYUSH seats use NEET (UG), but those applicants also register with KEA for its online counselling, through which seats are allotted. Pattern, dates and fees are set in KEA\'s information bulletin each year.',
-    collegesAccepting: ['bmsce-bengaluru'],
-    sources: [
-      // Per-cycle document: the CET-2027 bulletin replaces it. The bulletin states no application-fee amount, so no fee is given.
-      { label: 'Karnataka Examinations Authority (KEA) — official site', url: 'https://cetonline.karnataka.gov.in/kea/' },
-      { label: 'KEA — CET-2026 E-Information Bulletin-1 (English, 16 Jan 2026)', url: 'https://cetonline.karnataka.gov.in/keawebentry456/ugcet2026/information_bulletin_1_ugcet_2026_17012026english.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
-  },
-  {
-    id: 'wbjee',
-    slug: 'wbjee',
-    shortName: 'WBJEE',
-    fullName: 'West Bengal Joint Entrance Examination',
-    region: 'india',
-    domain: 'engineering',
-    conductingBody: 'West Bengal Joint Entrance Examinations Board (WBJEEB)',
-    frequency: 'Once a year — WBJEE-2026 was scheduled for Sunday 24 May 2026',
-    mode: 'offline',
-    duration: 'Two papers on one day: Paper I (Mathematics) 11:00 a.m.–1:00 p.m.; Paper II (Physics & Chemistry) 2:00–4:00 p.m.',
-    totalMarks: 'Paper I: Mathematics, 75 questions, 100 marks. Paper II: Physics and Chemistry, 40 questions and 50 marks each. Single-correct questions carry negative marking (−¼ on 1-mark and −½ on 2-mark questions); multiple-correct 2-mark questions carry none.',
-    eligibility:
-      'Citizen of India, or OCI (OCI candidates are eligible only for unreserved All-India-quota seats). Must have passed Class 12 (10+2) or equivalent before 2026 or be appearing in 2026, and be at least 17 on 31 December 2026; there is no upper age limit except 25 for degree-level marine engineering. Engineering admission follows AICTE\'s subject rules, with at least 45% in the three qualifying subjects (40% for SC, ST, OBC-A, OBC-B and PwD) and at least 30% in English. West Bengal domicile is required for, among others, seats in government-aided colleges, reserved-category seats and 90% of Jadavpur University\'s general seats.',
-    websiteUrl: 'https://wbjeeb.nic.in',
-    costUsd: '₹500 (General, male), ₹400 (General, female), ₹300 (General, third gender); ₹400 / ₹300 / ₹200 for SC, ST, OBC-A, OBC-B, EWS, PwD and TFW candidates (male / female / third gender). WBJEE-2026; no bank service charges.',
-    descriptionEn:
-      'WBJEE is the West Bengal state entrance test conducted annually by the West Bengal Joint Entrance Examinations Board (WBJEEB) for admission to undergraduate engineering and technology, pharmacy and architecture courses at universities and institutes in West Bengal. It is a pen-and-paper (OMR) test of two papers — Paper I (Mathematics) and Paper II (Physics and Chemistry) — with multiple-choice questions in three categories, some with negative marking. Candidates who take both papers receive a General Merit Rank, used for engineering, technology and architecture (and pharmacy at Jadavpur University), and a Pharmacy Merit Rank; candidates who take only Paper II are ranked for pharmacy only. Seats are allotted through WBJEEB\'s online counselling. Pattern, fees and dates are set in each year\'s information bulletin.',
-    collegesAccepting: ['jadavpur-university'],
-    sources: [
-      // Per-cycle documents: the WBJEE-2027 bulletin replaces them.
-      { label: 'West Bengal Joint Entrance Examinations Board (WBJEEB) — official site', url: 'https://wbjeeb.nic.in' },
-      { label: 'WBJEEB — Information Bulletin of WBJEE-2026', url: 'https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/03/202603101506582412.pdf' },
-      { label: 'WBJEEB — tentative schedule of 2026 examinations (13 Mar 2026)', url: 'https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/03/20260313216752680.pdf' },
-      { label: 'WBJEEB — Common Online Decentralised Counselling notification 2026 (1 Sep 2026)', url: 'https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/09/202609011701958807.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
-  },
-  {
-    id: 'ap-eapcet',
-    slug: 'ap-eapcet',
-    shortName: 'AP EAPCET',
-    fullName: 'Andhra Pradesh Engineering, Agriculture & Pharmacy Common Entrance Test',
-    region: 'india',
-    domain: 'engineering',
-    conductingBody: 'JNTU Kakinada, on behalf of APSCHE',
-    frequency: 'Once a year — AP EAPCET 2026: engineering stream 12–15 and 18 May 2026; agriculture & pharmacy stream 19–20 May 2026',
-    mode: 'online',
-    duration: '3 hours',
-    totalMarks: '160 multiple-choice questions, 1 mark each, no negative marking. Engineering: Mathematics 80, Physics 40, Chemistry 40. Agriculture & pharmacy: Biology 80 (Botany 40, Zoology 40), Physics 40, Chemistry 40. The rank combines normalised test marks (75%) with Intermediate group-subject marks (25%); a rank also needs 25% of the maximum marks considered for ranking (no minimum for SC/ST candidates).',
-    eligibility:
-      'Indian nationality, or Persons of Indian Origin (PIO) and Overseas Citizen of India (OCI) card holders. Candidates must belong to Andhra Pradesh and meet the state\'s local/non-local rules for 2026-27. They must have passed or be appearing in Intermediate (10+2) with the required subjects — Mathematics, Physics and Chemistry for engineering — or a Diploma in Engineering, with at least 45% in those subjects (40% for reserved categories). Some courses, such as B.Tech Dairy Technology and Agricultural Engineering, also have age limits.',
-    websiteUrl: 'https://cets.apsche.ap.gov.in',
-    costUsd: '₹800 (open category), ₹750 (BC), ₹700 (SC/ST) registration fee for AP EAPCET 2026; late fees apply after 24 March 2026',
-    descriptionEn:
-      'AP EAPCET (earlier held as AP EAMCET) is the Andhra Pradesh state entrance test conducted by JNTU Kakinada on behalf of the Andhra Pradesh State Council of Higher Education (APSCHE). It is used for first-year admission in the state to engineering, biotechnology and allied B.Tech courses. It is also used for B.Sc. Agriculture and Horticulture, veterinary (B.V.Sc. & A.H.) and fisheries (B.F.Sc.) courses, and for B.Pharm and Pharm.D. It is a computer-based test in English and Telugu, with two streams: engineering, and agriculture & pharmacy. The rank combines normalised test marks (75%) with Intermediate marks in the group subjects (25%), and is valid for admission in that academic year only. Seats are allotted through admission counselling convened by the Commissioner of Technical Education, Andhra Pradesh. Undergraduate medical admission is through NEET (UG), not this test.',
-    collegesAccepting: [],
-    sources: [
-      // Per-cycle documents: the AP EAPCET 2027 instruction booklets replace them.
-      { label: 'AP EAPCET — APSCHE official site', url: 'https://cets.apsche.ap.gov.in' },
-      { label: 'AP EAPCET 2026 Instruction Booklet — Engineering (V4)', url: 'https://cets.apsche.ap.gov.in/EAPCET/PDF/APEAPCET2026_Instruction_Booklet_Engineering_V4.pdf' },
-      { label: 'AP EAPCET 2026 Instruction Booklet — Agriculture & Pharmacy (V4)', url: 'https://cets.apsche.ap.gov.in/EAPCET/PDF/APEAPCET2026_Instruction_Booklet_Agriculture_Pharmacy_V4.pdf' },
-      { label: 'AP EAPCET — About Us (JNTU Kakinada)', url: 'https://cets.apsche.ap.gov.in/EAPCET/EapcetHomePages/AboutUS.aspx' },
-      { label: 'NTA — NEET (UG) official site', url: 'https://neet.nta.nic.in' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
-  },
-  {
-    id: 'ts-eamcet',
-    slug: 'ts-eamcet',
-    shortName: 'TS EAMCET',
-    fullName: 'Telangana Engineering, Agriculture & Pharmacy Common Entrance Test (TG EAPCET)',
-    region: 'india',
-    domain: 'engineering',
-    conductingBody: 'JNTU Hyderabad, on behalf of TGCHE',
-    frequency: 'Once a year',
-    mode: 'online',
-    duration: '3 hours (180 minutes)',
-    totalMarks: '160 marks — 160 multiple-choice questions, one mark each, no negative marking (Engineering stream: Mathematics 80, Physics 40, Chemistry 40); ranks use normalised marks, and the qualifying mark is 25% of the maximum (none is prescribed for SC/ST candidates)',
-    eligibility:
-      'Indian nationals, PIO or OCI card holders who meet Telangana\'s local/unreserved status rules (the 1974 admissions order as amended). Engineering stream: passed or appearing in the final year of Intermediate (10+2) with Mathematics, Physics and Chemistry (or a qualifying diploma), with at least 45% in the qualifying subjects taken together (40% for reserved categories), and at least 16 years old on 31 December of the admission year. The Agriculture & Pharmacy stream has its own subject and age rules (TG EAPCET 2026 booklet).',
-    websiteUrl: 'https://eapcet.tgche.ac.in',
-    costUsd: '₹900 per stream (₹500 for SC/ST and PH candidates); ₹1,800 to sit both the Engineering and the Agriculture & Pharmacy streams (₹1,000 for SC/ST and PH candidates) — TG EAPCET 2026 registration fee; late fees apply after the normal deadline',
-    descriptionEn:
-      'TS EAMCET, renamed TG EAPCET from 2024, is the Telangana state entrance test. It is conducted once a year by Jawaharlal Nehru Technological University Hyderabad (JNTUH) on behalf of the Telangana Council of Higher Education (TGCHE). It is for admission to undergraduate engineering, agriculture and pharmacy courses in Telangana (including B.Tech, B.Pharm, Pharm-D and B.Sc. Nursing). It is a computer-based test held in several sessions, on a syllabus in line with the Telangana Board of Intermediate Education syllabus. Questions are shown bilingually (English with Telugu, or English with Urdu), and marks are normalised across sessions. Seats are allotted through separate online counselling linked from the official site. MBBS and BDS are not among the courses it covers, and B.Arch applicants are directed to NATA. Pattern, marking and dates are set in the official notification and instruction booklet each year.',
-    collegesAccepting: ['jntu-hyderabad'],
-    sources: [
-      // Per-cycle documents (Doc2026): re-check them for TG EAPCET 2027.
-      { label: 'TG EAPCET — official site (TGCHE / JNTUH)', url: 'https://eapcet.tgche.ac.in' },
-      { label: 'TG EAPCET — About Us', url: 'https://eapcet.tgche.ac.in/TGEAPCET/AboutUs.aspx' },
-      { label: 'TG EAPCET 2026 — detailed notification', url: 'https://eapcet.tgche.ac.in/TGEAPCET/Doc2026/Detailed%20Notification-2026.pdf' },
-      { label: 'TG EAPCET 2026 — instruction booklet, Engineering stream', url: 'https://eapcet.tgche.ac.in/TGEAPCET/Doc2026/05%20I%20Booklet%20-%20E%20-%202026.pdf' },
-      { label: 'TG EAPCET 2026 — Engineering stream syllabus', url: 'https://eapcet.tgche.ac.in/TGEAPCET/Doc2026/Syllabus-E.pdf' },
-      { label: 'TG EAPCET — admission and counselling links', url: 'https://eapcet.tgche.ac.in/TGEAPCET/Admission.aspx' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
-  },
-  {
-    id: 'keam',
-    slug: 'keam',
-    shortName: 'KEAM',
-    fullName: 'Kerala Engineering Architecture and Medical',
-    region: 'india',
-    domain: 'engineering',
-    conductingBody: 'Commissioner for Entrance Examinations (CEE), Kerala',
-    frequency: 'Once a year',
-    mode: 'online',
-    duration: '180 minutes (Engineering paper); the separate Pharmacy paper is 90 minutes',
-    totalMarks: 'Engineering paper: 150 multiple-choice questions (Mathematics 75, Physics 45, Chemistry 30), four marks per correct answer and one mark deducted per wrong answer; the entrance score is normalised to 300 and added to normalised Class 12 marks in Mathematics, Physics and Chemistry (also out of 300) for an engineering rank index out of 600',
-    eligibility:
-      'Indian citizens (OCI/PIO card holders are treated at par for admission, but without reservation or fee concession), classed as Keralite or Non-Keralite (Category I or II) for seat eligibility. Engineering: passed (or appearing, provisionally) the Kerala Higher Secondary examination or an equivalent with Physics and Mathematics, plus Chemistry (or, if not studied, Computer Science, Biotechnology or Biology), with at least 45% in the three subjects together (40% for SC/ST/SEBC/PD candidates); at least 17 years old on 31 December 2026, with no upper age limit (KEAM 2026 prospectus).',
-    websiteUrl: 'https://cee.kerala.gov.in',
-    costUsd: '₹925 for Engineering (₹400 for SC candidates; no fee for ST candidates) — KEAM 2026 prospectus, clause 7.2; other streams are listed separately in the same clause, and choosing the UAE exam centre adds ₹16,000',
-    descriptionEn:
-      'KEAM is the Kerala state admission process for professional undergraduate courses, run by the Commissioner for Entrance Examinations (CEE), Government of Kerala. The Engineering entrance, and a separate Pharmacy entrance for B.Pharm, are computer-based tests held in several sessions and set at the standard of the higher secondary examination. Engineering ranks give equal weight to the normalised entrance score and to normalised Class 12 marks in Mathematics, Physics and Chemistry. Seats are allotted through the Centralised Allotment Process (CAP). Architecture ranks give equal weight to NATA and qualifying-examination marks, and medical and allied courses (such as MBBS, BDS, AYUSH, agriculture and veterinary) use NEET-UG ranks. Pattern, marking and dates are set in the prospectus each year.',
-    collegesAccepting: ['cusat-kochi'],
-    sources: [
-      // Per-cycle document: the KEAM 2027 prospectus replaces it.
-      { label: 'Commissioner for Entrance Examinations (CEE), Kerala — official site', url: 'https://cee.kerala.gov.in' },
-      { label: 'KEAM 2026 prospectus (CEE Kerala)', url: 'https://cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
-  },
-  {
-    id: 'gujcet',
-    slug: 'gujcet',
-    shortName: 'GUJCET',
-    fullName: 'Gujarat Common Entrance Test',
-    region: 'india',
-    domain: 'engineering',
-    conductingBody: 'Gujarat Secondary & Higher Secondary Education Board (GSEB)',
-    frequency: 'Once a year',
-    mode: 'offline',
-    duration: 'Physics and Chemistry (one combined paper): 120 minutes; Mathematics: 60 minutes; Biology: 60 minutes',
-    totalMarks: 'Physics and Chemistry paper: 80 questions, 80 marks; Mathematics: 40 questions, 40 marks; Biology: 40 questions, 40 marks — one mark per correct answer and 0.25 deducted per wrong answer',
-    eligibility:
-      'Passed or appearing in Class 12 Science: from the Gujarat Secondary and Higher Secondary Education Board, or from CBSE or CISCE through a recognised school in Gujarat, or as otherwise eligible under the admission committee\'s rules (for example, children of Gujarat-origin government officials posted in other states). Science groups: A (Physics, Chemistry, Mathematics), B (Physics, Chemistry, Biology) or AB (all four) (GUJCET 2026 booklet).',
-    websiteUrl: 'https://www.gsebeservice.com/',
-    costUsd: '₹350 — GUJCET 2026 examination fee, as stated in the GSEB information booklet',
-    descriptionEn:
-      'GUJCET (Gujarat Common Entrance Test) is conducted by the Gujarat Secondary and Higher Secondary Education Board (GSEB) for admission to degree engineering and degree/diploma pharmacy courses in Gujarat. It is an offline, OMR-based multiple-choice test with a combined Physics and Chemistry paper plus a Mathematics and/or Biology paper. It follows the NCERT-based syllabus GSEB adopts for Class 12 Science, and papers are offered in Gujarati, Hindi and English. The Admission Committee for Professional Courses (ACPC), Gujarat, prepares the merit list. It uses Class 12 theory percentile in Physics, Chemistry and Mathematics/Biology together with the GUJCET percentile. The weightages are set in its admission rules. ACPC also publishes a separate JEE Main (All India) seat matrix. Pattern, marking and dates are set by GSEB each year.',
-    collegesAccepting: ['daiict-gandhinagar'],
-    sources: [
-      // Per-cycle document: the GUJCET 2027 booklet replaces it.
-      { label: 'Gujarat Secondary & Higher Secondary Education Board (GSEB) — official site', url: 'https://www.gseb.org' },
-      { label: 'GUJCET 2026 information booklet (English), GSEB', url: 'https://gseb.org/GUJCETBooklet(English).pdf' },
-      { label: 'GSEB e-service portal — GUJCET notices', url: 'https://www.gsebeservice.com/' },
-      { label: 'Admission Committee for Professional Courses (ACPC), Gujarat — BE/B.Tech admissions', url: 'https://gujacpc.admissions.nic.in/be-b-tech/' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
-  },
-  {
-    id: 'bitsat',
-    slug: 'bitsat',
-    shortName: 'BITSAT',
-    fullName: 'Birla Institute of Technology and Science Admission Test',
-    region: 'india',
-    domain: 'engineering',
-    conductingBody: 'BITS Pilani (Birla Institute of Technology and Science)',
-    frequency: 'Two sessions a year (April and May in the 2026 cycle); a candidate may sit one or both, and the higher score counts',
-    mode: 'online',
-    duration: '3 hours (no break)',
-    totalMarks: '130 multiple-choice questions (Physics 30, Chemistry 30, English proficiency 10, logical reasoning 20, Mathematics or Biology 40), three marks per correct answer and one mark deducted per wrong answer; a candidate who answers all 130 may attempt up to 12 extra questions',
-    eligibility:
-      'Class 12 (10+2) from a recognised Central or State board or an equivalent, passed in 2025 or taken in 2026 (2024 or earlier is not eligible). At least five subjects are needed, including Physics, Chemistry, Mathematics and a language; Biology may replace Mathematics for B.Pharm., B.E. Environmental & Sustainability Engg. and M.Sc. Biological Sciences. Candidates need at least 75% aggregate in those three subjects and at least 60% in each (BITSAT 2026 brochure).',
-    websiteUrl: 'https://admissions.bits-pilani.ac.in',
-    costUsd: 'Indian and Nepal centres: ₹3,600 for one session (₹3,100 for female and transgender candidates) or ₹5,600 for both sessions (₹4,600); Dubai centre: ₹7,250 for one session or ₹9,250 for both — BITSAT 2026 brochure',
-    descriptionEn:
-      'BITSAT is the computer-based admission test BITS Pilani, a deemed-to-be university, conducts for its integrated first-degree programmes — B.E., B.Pharm. and M.Sc. — at the Pilani, K K Birla Goa and Hyderabad campuses. BITS states it is the only route into these programmes and that there is no management quota. The test is in English only and covers Physics, Chemistry, English proficiency, logical reasoning, and Mathematics (or Biology for B.Pharm., B.E. Environmental & Sustainability Engg. and M.Sc. Biological Sciences). The syllabus is published in the brochure, which refers candidates to NCERT textbooks. It is held in two sessions and the higher score counts; the admission merit list uses the BITSAT scores of candidates who meet the Class 12 marks rule. admissions.bits-pilani.ac.in is the official BITS Pilani admission portal. Pattern and dates are set in the brochure each year.',
-    collegesAccepting: ['bits-pilani'],
-    sources: [
-      // Per-cycle document: the BITSAT 2027 brochure replaces it.
-      { label: 'BITS Pilani — official admission portal', url: 'https://admissions.bits-pilani.ac.in' },
-      { label: 'BITSAT 2026 — official page (BITS Pilani)', url: 'https://admissions.bits-pilani.ac.in/BITSAT_LP/index.html' },
-      { label: 'BITSAT 2026 brochure (BITS Pilani)', url: 'https://admissions.bits-pilani.ac.in/FD/downloads/BITSAT-2026_Brochure.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
-  },
-  {
-    id: 'viteee',
-    slug: 'viteee',
-    shortName: 'VITEEE',
-    fullName: 'VIT Engineering Entrance Examination',
-    region: 'india',
-    domain: 'engineering',
-    conductingBody: 'Vellore Institute of Technology (VIT)',
-    frequency: 'Once a year; a candidate may take VITEEE only once in a cycle',
-    mode: 'online',
-    duration: '2 hours 30 minutes',
-    totalMarks: '125 multiple-choice questions (Mathematics or Biology 40, Physics 35, Chemistry 35, Aptitude 10, English 5), four marks per correct answer and one mark deducted per wrong answer; no marks for unanswered questions',
-    eligibility:
-      'Resident or non-resident Indian nationals, OCI or PIO holders (NRI and foreign applicants have separate application routes). For VITEEE 2026, candidates must be born on or after 1 July 2004. They must have completed or be appearing in Class 12 (10+2) or a listed equivalent, with at least 60% aggregate in Mathematics, Physics and Chemistry and at least 50% in Mathematics — or the same with Biology for the programmes open to PCB candidates. The aggregate required is 50% for SC/ST candidates and for those from Jammu & Kashmir, Ladakh and the north-eastern states (viteee.vit.ac.in; VITEEE 2026 prospectus).',
-    websiteUrl: 'https://viteee.vit.ac.in',
-    costUsd: '₹1,350 application cost (VITEEE 2026, non-refundable); for test centres abroad, the equivalent of USD 90 in INR',
-    descriptionEn:
-      'VITEEE is the computer-based entrance test that Vellore Institute of Technology (VIT) conducts for admission to its B.Tech programmes. These are at VIT Vellore and VIT Chennai (a deemed-to-be university) and at VIT-AP and VIT Bhopal (state private universities). It has test centres in India and abroad. The test is in English only and covers Mathematics or Biology, Physics, Chemistry, aptitude and English, on a subject syllabus VIT publishes. Selection is by VITEEE rank through VIT\'s online counselling, where candidates choose a campus and programme. VIT states that Class 12, JEE Main and SAT scores are not considered for B.Tech admission, and that there is no management quota. Pattern and dates are set in the prospectus each year.',
-    collegesAccepting: ['vit-vellore'],
-    sources: [
-      // Per-cycle document: the VITEEE 2027 prospectus replaces it.
-      { label: 'VITEEE — official site (VIT)', url: 'https://viteee.vit.ac.in' },
-      { label: 'VITEEE 2026 prospectus (VIT)', url: 'https://vit.ac.in/files/VITEEE/VITEEE_Prospectus.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
-  },
-  {
-    id: 'comedk-uget',
-    slug: 'comedk-uget',
-    shortName: 'COMEDK UGET',
-    fullName: 'COMEDK Under Graduate Entrance Test',
-    region: 'india',
-    domain: 'engineering',
-    conductingBody: 'COMEDK (Consortium of Medical, Engineering & Dental Colleges of Karnataka)',
-    frequency: 'Once a year (2026: Saturday 9 May, computer-based, possibly in several sessions)',
-    mode: 'online',
-    duration: 'Not stated in the 2026 brochure or exam page; the session time is printed on the Test Admission Ticket',
-    totalMarks: '180 — 180 multiple-choice questions (60 each in Physics, Chemistry and Mathematics), 1 mark each, no negative marking; ranks use percentiles normalised across sessions',
-    eligibility:
-      'Indian citizens, OCI and PIO candidates who have passed, or are completing, 2nd PUC/Class 12 (10+2) with Physics, Mathematics and English plus Chemistry (or Biotechnology, Biology, Computer Science or Electronics). They need at least 45% aggregate in Physics, Chemistry and Mathematics (40% for SC, ST and OBC candidates of Karnataka), a pass in each subject, and all subjects from one board. Diploma holders are not eligible, as there is no lateral entry. Age follows AICTE/VTU norms.',
-    websiteUrl: 'https://www.comedk.org',
-    costUsd: '₹1,950 for COMEDK UGET 2026 (₹3,200 if also taking Uni-GAUGE E 2026, held as one combined exam), plus transaction/internet-handling charges; non-refundable. COMEDK lists no category-wise reduction.',
-    descriptionEn:
-      'COMEDK UGET is the entrance test that COMEDK (the Consortium of Medical, Engineering and Dental Colleges of Karnataka) conducts. It is for first-year B.E./B.Tech admission to the unaided private engineering colleges of KUPECA (the Karnataka Unaided Private Engineering Colleges Association) that take part in its process. That is around 150 colleges, per the 2026 brochure. It is open to eligible candidates from across India. The computer-based test is in English only. It has 180 multiple-choice questions — 60 each in Physics, Chemistry and Mathematics — based on the CBSE Class 11 and 12 syllabus, with no negative marking. The test may run in several sessions, so ranks use percentile scores normalised across sessions. Seats are allotted through COMEDK\'s centralised single-window counselling. Despite the consortium\'s name, medical and dental admission is through NEET, and B.Arch seats in COMEDK counselling use NATA or JEE scores. A UGET score counts only for that year\'s admissions.',
-    collegesAccepting: ['bmsce-bengaluru'],
-    sources: [
-      // Per-cycle documents: the UGET 2027 brochure replaces them — re-check the date, fee, eligibility and pattern then.
-      { label: 'COMEDK — official site', url: 'https://www.comedk.org' },
-      { label: 'COMEDK — UGET 2026 exam page (eligibility, calendar of events, fee, test pattern, FAQs)', url: 'https://www.comedk.org/about-uget-and-notification-2026' },
-      { label: 'COMEDK UGET 2026 Information Brochure, notified 3 Feb 2026 (§2 about COMEDK, §3 eligibility, §7 scope and score validity, §12 fee, §16 test pattern, §18.2 normalisation) (PDF)', url: 'https://www.comedk.org/uploads/Information-brochure-2026-version-1.0.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
-  },
   {
     id: 'ssc-chsl',
     slug: 'ssc-chsl',
     shortName: 'SSC CHSL',
     fullName: 'Combined Higher Secondary (10+2) Level Examination',
-    region: 'india',
+    region: null,
     domain: 'general',
     conductingBody: 'Staff Selection Commission (SSC)',
     frequency: 'Once a year in SSC\'s examination calendar (2026 notice published 7 September 2026; Tier-I and Tier-II dates to be notified)',
@@ -1628,7 +1002,7 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
     slug: 'ssc-mts',
     shortName: 'SSC MTS',
     fullName: 'Multi-Tasking (Non-Technical) Staff and Havaldar (CBIC & CBN) Examination',
-    region: 'india',
+    region: null,
     domain: 'general',
     conductingBody: 'Staff Selection Commission (SSC)',
     frequency: 'Once a year in SSC\'s examination calendar (the 2025 examination\'s computer-based test ran 4–20 February 2026; the 2026 notice had not been published as of 30 September 2026)',
@@ -1657,7 +1031,7 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
     slug: 'ibps-po',
     shortName: 'IBPS PO',
     fullName: 'IBPS Common Recruitment Process for Probationary Officers/Management Trainees (CRP PO/MT)',
-    region: 'india',
+    region: null,
     domain: 'general',
     conductingBody: 'Institute of Banking Personnel Selection (IBPS)',
     frequency: 'Once a year (CRP PO/MT-XVI, for 2027–28 vacancies: Preliminary August 2026, Main October 2026, interviews November–December 2026 — tentative schedule in the notification)',
@@ -1684,7 +1058,7 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
     slug: 'ibps-clerk',
     shortName: 'IBPS Clerk',
     fullName: 'IBPS Common Recruitment Process for Customer Service Associates (CRP CSA — clerical cadre)',
-    region: 'india',
+    region: null,
     domain: 'general',
     conductingBody: 'Institute of Banking Personnel Selection (IBPS)',
     frequency: 'Once a year (CRP CSA-XVI, for 2027–28 vacancies: Preliminary October 2026, Main December 2026 — tentative schedule in the notification)',
@@ -1711,7 +1085,7 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
     slug: 'sbi-po',
     shortName: 'SBI PO',
     fullName: 'State Bank of India Recruitment of Probationary Officers',
-    region: 'india',
+    region: null,
     domain: 'general',
     conductingBody: 'State Bank of India (SBI)',
     // The /exams cards cut frequency at the first '(' — the cycle detail stays inside it.
@@ -1739,7 +1113,7 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
     slug: 'rbi-grade-b',
     shortName: 'RBI Grade B',
     fullName: 'RBI Officers in Grade \'B\' (Direct Recruitment) — General, DEPR and DSIM cadres',
-    region: 'india',
+    region: null,
     domain: 'general',
     conductingBody: 'Reserve Bank of India Services Board (RBISB), for the Reserve Bank of India',
     frequency: 'Once per panel year. The PY 2026 notice was published on 29 April 2026, with Phase I on 13–14 June 2026 and Phase II on 25–26 July 2026',
@@ -1768,7 +1142,7 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
     slug: 'ssc-cgl',
     shortName: 'SSC CGL',
     fullName: 'SSC Combined Graduate Level Examination',
-    region: 'india',
+    region: null,
     domain: 'general',
     conductingBody: 'Staff Selection Commission (SSC)',
     // The /exams cards cut frequency at the first '(' — the cycle detail stays inside it.
@@ -1799,7 +1173,7 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
     slug: 'cds',
     shortName: 'CDS',
     fullName: 'Combined Defence Services Examination',
-    region: 'india',
+    region: null,
     domain: 'general',
     conductingBody: 'Union Public Service Commission (UPSC)',
     // The /exams cards cut frequency at the first '(' — the cycle detail stays inside it.
@@ -1827,7 +1201,7 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
     slug: 'afcat',
     shortName: 'AFCAT',
     fullName: 'Air Force Common Admission Test',
-    region: 'india',
+    region: null,
     domain: 'general',
     conductingBody: 'Indian Air Force',
     frequency: 'Twice a year (Cycle 01 and Cycle 02). AFCAT 01/2026 was held on 31 January 2026 and AFCAT 02/2026 on 8 August 2026',
@@ -1854,7 +1228,7 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
     slug: 'capf-ac',
     shortName: 'CAPF AC',
     fullName: 'Central Armed Police Forces (Assistant Commandants) Examination',
-    region: 'india',
+    region: null,
     domain: 'general',
     conductingBody: 'Union Public Service Commission (UPSC)',
     frequency: 'Once a year — the 2026 written examination was held on 19 July 2026, and UPSC\'s programme of examinations for 2027 already lists the 2027 examination (confirm dates on upsc.gov.in)',
@@ -1882,7 +1256,7 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
     slug: 'ctet',
     shortName: 'CTET',
     fullName: 'Central Teacher Eligibility Test',
-    region: 'india',
+    region: null,
     domain: 'general',
     conductingBody: 'Central Board of Secondary Education (CBSE)',
     frequency: 'Held in numbered editions announced by CBSE — the 21st edition in February 2026; the 22nd is scheduled for 12–13 December 2026 (confirm on ctet.nic.in)',
@@ -1906,303 +1280,6 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'CBSE — CTET frequently asked questions (certificate validity)', url: 'https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2025/08/2025080565.pdf' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
-  },
-  {
-    id: 'ugc-net',
-    slug: 'ugc-net',
-    shortName: 'UGC NET',
-    fullName: 'University Grants Commission National Eligibility Test',
-    region: 'india',
-    domain: 'general',
-    conductingBody: 'National Testing Agency (NTA) on behalf of the University Grants Commission (UGC)',
-    frequency: 'A June and a December cycle each year (e.g. the December 2025 and June 2026 cycles, each with its own bulletin); the June 2026 exam was held in June–July 2026, with a re-exam for three subjects on 9–10 September 2026 — confirm the next cycle on ugcnet.nta.nic.in',
-    mode: 'online',
-    duration: '3 hours (180 minutes) — Paper 1 and Paper 2 in one sitting with no break',
-    totalMarks: '300 — Paper 1: 50 questions (100 marks); Paper 2: 100 questions (200 marks); 2 marks per correct answer, no negative marking',
-    eligibility:
-      'For Indian nationals. A Master\'s degree or equivalent with at least 55% (50% for OBC-NCL, SC, ST, PwD/PwBD and third-gender candidates); final-year Master\'s students may apply provisionally. A four-year bachelor\'s degree with at least 75% (5% relaxation for eligible categories) qualifies for JRF and PhD admission, but not for Assistant Professor. JRF upper age limit: 30 years as on 1 June 2026, with relaxations; no upper age limit for Assistant Professor or PhD admission. (UGC-NET June 2026 bulletin)',
-    websiteUrl: 'https://ugcnet.nta.nic.in',
-    costUsd: 'UGC-NET June 2026: ₹1,150 General/Unreserved; ₹600 Gen-EWS/OBC-NCL; ₹325 SC/ST/PwD/PwBD/third gender; bank or gateway processing charges and GST extra',
-    descriptionEn:
-      'UGC-NET is conducted by NTA for the University Grants Commission in Computer-Based Test (CBT) mode across a broad range of subjects. It determines eligibility in three categories: award of Junior Research Fellowship (JRF) with appointment as Assistant Professor and PhD admission; appointment as Assistant Professor and PhD admission; and PhD admission only. Paper 1 assesses teaching and research aptitude — reasoning, reading comprehension, divergent thinking and general awareness; Paper 2 is based on the subject the candidate chooses. For PhD admission under categories 2 and 3, NET marks carry 70% weight and the university\'s interview 30%, and they count for one year from the result; JRF-qualified candidates are admitted to a PhD through an interview. NTA publishes subject- and category-wise cut-off marks with each result.',
-    collegesAccepting: [
-      'jawaharlal-nehru-university',
-      'university-of-hyderabad',
-      'iiser-pune',
-      'iiser-kolkata',
-      'isi-kolkata',
-      'cmi-chennai',
-      'iiser-bhopal',
-      'andhra-university',
-    ],
-    sources: [
-      // Per-cycle document: the December 2026 bulletin replaces it.
-      { label: 'UGC-NET — official portal (NTA)', url: 'https://ugcnet.nta.nic.in' },
-      { label: 'NTA — UGC-NET June 2026 Information Bulletin (as on 30.04.2026)', url: 'https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/04/202604301078678748.pdf' },
-      { label: 'NTA — press release: declaration of UGC-NET June 2026 results (28 Aug 2026)', url: 'https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/08/20260828605740344.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-12-06',
-  },
-  {
-    id: 'csir-net',
-    slug: 'csir-net',
-    shortName: 'CSIR NET',
-    fullName: 'CSIR-UGC National Eligibility Test',
-    region: 'india',
-    domain: 'science',
-    conductingBody: 'National Testing Agency (NTA) on behalf of the Council of Scientific and Industrial Research (CSIR)',
-    frequency: 'Twice a year, in June and December cycles; the June 2026 cycle was held on 17–18 July 2026 — confirm the next cycle on csirnet.nta.nic.in',
-    mode: 'online',
-    duration: '3 hours (180 minutes)',
-    totalMarks: '200 marks per subject paper, in three parts (A, B and C); the number of questions, marks per question and negative marking vary by subject — e.g. Part C of Mathematical Sciences has no negative marking',
-    eligibility:
-      'Indian citizens only. A Master\'s degree or equivalent with at least 55% (50% for OBC-NCL, SC, ST, PwD/PwBD and third-gender candidates); final-year students may apply provisionally. A four-year bachelor\'s degree with at least 75% (5% relaxation for eligible categories) qualifies for JRF and PhD admission, but not for Assistant Professor. JRF upper age limit: 30 years as on 1 July 2026, with relaxations; no upper age limit for Assistant Professor or PhD admission. (Joint CSIR-UGC NET June 2026 bulletin)',
-    websiteUrl: 'https://csirnet.nta.nic.in',
-    costUsd: 'Joint CSIR-UGC NET June 2026: ₹1,150 General; ₹600 Gen-EWS/OBC-NCL; ₹325 SC/ST/PwD/PwBD/third gender; bank or payment-gateway service charges extra',
-    descriptionEn:
-      'Joint CSIR-UGC NET is conducted by NTA for the Council of Scientific and Industrial Research in Computer-Based Test (CBT) mode. It covers five subjects: Chemical Sciences; Earth, Atmospheric, Ocean and Planetary Sciences; Life Sciences; Mathematical Sciences; and Physical Sciences. Results fall into three categories: JRF with eligibility for Assistant Professor and PhD admission; eligibility for Assistant Professor and PhD admission; and eligibility for PhD admission only. Each paper has three parts: Part A (general aptitude, common to all subjects), Part B (subject-related conventional multiple-choice questions) and Part C (higher-value analytical questions that apply scientific concepts). For PhD admission under categories 2 and 3, NET marks carry 70% weight and the university\'s interview 30%, and they count for one year from the result; the Assistant Professor certificate has no end date.',
-    collegesAccepting: [
-      'iiser-pune',
-      'iiser-kolkata',
-      'isi-kolkata',
-      'cmi-chennai',
-      'iiser-bhopal',
-    ],
-    sources: [
-      // Per-cycle document: the December 2026 bulletin replaces it.
-      { label: 'Joint CSIR-UGC NET — official portal (NTA)', url: 'https://csirnet.nta.nic.in' },
-      { label: 'NTA — Joint CSIR-UGC NET June 2026 Information Bulletin', url: 'https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/05/202605271224945892.pdf' },
-      { label: 'NTA — About Joint CSIR-UGC NET (twice a year; Indian citizens)', url: 'https://csirnet.nta.nic.in/about-joint-csir-ugc/' },
-      { label: 'CSIR-HRDG — CSIR-UGC NET syllabus and paper structure', url: 'https://csirhrdg.res.in/Home/Index/1/Default/3485/78' },
-      { label: 'NTA — press release: scores of Joint CSIR-UGC NET June 2026 (29 Aug 2026)', url: 'https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/08/20260829458652006.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
-  },
-// Set 10 — no new exam records. This file is intentionally empty.
-// Set 11 creates no new exam records.
-// Set 13 — no new exam records
-// Set 14 — No new exam records for this set.
-// Set 15 creates no new exam records.
-// Set 16 creates no new exam records.
-// ──────────────────── Set 18 — Specialized & PG entrance exams ────────────────────
-  {
-    id: 'cuet-pg',
-    slug: 'cuet-pg',
-    shortName: 'CUET PG',
-    fullName: 'Common University Entrance Test for Postgraduate Programmes',
-    region: 'india',
-    domain: 'graduate-admission',
-    conductingBody: 'National Testing Agency (NTA)',
-    // The /exams cards cut frequency at the first '(' — the cycle detail stays inside it.
-    frequency: 'One edition per admission session (CUET (PG) 2026 was held in March 2026 for 2026–27 admissions; confirm the next edition on exams.nta.nic.in/cuet-pg)',
-    mode: 'online',
-    duration: '90 minutes per test paper',
-    totalMarks: '75 questions per test paper, 4 marks each (300 marks); 1 mark deducted for each wrong answer; candidates may choose up to four test papers',
-    eligibility: 'A Bachelor\'s degree or equivalent, or appearing in its final year in 2026; no age limit for the test. Each participating university sets its own programme eligibility, reservation and age rules — check its website before applying.',
-    websiteUrl: 'https://exams.nta.nic.in/cuet-pg/',
-    costUsd: 'CUET (PG) 2026, for up to two test papers: ₹1,400 General; ₹1,200 Gen-EWS/OBC-NCL; ₹1,100 SC/ST/third gender; ₹1,000 PwD/PwBD (each additional paper ₹700 General, ₹600 other categories); ₹7,000 for test centres outside India (₹3,500 per additional paper); bank or gateway charges and GST extra',
-    descriptionEn:
-      'CUET (PG) is a computer-based entrance test conducted by NTA for admission to postgraduate programmes at central universities and other participating universities and institutions. Candidates choose up to four test papers mapped to the programmes they are applying for. NTA\'s role ends with the result: each participating university prepares its own merit list and runs its own counselling, applying its own eligibility, reservation and other criteria. The CUET (PG) 2026 score is valid for admission to the 2026–27 academic year only.',
-    collegesAccepting: [
-      'university-of-delhi',
-      'jawaharlal-nehru-university',
-      'banaras-hindu-university',
-      'university-of-hyderabad',
-      'tiss-mumbai',
-      'jamia-millia-islamia',
-    ],
-    sources: [
-      // Per-cycle document: the CUET (PG) 2027 bulletin (expected around December 2026) replaces it.
-      { label: 'NTA — CUET (PG) official portal', url: 'https://exams.nta.nic.in/cuet-pg/' },
-      { label: 'NTA — CUET (PG) Information Bulletin page', url: 'https://exams.nta.nic.in/document/cuet-pg-information-bulletin/' },
-      { label: 'NTA — CUET (PG) 2026 Information Bulletin', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2025/12/202512161583029269.pdf' },
-      { label: 'NTA — clarification on rescheduled CUET (PG) 2026 papers (Annexure lists total marks 300)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/06/202606141399769113.pdf' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
-  },
-  {
-    id: 'neet-pg',
-    slug: 'neet-pg',
-    shortName: 'NEET PG',
-    fullName: 'National Eligibility cum Entrance Test (Postgraduate)',
-    region: 'india',
-    domain: 'medicine',
-    conductingBody: 'National Board of Examinations in Medical Sciences (NBEMS)',
-    frequency: 'NEET-PG 2026: 30 August 2026, in a single shift — each year\'s date is set in that year\'s Information Bulletin',
-    mode: 'online',
-    duration: '3 hours 30 minutes (NEET-PG 2026: five timed sections of 42 minutes each)',
-    totalMarks: '720 (NEET-PG 2026: 180 multiple-choice questions; +4 for a correct answer, −1 for a wrong one, 0 if unattempted)',
-    eligibility: 'An MBBS degree or provisional MBBS pass certificate recognised under the NMC Act, 2019; permanent or provisional MBBS registration with the NMC or a State Medical Council; and one year of internship completed by the bulletin\'s cut-off date (30 September 2026 for NEET-PG 2026). Indian citizens and OCI cardholders whose medical qualification is from outside India must also have qualified the FMGE; a foreign national\'s basic medical qualification must be recognised by the NMC.',
-    websiteUrl: 'https://natboard.edu.in/viewnbeexam?exam=neetpg',
-    costUsd: '₹3,500 for General, OBC and EWS candidates; ₹2,500 for SC, ST and PwBD candidates (NEET-PG 2026; payment-gateway charges extra)',
-    descriptionEn:
-      'NEET-PG is the single eligibility-cum-entrance examination for admission to MD, MS and PG Diploma courses in India, prescribed under the National Medical Commission Act, 2019. It covers All India 50% quota seats, state quota seats, private medical colleges and deemed universities, Armed Forces Medical Services institutions, and post-MBBS DNB and NBEMS Diploma courses. AIIMS New Delhi and the other AIIMS, PGIMER Chandigarh, JIPMER Puducherry, NIMHANS Bengaluru and the Sree Chitra Tirunal Institute for Medical Sciences and Technology, Trivandrum are not covered by its centralised MD/MS admissions. NEET-PG 2026 was a computer-based test of 180 multiple-choice questions in English, in five timed sections of 36 questions (42 minutes each); a correct answer earns 4 marks and a wrong one loses 1. The NEET-PG 2026 result counts for the 2026–27 admission session only.',
-    collegesAccepting: [
-      'aligarh-muslim-university',
-      'manipal-academy-of-higher-education',
-    ],
-    sources: [
-      // Per-cycle document: the NEET-PG 2027 bulletin replaces it (NBEMS hosts it on Google Drive, linked from its own NEET-PG page).
-      { label: 'NBEMS — NEET-PG (overview, bulletin, application, results)', url: 'https://natboard.edu.in/viewnbeexam?exam=neetpg' },
-      { label: 'NBEMS — NEET-PG 2026 Information Bulletin (linked from the NBEMS NEET-PG page)', url: 'https://drive.google.com/file/d/1WmFcaFZhEAaRFrBBgTGUENX81cQwQkVT/view' },
-      { label: 'NBEMS — NEET-PG results (NEET-PG 2026 result, total score out of 720)', url: 'https://natboard.edu.in/parinam/neetpg/index' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-22',
-  },
-  {
-    id: 'nata',
-    slug: 'nata',
-    shortName: 'NATA',
-    fullName: 'National Aptitude Test in Architecture',
-    region: 'india',
-    domain: 'undergraduate-admission',
-    conductingBody: 'Council of Architecture (CoA)',
-    frequency: 'NATA 2026 — Phase 1: Fridays and Saturdays from 4 April to 13 June 2026 (up to two attempts, for centralised admission counselling); Phase 2: 7–8 August 2026 (one attempt, for seats left vacant after counselling). A candidate may sit only one phase.',
-    mode: 'both',
-    duration: '3 hours: Part A (drawing and composition, offline) 90 minutes + Part B (computer-based adaptive test) 90 minutes — NATA 2026',
-    totalMarks: '200: Part A 80 + Part B 120 (NATA 2026). Phase 1 scorecards show the best raw score and a percentile score; Phase 2 shows a raw score only. No minimum raw score is prescribed for qualifying.',
-    eligibility: 'To sit NATA 2026: passed or appearing in Class 10+2 with the subjects the Council prescribes, or in a 10+3 Diploma with Mathematics. For B.Arch. admission (CoA Minimum Standards of Architectural Education Regulations, 2020): 10+2 with Physics and Mathematics as compulsory subjects plus one of Chemistry, Biology, a technical vocational subject, Computer Science, Information Technology, Informatics Practices, Engineering Graphics or Business Studies, with at least 45% aggregate — or a 10+3 Diploma with Mathematics as a compulsory subject and at least 45% aggregate.',
-    websiteUrl: 'https://www.nata.in/',
-    costUsd: '₹1,750 per test for General and OBC (NCL) candidates; ₹1,250 for SC, ST, EWS and PwD; ₹1,000 for transgender candidates; ₹15,000 for a test outside India (NATA 2026, non-refundable)',
-    descriptionEn:
-      'NATA (National Aptitude Test in Architecture) is the Council of Architecture\'s aptitude test for admission to the five-year B.Arch. degree in India, held since 2006. CoA regulations require B.Arch. applicants to qualify an aptitude test in architecture — NATA or the NTA\'s JEE — and the admissions themselves are made by state, UT and institutional admission authorities. NATA 2026 had two parts. Part A was an offline drawing and composition test (three questions, 80 marks). Part B was a computer-based adaptive test (42 multiple-choice and 8 no-choice questions, 120 marks). It covered visual reasoning, logical derivation, general knowledge of architecture and design, language interpretation, design sensitivity and numerical ability. The test is set in English and Hindi, and a NATA 2026 score is valid for the 2026–27 academic session.',
-    collegesAccepting: [
-      'nsut-delhi',
-      'anna-university-chennai',
-      'jamia-millia-islamia',
-    ],
-    sources: [
-      // Per-cycle documents: brochure V2.0 (10 Apr 2026) is the current NATA 2026 brochure — re-check them for NATA 2027.
-      { label: 'Council of Architecture — NATA official site', url: 'https://www.nata.in/' },
-      { label: 'NATA 2026 Information Brochure, Version 2.0 (10 April 2026)', url: 'https://www.nata.in/assets/pdf/Final-NATA-BROCHURE-2026.pdf' },
-      { label: 'NATA 2026 — fee structure', url: 'https://www.nata.in/fees.html' },
-      { label: 'NATA 2026 — schedule of dates', url: 'https://www.nata.in/schedule.html' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
-  },
-  {
-    id: 'iit-jam',
-    slug: 'iit-jam',
-    shortName: 'IIT JAM',
-    fullName: 'Joint Admission Test for Masters',
-    region: 'india',
-    domain: 'graduate-admission',
-    conductingBody: 'The IITs, through an organising institute that changes by cycle — IIT Kharagpur for JAM 2027 (IIT Bombay organised JAM 2026)',
-    frequency: 'JAM 2027: 14 February 2027 (Sunday), in two sessions; applications 11 September–19 October 2026',
-    mode: 'online',
-    duration: '3 hours per test paper; a candidate may take one or two papers, in different sessions (JAM 2027)',
-    totalMarks: '100 marks, 60 questions (JAM 2027): Section A — 30 multiple-choice questions, with 1/3 mark deducted for a wrong 1-mark answer and 2/3 mark for a wrong 2-mark answer; Section B — 10 multiple-select questions; Section C — 20 numerical-answer questions; Sections B and C have no negative marking',
-    eligibility: 'An undergraduate degree completed, or the final examination of the qualifying degree in 2027 (JAM 2027); open to all nationalities, with no age limit. The degree must be completed before admission, and each programme sets its own minimum educational qualifications in the brochure.',
-    websiteUrl: 'https://jam.iitkgp.ac.in/',
-    costUsd: 'JAM 2027: ₹2,000 for one test paper or ₹2,700 for two; ₹1,000 or ₹1,350 for female, SC, ST and PwD candidates (non-refundable; bank or payment-gateway charges extra)',
-    descriptionEn:
-      'JAM is the computer-based entrance test for postgraduate science programmes at the IITs. These are M.Sc., M.Sc. (Tech.), MS (Research), M.Sc.–M.Tech. dual degree, Joint M.Sc.–Ph.D., M.Sc.–Ph.D. dual degree and Integrated Ph.D. It has seven test papers: Biotechnology, Chemistry, Economics, Geology, Mathematics, Mathematical Statistics and Physics. A candidate may take one or two. The organising institute coordinates admission to the IITs on the basis of All India Rank in each paper. Result-sharing institutes such as IISc, the NITs, IIEST Shibpur and IISER Pune and Bhopal also use JAM scores. Candidates apply to them directly or through the Centralized Counselling for M.Sc./M.Sc. (Tech) Admission (CCMN). JAM 2027 test centres are in India only.',
-    collegesAccepting: [
-      'iit-bombay',
-      'iit-delhi',
-      'iit-madras',
-      'iit-kanpur',
-      'iit-kharagpur',
-      'nit-trichy',
-      'iisc-bangalore',
-      'iit-roorkee',
-      'iit-guwahati',
-      'iit-hyderabad',
-      'iit-indore',
-      'iit-bhu-varanasi',
-      'nit-surathkal',
-      'nit-rourkela',
-      'nit-calicut',
-      'mnnit-allahabad',
-      'mnit-jaipur',
-      'iiser-pune',
-      'iiser-kolkata',
-      'iiser-bhopal',
-      'iit-bhubaneswar',
-    ],
-    sources: [
-      // Per-cycle: the organising IIT and its site change each cycle — re-check the site, brochure, fee and pattern for JAM 2028.
-      { label: 'JAM 2027 official website (IIT Kharagpur, organising institute)', url: 'https://jam.iitkgp.ac.in/' },
-      { label: 'JAM 2027 Information Brochure', url: 'https://jam.iitkgp.ac.in/docs/Info_Brochure_v2.pdf' },
-      { label: 'JAM 2027 — application fees', url: 'https://jam.iitkgp.ac.in/appfees.html' },
-      { label: 'JAM 2027 — about (admitting IITs, result-sharing institutes)', url: 'https://jam.iitkgp.ac.in/about.html' },
-      { label: 'JAM 2026 — about (IIT Bombay, organising institute)', url: 'https://jam2026.iitb.ac.in/About.html' },
-      { label: 'IIT Bombay (IEOR) — M.Sc. admission through JAM', url: 'https://www.ieor.iitb.ac.in/admissions/msc' },
-      { label: 'IIT Delhi (Economics) — M.Sc. admission through JAM', url: 'https://econ.iitd.ac.in/msc' },
-      { label: 'IIT Madras — postgraduate programmes (M.Sc. through JAM)', url: 'https://www.iitm.ac.in/academics/study-at-iitm/postgraduate-programmes' },
-      { label: 'IIT Kanpur — admission procedure (M.Sc. through JAM)', url: 'https://www.iitk.ac.in/doaa/admission-procedure' },
-      { label: 'NIT Tiruchirappalli — M.Sc. admission (CCMN, JAM score)', url: 'https://www.nitt.edu/home/admissions/msc/' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
-  },
-  {
-    id: 'nchm-jee',
-    slug: 'nchm-jee',
-    shortName: 'NCHM JEE',
-    fullName: 'National Council for Hotel Management Joint Entrance Examination',
-    region: 'india',
-    domain: 'undergraduate-admission',
-    conductingBody: 'National Testing Agency (NTA), for the National Council for Hotel Management and Catering Technology (NCHMCT)',
-    frequency: 'NCHM JEE 2026: 25 April 2026, 11:00 AM–1:00 PM — each year\'s date is set in NTA\'s Information Bulletin',
-    mode: 'online',
-    duration: '120 minutes (2 hours) — NCHM JEE 2026',
-    totalMarks: '120 multiple-choice questions, 4 marks each; 1 mark deducted for a wrong answer, none for an unanswered one (NCHM JEE 2026)',
-    eligibility: 'Class 10+2 or equivalent passed with English as a subject of study, or appearing in 2026 (proof of passing required at counselling or admission, and by 30 September 2026 at the latest); no age limit — NCHM JEE 2026 bulletin',
-    websiteUrl: 'https://exams.nta.nic.in/nchm-jee/',
-    costUsd: '₹1,000 for General (UR) and OBC-NCL candidates; ₹700 for General-EWS; ₹450 for SC, ST, PwD and third-gender candidates (NCHM JEE 2026; bank/payment-gateway charges and GST extra)',
-    descriptionEn:
-      'NCHM JEE is the entrance test for the three-year B.Sc. in Hospitality and Hotel Administration (B.Sc. HHA). It is offered by the National Council for Hotel Management and Catering Technology (NCHMCT, an autonomous body under the Ministry of Tourism) at its affiliated Institutes of Hotel Management and recognised by JNU. Every affiliated institute accepts the score for B.Sc. HHA admission. The National Testing Agency has conducted it for NCHMCT since 2019. NCHM JEE 2026 was a computer-based test of 120 multiple-choice questions in English or Hindi. The topics were numerical ability and analytical aptitude, reasoning and logical deduction, general knowledge and current affairs, English language, and aptitude for the service sector. It gave 4 marks for a correct answer and deducted 1 for a wrong one.',
-    collegesAccepting: [],
-    sources: [
-      // Per-cycle documents: the NCHM JEE 2027 bulletin replaces them.
-      { label: 'NTA — NCHM JEE exam page', url: 'https://exams.nta.nic.in/nchm-jee/' },
-      { label: 'NTA — NCHM JEE 2026 Information Bulletin', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2025/12/20260102470139941.pdf' },
-      { label: 'NTA — public notice, NCHM JEE 2026 admit cards and exam date (22 April 2026)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/04/20260422937853205.pdf' },
-      { label: 'NCHMCT — official site (Ministry of Tourism)', url: 'https://nchm.gov.in/' },
-    ],
-    lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
-  },
-{
-    id: 'ipmat',
-    slug: 'ipmat',
-    shortName: 'IPMAT',
-    fullName: 'IPM Aptitude Test (Integrated Programme in Management)',
-    region: 'india',
-    domain: 'management',
-    conductingBody: 'IIM Indore and IIM Rohtak — each conducts its own IPM Aptitude Test (IPM AT), with a separate application',
-    frequency: 'IPM AT 2026: IIM Indore on 4 May 2026 (2:00–4:00 PM); IIM Rohtak on 10 May 2026 — each institute sets its own date',
-    // Confirmed computer-based for IIM Rohtak only; IIM Indore's official pages do not state its format (30 Sep 2026).
-    mode: 'online',
-    duration: '120 minutes for each institute\'s IPM AT 2026 (IIM Indore: three sections of 40 minutes each); IIM Rohtak adds a 20-minute legal-reasoning section for Integrated Programme in Law applicants',
-    totalMarks: '4 marks per question, 1 mark deducted for a wrong answer (no negative marking in IIM Indore\'s Quantitative Ability short-answer section); IIM Rohtak\'s test has 120 multiple-choice questions — IPM AT 2026',
-    descriptionEn:
-      'The IPM Aptitude Test (IPM AT, also written IPMAT) is the entrance test for the five-year Integrated Programme in Management (IPM), which students join after Class XII. IIM Indore and IIM Rohtak each run their own test, with separate applications, dates, eligibility rules and patterns. IIM Indore\'s IPM AT 2026 had three 40-minute sections. They were Quantitative Ability (multiple choice), Quantitative Ability (short answer) and Verbal Ability. Its graduates are awarded a Bachelor of Arts (Foundations of Management) and an MBA under a dual-degree programme. IIM Rohtak\'s IPM AT 2026 was an online test at test centres. It had 40 multiple-choice questions each in Quantitative Ability, Logical Reasoning and Verbal Ability. There was also a legal-reasoning section for applicants to its Integrated Programme in Law. Its programme leads to a BBA + MBA. Both institutes combine the test score with a personal interview, and IIM Rohtak also weighs Class X and XII marks. IIM Indore\'s admissions page lists other institutions that use its IPM AT 2026 scores, including IIM Amritsar, IIM Ranchi, IIM Sambalpur, IIM Shillong, IIM Sirmaur and the Indian Institute of Foreign Trade.',
-    eligibility: 'IIM Indore (2026–31 batch): born on or after 1 August 2006 (1 August 2001 for SC, ST and PwD candidates), Class XII or equivalent passed in 2024 or 2025 or appearing in 2026, and Class X passed. IIM Rohtak (2026–31 batch): at least 60% (55% for SC, ST and DAP candidates) in Class X and in Class XII or equivalent, and no older than 20 (25 for SC and ST) on 30 June 2026; candidates finishing Class XII by June 2026 may apply.',
-    websiteUrl: 'https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details/',
-    costUsd: 'IPM AT 2026 application fee — IIM Indore: ₹4,130 (₹2,065 for SC, ST and PwD candidates), inclusive of 18% GST; IIM Rohtak: ₹4,937',
-    collegesAccepting: ['iim-indore', 'nalsar-hyderabad'],
-    sources: [
-      // Per-cycle documents (2026–31 batch): re-check both institutes' 2027 notifications.
-      { label: 'IIM Indore — IPM admissions (IPM AT 2026 announcements; institutions using the score)', url: 'https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details/' },
-      { label: 'IIM Indore — Admission Procedure, IPM 2026–31 Batch (Domestic Applicants)', url: 'https://iimidr.ac.in/wp-content/uploads/2026/01/AdmissionProcedure_IPM-2026-31_-Domestic-Applicants.pdf' },
-      { label: 'IIM Indore — Five Year Integrated Programme in Management (degree awarded)', url: 'https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/' },
-      { label: 'IIM Rohtak — IPM Admission 2026', url: 'https://www.iimrohtak.ac.in/ipm-admission.php' },
-      { label: 'IIM Rohtak — Integrated Programme in Management', url: 'https://www.iimrohtak.ac.in/ipm.php' },
-      { label: 'IIM Rohtak — IPM Batch 08 FAQ 2026', url: 'https://www.iimrohtak.ac.in/panel/assets/IPM%2008_FAQ_2026.pdf' },
-      { label: 'IIM Rohtak — IPM AT 2026 summary (test held 10 May 2026)', url: 'https://www.iimrohtak.ac.in/assets/images/IPMAT%202026%20Summary.pdf' },
-    ],
-    lastVerified: '2026-06-06',
-    // Re-verified on 30 Sep 2026 against both institutes' 2026–31 documents except the delivery
-    // mode (IIM Indore's official pages do not say whether its IPM AT is computer-based),
-    // so lastVerified stays (Content Policy §5).
     contentUpdated: '2026-11-26',
   },
 
@@ -2714,275 +1791,6 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'St Petersburg University Language Testing Centre — TORFL levels and university requirements', url: 'https://testingcenter.spbu.ru/en/exams/russian/torfl.html' },
       { label: 'St Petersburg University Language Testing Centre — State authorisation (Order No. 471)', url: 'https://testingcenter.spbu.ru/en/' },
       { label: 'St Petersburg University Language Testing Centre — International TORFL recognition', url: 'https://testingcenter.spbu.ru/en/torfl-recognition.html' },
-    ],
-    lastVerified: '2026-11-29',
-  },
-
-  // ── India national design, management, science & postgraduate AYUSH tests ──
-  {
-    id: 'uceed',
-    slug: 'uceed',
-    shortName: 'UCEED',
-    fullName: 'Undergraduate Common Entrance Examination for Design',
-    region: 'india',
-    domain: 'undergraduate-admission',
-    conductingBody: 'IIT Bombay (under the UCEED-CEED Implementation Committee)',
-    frequency: 'Once a year (January)',
-    mode: 'both',
-    duration: '3 hours (Part-A computer-based: 2 hours; Part-B sketching and design aptitude on answer booklet: 1 hour)',
-    totalMarks:
-      '300 marks — Part-A (200 marks across 57 computer-based questions: 14 NAT, 15 MSQ and 28 MCQ) + Part-B (100 marks across 2 drawing and design aptitude questions evaluated for candidates shortlisted on Part-A)',
-    eligibility:
-      'Open to Indian and foreign nationals from any Class XII stream (Science, Commerce, or Arts & Humanities) who passed Class XII (or equivalent) for the first time in the preceding year or are appearing in the exam year, within the published age criteria; maximum two attempts in consecutive years. Individual participating institutes may set additional stream rules for specific B.Des. seats.',
-    websiteUrl: 'https://www.uceed.iitb.ac.in/2027/',
-    costUsd:
-      '₹4,000 for Indian male/other OPEN/EWS/OBC-NCL candidates; ₹2,000 for Indian female (all categories) and SC/ST/PwD candidates (same INR slabs for OCI/PIO cards issued before 4 March 2021); US$200 (SAARC) or US$250 (Non-SAARC) for foreign nationals and OCI/PIO cards issued on or after 4 March 2021, plus ₹500 / US$50 late fee if applicable (UCEED 2027)',
-    descriptionEn:
-      'The Undergraduate Common Entrance Examination for Design (UCEED), conducted annually by IIT Bombay under the UCEED-CEED Implementation Committee, is the joint national entrance examination for four-year Bachelor of Design (B.Des.) programmes at IIT Bombay, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Roorkee and IIITDM Jabalpur, and its scores are also used independently by listed result-sharing universities. Part-A is a two-hour computer-based test assessing visualization and spatial reasoning, observation and design sensitivity, environment and society, analytical and logical reasoning, language, creativity, and practical scientific knowledge across Numerical Answer Type (NAT), Multiple Select (MSQ) and Multiple Choice (MCQ) sections. Part-B is a mandatory one-hour paper-booklet test comprising two questions on drawing and design aptitude. Qualified candidates apply separately for joint B.Des. seat allocation; UCEED scores are valid for one year and only for admissions in the corresponding academic year.',
-    collegesAccepting: [
-      'iit-bombay',
-      'iit-delhi',
-      'iit-guwahati',
-      'iit-hyderabad',
-      'iit-indore',
-      'iit-roorkee',
-      'iiitdm-jabalpur',
-      'bits-pilani',
-      'vit-vellore',
-      'iiit-delhi',
-      'nsut-delhi',
-      'pec-chandigarh',
-      'manipal-academy-of-higher-education',
-      'tezpur-university',
-    ],
-    sources: [
-      { label: 'IIT Bombay — UCEED 2027 Information Brochure (pattern, institutes and B.Des. allocation)', url: 'https://www.uceed.iitb.ac.in/2027/assets/downloads/docs/UCEED2027_Information_Brochure.pdf' },
-      { label: 'IIT Bombay — UCEED 2027 Eligibility Criteria and one-year score validity', url: 'https://www.uceed.iitb.ac.in/2027/eligibility-exam.html' },
-      { label: 'IIT Bombay — UCEED 2027 Registration and Fee Structure', url: 'https://www.uceed.iitb.ac.in/2027/registration.html' },
-    ],
-    lastVerified: '2026-11-29',
-  },
-  {
-    id: 'ceed',
-    slug: 'ceed',
-    shortName: 'CEED',
-    fullName: 'Common Entrance Examination for Design',
-    region: 'india',
-    domain: 'graduate-admission',
-    conductingBody: 'IIT Bombay (under the UCEED-CEED Implementation Committee)',
-    frequency: 'Once a year (January)',
-    mode: 'both',
-    duration: '3 hours (Part-A computer-based: 1 hour; Part-B design, drawing and writing on answer book: 2 hours)',
-    totalMarks:
-      'Final CEED score = 0.25 × Part-A marks + 0.75 × Part-B marks. Part-A carries 150 marks across 44 questions (8 NAT, 10 MSQ, 26 MCQ) used for shortlisting; Part-B carries 100 marks across 5 mandatory design, drawing and writing questions (20 marks each).',
-    eligibility:
-      'Candidates must have completed (or be appearing in final examinations by July of the admission year for) a degree, diploma or postgraduate degree programme of minimum 3 years after 10+2, or passed the 5-year Government Diploma in Art (G.D. Art) after Class 10. There is no age limit and no cap on the number of attempts; admitting institutes set programme-specific criteria.',
-    websiteUrl: 'https://www.ceed.iitb.ac.in/2027/',
-    costUsd:
-      '₹4,000 for OPEN/EWS/OBC-NCL male/other candidates; ₹2,000 for all women candidates and SC/ST/PwD candidates (bank/processing charges extra; ₹500 late fee after the regular deadline, CEED 2027)',
-    descriptionEn:
-      'The Common Entrance Examination for Design (CEED), conducted by IIT Bombay, assesses aptitude for admission to Master of Design (M.Des.) and Ph.D. programmes in design at IISc Bangalore, IIT Bombay, IIT Delhi, IIT Gandhinagar, IIT Guwahati, IIT Hyderabad, IIT Jodhpur, IIT Kanpur, IIT Roorkee, IIITDM Jabalpur, IIITDM Kancheepuram and participating result-sharing universities. Part-A is a one-hour computer-based test covering visual and spatial ability, environmental and social awareness, analytical and logical reasoning, language, observation and design sensitivity; only candidates meeting the category Part-A cutoff have their two-hour Part-B answer books evaluated across sketching, creativity, form sensitivity, visual sensitivity and problem identification. Qualifying CEED does not itself guarantee admission — candidates apply separately to each institute for studio tests and/or interviews. A CEED score is valid for one year from the date of result declaration.',
-    collegesAccepting: [
-      'iit-bombay',
-      'iit-delhi',
-      'iit-guwahati',
-      'iit-hyderabad',
-      'iit-kanpur',
-      'iit-roorkee',
-      'iisc-bangalore',
-      'iiitdm-jabalpur',
-      'vit-vellore',
-      'nsut-delhi',
-      'spa-vijayawada',
-      'tezpur-university',
-      'upes-dehradun',
-    ],
-    sources: [
-      { label: 'IIT Bombay — CEED 2027 Information Brochure (pattern, eligibility, fees and validity)', url: 'https://www.ceed.iitb.ac.in/2027/downloads/CEED2027_Brochure.pdf' },
-      { label: 'IIT Bombay — CEED 2027 Official Portal (dates, participating institutes and result validity)', url: 'https://www.ceed.iitb.ac.in/2027/' },
-    ],
-    lastVerified: '2026-11-29',
-  },
-  {
-    id: 'xat',
-    slug: 'xat',
-    shortName: 'XAT',
-    fullName: 'Xavier Aptitude Test',
-    region: 'india',
-    domain: 'management',
-    conductingBody: 'XLRI Jamshedpur (on behalf of XAMI)',
-    frequency: 'Once a year (first Sunday of January)',
-    mode: 'online',
-    duration: '3 hours (180 minutes: Part 1 — 170 minutes with flexible navigation across sections; Part 2 General Knowledge — 10 minutes)',
-    totalMarks:
-      '95 five-option MCQs (+1 mark per correct answer; -0.25 per wrong answer in Part 1; -0.10 per unattempted question beyond the allowed unanswered limit — raised from 8 to 12 questions in Part 1 for XAT 2027; no negative marking in Part 2 General Knowledge)',
-    eligibility:
-      'Recognised bachelor’s degree of minimum three years’ duration (or equivalent) in any discipline, or final-year bachelor’s students completing examinations by the June deadline specified in the prospectus (no minimum percentage prerequisite to sit XAT, though participating B-schools set their own shortlisting rules). Indian applicants to XLRI two-year programmes must take XAT; NRI, Foreign, OCI and PIO candidates may apply via GMAT.',
-    websiteUrl: 'https://xatonline.in/',
-    costUsd:
-      '₹2,300 XAT registration fee, plus ₹200 per XLRI programme selected (GMAT/GRE route at XLRI: ₹2,600 for Indian PGDM-GM applicants; ₹5,000 for NRI/Foreign/PIO/OCI applicants, XAT 2027)',
-    descriptionEn:
-      'The Xavier Aptitude Test (XAT), conducted in English at test centres across 100+ Indian cities by XLRI Jamshedpur on behalf of Xavier Association of Management Institutes (XAMI), is one of India’s oldest national MBA/PGDM entrance examinations and is accepted by XLRI (Jamshedpur and Delhi-NCR campuses) and 250+ associate business schools. Unlike section-timed tests, XAT’s Part 1 lets candidates navigate freely across Verbal Ability & Logical Reasoning, Decision Making (a signature caselet section testing managerial judgment), and Quantitative Aptitude & Data Interpretation (with an on-screen scientific calculator), followed by a 10-minute General Knowledge Part 2 used by XLRI during post-shortlist evaluation. Registering for XAT is separate from applying to associate institutes other than XLRI; verify each target B-school’s separate application deadline.',
-    collegesAccepting: [
-      'xlri-jamshedpur',
-      'tezpur-university',
-      'bit-mesra',
-      'christ-university-bengaluru',
-      'vit-vellore',
-    ],
-    sources: [
-      { label: 'XLRI — XAT 2027 Bulletin (cities, registration and fees)', url: 'https://xatonline.in/assets/pdf/xat-bulletin-2027.pdf' },
-      { label: 'XLRI — XAT 2027 FAQs (duration, calculator, eligibility and GMAT rules)', url: 'https://xatonline.in/faq' },
-      { label: 'XLRI — XAT Question Paper Structure & Instructions', url: 'https://xatonline.in/assets/pdf/Important_Instructions_XAT_2026.pdf' },
-      { label: 'XLRI — XAT 2027 Official Portal (12-unanswered-question update)', url: 'https://xatonline.in/' },
-    ],
-    lastVerified: '2026-11-29',
-    contentUpdated: '2026-12-02',
-  },
-  {
-    id: 'snap',
-    slug: 'snap',
-    shortName: 'SNAP',
-    fullName: 'Symbiosis National Aptitude Test',
-    region: 'india',
-    domain: 'management',
-    conductingBody: 'Symbiosis International (Deemed University) (SIU)',
-    frequency: 'Three test dates in December each cycle (candidates may sit up to all 3 attempts)',
-    mode: 'online',
-    duration: '60 minutes per test sitting (computer-based test at centres across ~79 cities; no sectional time limits)',
-    totalMarks:
-      '60 marks across 60 four-option MCQs (+1 mark per correct response, -0.25 negative marking): General English (10 Qs), Analytical & Logical Reasoning (20 Qs), Quantitative, Data Interpretation & Data Sufficiency (20 Qs), and Ethics, Morality and Values (10 Qs)',
-    eligibility:
-      'Graduate from any recognised university or Institution of National Importance with at least 50% marks or equivalent grade (45% for SC/ST candidates), or final-year bachelor’s students subject to meeting the minimum marks; certain specialised/dual-degree SIU MBA tracks require engineering backgrounds, 65% marks or work experience. Foreign university graduates require an AIU equivalence certificate.',
-    websiteUrl: 'https://www.snaptest.org/',
-    costUsd:
-      '₹2,550 per SNAP test attempt (non-refundable) plus ₹1,000 programme registration fee for each SIU institute MBA programme applied to, plus applicable government taxes (SNAP 2026)',
-    descriptionEn:
-      'The Symbiosis National Aptitude Test (SNAP) is the mandatory 60-minute computer-based entrance examination for admission to MBA programmes across constituent institutes of Symbiosis International (Deemed University) in Pune, Bengaluru, Hyderabad, Nagpur, Nashik and NOIDA (including SIBM Pune and SCMHRD). Candidates can register on snaptest.org to take up to three SNAP sittings in December; if a candidate takes multiple sittings, the highest raw score is counted for percentile calculation with no score normalization across attempts. Paying the SNAP test fee alone does not enter a candidate into shortlisting — applicants must also pay the ₹1,000 registration fee for each desired SIU MBA programme before its closing date, followed by Group Exercise and Personal Interaction (GE-PI) for shortlisted candidates. SNAP 2026 scores are valid only for admission to selected SIU programmes for the 2027–28 academic year.',
-    collegesAccepting: ['symbiosis-international-pune'],
-    sources: [
-      { label: 'SIU — SNAP 2026 Bulletin (dates, test structure, fees and score validity)', url: 'https://www.snaptest.org/documents/SNAP-2026-Bulletin.pdf' },
-      { label: 'SNAP 2026 — Official Exam Structure and Marking Scheme', url: 'https://www.snaptest.org/snap-exam-syllabus' },
-      { label: 'SNAP 2026 — Registration Process, Fees and Validity Instructions', url: 'https://www.snaptest.org/how-to-register-for-snaptest' },
-    ],
-    lastVerified: '2026-11-29',
-  },
-  {
-    id: 'niftee',
-    slug: 'niftee',
-    shortName: 'NIFTEE',
-    fullName: 'National Institute of Fashion Technology Entrance Examination',
-    region: 'india',
-    domain: 'undergraduate-admission',
-    conductingBody: 'National Testing Agency (NTA) on behalf of NIFT (Ministry of Textiles)',
-    frequency: 'Once a year (written Stage-1 examination in January, followed by Stage-2 Situation Test / Personal Interview in March–April)',
-    mode: 'both',
-    duration:
-      'B.Des.: 2-hour CBT General Ability Test (GAT) + 3-hour paper-based Creative Ability Test (CAT); B.F.Tech. / M.F.M. / M.F.Tech.: 3-hour CBT GAT; M.Des.: 2-hour CBT GAT + 3-hour paper-based CAT',
-    totalMarks:
-      'GAT (CBT, +1 mark correct, -0.25 wrong): 100 MCQs (B.Des.), 120 MCQs (M.Des.), or 150 MCQs (B.F.Tech., M.F.M., M.F.Tech.). Final merit weights combine GAT (30% for B.Des./M.Des.; 70% for M.F.M./M.F.Tech.; 100% for regular B.F.Tech.), paper-based CAT (50% for B.Des.; 40% for M.Des.), and Stage-2 Situation Test (20% for B.Des.) or Personal Interview (30% for PG)',
-    eligibility:
-      'B.Des.: 10+2 pass from any recognised board (B.F.Tech. requires Physics and Mathematics in 10+2), age below 24 years as on 1 August of the admission year (5-year relaxation for SC/ST/PwD). M.Des./M.F.M.: undergraduate degree in any discipline or 3-year NIFT/NID diploma (M.F.Tech. requires B.F.Tech. or B.E./B.Tech.); no upper age limit for PG. NRI/Foreign/OCI/PIO/SAARC candidates apply via SAT (UG) or GMAT/GRE (PG).',
-    websiteUrl: 'https://exams.nta.nic.in/niftee/',
-    costUsd:
-      '₹2,000 for Open/Open-EWS/OBC-NCL (₹3,000 for two programmes); ₹500 for SC/ST/PwBD (₹750 for two programmes); ₹11,100 for NRI/Foreign National/OCI/PIO/SAARC applicants (NIFTEE 2027)',
-    descriptionEn:
-      'The National Institute of Fashion Technology Entrance Examination (NIFTEE), conducted across India in English and Hindi by the National Testing Agency (NTA) for NIFT, governs admission to four-year Bachelor of Design (B.Des. across Fashion, Accessory, Fashion Communication, Fashion Interiors, Knitwear, Leather and Textile Design), Bachelor of Fashion Technology (B.F.Tech.), NIFT Lateral Entry Admission (NLEA), Artisans seats, two-year Master’s programmes (M.Des., M.F.M., M.F.Tech.) and Ph.D. across NIFT’s campuses nationwide. Stage 1 pairs a computer-based General Ability Test (GAT) with a paper-based Creative Ability Test (CAT) for B.Des. and M.Des.; shortlisted B.Des. candidates then take a hands-on 3D model-making Situation Test (evaluated in English), while PG candidates attend Personal Interviews. Per NIFT’s Prospectus, merit rankings are valid only for the Admissions cycle and programme/category applied for.',
-    collegesAccepting: ['nift-delhi'],
-    sources: [
-      { label: 'NTA — NIFTEE 2027 Information Bulletin (eligibility, exam structure, weights and fees)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/10/202610161124929715.pdf' },
-      { label: 'NIFT — Admissions 2027 Prospectus (merit ranking validity and NRI/Foreign SAT/GMAT/GRE route)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/10/20261021961583779.pdf' },
-      { label: 'NTA — Official NIFTEE Portal', url: 'https://exams.nta.nic.in/niftee/' },
-    ],
-    lastVerified: '2026-11-29',
-  },
-  {
-    id: 'jipmat',
-    slug: 'jipmat',
-    shortName: 'JIPMAT',
-    fullName: 'Joint Integrated Programme in Management Admission Test',
-    region: 'india',
-    domain: 'management',
-    conductingBody: 'National Testing Agency (NTA) for IIM Bodh Gaya and IIM Jammu',
-    frequency: 'Once a year',
-    mode: 'online',
-    duration: '150 minutes (2 hours 30 minutes, computer-based test in English)',
-    totalMarks:
-      '400 marks across 100 four-option MCQs (+4 marks per correct response, -1 mark per incorrect response): Quantitative Aptitude (33 Qs, 132 marks), Data Interpretation & Logical Reasoning (33 Qs, 132 marks), and Verbal Ability & Reading Comprehension (34 Qs, 136 marks)',
-    eligibility:
-      'Passed 10+2/XII/HSC in Arts, Commerce or Science stream (or equivalent) within the qualifying years specified in the annual bulletin (for JIPMAT 2026: Class XII in 2024, 2025 or appearing in 2026, and Class X passed not before 2022). Check IIM Bodh Gaya and IIM Jammu websites for institute-specific minimum percentage and category reservation policies.',
-    websiteUrl: 'https://exams.nta.nic.in/jipmat/',
-    costUsd:
-      '₹2,200 for General/OBC-NCL and ₹1,100 for SC/ST/PwBD/Gen-EWS/Transgender candidates in India; ₹11,000 for test centres outside India, plus bank processing charges and GST (JIPMAT 2026)',
-    descriptionEn:
-      'The Joint Integrated Programme in Management Admission Test (JIPMAT), conducted by the National Testing Agency (NTA), is the national computer-based entrance examination for the five-year Integrated Programme in Management (IPM — combining undergraduate foundations with MBA-level management studies after Class 12) at Indian Institute of Management Bodh Gaya and Indian Institute of Management Jammu. Unlike IPMAT Indore or IPMAT Rohtak, JIPMAT uses a single 150-minute multiple-choice paper testing Class-10-level Quantitative Aptitude, Data Interpretation & Logical Reasoning, and Verbal Ability & Reading Comprehension. NTA provides raw JIPMAT scores to IIM Bodh Gaya and IIM Jammu, which publish their own merit list weightings and admission offers. JIPMAT results are valid strictly for the current admission year and cannot be carried forward.',
-    collegesAccepting: ['iim-bodh-gaya'],
-    sources: [
-      { label: 'NTA — JIPMAT 2026 Information Bulletin (pattern, marking scheme, fees and result validity)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/04/20260416666062493.pdf' },
-      { label: 'NTA — Official JIPMAT Portal', url: 'https://exams.nta.nic.in/jipmat/' },
-    ],
-    lastVerified: '2026-11-29',
-  },
-  {
-    id: 'aiapget',
-    slug: 'aiapget',
-    shortName: 'AIAPGET',
-    fullName: 'All India Ayush Post Graduate Entrance Test',
-    region: 'india',
-    domain: 'medicine',
-    conductingBody: 'National Testing Agency (NTA) on behalf of Ministry of Ayush, NCISM and NCH',
-    frequency: 'Once a year',
-    mode: 'online',
-    duration: '120 minutes (2 hours, computer-based test)',
-    totalMarks:
-      '480 marks across 120 single-correct MCQs (+4 marks per correct response, -1 mark per incorrect response, 0 for unattempted)',
-    eligibility:
-      'Holders of a recognised BAMS, BUMS, BSMS, BHMS or Graded BHMS degree (or provisional pass certificate) under NCISM/NCH regulations with a permanent or provisional registration certificate issued by NCISM/NCH/CCIM/CCH/State Board, having completed (or completing by the notified cutoff date) the compulsory one-year rotating internship.',
-    websiteUrl: 'https://exams.nta.nic.in/aiapget/',
-    costUsd:
-      '₹2,700 for General (UR), ₹2,450 for General-EWS/OBC-NCL, and ₹1,800 for SC/ST/PwBD/Third Gender candidates, plus bank processing charges and GST (AIAPGET 2026)',
-    descriptionEn:
-      'The All India Ayush Post Graduate Entrance Test (AIAPGET), conducted by the National Testing Agency (NTA) on behalf of the Ministry of Ayush, the National Commission for Indian System of Medicine (NCISM) and the National Commission for Homoeopathy (NCH), is the statutory single national entrance examination for All India Quota (AIQ) and State/UT Quota admissions to postgraduate MD/MS courses in Ayurveda, Siddha, Unani and Homoeopathy across India (no separate institutional entrance test is permitted). Question papers are offered in English and Hindi for Ayurveda, English and Tamil for Siddha, English and Urdu for Unani, and English only for Homoeopathy. Post-result seat counselling is conducted by the Ayush Admissions Central Counseling Committee (AACCC) for AIQ/Central/Deemed seats and by State/UT authorities for State Quota seats. AIAPGET scores are valid only for the corresponding academic session.',
-    collegesAccepting: ['banaras-hindu-university'],
-    sources: [
-      { label: 'NTA — AIAPGET 2026 Information Bulletin (scheme, languages, fees, AACCC counselling and §9.4 validity)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/07/202607111067394464.pdf' },
-      { label: 'NTA — Official AIAPGET Portal', url: 'https://exams.nta.nic.in/aiapget/' },
-    ],
-    lastVerified: '2026-11-29',
-  },
-  {
-    id: 'jest',
-    slug: 'jest',
-    shortName: 'JEST',
-    fullName: 'Joint Entrance Screening Test',
-    region: 'india',
-    domain: 'science',
-    conductingBody: 'JEST Consortium of participating research institutes (2026 organizing institute: IISER Tirupati)',
-    frequency: 'Once a year',
-    mode: 'online',
-    duration: '3 hours (180 minutes; candidates may appear in either Physics or Theoretical Computer Science in a given year, not both)',
-    totalMarks:
-      'Physics (CBT, 100 marks across 40 Qs): Part A (10 MCQs, +1 / -1/3), Part B (20 MCQs, +3 / -1), Part C (10 numerical Qs, +3 / 0). Theoretical Computer Science: Part A (25 MCQs, +3 / -1) + Part B (9 subjective problems — best 3 of 5 eight-mark Qs and best 2 of 4 thirteen-mark Qs; Part B closes at 105 minutes).',
-    eligibility:
-      'No age limit, no attempt cap, and no restrictive eligibility bar to sit JEST itself; however, each participating institute enforces degree prerequisites for admission (typically B.Sc./B.E./B.Tech. for Integrated Ph.D. or M.Sc., and M.Sc./M.E./M.Tech. for Ph.D. in Physics, Theoretical Computer Science or Computational Biology). Recognised by ANRF (formerly SERB) as a National Eligibility Test (NET).',
-    websiteUrl: 'https://www.jest.org.in/',
-    costUsd:
-      '₹1,200 for General/EWS/OBC applicants; ₹600 for SC/ST and PwD applicants (non-refundable, JEST 2026)',
-    descriptionEn:
-      'The Joint Entrance Screening Test (JEST) is an annual national screening examination recognised as a National Eligibility Test (NET) by the Anusandhan National Research Foundation (ANRF / SERB) and used by over 30 premier Indian scientific institutions — including IISc Bangalore, all IISERs, NISER Bhubaneswar, TIFR, IMSc Chennai, HRI Prayagraj, IUCAA, RRI, Bose Institute and HBNI — to shortlist candidates for Ph.D., Integrated Ph.D. and M.Sc. programmes in Physics, Theoretical Computer Science (at IMSc) and Computational Biology. Conducted across ~42 Indian cities, JEST tests advanced B.Sc. and M.Sc.-level conceptual mastery, after which shortlisted applicants complete institute-specific interviews. Uniquely among Indian science screening tests, JEST 2026 scores remain valid until the declaration of JEST 2028 results.',
-    collegesAccepting: [
-      'iisc-bangalore',
-      'iiser-pune',
-      'iiser-kolkata',
-      'iiser-bhopal',
-      'iiser-mohali',
-      'iiser-tirupati',
-      'niser-bhubaneswar',
-    ],
-    sources: [
-      { label: 'JEST 2026 — Official Portal (ANRF/SERB NET recognition, fees and participating institutes)', url: 'https://www.jest.org.in/' },
-      { label: 'JEST 2026 — Frequently Asked Questions (Physics & TCS question pattern and score validity)', url: 'https://www.jest.org.in/faq' },
-      { label: 'JEST 2026 — Eligibility Criteria by Participating Institute', url: 'https://www.jest.org.in/eligibility' },
     ],
     lastVerified: '2026-11-29',
   },
@@ -4037,344 +2845,6 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
     ],
     lastVerified: '2026-12-01',
     contentUpdated: '2026-12-06',
-  },
-  // ── Wave 3C standalone entrance, language & licensure exams — verified 2 Dec 2026 ──
-  {
-    id: 'ini-cet',
-    slug: 'ini-cet',
-    shortName: 'INI-CET',
-    fullName: 'Institutes of National Importance Combined Entrance Test (AIIMS)',
-    region: 'india',
-    domain: 'medicine',
-    conductingBody: 'All India Institute of Medical Sciences (AIIMS), New Delhi',
-    frequency: 'Twice a year (January and July admission sessions; November and May sittings)',
-    mode: 'online',
-    duration: '3 hours (180 minutes across 4 sequentially timed parts of 45 minutes and 50 questions each)',
-    totalMarks:
-      '200 objective questions (+1 for correct, -1/3 for incorrect); ranked by percentile score (50th percentile UR/EWS/OCI/Foreign; 45th percentile OBC/SC/ST/PwBD)',
-    eligibility:
-      'MBBS degree (for MD/MS/DM-6 yrs/MCh-6 yrs/MD Hospital Administration) or BDS degree (for MDS) recognised by NMC/DCI with 12 months compulsory rotating internship completed by the session cut-off (31 January 2027 for January 2027 session) and at least 55% aggregate marks (50% for SC/ST).',
-    websiteUrl: 'https://www.aiimsexams.ac.in/about',
-    costUsd:
-      '₹4,000 for General/OBC (NCL)/Foreign National/OCI/Sponsored; ₹3,200 for SC/ST/EWS (January 2027 session; PwBD exempt from exam fee)',
-    descriptionEn:
-      'Administered twice yearly by AIIMS New Delhi, the Institutes of National Importance Combined Entrance Test (INI-CET) is the national computer-based postgraduate medical and dental entrance exam for MD, MS, 6-year DM/MCh, and MDS seats across all AIIMS campuses, JIPMER Puducherry, PGIMER Chandigarh, NIMHANS Bengaluru, and SCTIMST Trivandrum. The 180-minute test delivers 200 objective items across four locked 45-minute blocks of 50 questions (+1 correct, −1/3 incorrect), allocating seats through centralised online rounds for that specific session.',
-    collegesAccepting: [
-      'aiims-delhi',
-      'aiims-jodhpur',
-      'aiims-bhubaneswar',
-      'aiims-rishikesh',
-      'jipmer-puducherry',
-      'nimhans-bengaluru',
-      'aiims-mangalagiri',
-      'aiims-raipur',
-      'aiims-nagpur',
-      'aiims-bibinagar',
-      'aiims-bathinda',
-    ],
-    sources: [
-      { label: 'AIIMS New Delhi — INI-CET January 2027 Session Prospectus Part-A (Eligibility, ₹4,000/₹3,200 Fee & 200-Item Scheme)', url: 'https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2026/10/INICET-PROSPECTUS-Part-A.pdf' },
-      { label: 'AIIMS Examinations Section — Official Portal Overview', url: 'https://www.aiimsexams.ac.in/about' },
-    ],
-    lastVerified: '2026-12-02',
-  },
-  {
-    id: 'iiser-iat',
-    slug: 'iiser-iat',
-    shortName: 'IISER IAT',
-    fullName: 'IISER Aptitude Test',
-    region: 'india',
-    domain: 'science',
-    conductingBody: 'Indian Institutes of Science Education and Research (Joint Admissions Committee)',
-    frequency: 'Once a year (June computer-based sitting)',
-    mode: 'online',
-    duration: '3 hours (180 minutes)',
-    totalMarks:
-      '240 marks across 60 multiple-choice questions — 15 each in Biology, Chemistry, Mathematics, and Physics (+4 for correct, -1 for incorrect)',
-    eligibility:
-      'Indian nationals, OCI/PIO, or Foreign Nationals who passed Class XII (or equivalent) in 2024 or 2025 or appear in 2026 with at least three subjects among Biology, Chemistry, Mathematics, and Physics and at least 60% aggregate marks (55% for SC/ST/PwD); Mathematics in Class XII is mandatory for BS/B.Tech. and Computational & Data Sciences programmes.',
-    websiteUrl: 'https://www.iiseradmission.in/pages/admission/iat.html',
-    costUsd:
-      '₹2,000 for General/EWS/OBC/OBC-NCL; ₹1,000 for SC/ST/PwD/Kashmiri Migrants; ₹12,000 for Foreign Nationals (IAT 2026)',
-    descriptionEn:
-      'The IISER Aptitude Test (IAT), conducted annually as a 180-minute computer-based examination by the IISER Joint Admissions Committee, is the sole entrance channel for 5-year BS-MS dual degrees and 4-year BS and B.Tech. programmes across the seven Indian Institutes of Science Education and Research (Berhampur, Bhopal, Kolkata, Mohali, Pune, Thiruvananthapuram, and Tirupati). Candidates answer 60 multiple-choice questions — 15 each in Biology, Chemistry, Mathematics, and Physics — scored out of 240 marks (+4 correct, −1 incorrect) for centralised online counselling.',
-    collegesAccepting: [
-      'iiser-pune',
-      'iiser-kolkata',
-      'iiser-mohali',
-      'iiser-bhopal',
-      'iiser-thiruvananthapuram',
-      'iiser-tirupati',
-      'iiser-berhampur',
-    ],
-    sources: [
-      { label: 'IISER Admissions 2026 — IAT Exam Pattern & Marking Scheme (60 Questions / 240 Marks)', url: 'https://www.iiseradmission.in/pages/admission/iat.html' },
-      { label: 'IISER Admissions 2026 — Eligibility Criteria', url: 'https://www.iiseradmission.in/pages/admission/eligibility.html' },
-      { label: 'IISER Admissions 2026 — Application & Seat Acceptance Fees', url: 'https://www.iiseradmission.in/pages/admission/fees.html' },
-      { label: 'IISER Admissions 2026 — Online Counselling & Admission Process', url: 'https://www.iiseradmission.in/pages/admission/admission.html' },
-    ],
-    lastVerified: '2026-12-02',
-  },
-  {
-    id: 'nimcet',
-    slug: 'nimcet',
-    shortName: 'NIMCET',
-    fullName: 'NIT MCA Common Entrance Test',
-    region: 'india',
-    domain: 'graduate-admission',
-    conductingBody: 'Participating National Institutes of Technology (NIMCET-2026 coordinated by NIT Tiruchirappalli)',
-    frequency: 'Once a year (June computer-based sitting)',
-    mode: 'online',
-    duration: '2 hours (120 minutes across three fixed-time parts: Part I 70 min, Part II 30 min, Part III 20 min)',
-    totalMarks:
-      '1,000 marks across 120 MCQs: Mathematics (50 Qs × 12 = 600), Analytical Ability & Logical Reasoning (40 Qs × 6 = 240), Computer Awareness (20 Qs × 6 = 120), General English (10 Qs × 4 = 40), with 25% negative marking',
-    eligibility:
-      'Indian nationals with at least 60% marks or 6.5/10 CGPA (55% or 6.0 CGPA for SC/ST/PwD) in a minimum 3-year undergraduate degree with Mathematics or Statistics as a subject, or in B.E./B.Tech. from a recognised institution (final-year students eligible).',
-    websiteUrl: 'https://nimcet.admissions.nic.in/information-brochure/',
-    costUsd:
-      '₹2,500 for OPEN/OPEN-EWS/OBC; ₹1,250 for SC/ST/PwD (NIMCET-2026 non-refundable processing fee)',
-    descriptionEn:
-      'Coordinated rotationally by the National Institutes of Technology (NIT Tiruchirappalli for 2026), the NIT MCA Common Entrance Test (NIMCET) is the centralised national computer-based entrance exam for Master of Computer Applications (MCA) admission across 11 participating NITs and 2 IIITs (IIIT Bhopal and IIIT Vadodara). The 120-minute paper tests 120 multiple-choice questions across three separately timed sections — Mathematics (70 min), Analytical Ability & Logical Reasoning (30 min), and Computer Awareness with General English (20 min) — weighted out of 1,000 marks with 25% negative marking.',
-    collegesAccepting: [
-      'nit-trichy',
-      'mnnit-allahabad',
-      'nit-kurukshetra',
-      'manit-bhopal',
-      'nit-raipur',
-      'nit-patna',
-      'nit-delhi',
-      'nit-agartala',
-      'nit-meghalaya',
-    ],
-    sources: [
-      { label: 'NIT Tiruchirappalli — NIMCET-2026 Information Brochure (§2 Eligibility, §5 Fee & §11 Test Pattern)', url: 'https://cdnbbsr.s3waas.gov.in/s33e6260b81898beacda3d16db379ed329/uploads/2026/02/202602271304076377.pdf' },
-      { label: 'NIMCET Official Portal — Information Brochure & Participating Institutes', url: 'https://nimcet.admissions.nic.in/information-brochure/' },
-    ],
-    lastVerified: '2026-12-02',
-  },
-  {
-    id: 'cmat',
-    slug: 'cmat',
-    shortName: 'CMAT',
-    fullName: 'Common Management Admission Test',
-    region: 'india',
-    domain: 'management',
-    conductingBody: 'National Testing Agency (NTA)',
-    frequency: 'Once a year (February computer-based sitting for CMAT-2027)',
-    mode: 'online',
-    duration: '3 hours (180 minutes)',
-    totalMarks:
-      '400 marks across 100 MCQs — 20 questions (80 marks) each in Quantitative Techniques & Data Interpretation, Logical Reasoning, Language Comprehension, General Awareness, and Innovation & Entrepreneurship (+4 correct, -1 incorrect)',
-    eligibility:
-      'Indian citizens holding a recognised Bachelor’s degree in any discipline (or final-year undergraduate students whose results are declared before 2027–28 admissions begin); no upper or lower age limit.',
-    websiteUrl: 'https://cmat.nta.nic.in/about-cmat/',
-    costUsd:
-      '₹2,500 for General (UR) Male; ₹1,250 for General Female, Gen-EWS, OBC-NCL, SC, ST, PwD/PwBD, and Third Gender (CMAT-2027)',
-    descriptionEn:
-      'Conducted annually in English by the National Testing Agency (NTA), the Common Management Admission Test (CMAT) is a national-level computer-based entrance examination accepted by AICTE-approved institutions and university management departments across India for MBA and PGDM admissions. Over 180 minutes, candidates attempt 100 multiple-choice questions evenly split across Quantitative Techniques and Data Interpretation, Logical Reasoning, Language Comprehension, General Awareness, and Innovation and Entrepreneurship, scored out of 400 marks (+4 correct, −1 incorrect).',
-    collegesAccepting: [
-      'christ-university-bengaluru',
-      'tezpur-university',
-      'nit-kurukshetra',
-    ],
-    sources: [
-      { label: 'NTA — CMAT-2027 Information Bulletin (Dates, ₹2,500/₹1,250 Fee, 100-MCQ Pattern & Eligibility)', url: 'https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf' },
-      { label: 'NTA — About Common Management Admission Test (CMAT)', url: 'https://cmat.nta.nic.in/about-cmat/' },
-    ],
-    lastVerified: '2026-12-02',
-  },
-  {
-    id: 'ncet',
-    slug: 'ncet',
-    shortName: 'NCET',
-    fullName: 'National Common Entrance Test (4-Year ITEP)',
-    region: 'india',
-    domain: 'undergraduate-admission',
-    conductingBody: 'National Testing Agency (NTA) on behalf of the National Council for Teacher Education (NCTE)',
-    frequency: 'Once a year (April computer-based sitting)',
-    mode: 'online',
-    duration: '3 hours (180 minutes)',
-    totalMarks:
-      '640 marks across 160 attempted MCQs (out of 181 offered across 2 Languages, 3 Domain-Specific Subjects, General Test, and Teaching Aptitude; +4 correct, -1 incorrect)',
-    eligibility:
-      'Candidates who have passed or are appearing in Class 12 / equivalent examination from a recognised Central or State Board; NTA imposes no age limit, subject to admitting university/institution criteria.',
-    websiteUrl: 'https://exams.nta.nic.in/about-department/ncet-introduction/',
-    costUsd:
-      '₹1,200 for General (UR); ₹1,000 for OBC-NCL/EWS; ₹650 for SC/ST/PwD/PwBD/Third Gender (NCET 2026)',
-    descriptionEn:
-      'Administered by the National Testing Agency (NTA) on behalf of the National Council for Teacher Education (NCTE), the National Common Entrance Test (NCET) is the mandatory national computer-based entrance examination for the 4-Year Integrated Teacher Education Programme (ITEP — B.A. B.Ed., B.Sc. B.Ed., and B.Com. B.Ed.) at participating IITs, NITs, Regional Institutes of Education (RIEs), Central and State Universities, and Government Colleges. Delivered in 13 languages over 180 minutes, NCET requires attempting 160 of 181 questions across two Languages, three Domain Subjects, a General Test, and Teaching Aptitude for 640 total marks.',
-    collegesAccepting: [
-      'university-of-delhi',
-      'jamia-millia-islamia',
-      'panjab-university',
-      'tezpur-university',
-      'university-of-kashmir',
-      'rajiv-gandhi-university',
-      'mizoram-university',
-      'nagaland-university',
-    ],
-    sources: [
-      { label: 'NTA — NCET 2026 Information Bulletin (§2 Pattern, §3 Eligibility, ₹1,200/₹1,000/₹650 Fee & §12.1 Score Validity)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/02/202603061783155582.pdf' },
-      { label: 'NTA — NCET 2026 Participating Central/State Universities, IITs, NITs & RIEs', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101898228214.pdf' },
-      { label: 'NTA — National Common Entrance Test (NCET) Introduction', url: 'https://exams.nta.nic.in/about-department/ncet-introduction/' },
-    ],
-    lastVerified: '2026-12-02',
-  },
-  {
-    id: 'gat-b',
-    slug: 'gat-b',
-    shortName: 'GAT-B',
-    fullName: 'Graduate Aptitude Test – Biotechnology',
-    region: 'india',
-    domain: 'science',
-    conductingBody: 'National Testing Agency (NTA) on behalf of Regional Centre for Biotechnology (RCB), Department of Biotechnology (DBT)',
-    frequency: 'Once a year (May computer-based sitting)',
-    mode: 'online',
-    duration: '3 hours (180 minutes)',
-    totalMarks:
-      '240 marks across 120 attempted MCQs (out of 160): Section A has 60 compulsory 10+2-level Physics/Chemistry/Maths/Biology MCQs (+1, -0.5 = 60 marks); Section B requires 60 of 100 graduate-level Biology/Biotechnology MCQs (+3, -1 = 180 marks)',
-    eligibility:
-      'Bonafide Indian nationals meeting the programme-specific bachelor’s degree eligibility criteria of participating DBT-supported universities/institutions (final-year result-awaited candidates eligible with institutional attestation).',
-    websiteUrl: 'https://exams.nta.nic.in/about-department/gat-bet-introduction/',
-    costUsd:
-      '₹1,300 for General (UR)/OBC-NCL/EWS; ₹650 for SC/ST/PwD (GAT-B 2026; ₹2,600 / ₹1,300 if combined with BET)',
-    descriptionEn:
-      'Administered by the National Testing Agency (NTA) for the Regional Centre for Biotechnology (RCB) under the Department of Biotechnology (DBT), Government of India, the Graduate Aptitude Test – Biotechnology (GAT-B) ranks candidates for DBT-supported postgraduate degrees (M.Sc. Biotechnology and allied areas, M.Tech. Biotechnology, M.Sc. Agricultural Biotechnology, and M.V.Sc. Animal Biotechnology) carrying DBT studentships. Its 180-minute computer-based paper totals 240 marks across a 60-mark 10+2 science section and a 180-mark graduate-level life-sciences and biotechnology section.',
-    collegesAccepting: [
-      'university-of-delhi',
-      'banaras-hindu-university',
-      'university-of-hyderabad',
-      'pondicherry-university',
-      'tezpur-university',
-      'university-of-kashmir',
-    ],
-    sources: [
-      { label: 'NTA / RCB — GAT-B & BET 2026 Information Bulletin (§2.1.2 Validity, ₹1,300/₹650 Fee & §4.2–4.4 Pattern)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/20260319564085673.pdf' },
-      { label: 'NTA — GAT-B / BET Portal Introduction', url: 'https://exams.nta.nic.in/about-department/gat-bet-introduction/' },
-    ],
-    lastVerified: '2026-12-02',
-  },
-  {
-    id: 'icar-aieea-pg',
-    slug: 'icar-aieea-pg',
-    shortName: 'ICAR AIEEA (PG)',
-    fullName: 'ICAR All India Entrance Examination for Admission (Postgraduate)',
-    region: 'india',
-    domain: 'graduate-admission',
-    conductingBody: 'National Testing Agency (NTA) on behalf of the Indian Council of Agricultural Research (ICAR)',
-    frequency: 'Once a year (July computer-based sitting)',
-    mode: 'online',
-    duration: '2 hours (120 minutes)',
-    totalMarks:
-      '480 marks across 120 discipline-specific multiple-choice questions (+4 for correct, -1 for incorrect)',
-    eligibility:
-      'Indian nationals with a 4/5/5.5/6-year bachelor’s degree (e.g., B.Sc. Ag., B.Tech., B.V.Sc. & AH; 3-year degrees accepted only for select IARI/IVRI/NDRI courses) and at least 6.60/10 OGPA or 60% marks for General/OBC-NCL/UPS/EWS (5.60/10 OGPA or 50% for SC/ST/PwBD/Third Gender); minimum age 19 years.',
-    websiteUrl: 'https://exams.nta.nic.in/about-department/icar-introduction/',
-    costUsd:
-      '₹1,300 for General/Unreserved; ₹1,255 for OBC-NCL/UPS/EWS; ₹675 for SC/ST/PwBD/Third Gender (AIEEA PG 2026)',
-    descriptionEn:
-      'Conducted in English by the National Testing Agency (NTA) for the Indian Council of Agricultural Research (ICAR), ICAR AIEEA (PG) is the national computer-based entrance test for All India Quota master’s degree seats and ICAR-PG Scholarships / National Talent Scholarships (PG) across Agricultural Universities (State, Central, and ICAR-Deemed Universities) in Agriculture, Horticulture, Veterinary, Fisheries, Dairy, Forestry, Agricultural Engineering, and Community Science. Candidates sit a single 120-minute subject-group paper of 120 multiple-choice questions worth 480 marks (+4 correct, −1 incorrect).',
-    collegesAccepting: [
-      'banaras-hindu-university',
-      'aligarh-muslim-university',
-      'nagaland-university',
-    ],
-    sources: [
-      { label: 'NTA / ICAR — AIEEA (PG)-2026 Information Bulletin (₹1,300/₹1,255/₹675 Fee, §2.3 120-MCQ Scheme & §3.1 Eligibility)', url: 'https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/05/202605091397132773.pdf' },
-      { label: 'NTA — ICAR Examinations Introduction', url: 'https://exams.nta.nic.in/about-department/icar-introduction/' },
-    ],
-    lastVerified: '2026-12-02',
-  },
-  {
-    id: 'mat',
-    slug: 'mat',
-    shortName: 'MAT',
-    fullName: 'Management Aptitude Test (AIMA)',
-    region: 'india',
-    domain: 'management',
-    conductingBody: 'All India Management Association (AIMA)',
-    frequency: 'Four cycles a year (February, May, September, and December)',
-    mode: 'both',
-    duration: '2 hours (120 minutes)',
-    totalMarks:
-      'Composite Score on a 200–800 scale (plus 0–100 scaled scores and percentiles across 5 equal-weight 30-question sections = 150 MCQs; -0.25 negative marking)',
-    eligibility:
-      'Graduates in any discipline from a recognised university or equivalent degree, as well as final-year undergraduate students appearing provisionally (minimum graduation marks vary by participating B-school).',
-    websiteUrl: 'https://aima.in/mat/faq/',
-    costUsd:
-      '₹2,300 for a single test mode (PBT or CBT); ₹4,000 for both PBT + CBT modes (2026 schedule on aima.in)',
-    descriptionEn:
-      'Administered since 1988 by the All India Management Association (AIMA) and recognised by the Ministry of Education as a national-level test, the Management Aptitude Test (MAT) is conducted four times annually (February, May, September, and December) in Paper-Based Test (PBT) and Computer-Based Test (CBT) modes for MBA and PGDM admission at 600+ participating B-schools across India. Candidates attempt 150 multiple-choice questions in 120 minutes across five 30-question sections — Language Comprehension, Intelligence & Critical Reasoning, Mathematical Skills, Data Analysis & Sufficiency, and Economic & Business Environment — reported on a 200–800 composite scale.',
-    collegesAccepting: [
-      'vit-vellore',
-      'christ-university-bengaluru',
-      'tezpur-university',
-    ],
-    sources: [
-      { label: 'AIMA — MAT Frequently Asked Questions (Four Cycles, ₹2,300/₹4,000 Fees, Eligibility & One-Year Validity)', url: 'https://aima.in/mat/faq/' },
-      { label: 'AIMA — MAT Score & Interpretation (0–100 Section Scales & 200–800 Composite Score)', url: 'https://aima.in/mat/mat-score-interpretation/' },
-      { label: 'AIMA — MAT Official Registration Portal & 150-Question / 120-Minute Exam Structure', url: 'https://mat.aima.in/' },
-    ],
-    lastVerified: '2026-12-02',
-  },
-  {
-    id: 'tancet',
-    slug: 'tancet',
-    shortName: 'TANCET',
-    fullName: 'Tamil Nadu Common Entrance Test (Anna University)',
-    region: 'india',
-    domain: 'graduate-admission',
-    conductingBody: 'Anna University, Chennai (authorised by the Government of Tamil Nadu)',
-    frequency: 'Once a year (May pen-and-paper sitting)',
-    mode: 'offline',
-    duration: '2 hours (120 minutes) per paper (MCA morning shift; MBA afternoon shift)',
-    totalMarks:
-      '100 marks across 100 four-option MCQs (+1 for correct, -1/4 for wrong answer or multiple shading; final scorecard reports percentile score)',
-    eligibility:
-      'Recognised minimum 3-year Bachelor’s degree with at least 50% marks (45% for BC/BCM/MBC/SC/SCA/ST of Tamil Nadu); MCA additionally requires BCA/B.Sc. (IT/CS) or Mathematics at 10+2 or graduation level (final-year students and other-state candidates eligible).',
-    websiteUrl: 'https://tancet.annauniv.edu/tancet/',
-    costUsd:
-      '₹1,000 per paper (MBA or MCA); ₹500 for SC/SCA/ST candidates belonging to Tamil Nadu (TANCET 2026)',
-    descriptionEn:
-      'Conducted annually on OMR sheets by Anna University, Chennai on behalf of the Government of Tamil Nadu, the Tamil Nadu Common Entrance Test (TANCET) is the state-level postgraduate entrance exam for MBA and MCA degree admissions across Anna University departments, regional campuses, Annamalai University, government and government-aided colleges, and participating self-financing colleges in Tamil Nadu (with M.E./M.Tech./M.Arch./M.Plan. covered alongside via CEETA-PG). Each 2-hour paper comprises 100 four-option multiple-choice questions (+1 correct, −1/4 incorrect), reported as a percentile score for single-window counselling.',
-    collegesAccepting: [
-      'anna-university-chennai',
-    ],
-    sources: [
-      { label: 'Anna University — TANCET / CEETA-PG 2026 Information Brochure (Eligibility, ₹1,000/₹500 Fee & 100-MCQ Scheme)', url: 'https://tancet.annauniv.edu/tancet/Information%20Brochure%202026.pdf' },
-      { label: 'Anna University — Official TANCET 2026 Portal', url: 'https://tancet.annauniv.edu/tancet/' },
-    ],
-    lastVerified: '2026-12-02',
-  },
-  {
-    id: 'slat',
-    slug: 'slat',
-    shortName: 'SLAT',
-    fullName: 'Symbiosis Law Admission Test',
-    region: 'india',
-    domain: 'law',
-    conductingBody: 'Symbiosis International (Deemed University) (SIU)',
-    frequency: 'Annual admission cycle with up to two CBT test dates in December (higher score counted)',
-    mode: 'online',
-    duration: '1 hour (60 minutes)',
-    totalMarks:
-      '60 marks across 60 compulsory MCQs — 12 questions (12 marks) each in Logical Reasoning, Legal Reasoning, Analytical Reasoning, Reading Comprehension, and General Knowledge (no negative marking)',
-    eligibility:
-      'Passed or appearing in Standard XII (10+2) or equivalent examination from any recognised board with a minimum of 45% marks or equivalent grade (40% for SC/ST).',
-    websiteUrl: 'https://www.slat-test.org/structure.php',
-    costUsd:
-      '₹2,550 per test attempt plus ₹1,000 non-refundable programme registration fee per Symbiosis Law School programme applied for (SLAT 2027)',
-    descriptionEn:
-      'Administered by Symbiosis International (Deemed University) (SIU), the Symbiosis Law Admission Test (SLAT) is the mandatory 60-minute computer-based entrance test for five-year integrated undergraduate law degrees — B.A. LL.B. (Hons.), B.B.A. LL.B. (Hons.), B.Com. LL.B. (Hons.), B.A. LL.B., and B.B.A. LL.B. — across Symbiosis Law Schools in Pune, Noida, Hyderabad, and Nagpur. Candidates may sit one or both December test dates (with the higher raw score out of 60 across five 12-question sections used for percentile calculation and no negative marking) before Personal Interaction shortlisting.',
-    collegesAccepting: [
-      'symbiosis-international-pune',
-    ],
-    sources: [
-      { label: 'SIU — SLAT 2027 Official Bulletin (Dates, ₹2,550 Test Fee, ₹1,000 Programme Fee & 2027–28 Validity)', url: 'https://www.slat-test.org/docs/SLAT%202027%20bulletin.pdf' },
-      { label: 'SIU — SLAT 2027 Test Structure & Marking Scheme (60 Questions / 60 Minutes)', url: 'https://www.slat-test.org/structure.php' },
-      { label: 'SIU — SLAT 2027 Programme Eligibility Criteria', url: 'https://www.slat-test.org/eligibility.php' },
-    ],
-    lastVerified: '2026-12-02',
   },
   {
     id: 'cambridge-c1-advanced',
@@ -5469,6 +3939,13 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
   ...WAVE36C_STANDALONE_EXAMS,
   ...WAVE37C_STANDALONE_EXAMS,
   ...WAVE38C_STANDALONE_EXAMS,
+  ...WAVE39C_STANDALONE_EXAMS,
+  ...WAVE40C_STANDALONE_EXAMS,
+  ...WAVE41C_STANDALONE_EXAMS,
+  ...WAVE42C_STANDALONE_EXAMS,
+  ...WAVE43C_STANDALONE_EXAMS,
+  ...WAVE44C_STANDALONE_EXAMS,
+  ...WAVE45C_STANDALONE_EXAMS,
 ];
 
 const WAVE8C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -5561,12 +4038,10 @@ const WAVE8C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
     'kobe-university',
     'hitotsubashi-university',
     'national-sun-yat-sen-university',
-    'iim-shillong',
   ],
   gre: [
     'hitotsubashi-university',
     'university-of-nebraska-medical-center',
-    'iim-shillong',
   ],
   'csat-suneung': [
     'kyung-hee-university',
@@ -5638,14 +4113,6 @@ const WAVE8C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   dat: ['university-of-nebraska-medical-center'],
   cael: ['new-brunswick-community-college'],
   emsat: ['city-university-ajman'],
-  cat: ['iim-shillong', 'nfsu-gandhinagar'],
-  ipmat: ['iim-shillong'],
-  gate: ['iim-shillong', 'nfsu-gandhinagar'],
-  'ugc-net': ['iim-shillong'],
-  'jee-main': ['nfsu-gandhinagar'],
-  clat: ['nfsu-gandhinagar'],
-  'cuet-ug': ['nfsu-gandhinagar'],
-  'cuet-pg': ['nfsu-gandhinagar'],
 };
 
 const WAVE9C_EXAM_ACCEPTING: Record<string, readonly string[]> = {
@@ -5685,12 +4152,6 @@ const WAVE9C_EXAM_ACCEPTING: Record<string, readonly string[]> = {
     'cambridge-school-of-visual-and-performing-arts',
   ],
   cael: ['academy-canada'],
-  'cuet-ug': ['university-of-allahabad', 'devi-ahilya-vishwavidyalaya'],
-  'cuet-pg': ['devi-ahilya-vishwavidyalaya'],
-  gate: ['government-engineering-college-kozhikode'],
-  'ugc-net': ['devi-ahilya-vishwavidyalaya', 'university-of-allahabad'],
-  'csir-net': ['devi-ahilya-vishwavidyalaya', 'university-of-allahabad'],
-  keam: ['government-engineering-college-kozhikode'],
 };
 
 const WAVE10C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -5786,8 +4247,6 @@ const WAVE11C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   'duolingo-english-test': ['st-lawrence-college'],
   eju: ['osaka-university-of-economics', 'osaka-seikei-university'],
   jlpt: ['osaka-seikei-university'],
-  clat: ['icfai-university-sikkim'],
-  mat: ['icfai-university-sikkim'],
 };
 
 const WAVE12C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -5828,14 +4287,6 @@ const WAVE12C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   tocfl: ['chung-hua-university'],
   toeic: ['chung-hua-university'],
   torfl: ['knrtu-kai', 'kazan-state-medical-university'],
-  'jee-advanced': ['iist-thiruvananthapuram'],
-  gate: ['iist-thiruvananthapuram'],
-  'ugc-net': ['iist-thiruvananthapuram', 'university-of-kerala'],
-  'csir-net': ['iist-thiruvananthapuram', 'university-of-kerala'],
-  jest: ['iist-thiruvananthapuram'],
-  keam: ['university-of-kerala'],
-  cat: ['university-of-kerala', 'cusat-kochi'],
-  cmat: ['university-of-kerala', 'cusat-kochi'],
 };
 
 const WAVE13B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -5885,8 +4336,6 @@ const WAVE13B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   'cambridge-c1-advanced': ['ehl-hospitality-business-school'],
   gmat: [
     'ehl-hospitality-business-school',
-    'iihmr-university-jaipur',
-    'manipal-university-jaipur',
   ],
   gre: ['perimeter-institute'],
   ged: ['minneapolis-college', 'dunwoody-college-of-technology'],
@@ -5897,17 +4346,6 @@ const WAVE13B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   'csat-suneung': ['chungnam-national-university', 'hanbat-national-university'],
   topik: ['chungnam-national-university', 'hanbat-national-university'],
   torfl: ['nnstu-alekseev', 'minin-university'],
-  cat: ['iihmr-university-jaipur', 'manipal-university-jaipur'],
-  xat: ['iihmr-university-jaipur', 'manipal-university-jaipur'],
-  cmat: ['iihmr-university-jaipur', 'manipal-university-jaipur'],
-  mat: ['iihmr-university-jaipur', 'manipal-university-jaipur'],
-  'ugc-net': ['iihmr-university-jaipur', 'manipal-university-jaipur'],
-  'manipal-met': ['manipal-university-jaipur'],
-  'jee-main': ['manipal-university-jaipur'],
-  nata: ['manipal-university-jaipur'],
-  clat: ['manipal-university-jaipur'],
-  gate: ['manipal-university-jaipur'],
-  'cuet-ug': ['manipal-university-jaipur'],
 };
 
 const WAVE13C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -5945,9 +4383,6 @@ const WAVE14B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   sat: ['columbus-state-community-college'],
   'ege-russia': ['vladivostok-state-university', 'pacific-state-medical-university'],
   torfl: ['vladivostok-state-university', 'pacific-state-medical-university'],
-  'jee-main': ['iiit-lucknow'],
-  gate: ['iiit-lucknow'],
-  'cuet-pg': ['iiit-lucknow'],
 };
 
 const WAVE14C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -5966,13 +4401,6 @@ const WAVE14C_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
 
 const WAVE15B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   'a-levels': ['york-college-university-centre'],
-  'jee-main': ['dit-university'],
-  nata: ['dit-university'],
-  gate: ['dit-university'],
-  cat: ['dit-university'],
-  mat: ['dit-university'],
-  cmat: ['dit-university'],
-  'cuet-ug': ['dit-university'],
 };
 
 const WAVE16B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -5980,8 +4408,6 @@ const WAVE16B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   'german-abitur': ['university-of-education-freiburg'],
   sat: ['texas-a-and-m-university-san-antonio'],
   act: ['texas-a-and-m-university-san-antonio'],
-  gate: ['bit-sindri'],
-  'ugc-net': ['binod-bihari-mahto-koyalanchal-university'],
 };
 
 const WAVE17B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -5991,7 +4417,6 @@ const WAVE17B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   toefl: ['harvey-mudd-college'],
   ielts: ['harvey-mudd-college'],
   'duolingo-english-test': ['harvey-mudd-college'],
-  'cuet-ug': ['hbtu-kanpur'],
 };
 
 const WAVE18B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -5999,10 +4424,6 @@ const WAVE18B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   ielts: ['universiti-kuala-lumpur'],
   toefl: ['universiti-kuala-lumpur'],
   'common-test-japan': ['kanazawa-college-of-art', 'kanazawa-gakuin-university'],
-  'jee-main': ['mmmut-gorakhpur'],
-  'cuet-ug': ['mmmut-gorakhpur'],
-  'cuet-pg': ['mmmut-gorakhpur'],
-  gate: ['mmmut-gorakhpur'],
 };
 
 const WAVE19B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -6016,9 +4437,6 @@ const WAVE19B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   'pte-academic': ['north-carolina-central-university'],
   'duolingo-english-test': ['north-carolina-central-university'],
   sat: ['north-carolina-central-university'],
-  'neet-ug': ['srinivas-university-mangaluru'],
-  'neet-pg': ['srinivas-university-mangaluru'],
-  kcet: ['srinivas-university-mangaluru'],
 };
 
 const WAVE20B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -6094,24 +4512,17 @@ const WAVE22B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   'international-baccalaureate': ['uow-college-australia'],
   gmat: ['vlerick-business-school-leuven'],
   gre: ['vlerick-business-school-leuven'],
-  clat: ['dharmashastra-national-law-university-jabalpur'],
 };
 
 const WAVE23B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
-  sat: ['salt-lake-community-college', 'westminster-university-utah', 'meredith-college', 'bml-munjal-university'],
+  sat: ['salt-lake-community-college', 'westminster-university-utah', 'meredith-college',],
   act: ['salt-lake-community-college', 'westminster-university-utah', 'meredith-college'],
   toefl: ['westminster-university-utah'],
   ielts: ['westminster-university-utah'],
   'pte-academic': ['westminster-university-utah'],
   'duolingo-english-test': ['westminster-university-utah'],
-  gre: ['westminster-university-utah', 'bml-munjal-university'],
-  cat: ['bml-munjal-university'],
-  gmat: ['bml-munjal-university'],
-  cmat: ['bml-munjal-university'],
-  xat: ['bml-munjal-university'],
-  clat: ['bml-munjal-university'],
-  'cuet-ug': ['bml-munjal-university', 'lnipe-gwalior'],
-  'cuet-pg': ['lnipe-gwalior'],
+  gre: ['westminster-university-utah',],
+  gmat: [],
 };
 
 const WAVE24B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -6160,7 +4571,6 @@ const WAVE25B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   'duolingo-english-test': ['college-for-creative-studies'],
   'pte-academic': ['college-for-creative-studies'],
   accuplacer: ['wayne-county-community-college-district'],
-  nata: ['thiagarajar-college-of-engineering-madurai'],
 };
 
 const WAVE26B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -6180,7 +4590,6 @@ const WAVE26B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   ielts: ['university-of-maine-school-of-law'],
   act: ['tulsa-community-college'],
   sat: ['tulsa-community-college'],
-  'ap-eapcet': ['spmvv-tirupati'],
 };
 
 const WAVE27B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -6189,18 +4598,12 @@ const WAVE27B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   ged: ['metropolitan-state-university', 'saint-paul-college'],
   'ap-exams': ['metropolitan-state-university'],
   toefl: ['ua-clinton-school-of-public-service'],
-  ojee: ['vssut-burla-sambalpur'],
-  'jee-main': ['vssut-burla-sambalpur'],
-  gate: ['vssut-burla-sambalpur', 'kits-warangal'],
-  'ts-eamcet': ['kits-warangal'],
 };
 
 const WAVE28B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   sat: ['university-of-advancing-technology'],
   act: ['university-of-advancing-technology'],
   ged: ['university-of-advancing-technology'],
-  'jee-main': ['parala-maharaja-engineering-college-berhampur'],
-  ojee: ['parala-maharaja-engineering-college-berhampur'],
 };
 
 const WAVE29B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -6211,9 +4614,6 @@ const WAVE29B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   act: ['southeast-community-college'],
   accuplacer: ['southeast-community-college'],
   ged: ['russell-sage-college', 'southeast-community-college', 'bryan-college-of-health-sciences'],
-  'cuet-ug': ['assam-university-silchar'],
-  'cuet-pg': ['assam-university-silchar'],
-  mat: ['arka-jain-university-jamshedpur'],
 };
 
 const WAVE30B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -6228,10 +4628,6 @@ const WAVE30B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   toefl: ['texas-health-and-science-university', 'transylvania-university', 'alaska-pacific-university'],
   ielts: ['texas-health-and-science-university', 'transylvania-university', 'alaska-pacific-university'],
   'duolingo-english-test': ['texas-health-and-science-university'],
-  'cuet-pg': ['central-university-of-punjab-bathinda'],
-  'cuet-ug': ['central-university-of-punjab-bathinda'],
-  'ap-eapcet': ['g-pulla-reddy-engineering-college-kurnool'],
-  gate: ['g-pulla-reddy-engineering-college-kurnool'],
 };
 
 const WAVE31B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -6260,29 +4656,16 @@ const WAVE31B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
     'bau-international-university-batumi',
     'avicenna-batumi-medical-university',
   ],
-  'neet-ug': ['bau-international-university-batumi'],
-  'jee-main': ['coer-university-roorkee'],
 };
 
 const WAVE32B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   ielts: ['abdullah-al-salem-university'],
   toefl: ['abdullah-al-salem-university'],
   topik: ['taegu-science-university'],
-  cat: ['sir-padampat-singhania-university-udaipur'],
-  xat: ['sir-padampat-singhania-university-udaipur'],
-  gmat: ['sir-padampat-singhania-university-udaipur'],
-  gate: ['sir-padampat-singhania-university-udaipur'],
-  'ugc-net': ['sir-padampat-singhania-university-udaipur'],
-  'csir-net': ['sir-padampat-singhania-university-udaipur'],
-  'neet-ug': ['government-medical-college-amritsar'],
-  'neet-pg': ['government-medical-college-amritsar'],
+  gmat: [],
 };
 
 const WAVE33B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
-  'ap-eapcet': ['sasi-institute-of-technology-and-engineering-tadepalligudem'],
-  gate: ['sasi-institute-of-technology-and-engineering-tadepalligudem'],
-  'jee-main': ['bkbiet-pilani'],
-  niftee: ['nift-raebareli'],
 };
 
 const WAVE34B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -6290,14 +4673,6 @@ const WAVE34B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   act: ['university-of-colorado-denver', 'university-of-denver', 'university-of-richmond'],
   ged: ['metropolitan-state-university-of-denver'],
   'common-test-japan': ['kanagawa-university'],
-  'jee-main': ['jiit-noida'],
-  'gat-b': ['jiit-noida'],
-  'cuet-ug': ['amity-university-noida', 'fddi-noida'],
-  'cuet-pg': ['fddi-noida'],
-  uceed: ['fddi-noida'],
-  ceed: ['fddi-noida'],
-  cat: ['fddi-noida'],
-  mat: ['fddi-noida'],
 };
 
 const WAVE35B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -6313,12 +4688,6 @@ const WAVE35B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   ielts: ['worcester-polytechnic-institute', 'clark-university', 'worcester-state-university', 'pusan-national-university'],
   'duolingo-english-test': ['worcester-polytechnic-institute', 'clark-university'],
   'pte-academic': ['clark-university'],
-  'jee-main': ['gati-shakti-vishwavidyalaya'],
-  'cuet-ug': ['central-university-of-gujarat'],
-  'cuet-pg': ['gati-shakti-vishwavidyalaya', 'central-university-of-gujarat'],
-  cat: ['gati-shakti-vishwavidyalaya'],
-  xat: ['gati-shakti-vishwavidyalaya'],
-  mat: ['gati-shakti-vishwavidyalaya'],
 };
 
 const WAVE36B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
@@ -6342,27 +4711,58 @@ const WAVE37B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   act: ['university-of-north-texas-at-dallas', 'dallas-college'],
   ged: ['university-of-north-texas-at-dallas'],
   gre: ['suny-korea'],
-  kcet: ['nie-mysuru', 'vvce-mysuru'],
-  'comedk-uget': ['nie-mysuru', 'vvce-mysuru'],
-  'jee-main': ['nie-mysuru'],
-  gate: ['nie-mysuru', 'vvce-mysuru'],
-  cmat: ['vvce-mysuru'],
-  gmat: ['nie-mysuru'],
-  'neet-ug': ['dyp-education-society-kolhapur'],
+  gmat: [],
 };
 
 const WAVE38B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
   gmat: ['hhl-leipzig'],
   gre: ['hhl-leipzig'],
   topik: ['chonnam-national-university'],
-  'neet-pg': ['bims-belagavi'],
-  gate: ['sastra-deemed-university-thanjavur', 'pmist-thanjavur'],
-  'jee-main': ['pmist-thanjavur'],
-  nata: ['pmist-thanjavur'],
-  'cuet-ug': ['pmist-thanjavur'],
-  cat: ['pmist-thanjavur'],
-  mat: ['pmist-thanjavur'],
-  tancet: ['pmist-thanjavur'],
+};
+
+const WAVE39B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  ielts: ['constructor-university-bremen'],
+  toefl: ['constructor-university-bremen'],
+  sat: ['constructor-university-bremen'],
+  act: ['constructor-university-bremen'],
+};
+
+const WAVE40B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  sat: ['university-of-alabama-in-huntsville'],
+  act: ['university-of-alabama-in-huntsville'],
+  'austrian-matura-srdp': ['johannes-kepler-university-linz'],
+  'german-abitur': ['johannes-kepler-university-linz'],
+};
+
+const WAVE41B_EXAM_ACCEPTING: Readonly<Record<string, readonly string[]>> = {
+  'german-abitur': ['university-of-potsdam'],
+};
+
+const WAVE42B_EXAM_ACCEPTING: Record<string, string[]> = {
+  dsh: ['dhbw-mannheim'],
+  testdaf: ['dhbw-mannheim'],
+  'telc-deutsch-c1-hochschule': ['dhbw-mannheim'],
+  osd: ['dhbw-mannheim'],
+  gmat: [],
+};
+
+const WAVE43B_EXAM_ACCEPTING: Record<string, string[]> = {
+  ged: ['davis-university-toledo'],
+  clep: ['davis-university-toledo'],
+  'german-abitur': ['university-of-luebeck', 'haw-kiel'],
+  dsh: ['muthesius-university-of-fine-arts-and-design'],
+  testdaf: ['muthesius-university-of-fine-arts-and-design'],
+  'telc-deutsch-c1-hochschule': ['muthesius-university-of-fine-arts-and-design'],
+};
+
+const WAVE44B_EXAM_ACCEPTING: Record<string, string[]> = {
+  sat: ['kalamazoo-valley-community-college', 'thws-wuerzburg-schweinfurt'],
+  act: ['kalamazoo-valley-community-college'],
+  testas: ['thws-wuerzburg-schweinfurt'],
+  eju: ['university-of-nagasaki'],
+};
+
+const WAVE45B_EXAM_ACCEPTING: Record<string, string[]> = {
 };
 
 export const ENTRANCE_EXAMS: EntranceExam[] = RAW_ENTRANCE_EXAMS.map((exam) => {
@@ -6411,13 +4811,26 @@ export const ENTRANCE_EXAMS: EntranceExam[] = RAW_ENTRANCE_EXAMS.map((exam) => {
     ...(WAVE37B_EXAM_ACCEPTING[exam.slug] ?? []),
     ...(WAVE38B_EXAM_ACCEPTING[exam.slug] ?? []),
   ];
+  const w39 = [
+    ...(WAVE39B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE40B_EXAM_ACCEPTING[exam.slug] ?? []),
+  ];
+  const w41 = [
+    ...(WAVE41B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE42B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE43B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE44B_EXAM_ACCEPTING[exam.slug] ?? []),
+    ...(WAVE45B_EXAM_ACCEPTING[exam.slug] ?? []),
+  ];
   if (
     pre11.length === 0 &&
     w11.length === 0 &&
     w14.length === 0 &&
     w21.length === 0 &&
     w28.length === 0 &&
-    w34.length === 0
+    w34.length === 0 &&
+    w39.length === 0 &&
+    w41.length === 0
   ) {
     return exam;
   }
@@ -6428,6 +4841,8 @@ export const ENTRANCE_EXAMS: EntranceExam[] = RAW_ENTRANCE_EXAMS.map((exam) => {
   let w21Changed = false;
   let w28Changed = false;
   let w34Changed = false;
+  let w39Changed = false;
+  let w41Changed = false;
   for (const id of pre11) {
     if (!merged.includes(id)) {
       merged.push(id);
@@ -6464,22 +4879,39 @@ export const ENTRANCE_EXAMS: EntranceExam[] = RAW_ENTRANCE_EXAMS.map((exam) => {
       w34Changed = true;
     }
   }
-  if (!preChanged && !w11Changed && !w14Changed && !w21Changed && !w28Changed && !w34Changed) return exam;
-  const targetDate = w34Changed
-    ? '2026-12-16'
-    : w28Changed
-      ? '2026-12-15'
-      : w21Changed
-        ? '2026-12-14'
-        : w14Changed
-          ? '2026-12-13'
-          : w11Changed
-            ? '2026-12-07'
-            : '2026-12-06';
+  for (const id of w39) {
+    if (!merged.includes(id)) {
+      merged.push(id);
+      w39Changed = true;
+    }
+  }
+  for (const id of w41) {
+    if (!merged.includes(id)) {
+      merged.push(id);
+      w41Changed = true;
+    }
+  }
+  if (!preChanged && !w11Changed && !w14Changed && !w21Changed && !w28Changed && !w34Changed && !w39Changed && !w41Changed) return exam;
+  const targetDate = w41Changed
+    ? '2026-12-21'
+    : w39Changed
+      ? '2026-12-18'
+    : w34Changed
+      ? '2026-12-16'
+      : w28Changed
+        ? '2026-12-15'
+        : w21Changed
+          ? '2026-12-14'
+          : w14Changed
+            ? '2026-12-13'
+            : w11Changed
+              ? '2026-12-07'
+              : '2026-12-06';
   return {
     ...exam,
     collegesAccepting: merged,
-    ...(exam.lastVerified && exam.lastVerified < targetDate
+    // Never move a later partial-edit date backwards: keep whichever is newer.
+    ...(exam.lastVerified && exam.lastVerified < targetDate && !(exam.contentUpdated && exam.contentUpdated > targetDate)
       ? { contentUpdated: targetDate }
       : {}),
   };
@@ -6487,6 +4919,11 @@ export const ENTRANCE_EXAMS: EntranceExam[] = RAW_ENTRANCE_EXAMS.map((exam) => {
 
 export const getExamBySlug = (slug: string) =>
   ENTRANCE_EXAMS.find((e) => e.slug === slug);
+
+/** Every exam shown in a list, picker, menu or search. `region: null` is reachable by URL only. */
+export const LISTED_EXAMS = ENTRANCE_EXAMS.filter(
+  (e): e is EntranceExam & { region: RegionSlug | 'global' } => e.region !== null,
+);
 
 export const EXAMS_BY_REGION = (region: ExamRegion) =>
   ENTRANCE_EXAMS.filter((e) => e.region === region);

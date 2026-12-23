@@ -492,64 +492,6 @@ export const WAVE19A_SCHOLARSHIP_GUIDES: Guide[] = [
     lastVerified: '2026-12-13',
     keywords: ['FEFU Russian Government Quota Scholarship', 'Far Eastern Federal University Vladivostok stipend', 'Okean Znaniy FEFU Olympiad'],
   },
-
-  // ── 9. India — IIT Kharagpur Merit-cum-Means (MCM) Scholarship ────────────
-  {
-    slug: 'iit-kharagpur-merit-cum-means-mcm-scholarship-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'IIT Kharagpur Merit-cum-Means (MCM) Scholarship Guide',
-    descriptionEn:
-      'Official Senate-rule guide to the IIT Kharagpur Merit-cum-Means (MCM) Scholarship: up to 25% UG/Dual Degree intake, full tuition exemption, 7.00 GPA renewal bar, and July–June payout.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & location', value: 'Indian Institute of Technology Kharagpur (IIT Kharagpur), West Bengal, India' },
-      { label: 'Eligible programmes', value: '4-yr B.Tech.(Hons.), 5-yr Dual Degree, 5-yr B.Arch.(Hons.), 5-yr Integrated M.Sc. & 4-yr BS (excl. SC/ST state Post-Matric track)' },
-      { label: 'Intake cap & benefits', value: 'Up to 25% of annual UG/Dual Degree intake (ties honoured above 25%); full Institute tuition fee exemption + 12-month July–June payout' },
-      { label: 'Merit & means criteria', value: 'Fresh entrants: >=60% in JEE Advanced qualifying exam; renewal: >=7.00 GPA across 2 semesters; GoI annual income ceiling' },
-    ],
-    sections: [
-      {
-        headingEn: 'Programme scope, 25% intake cap, tuition exemption, and single-scholarship rule',
-        bodyEn:
-          'Under **IIT Kharagpur’s** Institute Scholarship regulations, the **Merit-cum-Means (MCM) Scholarship** is funded from Institute funds for eligible students enrolled in the **4-year B.Tech.(Hons.)**, **5-year Dual Degree**, **5-year B.Arch.(Hons.)**, **5-year Integrated M.Sc.**, and **4-year BS** programmes (excluding SC and ST students, who are separately eligible for State Government Post-Matric Scholarships).\n\n- **25% intake cap & tie rule:** MCM scholarships are awarded to **not more than 25%** of students admitted each year to Undergraduate and Dual Degree courses. However, if two or more applicants tie for the last available slot, **every tied student receives the scholarship** even if the total exceeds 25%.\n- **Benefits & 12-month payment:** All MCM holders receive **exemption from paying the Institute tuition fee** (other prescribed Institute fees remain payable) plus the Board of Governors-determined scholarship value paid across **all 12 months (July to June)** — paid in full for July if the student joins on the prescribed registration date, and pro-rata otherwise.\n- **No dual scholarships:** Students **cannot hold more than one scholarship during the same period**; a recipient qualifying for another external/government award must choose one in writing to the **Dean Undergraduate Studies**.',
-        sourceUrls: [
-          'https://www.iitkgp.ac.in/scholarships',
-        ],
-      },
-      {
-        headingEn: 'Merit (60% / 7.00 GPA), Government of India means proof, and Senate renewal rules',
-        bodyEn:
-          'Initial award and annual renewal require meeting academic merit, family income, and disciplinary standards laid down by the IIT Kharagpur Senate:\n\n- **Merit criterion:** **Fresh entrants** must hold at least **60% aggregate marks** (or corresponding grade) in the qualifying examination for **JEE Advanced**. For **annual renewal**, the student’s GPA across the **two consecutive semesters of the preceding session** (updated after supplementary/summer quarter exams) **must not be lower than 7.00** (**Senate 287.H.I.12**).\n- **Senate EAA & medical-withdrawal protections:** Under **Senate 322.H.I.C.5**, students remain eligible for MCM and other Institute Scholarships **even if Extra Academic Activity (EAA) is not completed**, and under **Senate 328.H.I.C.6** scholarships may resume on re-joining after approved temporary withdrawal due to medical grounds or family calamity.\n- **Means proof & conduct:** The **Government of India annual family income ceiling** in force applies to the **preceding financial year**, backed by an **Annual Family Income Certificate**, **Income Tax Returns of both parents**, or an **income affidavit**. Awardees must have **no disciplinary or examination-malpractice record**, follow attendance regulations, and sit all semester exams unless excused for illness or calamity.\n\nThis guide is general educational information, not financial or legal advice — confirm the active Government of India income ceiling, Board of Governors stipend value, and application circulars on iitkgp.ac.in.',
-        sourceUrls: [
-          'https://www.iitkgp.ac.in/scholarships',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'What minimum GPA is required to renew the IIT Kharagpur MCM Scholarship?',
-        answerEn:
-          'Under Senate rule 287.H.I.12 published on iitkgp.ac.in/scholarships, renewal requires a GPA of not lower than 7.00 across the two consecutive semesters of the preceding session (as updated after supplementary/summer quarter examinations).',
-        sourceUrls: ['https://www.iitkgp.ac.in/scholarships'],
-      },
-      {
-        questionEn: 'Can a student hold the IIT Kharagpur MCM Scholarship together with another scholarship?',
-        answerEn:
-          'No. IIT Kharagpur rules state that no student may enjoy more than one scholarship during the same period; if eligible for another award, the student must communicate their choice in writing to the Dean Undergraduate Studies.',
-        sourceUrls: ['https://www.iitkgp.ac.in/scholarships'],
-      },
-    ],
-    relatedExamSlugs: ['jee-advanced', 'jee-main'],
-    relatedCollegeSlugs: ['iit-kharagpur', 'iit-kanpur'],
-    relatedGuideSlugs: ['how-to-get-admission-in-iit-kharagpur', 'merit-cum-means-scholarships-guide'],
-    sources: [
-      { label: 'IIT Kharagpur — Institute Scholarships (Merit-cum-Means Senate Rules)', url: 'https://www.iitkgp.ac.in/scholarships' },
-    ],
-    lastVerified: '2026-12-13',
-    keywords: ['IIT Kharagpur MCM scholarship', 'IIT KGP Merit-cum-Means 7.00 GPA', 'IIT Kharagpur tuition fee exemption'],
-  },
 ];
 
 /**
@@ -582,9 +524,6 @@ const WAVE19A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'far-eastern-federal-university-admission-guide': [
     'fefu-russian-government-quota-scholarship-guide',
-  ],
-  'how-to-get-admission-in-iit-kharagpur': [
-    'iit-kharagpur-merit-cum-means-mcm-scholarship-guide',
   ],
 };
 

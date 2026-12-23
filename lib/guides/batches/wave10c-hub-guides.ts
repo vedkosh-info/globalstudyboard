@@ -141,7 +141,7 @@ export const WAVE10C_HUB_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-12-06',
     keywords: ['Rochester Institute of Technology admission guide', 'RIT paid co-op blocks', 'NTID Rochester NY admissions', 'Golisano Computing Kate Gleason Engineering'],
-    tags: ['us-admissions', 'us-private-and-tech-university-admissions', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-private-and-tech-university-admissions',],
   },
   {
     slug: 'monroe-community-college-admission-guide',
@@ -941,7 +941,7 @@ export const WAVE10C_HUB_GUIDES: Guide[] = [
     region: 'russia',
     titleEn: 'Samarkand State University (SamSU) Admission Guide',
     descriptionEn:
-      'Applying to Samarkand State University named after Sharof Rashidov (samdu.uz): 1927 classical research campus, AI/Nuclear/Biochemistry institutes, 72 degree tracks, and foreign-student admission.',
+      'Samarkand State University (samdu.uz) admission guide: 1927 research campus, AI/Nuclear/Biochemistry institutes, 72 degree tracks, and foreign admission.',
     readMinutes: 5,
     keyFacts: [
       { label: 'Campus & scale', value: 'University Boulevard 15, Samarkand; founded 1927; ~17,000 undergraduates, 700+ Master’s students, 72 programmes & 60+ PhD/DSc tracks' },

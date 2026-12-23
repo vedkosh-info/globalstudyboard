@@ -437,63 +437,6 @@ export const WAVE20A_PROGRAMMES: CheckProgramme[] = [
     ],
   },
 
-  // ── 15. India — Nitte (Deemed to be University) (Mangaluru, Karnataka) ────
-  {
-    id: 'nitte-university-mangaluru-ug-pg-admissions',
-    collegeSlug: 'nitte-university',
-    university: 'Nitte (Deemed to be University)',
-    name: 'UG & PG Programmes Across Mangaluru, Nitte & Bengaluru Campuses',
-    region: 'india',
-    officialUrl: nitteAdm,
-    scope: 'Campus and programme selection across Nitte’s constituent institutes alongside published General and NRI fee schedules.',
-    intake: 'AY 2027–28',
-    reviewed: reviewedWave20a,
-    rules: [
-      ...from(nitteAdm, [
-        {
-          id: 'nitte-campus-and-programme',
-          kind: 'prepare',
-          title: 'Select campus (Mangaluru, Nitte, or Bengaluru) & target UG/PG programme',
-          detail: 'Applicants select their campus and programme on nitte.edu.in/admissions.php to review 2027–28 admission links, constituent institute requirements, statutory approvals, and fee-refund policies (Admissions helpline: +91 95131 88844; info@nitte.edu.in).',
-          action: 'Choose your campus and programme admission route on nitte.edu.in/admissions.php',
-        },
-      ]),
-      ...from(nitteFees, [
-        {
-          id: 'nitte-general-vs-nri-fees',
-          kind: 'confirm',
-          title: 'Check General vs NRI category fee schedules and hostel listings',
-          detail: 'Prospective students review published UG and PG General and NRI fee structures alongside Mangaluru and Nitte campus hostel fee listings on nitte.edu.in/fee-structure.php.',
-          action: 'Verify your category tuition and hostel schedule on nitte.edu.in/fee-structure.php',
-        },
-      ]),
-    ],
-  },
-
-  // ── 16. India — Srinivas University (Mangaluru, Karnataka) ────────────────
-  {
-    id: 'srinivas-university-mangaluru-admissions',
-    collegeSlug: 'srinivas-university-mangaluru',
-    university: 'Srinivas University',
-    name: 'UG, PG, Medical/Dental (NEET/KEA) & Ph.D. Admissions',
-    region: 'india',
-    officialUrl: srinivasAdm,
-    scope: 'NEET/KEA medical and dental counselling allotment alongside engineering CET and direct UG/PG/Ph.D. document checklist at Srinivas University.',
-    intake: 'AY 2026–27',
-    reviewed: reviewedWave20a,
-    rules: [
-      ...from(srinivasAdm, [
-        {
-          id: 'srinivas-neet-kea-and-docs',
-          kind: 'confirm',
-          title: 'Follow NEET/KEA allotment (medical/dental) or submit UG/PG/CET documents',
-          detail: 'MBBS, BDS, MD, MS, and MDS seats are filled by NEET rank through Karnataka Examinations Authority (KEA) counselling/allotment, while engineering CET and direct UG/PG/Ph.D. applicants submit SSLC, PUC, degree marks cards, CET admission order (where applicable), and transfer/migration certificates.',
-          action: 'Verify your exact counselling or direct admission document checklist on srinivasuniversity.edu.in/pages/admissions.php',
-        },
-      ]),
-    ],
-  },
-
   // ── 17. Australia & NZ Peer — University of Technology Sydney (UTS) ───────
   {
     id: 'uts-sydney-domestic-and-international-admissions',

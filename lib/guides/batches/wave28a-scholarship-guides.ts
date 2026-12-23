@@ -680,84 +680,6 @@ export const WAVE28A_SCHOLARSHIP_GUIDES: Guide[] = [
       'Tomsk State University international quota student stipend Russia',
     ],
   },
-
-  // ── 9. India — IIM Kozhikode NBFA, Merit & International MBA Scholarships ──
-  {
-    slug: 'iim-kozhikode-nbfa-and-merit-scholarships-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'common',
-    titleEn: 'IIM Kozhikode NBFA, Merit & International Scholarships',
-    descriptionEn:
-      'IIM Kozhikode Scholarships: Need-Based Financial Assistance (INR 8 lakh income cap), 1-in-20 CGPA Merit Scholarship, and 50%/25% international MBA fee waivers.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & location', value: 'Indian Institute of Management Kozhikode (IIMK), Kozhikode, Kerala, India' },
-      { label: 'IIMK NBFA criteria', value: 'Gross annual family income <= INR 8 lakh, scheduled commercial bank education loan, clean disciplinary record, Financial Aid Committee ranking' },
-      { label: 'IIMK Merit Scholarship', value: 'Awarded to Year 1 and Year 2 PGP, PGP-LSM, and PGP-Finance students by CGPA (ratio: 1 scholarship per 20 students)' },
-      { label: 'International waivers', value: '50% or 25% tuition fee waivers for foreign nationals across PGP, PGP-Finance, and PGP-LSM (50% GMAT/CAT, 30% interview, 20% socioeconomic)' },
-    ],
-    sections: [
-      {
-        headingEn: 'IIMK Need-Based Financial Assistance (NBFA) and 1-in-20 Merit Scholarship',
-        bodyEn:
-          'The **Indian Institute of Management Kozhikode (IIMK)** operates two flagship institute-funded schemes for Post Graduate Programme students alongside external government and corporate scholarships.\n\n- **IIMK Need-Based Financial Assistance (NBFA):** Eligible students must satisfy **all three** published criteria: (1) gross annual family income for the last financial year of **INR 8 lakh or less**, (2) an **education loan from a scheduled commercial bank** funding their IIMK studies (with bank-certified disbursement details required for Year 2 eligibility), and (3) **no record of indiscipline or misconduct** at the Institute. The **Financial Aid Committee (FAC)** prepares a rank list by financial score (breaking ties in favour of the lowest gross annual income) and determines the final assistance quantum.\n- **IIMK Merit Scholarship:** Awarded to first-year and second-year students across **PGP**, **PGP-LSM**, and **PGP-Finance** based on academic year **CGPA**, at a published ratio of **one scholarship for every 20 students** in Year 1 and Year 2.\n- **Corporate & external awards hosted at IIMK:** IIMK’s scholarship portal also lists corporate programmes including **Mirae Asset Foundation (MAF)** (INR 5,00,000; combined family income under INR 8 lakh), **Aditya Birla Group** (INR 1,75,000/year; top 20 Year 1 students, continuing in Year 2 if top 25 by CGPA), **OPJEMS** (INR 1,50,000/year; top 10 in Year 1 and Year 2), and **IDFC First Bank MBA Scholarship** (INR 1,00,000/year; Indian nationals with family income up to INR 6 lakh), plus Central Government schemes for SC (Top Class Education), ST (National Fellowship and Scholarship for Higher Education), and students with 40%+ disabilities (Top Class Education).',
-        sourceUrls: [
-          'https://www.iimk.ac.in/iimk-scholarships',
-        ],
-      },
-      {
-        headingEn: 'International MBA fee waivers (50% and 25%) and single-scholarship rule',
-        bodyEn:
-          'Foreign nationals admitted to IIMK’s full-time MBA programmes qualify for dedicated merit-cum-socioeconomic tuition fee waivers administered through the **International Relations Office**.\n\n- **Waiver distribution (per 10 international students):** **PGP** allocates **3** awards at **50% fee waiver** and **6** awards at **25% fee waiver**; **PGP-Finance** allocates **1** at 50% and **2** at 25%; and **PGP-LSM** allocates **1** at 50% and **2** at 25%.\n- **Selection weights & timeline:** Candidates are scored **50% on GMAT/CAT performance**, **30% on the IIMK personal interview**, and **20% on socioeconomic background** (giving preference to candidates from limited financial means). After the Admission Office issues the offer letter, the International Relations Office shares the scholarship form; applicants submit it alongside the seat confirmation payment, and awards finalize **within 15 days after admissions close**.\n- **No-stacking refund policy:** Across both domestic NBFA and international fee waivers, IIMK enforces a strict **single-scholarship rule** — any student receiving more than one scholarship, stipend, or grant in the same academic year must refund all awards except the single award they choose to keep.\n\nThis guide provides general educational guidance, not financial-aid or tax advice — verify active income limits, loan-documentation templates, and fee schedules directly on iimk.ac.in.',
-        sourceUrls: [
-          'https://www.iimk.ac.in/ir-scholarships',
-          'https://www.iimk.ac.in/iimk-scholarships',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'What are the eligibility requirements for IIM Kozhikode Need-Based Financial Assistance (NBFA)?',
-        answerEn:
-          'Applicants must have gross annual family income of INR 8 lakh or less in the previous financial year, hold an education loan from a scheduled commercial bank to fund IIMK studies (with bank disbursement proof for Year 2), and maintain a clean disciplinary record. The Financial Aid Committee ranks applicants by financial score and sets the assistance amount.',
-        sourceUrls: [
-          'https://www.iimk.ac.in/iimk-scholarships',
-        ],
-      },
-      {
-        questionEn: 'Can an IIM Kozhikode student hold two scholarships in the same academic year?',
-        answerEn:
-          'No. Under IIMK policy, students receiving more than one scholarship, stipend, grant, or assistance in the same academic year must refund all except the single scholarship they choose to retain.',
-        sourceUrls: [
-          'https://www.iimk.ac.in/iimk-scholarships',
-          'https://www.iimk.ac.in/ir-scholarships',
-        ],
-      },
-    ],
-    relatedExamSlugs: ['cat', 'gmat'],
-    relatedCollegeSlugs: ['iim-kozhikode'],
-    relatedGuideSlugs: [
-      'how-to-get-admission-in-iim-kozhikode',
-      'vit-vellore-viteee-gvsdp-and-institutional-scholarships-guide',
-    ],
-    sources: [
-      {
-        label: 'IIM Kozhikode — Institute, Government & Corporate Scholarships (NBFA & Merit)',
-        url: 'https://www.iimk.ac.in/iimk-scholarships',
-      },
-      {
-        label: 'IIM Kozhikode — Scholarships for International Students (50% & 25% Fee Waivers)',
-        url: 'https://www.iimk.ac.in/ir-scholarships',
-      },
-    ],
-    lastVerified: '2026-12-15',
-    keywords: [
-      'IIM Kozhikode Need Based Financial Assistance NBFA 8 lakh',
-      'IIMK Merit Scholarship 1 in 20 CGPA PGP',
-      'IIM Kozhikode international student scholarship 50 25 fee waiver',
-    ],
-  },
 ];
 
 // Bidirectional reverse links: attach each Wave 28A scholarship guide to its paired existing admission guide
@@ -786,9 +708,6 @@ const WAVE28A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'tomsk-state-university-admission-guide': [
     'tomsk-state-university-scholarships-and-student-support-guide',
-  ],
-  'how-to-get-admission-in-iim-kozhikode': [
-    'iim-kozhikode-nbfa-and-merit-scholarships-guide',
   ],
 };
 

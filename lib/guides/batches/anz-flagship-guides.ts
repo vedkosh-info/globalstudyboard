@@ -967,7 +967,7 @@ export const ANZ_FLAGSHIP_GUIDES: Guide[] = [
     region: 'australia-nz',
     titleEn: 'CQUniversity Australia Admission: ApplyCQU, QTAC & National Campuses',
     descriptionEn:
-      'Complete admissions guide to CQUniversity Australia (Rockhampton, Mackay, Cairns, Townsville, Brisbane, Sydney & Melbourne): six schools, ApplyCQU vs state TACs, STEPS, and Subclass 500.',
+      'CQUniversity Australia admissions across Rockhampton & metro campuses: six schools, ApplyCQU vs state TACs, STEPS enabling, and Subclass 500 visas.',
     readMinutes: 5,
     keyFacts: [
       { label: 'Headquarters & footprint', value: 'Rockhampton (QLD) + regional QLD & metro Brisbane, Sydney, Melbourne, Adelaide, Perth' },
@@ -1131,7 +1131,7 @@ export const ANZ_FLAGSHIP_GUIDES: Guide[] = [
     region: 'australia-nz',
     titleEn: 'MIT & Unitec Auckland Admission: Applied Degrees, Campuses & Visas',
     descriptionEn:
-      'Complete admissions guide to Manukau Institute of Technology (MIT) and Unitec in Auckland: Mt Albert, Waitākere & Manukau campuses, certificates to Doctor of Computing, StudyLink, and NZ visas.',
+      'MIT and Unitec Auckland admission guide: Mt Albert, Waitākere & Manukau campuses, certificates to Doctor of Computing, StudyLink, and NZ visas.',
     readMinutes: 5,
     keyFacts: [
       { label: 'Auckland campuses', value: 'Unitec (Mt Albert & Waitākere) + MIT (Manukau, Ōtara, TechPark & NZ Maritime School)' },

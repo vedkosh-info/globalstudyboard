@@ -7,11 +7,11 @@ import RegionFlag from '@/components/RegionFlag';
 import IntentLink from '@/components/IntentLink';
 
 /**
- * The nine-destination grid on the 404 page, as a CLIENT component on purpose:
+ * The eight-destination grid on the 404 page, as a CLIENT component on purpose:
  * the root not-found boundary is embedded in the React Flight payload of every
- * static page, and as a server component this grid serialised nine inline flag
+ * static page, and as a server component this grid serialised eight inline flag
  * SVGs (~20 KB raw) into all 3,400+ pages. As a client component the payload
- * carries a module reference + nine slugs; the flag SVGs already ship in the
+ * carries a module reference + eight slugs; the flag SVGs already ship in the
  * shared client chunk the header's destination control loads.
  */
 export default function NotFoundDestinations() {

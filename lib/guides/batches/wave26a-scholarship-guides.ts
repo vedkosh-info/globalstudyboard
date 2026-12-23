@@ -567,67 +567,6 @@ export const WAVE26A_SCHOLARSHIP_GUIDES: Guide[] = [
       'ITMO 2026 2027 government stipend RUB 2400 4800',
     ],
   },
-
-  // ── 9. India — IIT Hyderabad MCM & SC/ST Institute Scholarships ───────────
-  {
-    slug: 'iit-hyderabad-merit-cum-means-and-sc-st-scholarships-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'IIT Hyderabad Merit-cum-Means (MCM) & SC/ST Scholarships Guide',
-    descriptionEn:
-      'IIT Hyderabad MCM & SC/ST scholarships: INR 4.5 lakh income cap, 7.0 SGPA/CGPA rule, INR 1,000/mo MCM, SC/ST mess/hostel refund & 2026–27 ITR.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & location', value: 'Indian Institute of Technology Hyderabad (IITH), Sangareddy, Telangana, India' },
-      { label: 'MCM Scholarship (GEN/EWS/OBC)', value: 'Parental gross income <= INR 4.5 lakh, SGPA/CGPA >= 7.0 (no active backlogs), capped at 25% of class, INR 1,000/month pocket money' },
-      { label: 'SC/ST Institute Scholarship', value: 'Parental gross income <= INR 4.5 lakh, SGPA/CGPA >= 7.0 (no active backlogs), no award ceiling, INR 250/month + actual License Fee & Dining Charges refund' },
-      { label: 'AY 2026–27 income proof', value: 'Mandatory IT Department ITR + Acknowledgement of BOTH parents for FY 2025–26 (AY 2026–27), even if income is zero (income certificates not accepted)' },
-    ],
-    sections: [
-      {
-        headingEn: 'Merit-cum-Means (MCM) and SC/ST Institute Scholarship eligibility and benefits',
-        bodyEn:
-          'The **Indian Institute of Technology Hyderabad (IITH)** administers two core annual **Institute Scholarships** notified by the Academic Office once a year via email and **AIMS**.\n\n- **Merit-cum-Means (MCM) Scholarship (GEN / GEN-EWS / OBC):** Open to General, GEN-EWS, and OBC students whose **parental gross income does not exceed INR 4.5 lakh** (Rs. 4.5 Lakhs). Awards are **limited to 25% of class strength**, require maintaining an **SGPA/CGPA of 7.0 and above with no active backlogs** (Fail grades in any course including Additional courses), and provide **INR 1,000 per month** in pocket money.\n- **SC/ST Scholarship:** Open to SC and ST students meeting the same **INR 4.5 lakh** parental gross income limit and **7.0+ SGPA/CGPA with no active backlogs** standard, with **no ceiling** on the number of awards. Shortlisted students receive **INR 250 per month** in pocket money plus a **refund of License Fee and Dining Charges at actuals** as per eligibility.\n- **External portals referenced by IITH:** Students may also consult the **National Scholarship Portal (NSP)** for Union/State/UT schemes and the **National Scheduled Tribes Finance and Development Corporation (NSTFDC)** Education Loan Scheme.',
-        sourceUrls: ['https://iith.ac.in/academics/scholarshipFAQ/'],
-      },
-      {
-        headingEn: 'AY 2026–27 mandatory dual-parent ITR rule, documents, and single-scholarship limit',
-        bodyEn:
-          'IITH enforces strict documentation and non-stacking standards for all Institute Scholarship applicants.\n\n- **Mandatory AY 2026–27 ITR proof:** For Academic Year **2026–27**, students must submit **Income Tax Returns (ITR) and Acknowledgements from the Income Tax Department** of **both parents/guardians** for **Financial Year 2025–26 (Assessment Year 2026–27)**. IITH explicitly states that **an Income Certificate or any other certificate is not accepted**, and ITRs of **both parents are mandatory even if income is zero** (regardless of standard tax-filing exemption thresholds).\n- **Required packet & strict single-award cap:** Supporting records listed by IITH include Aadhaar Card, Entrance Exam Rank Card, Caste Certificate (where applicable), Semester Grade Card, and parental ITR Acknowledgements. Students may avail **only one scholarship, stipend, or financial aid from a single stakeholder** (government, private, or external) during the same academic year.\n\nThis guide provides general educational information, not tax, legal, or financial advice — verify active AIMS application circulars, fee-remission circulars, and NSP guidelines directly on iith.ac.in and scholarships.gov.in.',
-        sourceUrls: ['https://iith.ac.in/academics/scholarshipFAQ/'],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'Does IIT Hyderabad accept a state Income Certificate for the MCM or SC/ST Scholarship?',
-        answerEn:
-          'No. For Academic Year 2026–27, IIT Hyderabad requires Income Tax Returns (ITR) and IT Department Acknowledgements of both parents/guardians for FY 2025–26 (AY 2026–27) — even if income is zero — and states that an Income Certificate or any other certificate will not be considered.',
-        sourceUrls: ['https://iith.ac.in/academics/scholarshipFAQ/'],
-      },
-      {
-        questionEn: 'Can an IIT Hyderabad student combine an Institute MCM Scholarship with an external NSP or private scholarship?',
-        answerEn:
-          'No. IITH states that students can avail only a single scholarship, stipend, or financial aid from a single stakeholder (government, private, or external agency) for the same academic year.',
-        sourceUrls: ['https://iith.ac.in/academics/scholarshipFAQ/'],
-      },
-    ],
-    relatedExamSlugs: ['jee-advanced', 'gate', 'iit-jam'],
-    relatedCollegeSlugs: ['iit-hyderabad'],
-    relatedGuideSlugs: [
-      'how-to-get-admission-in-iit-hyderabad',
-      'iit-bombay-merit-cum-means-mcm-scholarship-guide',
-    ],
-    sources: [
-      { label: 'IIT Hyderabad — Institute Scholarships & FAQ (MCM, SC/ST & AY 2026–27 ITR Rules)', url: 'https://iith.ac.in/academics/scholarshipFAQ/' },
-    ],
-    lastVerified: '2026-12-14',
-    keywords: [
-      'IIT Hyderabad MCM scholarship',
-      'IITH Merit cum Means SC ST scholarship 2026 27 ITR',
-      'IIT Hyderabad financial aid 4.5 lakh income limit',
-    ],
-  },
 ];
 
 // Bidirectional reverse links: attach each Wave 26A scholarship guide to its paired existing admission guide
@@ -641,7 +580,6 @@ const WAVE26A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   'how-to-get-admission-in-american-university-of-sharjah': ['american-university-of-sharjah-presidents-and-merit-scholarships-guide'],
   'nanyang-technological-university-admission-guide': ['ntu-nanyang-scholarship-singapore-guide'],
   'how-to-get-admission-in-itmo-university': ['itmo-university-tuition-free-and-state-stipends-guide'],
-  'how-to-get-admission-in-iit-hyderabad': ['iit-hyderabad-merit-cum-means-and-sc-st-scholarships-guide'],
 };
 
 export function applyWave26AReverseScholarshipLinks(guide: Guide): Guide {

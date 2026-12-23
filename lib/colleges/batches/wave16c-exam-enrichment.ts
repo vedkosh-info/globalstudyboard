@@ -83,7 +83,7 @@ export function applyWave16CExamEnrichment(college: College): College {
           section: 'admission-planning',
         },
       ]),
-      ...(!college.lastVerified || college.lastVerified < '2026-12-13' ? { contentUpdated: '2026-12-13' } : {}),
+      ...((!college.lastVerified || college.lastVerified < '2026-12-13') && !(college.contentUpdated && college.contentUpdated > '2026-12-13') ? { contentUpdated: '2026-12-13' } : {}),
     };
   }
 
@@ -112,7 +112,7 @@ export function applyWave16CExamEnrichment(college: College): College {
           section: 'admission-tests',
         },
       ]),
-      ...(!college.lastVerified || college.lastVerified < '2026-12-13' ? { contentUpdated: '2026-12-13' } : {}),
+      ...((!college.lastVerified || college.lastVerified < '2026-12-13') && !(college.contentUpdated && college.contentUpdated > '2026-12-13') ? { contentUpdated: '2026-12-13' } : {}),
     };
   }
 
@@ -141,7 +141,7 @@ export function applyWave16CExamEnrichment(college: College): College {
           section: 'admission-tests',
         },
       ]),
-      ...(!college.lastVerified || college.lastVerified < '2026-12-13' ? { contentUpdated: '2026-12-13' } : {}),
+      ...((!college.lastVerified || college.lastVerified < '2026-12-13') && !(college.contentUpdated && college.contentUpdated > '2026-12-13') ? { contentUpdated: '2026-12-13' } : {}),
     };
   }
 
@@ -171,7 +171,7 @@ export function applyWave16CExamEnrichment(college: College): College {
           section: 'admission-planning',
         },
       ]),
-      ...(!college.lastVerified || college.lastVerified < '2026-12-13' ? { contentUpdated: '2026-12-13' } : {}),
+      ...((!college.lastVerified || college.lastVerified < '2026-12-13') && !(college.contentUpdated && college.contentUpdated > '2026-12-13') ? { contentUpdated: '2026-12-13' } : {}),
     };
   }
 

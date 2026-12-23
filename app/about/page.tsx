@@ -25,7 +25,7 @@ const PRINCIPLES = [
   {
     icon: <BookOpenCheck className="w-5 h-5" />,
     title: 'Official sources only',
-    body: 'Exam formats, fees, deadlines and eligibility come from the conducting body or university itself: College Board, ETS, UCAS, IIT/JEE authorities, and each university\u2019s admissions office. Every exam page links to its official website.',
+    body: 'Exam formats, fees, deadlines and eligibility come from the conducting body or university itself: College Board, ETS, UCAS, and each university\u2019s admissions office. Every exam page links to its official website.',
   },
   {
     icon: <RefreshCw className="w-5 h-5" />,

@@ -582,71 +582,6 @@ export const WAVE38A_SCHOLARSHIP_GUIDES: Guide[] = [
       'GUGC Incheon Sciences Excellence Dare to Think Academic Merit Bursary',
     ],
   },
-
-  // ── 9. India — Indian Institute of Technology Guwahati ──────────────────────
-  {
-    slug: 'iit-guwahati-scholarships-and-financial-assistance-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'common',
-    titleEn: 'IIT Guwahati Scholarships & Financial Assistance Guide',
-    descriptionEn:
-      'IIT Guwahati financial assistance: Institute Merit (IMS), Merit-cum-Means (up to 25%), SC/ST aid, Director’s Special awards, welfare funds & MTech/PhD aid.',
-    readMinutes: 4,
-    keyFacts: [
-      { label: 'Provider & campus', value: 'Indian Institute of Technology Guwahati (Guwahati, Assam, India)' },
-      { label: 'UG/PG merit & means', value: 'IMS (class toppers Yr 2+), McM (up to 25% non-SC/ST) & SC-ST Scholarships' },
-      { label: 'Special & welfare funds', value: 'Director’s Special (max 5/yr), STAF travel, SCF contingency, SCAF & SBF loans' },
-      { label: 'PG & doctoral funding', value: 'MTech/PhD Assistantships, CSIR/UGC-JRF, Visvesvaraya PhD & Project Mode' },
-    ],
-    sections: [
-      {
-        headingEn: 'Institute Merit (IMS), Merit-cum-Means (McM), SC/ST, and Director’s scholarships',
-        bodyEn:
-          '**Indian Institute of Technology Guwahati (IIT Guwahati)** operates a suite of merit-based, income-based, and discretionary scholarships across its **BTech, BDes, MSc, and MA** programmes alongside external government and private-trust schemes.\n\n- **Institute Merit Scholarship (IMS):** Awarded to year-wise **class toppers across all streams** in BTech, BDes, MSc, and MA programmes starting from the **second year onward**.\n- **Institute Merit-cum-Means (McM) Scholarships:** Awarded strictly on a merit-cum-means basis to **up to 25% of non-SC/ST students** enrolled in BTech, BDes, MSc, and MA programmes.\n- **SC-ST Scholarships:** Granted to all BTech, BDes, MSc, and MA students belonging to SC/ST categories who meet the institute’s specified parental income threshold.\n- **Director’s Special Scholarship:** The Director holds the prerogative to award a Special Scholarship to a **maximum of 5 students per year** strictly on a genuine means basis (awarded only where deserving cases exist).\n- **External scholarships:** Where institute ordinances and rules permit, students may also avail central-sector government schemes, state-government scholarships, and private-trust awards.',
-        sourceUrls: ['https://www.iitg.ac.in/iitg_page_details?page=10/financial-assistance'],
-      },
-      {
-        headingEn: 'Student welfare funds, interest-free Loans of Honour, and MTech/PhD assistantships',
-        bodyEn:
-          'Beyond recurring scholarships, IIT Guwahati maintains four targeted student-support funds and broad postgraduate research funding channels.\n\n- **Conference & hardship support funds:**\n  - **Student Travel Assistance Fund (STAF):** Supports meritorious students presenting papers or attending national and international conferences, workshops, symposia, and scientific meetings.\n  - **Student Contingency Fund (SCF):** Assists students encountering unexpected serious accidents, illness, or family calamities during their studies.\n  - **Student Childcare Assistance Fund (SCAF):** Assists married student parents experiencing financial difficulty educating their child or children.\n  - **Students’ Brotherhood Fund (SBF):** Provides interest-free refundable **“Loans of Honour”** to deserving applicants for educational or medical expenses.\n- **MTech and PhD Assistantships & doctoral funding tracks:** IIT Guwahati confirms that **Assistantships** are provided to most students admitted to **MTech and PhD programmes**. The official Academic Admissions portal further details regular studentship categories, **Special Scheme for CSIR/UGC-JRF**, **Visvesvaraya PhD Scheme**, **Project Mode** PhD, and Dual MTech/MS + PhD tracks.\n\nThis guide provides general educational guidance, not statutory fee-waiver or fellowship advice — verify active income ceilings, renewal ordinances, and stipend notifications directly on iitg.ac.in.',
-        sourceUrls: [
-          'https://www.iitg.ac.in/iitg_page_details?page=10/financial-assistance',
-          'https://www.iitg.ac.in/acad/admission/',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'What proportion of non-SC/ST students can receive IIT Guwahati’s Merit-cum-Means (McM) scholarship?',
-        answerEn:
-          'IIT Guwahati’s Financial Assistance page states that Institute Merit-cum-Means (McM) Scholarships are awarded strictly on a merit-cum-means basis to up to 25% of non-SC/ST students in BTech, BDes, MSc, and MA programmes.',
-      },
-      {
-        questionEn: 'Does IIT Guwahati offer conference travel or emergency student support funds?',
-        answerEn:
-          'Yes. IIT Guwahati lists the Student Travel Assistance Fund (STAF) for national and international conferences, the Student Contingency Fund (SCF) for serious accidents or family calamities, the Student Childcare Assistance Fund (SCAF), and interest-free refundable Loans of Honour under the Students’ Brotherhood Fund (SBF).',
-      },
-    ],
-    relatedExamSlugs: ['jee-advanced', 'uceed', 'gate', 'iit-jam'],
-    relatedGuideSlugs: ['how-to-get-admission-in-iit-guwahati'],
-    relatedCollegeSlugs: ['iit-guwahati'],
-    sources: [
-      {
-        label: 'IIT Guwahati — Financial Assistance, Scholarships, Welfare Funds & Assistantships',
-        url: 'https://www.iitg.ac.in/iitg_page_details?page=10/financial-assistance',
-      },
-      {
-        label: 'IIT Guwahati — Academic Admissions & Doctoral/PG Studentship Categories',
-        url: 'https://www.iitg.ac.in/acad/admission/',
-      },
-    ],
-    lastVerified: '2026-12-16',
-    keywords: [
-      'IIT Guwahati scholarships IMS Merit-cum-Means McM 25 percent SC ST',
-      'IIT Guwahati STAF SCF SBF Loans of Honour MTech PhD assistantships',
-    ],
-  },
 ];
 
 const WAVE38A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
@@ -674,9 +609,6 @@ const WAVE38A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   'ghent-university-global-campus-admission-guide': [
     'ghent-university-global-campus-scholarships-guide',
   ],
-  'how-to-get-admission-in-iit-guwahati': [
-    'iit-guwahati-scholarships-and-financial-assistance-guide',
-  ],
 };
 
 // Concise <=155-char meta descriptions for the 7 pre-2026-12-16 paired admission guides
@@ -694,13 +626,10 @@ const WAVE38A_PAIRED_DESCRIPTION_OVERRIDES: Record<string, string> = {
     'RCSI Medical University of Bahrain (Busaiteen) admissions: 5- and 6-year MB BCh BAO Medicine, Casper, BSc/MSc Nursing, scholarships, and visas.',
   'national-university-of-uzbekistan-admission-guide':
     'National University of Uzbekistan (NUU) Tashkent admissions: 12+ faculties, Study in Uzbekistan foreign entry, daraja.ilmiy.uz PhD, and stipends.',
-  'how-to-get-admission-in-iit-guwahati':
-    'IIT Guwahati admissions across B.Tech., B.S., B.Des. (UCEED), M.Tech., M.Sc., M.Des., MBA, international tracks, and institute financial assistance.',
 };
 
 const WAVE38A_STRIP_BACKTICKS_SLUGS = new Set([
   'national-university-of-uzbekistan-admission-guide',
-  'how-to-get-admission-in-iit-guwahati',
 ]);
 
 function stripBackticks(value: string): string {

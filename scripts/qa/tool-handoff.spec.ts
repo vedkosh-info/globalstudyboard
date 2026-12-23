@@ -26,7 +26,7 @@ try {
       carryHandOff(pathname, 'region=india');
       assert.equal(takeHandOff(pathname), hash.slice(1));
       assert.equal(applicationCheckProgrammeId(hash, programme.region), programme.id);
-      const other = programme.region === 'india' ? 'usa' : 'india';
+      const other = programme.region === 'europe' ? 'usa' : 'europe';
       assert.equal(applicationCheckProgrammeId(hash, other), null);
       const cleared = new URL(applicationCheckHref(null, programme.region), 'https://example.org').hash;
       assert.equal(cleared, `#region=${programme.region}`);

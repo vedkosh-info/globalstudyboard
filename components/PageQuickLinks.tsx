@@ -26,7 +26,7 @@ const MAX_GUIDES = 8;
 /**
  * "Quick links" strip at the foot of guide, college and exam pages.
  *
- * Region-aware, server-rendered. It used to hard-code nine India hubs and
+ * Region-aware, server-rendered. It used to hard-code India hubs and
  * eight India guides onto all ~2,900 content pages — on a Harvard or Tokyo page
  * that India boilerplate outnumbered the contextual links three to one. Now the
  * tracks are the page's own destination's, and the guides come from the page's

@@ -131,6 +131,7 @@ function collect(): { byRegion: Map<RegionSlug, Entry[]>; exams: Entry[]; totals
     for (const unit of college.organisation ?? []) add(bucket, unit.name, unit.sourceUrl);
     for (const line of college.applyLines ?? []) add(bucket, college.nameEn, line.sourceUrl);
     if (college.instructionNote) add(bucket, college.nameEn, college.instructionNote.sourceUrl);
+    if (college.overview) add(bucket, college.nameEn, college.overview.sourceUrl);
     // The ranking bodies a profile attributes its rankings to (QS, THE, NIRF…).
     for (const r of collegeRankings(college)) add(bucket, `${r.body} — rankings`, r.url);
   }
@@ -156,7 +157,7 @@ function collect(): { byRegion: Map<RegionSlug, Entry[]>; exams: Entry[]; totals
   // otherwise be missing from an index that promises to be complete.
   for (const r of REGIONS) {
     for (const s of r.sources) add(bucketFor(r.slug), s.label, s.url);
-    if (r.slug !== 'india') {
+    {
       for (const lnk of DOMESTIC_REGION_GUIDANCE[r.slug].officialLinks) {
         add(bucketFor(r.slug), lnk.label, lnk.url);
       }

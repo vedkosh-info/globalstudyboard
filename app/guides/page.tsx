@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
-import { GUIDES } from '@/lib/guides';
+import { GUIDES, LISTED_GUIDES } from '@/lib/guides';
 import { REGIONS_ALPHABETICAL, matchesRegion } from '@/lib/regions';
 import { tracksForRegion, trackHref, topicsForTrack } from '@/lib/tracks';
 import { regionCategoryPath } from '@/lib/region-nav';
@@ -14,7 +14,7 @@ import IntentLink from '@/components/IntentLink';
 export const metadata: Metadata = pageMetadata({
   title: 'Study Guides — Admissions, Exams, Visas & Careers for Every Destination',
   description:
-    'Official-source guides to entrance exams, university admissions, scholarships, student visas and careers for the USA, UK, Canada, Europe, Australia, Asia, the Gulf, Russia and India — updated for the 2026–27 cycle.',
+    'Official-source guides to entrance exams, university admissions, scholarships, student visas and careers for the USA, UK, Canada, Europe, Australia, Asia, the Gulf and Russia — updated for the 2026–27 cycle.',
   path: '/guides',
   keywords: [
     'study guides',
@@ -35,7 +35,7 @@ const NEWEST_PER_REGION = 8;
  * This page used to render all 2,701 guide cards in one document — 8.6 MB of
  * HTML, 46,000 DOM nodes, a mobile Lighthouse score of 52 and an LCP of 5.9 s —
  * with 2,279 of the cards hidden behind the India default. It is now a static
- * directory: for each of the nine destinations, the tracks that organise its
+ * directory: for each of the eight destinations, the tracks that organise its
  * guides plus its most recently verified ones, each section linking to the
  * destination's own complete, prerendered listing at /regions/{slug}/guides.
  * Every guide remains reachable (hubs, region listings, sitemap, RSS); this
@@ -82,8 +82,8 @@ export default function GuidesIndexPage() {
           Guides that answer what students actually ask.
         </h1>
         <p className="text-stone-700 text-lg leading-relaxed">
-          {GUIDES.length.toLocaleString('en-US')} step-by-step explainers on entrance exams,
-          admissions, scholarships, student visas and careers across nine study destinations —
+          {LISTED_GUIDES.length.toLocaleString('en-US')} step-by-step explainers on entrance exams,
+          admissions, scholarships, student visas and careers across eight study destinations —
           written in plain language and checked against official sources. Every time-sensitive fact
           links to the official site, because rules change each year.
         </p>

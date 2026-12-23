@@ -1,4 +1,4 @@
-import { GUIDES } from '@/lib/guides';
+import { GUIDES, LISTED_GUIDES } from '@/lib/guides';
 
 const BASE = 'https://www.globalstudyboard.com';
 
@@ -21,7 +21,7 @@ export function GET(): Response {
   // Newest-verified first; guides are the article-like content worth syndicating.
   // Capped: the feed used to list all 2,701 guides (1.7 MB) — bloated for a
   // reader and redundant with /sitemap.xml, which already lists every guide.
-  const guides = [...GUIDES]
+  const guides = [...LISTED_GUIDES]
     .sort((a, b) => b.lastVerified.localeCompare(a.lastVerified))
     .slice(0, FEED_ITEMS);
   const lastBuildDate = guides[0] ? new Date(guides[0].lastVerified).toUTCString() : new Date().toUTCString();

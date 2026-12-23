@@ -45,6 +45,11 @@ export const AUSTRALIA_NZ_BATCH: College[] = [
         specialization: 'natural-sciences',
         sourceUrl: 'https://about.uq.edu.au/faculties-institutes',
       },
+      {
+        name: 'School of Mathematics and Physics',
+        specialization: 'mathematics',
+        sourceUrl: 'https://smp.uq.edu.au/about',
+      },
     ],
     applyLines: [
       {
@@ -90,8 +95,14 @@ export const AUSTRALIA_NZ_BATCH: College[] = [
         label: 'Postgraduate coursework admissions — The University of Queensland',
         readOn: '2026-11-22',
       },
+      {
+        url: 'https://smp.uq.edu.au/about',
+        label: 'About — School of Mathematics and Physics, The University of Queensland',
+        readOn: '2026-12-21',
+      },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-12-21',
   },
   {
     id: 'university-of-western-australia',
@@ -664,6 +675,11 @@ export const AUSTRALIA_NZ_BATCH: College[] = [
         specialization: 'medicine-health',
         sourceUrl: 'https://www.uow.edu.au/about/faculties/',
       },
+      {
+        name: 'School of Mathematics and Physics',
+        specialization: 'mathematics',
+        sourceUrl: 'https://www.uow.edu.au/engineering-information-sciences/school-of-mathematics-and-physics/',
+      },
     ],
     applyLines: [
       {
@@ -702,8 +718,14 @@ export const AUSTRALIA_NZ_BATCH: College[] = [
         label: 'International students — University of Wollongong',
         readOn: '2026-11-22',
       },
+      {
+        url: 'https://www.uow.edu.au/engineering-information-sciences/school-of-mathematics-and-physics/',
+        label: 'School of Mathematics and Physics — University of Wollongong',
+        readOn: '2026-12-21',
+      },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-12-21',
   },
   {
     id: 'swinburne-university-of-technology',
@@ -1551,6 +1573,11 @@ export const AUSTRALIA_NZ_BATCH: College[] = [
         specialization: 'business',
         sourceUrl: 'https://www.massey.ac.nz/about/colleges-schools-and-institutes/massey-business-school/',
       },
+      {
+        name: 'School of Mathematical and Computational Sciences',
+        specialization: 'mathematics',
+        sourceUrl: 'https://www.massey.ac.nz/about/colleges-schools-and-institutes/college-of-sciences/school-of-mathematical-and-computational-sciences/',
+      },
     ],
     applyLines: [
       {
@@ -1589,8 +1616,14 @@ export const AUSTRALIA_NZ_BATCH: College[] = [
         label: 'Application checklists for international students — Massey University',
         readOn: '2026-11-22',
       },
+      {
+        url: 'https://www.massey.ac.nz/about/colleges-schools-and-institutes/college-of-sciences/school-of-mathematical-and-computational-sciences/',
+        label: 'School of Mathematical and Computational Sciences — Massey University',
+        readOn: '2026-12-21',
+      },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-12-21',
   },
   {
     id: 'charles-darwin-university',
@@ -2657,6 +2690,11 @@ export const AUSTRALIA_NZ_BATCH: College[] = [
         specialization: 'law',
         sourceUrl: 'https://www.canterbury.ac.nz/about-uc/our-structure/faculties',
       },
+      {
+        name: 'School of Mathematics and Statistics',
+        specialization: 'mathematics',
+        sourceUrl: 'https://www.canterbury.ac.nz/study/academic-study/engineering/schools-and-departments-engineering-forestry-product-design/school-of-mathematics-and-statistics',
+      },
     ],
     applyLines: [
       {
@@ -2680,8 +2718,10 @@ export const AUSTRALIA_NZ_BATCH: College[] = [
       { url: 'https://www.canterbury.ac.nz/study/getting-started/admission-and-enrolment/enrol-domestic-student', label: 'Enrol as a Domestic Student (myUC & Domestic Classification) — University of Canterbury', readOn: '2026-11-26' },
       { url: 'https://www.canterbury.ac.nz/study/getting-started/admission-and-enrolment/enrol-international-student', label: 'International enrolment and myUC — University of Canterbury', readOn: '2026-11-26' },
       { url: 'https://www.canterbury.ac.nz/communities/international', label: 'International Students — University of Canterbury', readOn: '2026-11-26' },
+      { url: 'https://www.canterbury.ac.nz/study/academic-study/engineering/schools-and-departments-engineering-forestry-product-design/school-of-mathematics-and-statistics', label: 'School of Mathematics and Statistics — University of Canterbury', readOn: '2026-12-21' },
     ],
     lastVerified: '2026-11-26',
+    contentUpdated: '2026-12-21',
   },
 
   {

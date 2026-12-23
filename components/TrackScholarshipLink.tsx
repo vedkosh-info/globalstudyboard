@@ -4,7 +4,7 @@ import { SCHOLARSHIP_DISCOVERY_COPY, scholarshipTrackerHref, type ScholarshipOpt
 import type { RegionSlug } from '@/lib/regions';
 
 /** Server-rendered entry; only the compact href crosses the ToolLink boundary. */
-export default function TrackScholarshipLink({ award, region }: { award?: ScholarshipOption; region: RegionSlug }) {
+export default function TrackScholarshipLink({ award, region }: { award?: ScholarshipOption; region?: RegionSlug }) {
   return (
     <ToolLink
       href={scholarshipTrackerHref(award, region)}

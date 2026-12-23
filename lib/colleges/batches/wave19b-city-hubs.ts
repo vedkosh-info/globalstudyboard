@@ -265,12 +265,11 @@ export const WAVE19B_CITY_HUBS_BATCH: College[] = [
     applicationPlatform:
       'Direct IAAD. application (motivational letter, optional CV and small portfolio) coordinated with the Turin Guidance Office (iaad.it/en/admissions/)',
     programLevels: ['bachelors', 'masters'],
-    englishTaught: false,
     websiteUrl: 'https://www.iaad.it/en/design-school/turin/',
     descriptionEn:
       'IAAD. – Istituto d’Arte Applicata e Design is a specialist school in Turin, Italy, established in 1978.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Operating in Turin’s Aurora district (Via Pisa 5/d and Corso Regio Parco 15, 10152 Torino) inside a repurposed 3,000-square-metre historic industrial building adjacent to Nuvola Lavazza, IAAD. runs Turin design classes, exhibitions, conferences, and workshops.',
       sourceUrl: 'https://www.iaad.it/en/design-school/turin/',
       readOn: '2026-12-13',
@@ -310,6 +309,7 @@ export const WAVE19B_CITY_HUBS_BATCH: College[] = [
       { label: 'IAAD. — Turin Campus Contacts (Institutional Offices)', url: 'https://www.iaad.it/en/design-school/contacts/', readOn: '2026-12-13' },
     ],
     lastVerified: '2026-12-13',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'zuyd-university-of-applied-sciences',
@@ -334,7 +334,7 @@ export const WAVE19B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Zuyd University of Applied Sciences is a public university in Maastricht, Netherlands.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Enrolling approximately 13,000 students across more than 50 programmes, 37 research groups, 2,000 employees, and 11 locations, Zuyd University of Applied Sciences adheres to the Dutch Code of Conduct for International Students.',
       sourceUrl: 'https://www.zuyd.nl/en/about-zuyd',
       readOn: '2026-12-13',
@@ -1090,173 +1090,6 @@ export const WAVE19B_CITY_HUBS_BATCH: College[] = [
       { label: 'DISTED College — About Us (Established 1987, Levels & Academic Fields)', url: 'https://www.disted.edu.my/about-us/', readOn: '2026-12-13' },
       { label: 'DISTED College — Programmes (Five Schools, HELP Collaboration & George Town Address)', url: 'https://www.disted.edu.my/programmes/', readOn: '2026-12-13' },
       { label: 'DISTED College — Pre-University Programmes (Cambridge A-Level, SACE International & Foundations)', url: 'https://www.disted.edu.my/programme-category-pre-university/', readOn: '2026-12-13' },
-    ],
-    lastVerified: '2026-12-13',
-  },
-
-  // ───────────────── INDIA (2 -> unlocks Mangaluru, Karnataka) ──────────────────
-  {
-    id: 'nitte-university',
-    slug: 'nitte-university',
-    nameEn: 'Nitte (Deemed to be University)',
-    type: 'private-university',
-    category: 'private-university',
-    region: 'india',
-    country: 'india',
-    state: 'Karnataka',
-    city: 'Mangaluru',
-    admissionExams: [
-      'Online programme-wise admissions across UG, PG, Fellowship, and PhD tracks published on nitte.edu.in/admissions.php (confirm national statutory counselling rules where applicable to medical/dental seats)',
-      'General and NRI/international admission categories listed on Nitte (Deemed to be University)’s annual fee and admissions schedule',
-    ],
-    applicationPlatform:
-      'Nitte (Deemed to be University) Apply Online portal (nitte.edu.in/admissions.php; Admissions Office: info@nitte.edu.in)',
-    programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: true,
-    websiteUrl: 'https://nitte.edu.in/aboutNitte.php',
-    descriptionEn:
-      'Nitte (Deemed to be University) is a private university in Mangaluru, Karnataka, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Spread across 52 acres in the Deralakatte-Paneer area of Mangaluru (University Enclave, Medical Sciences Complex, Deralakatte, Mangaluru 575018) with NAAC A+ accreditation (2021), Nitte (Deemed to be University) teaches in English across more than 160 programmes spanning health sciences, biological sciences, communication, engineering, architecture, and management.',
-      sourceUrl: 'https://nitte.edu.in/aboutNitte.php',
-      readOn: '2026-12-13',
-    },
-    organisation: [
-      {
-        name: 'K.S. Hegde Medical Academy, A.B. Shetty Memorial Institute of Dental Sciences, NGSM Institute of Pharmaceutical Sciences, Nitte Usha Institute of Nursing Sciences & Allied Health / Physiotherapy Institutes (Mangaluru)',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://nitte.edu.in/admissions.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Nitte University Centre for Science Education & Research (NUCSER, Mangaluru)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://nitte.edu.in/admissions.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Nitte Institute of Communication (Mangaluru)',
-        specialization: 'media-communication',
-        sourceUrl: 'https://nitte.edu.in/admissions.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'NMAM Institute of Technology (Nitte Campus — B.Tech. & M.Tech. Engineering/Computing)',
-        specialization: 'engineering',
-        sourceUrl: 'https://nitte.edu.in/admissions.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Justice K S Hegde Institute of Management (Nitte Campus — MBA)',
-        specialization: 'business',
-        sourceUrl: 'https://nitte.edu.in/admissions.php',
-        readOn: '2026-12-13',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Applicants select their campus (Mangaluru, Nitte, or Bengaluru) and programme on nitte.edu.in/admissions.php to review programme lists, 2027–28 admission links, statutory approvals, and fee-refund policies (Admissions helpline: +91 95131 88844; info@nitte.edu.in).',
-        sourceUrl: 'https://nitte.edu.in/admissions.php',
-        readOn: '2026-12-13',
-      },
-      {
-        audience: 'international',
-        text: 'Prospective students review published UG and PG 2026–27 fee schedules covering General and NRI categories alongside Mangaluru and Nitte campus hostel fee listings on nitte.edu.in/fee-structure.php (+91 95131 88844; info@nitte.edu.in).',
-        sourceUrl: 'https://nitte.edu.in/fee-structure.php',
-        readOn: '2026-12-13',
-      },
-    ],
-    sources: [
-      { label: 'Nitte (Deemed to be University) — About Nitte (Deralakatte Campus, 160+ Programmes & NAAC A+)', url: 'https://nitte.edu.in/aboutNitte.php', readOn: '2026-12-13' },
-      { label: 'Nitte (Deemed to be University) — Admissions (Constituent Institutes & Programme Directory)', url: 'https://nitte.edu.in/admissions.php', readOn: '2026-12-13' },
-      { label: 'Nitte (Deemed to be University) — Program Fee Structure (UG/PG General & NRI)', url: 'https://nitte.edu.in/fee-structure.php', readOn: '2026-12-13' },
-      { label: 'Nitte (Deemed to be University) — Contact Us (Deralakatte Mangaluru & Admission Office)', url: 'https://nitte.edu.in/contact-nitte.php', readOn: '2026-12-13' },
-    ],
-    lastVerified: '2026-12-13',
-  },
-  {
-    id: 'srinivas-university-mangaluru',
-    slug: 'srinivas-university-mangaluru',
-    nameEn: 'Srinivas University',
-    type: 'private-university',
-    category: 'private-university',
-    established: 2013,
-    region: 'india',
-    country: 'india',
-    state: 'Karnataka',
-    city: 'Mangaluru',
-    admissionExams: [
-      'NEET UG (MBBS and BDS courses on the basis of NEET rank and KEA counselling/seat allotment)',
-      'NEET PG (MD, MS, and MDS courses on the basis of NEET rank and KEA counselling/seat allotment)',
-      'KCET (CET admission order from CET authority where applicable alongside SSLC/PUC and degree marks cards)',
-    ],
-    applicationPlatform:
-      'Srinivas University Admissions portal (srinivasuniversity.edu.in/pages/admissions.php) plus KEA NEET / KCET counselling where applicable',
-    programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: true,
-    websiteUrl: 'https://srinivasuniversity.edu.in/pages/about-srinivas-university.php',
-    descriptionEn:
-      'Srinivas University is a private university in Mangaluru, Karnataka, India, established in 2013.',
-    courses: [],
-    instructionNote: {
-      text: 'Established in 2013 under the Karnataka State Act with NAAC A accreditation as part of the Srinivas Group of Institutions in Mangaluru, Srinivas University teaches in English across 12 constituent institutions and more than 100 programmes.',
-      sourceUrl: 'https://srinivasuniversity.edu.in/pages/about-srinivas-university.php',
-      readOn: '2026-12-13',
-    },
-    organisation: [
-      {
-        name: 'Institute of Engineering & Technology (SUIET Mukka — B.Tech. & M.Tech. Tracks)',
-        specialization: 'engineering',
-        sourceUrl: 'https://srinivasuniversity.edu.in/pages/ug-programs.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'ICIS — Computer Science (BCA & MCA Specialisations)',
-        specialization: 'computing',
-        sourceUrl: 'https://srinivasuniversity.edu.in/pages/ug-programs.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Management, Commerce & Institute of Port, Shipping and Supply Chain Management (BBA, B.Com & MBA)',
-        specialization: 'business',
-        sourceUrl: 'https://srinivasuniversity.edu.in/pages/ug-programs.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Medical, Allied Health Sciences, Optometry, Physiotherapy (MPT) & Nursing Programmes',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://srinivasuniversity.edu.in/pages/pg-programs.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Education & Doctoral Studies (Ph.D., D.Litt. / D.Sc. & Post-Doctoral Programmes)',
-        specialization: 'education',
-        sourceUrl: 'https://srinivasuniversity.edu.in/pages/pg-programs.php',
-        readOn: '2026-12-13',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'MBBS, BDS, MD, MS, and MDS seats are filled by NEET rank through Karnataka Examinations Authority (KEA) counselling/allotment, while engineering CET and direct UG/PG/Ph.D. applicants submit SSLC, PUC, degree marks cards, CET admission order (where applicable), and transfer/migration certificates via srinivasuniversity.edu.in/pages/admissions.php.',
-        sourceUrl: 'https://srinivasuniversity.edu.in/pages/admissions.php',
-        readOn: '2026-12-13',
-      },
-      {
-        audience: 'international',
-        text: 'General and international admission enquiries are handled through Srinivas University’s Mangaluru offices (Main Campus Mukka Surathkal +91 824 2444891; City Campus Pandeshwar +91 824 2421566; Administrative Office G.H.S. Road +91 824 2412382).',
-        sourceUrl: 'https://srinivasuniversity.edu.in/pages/contact.php',
-        readOn: '2026-12-13',
-      },
-    ],
-    sources: [
-      { label: 'Srinivas University — About Srinivas University (2013 Karnataka State Act & NAAC A)', url: 'https://srinivasuniversity.edu.in/pages/about-srinivas-university.php', readOn: '2026-12-13' },
-      { label: 'Srinivas University — Undergraduate Programs (SUIET, ICIS & Management)', url: 'https://srinivasuniversity.edu.in/pages/ug-programs.php', readOn: '2026-12-13' },
-      { label: 'Srinivas University — Postgraduate & Doctoral Programs (MD/MS, MBA, MCA, MPT & Ph.D.)', url: 'https://srinivasuniversity.edu.in/pages/pg-programs.php', readOn: '2026-12-13' },
-      { label: 'Srinivas University — Admissions (AY 2026–27, NEET/KEA Rule & Document Checklist)', url: 'https://srinivasuniversity.edu.in/pages/admissions.php', readOn: '2026-12-13' },
-      { label: 'Srinivas University — Contact Us (Mukka Surathkal Main Campus & Pandeshwar City Campus)', url: 'https://srinivasuniversity.edu.in/pages/contact.php', readOn: '2026-12-13' },
     ],
     lastVerified: '2026-12-13',
   },

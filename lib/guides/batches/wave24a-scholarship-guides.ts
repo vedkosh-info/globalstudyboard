@@ -609,82 +609,6 @@ export const WAVE24A_SCHOLARSHIP_GUIDES: Guide[] = [
       'Armenia university scholarships financial aid AUA',
     ],
   },
-
-  // ── 9. India — BML Munjal University (BMU) Merit & Equity Scholarships
-  {
-    slug: 'bml-munjal-university-merit-and-equity-scholarships-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'common',
-    titleEn: 'BML Munjal University (BMU) Scholarships Guide',
-    descriptionEn:
-      'BML Munjal University (BMU) scholarships: up to 100% Dean’s and Programme waivers for B.Tech., MBA, and Law, plus Haryana Domicile and Sports.',
-    readMinutes: 6,
-    keyFacts: [
-      { label: 'Provider & location', value: 'BML Munjal University (BMU), Gurugram, Haryana, India' },
-      { label: 'Campus reach & allocation rule', value: '40% of students on campus hold scholarships (up to 100% tuition); limited seats awarded on merit and first-come, first-served basis' },
-      { label: 'MBA & Law merit slabs', value: 'MBA: CAT/XAT ≥90, GMAT ≥725, or NMAT ≥301 for 100% Dean’s (+ Early Decision up to INR 1.5 lakh); BA/BBA LL.B (Hons): CLAT Top 3,000 or SAT ≥1451 for 100% Dean’s' },
-      { label: 'B.Tech. renewal & statutory seats', value: 'Dean’s (100%/75% full duration) requires CGPA 8.5 + 80% attendance (irrevocable if missed); Programme (50%/25% Year 1) renews by merit list at CGPA 7.0; 25% Haryana Domicile statutory seats' },
-    ],
-    sections: [
-      {
-        headingEn: 'Merit scholarship slabs across MBA, B.A./B.B.A. LL.B. (Hons.), and B.Tech.',
-        bodyEn:
-          '**BML Munjal University (BMU)** reports that **40% of students on campus** hold scholarships, offering **up to 100% tuition waivers** on a **merit and first-come, first-served basis** at the University’s discretion (alongside Equity Scholarships requiring uploaded family income certificates).\n\n- **MBA entrance slabs:** **100% Tuition (Dean’s Scholarship)** at CAT/XAT **90+ percentile**, GMAT **725+**, or NMAT **301+**; **75% (Dean’s)** at CAT/XAT 87–89.99, GMAT 700–724, or NMAT 251–300; **50% (Programme)** at 84–86.99 / 675–699 / 226–250; **INR 2 lakh** at 80–83.99 / 650–674 / 211–225; and **INR 1 lakh** at 75–79.99 / 625–649 / 200–210. Qualifying merit holders also access an **Early Decision Incentive** (up to **INR 1.5 lakh** in Window-1; up to **INR 1 lakh** in Window-2).\n- **B.A. LL.B. (Hons.) / B.B.A. LL.B. (Hons.) slabs:** **100% Dean’s** for BMU-SAT **91+**, CLAT **Top 3,000**, SAT **1451+**, or CUET **98%+**; stepped 75%, 50%, 25%, and 10% bands extend down to BMU-SAT 76, CLAT rank 10,000, SAT 1250, CUET 85%, and Class 12 Core 3 + English 85%+ (up to 50% Dean’s for 95%+). Separate BMU-SAT slabs also apply to the 3-year **LL.B.** (90+ for 100% Dean’s).',
-        sourceUrls: [
-          'https://www.bmu.edu.in/admission/scholarships/',
-        ],
-      },
-      {
-        headingEn: 'B.Tech. Dean’s vs Programme renewal rules, Haryana Domicile, Ward, and Sports waivers',
-        bodyEn:
-          'On its dedicated B.Tech. scholarship policy page (accepting **JEE Main (90+ percentile)** and **SAT** for scholarship consideration), BMU distinguishes strict full-duration renewal rules from annual merit-list renewals and statutory concessions.\n\n- **Dean’s Scholarships (100% & 75%, full duration):** Require a **minimum CGPA of 8.5 every year**, **80% attendance** in every course each semester/module, and a clean disciplinary record. If the CGPA threshold is missed, the Dean’s Scholarship is **revoked without reinstatement**.\n- **Programme Scholarships (50% & 25%, Year 1):** Renew annually from Year 2 based on **school merit-list rank**, requiring a minimum **CGPA of 7.00**, **80% attendance**, and no disciplinary action.\n- **Statutory & special categories:** Under the **Haryana Private Universities Act**, **25%** of Haryana Domicile entrants receive fee concessions (one-fifth full fee, two-fifths 50%, two-fifths 25%, reassessed annually on merit, attendance, and family income). BMU also grants **10% full-duration tuition waivers** to eligible **Defence Wards** and **Hero Group Company Wards**, plus **25%–100% Sports Scholarships** across eligible state, national, and international sports subject to BMU fitness/proficiency tests and annual team representation.\n\nThis guide provides general educational information, not financial advice — verify active intake scholarship cut-offs, seat availability, and fee-refund rules directly on bmu.edu.in.',
-        sourceUrls: [
-          'https://www.bmu.edu.in/courses/b-tech/scholarship-details/',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'Can a BMU B.Tech. Dean’s Scholarship be reinstated if a student’s CGPA drops below 8.5?',
-        answerEn:
-          'No. BMU’s B.Tech. Scholarship Policy states that Dean’s Scholarships (100% and 75% tuition) require a minimum CGPA of 8.5 every year plus 80% attendance; if a student fails to achieve the required CGPA, the Dean’s Scholarship is revoked with no option for reinstatement.',
-        sourceUrls: [
-          'https://www.bmu.edu.in/courses/b-tech/scholarship-details/',
-        ],
-      },
-      {
-        questionEn: 'How does the Haryana Domicile fee concession work at BML Munjal University?',
-        answerEn:
-          'Under the Haryana Private Universities Act, 25% of students admitted in the Haryana Domicile category are eligible for fee concessions: one-fifth receive a full fee concession, two-fifths receive 50%, and two-fifths receive 25%, with subsequent years awarded by merit list considering academic performance, attendance, and family income.',
-        sourceUrls: [
-          'https://www.bmu.edu.in/courses/b-tech/scholarship-details/',
-        ],
-      },
-    ],
-    relatedExamSlugs: ['jee-main', 'sat', 'cat', 'xat', 'gmat', 'clat', 'cuet-ug'],
-    relatedCollegeSlugs: ['bml-munjal-university'],
-    relatedGuideSlugs: [
-      'bml-munjal-university-gurugram-admission-guide',
-      'ashoka-university-undergraduate-need-based-scholarships-guide',
-    ],
-    sources: [
-      {
-        label: 'BML Munjal University — Scholarships Overview (MBA, Law & Equity Slabs)',
-        url: 'https://www.bmu.edu.in/admission/scholarships/',
-      },
-      {
-        label: 'BML Munjal University — B.Tech. Scholarships Policy (Dean’s/Programme Renewal, Haryana Domicile, Ward & Sports)',
-        url: 'https://www.bmu.edu.in/courses/b-tech/scholarship-details/',
-      },
-    ],
-    lastVerified: '2026-12-14',
-    keywords: [
-      'BML Munjal University scholarships B.Tech MBA Law',
-      'BMU Deans Scholarship 100 percent CGPA 8.5',
-      'Haryana Domicile scholarship BML Munjal University Gurugram',
-    ],
-  },
 ];
 
 /**
@@ -717,9 +641,6 @@ const WAVE24A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'american-university-of-armenia-admission-guide': [
     'american-university-of-armenia-financial-aid-and-scholarships-guide',
-  ],
-  'bml-munjal-university-gurugram-admission-guide': [
-    'bml-munjal-university-merit-and-equity-scholarships-guide',
   ],
 };
 

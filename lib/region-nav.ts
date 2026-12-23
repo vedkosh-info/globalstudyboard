@@ -23,13 +23,13 @@ export function isRegionCategory(value: string): value is RegionCategory {
   return (REGION_CATEGORIES as readonly string[]).includes(value);
 }
 
-/** Region-aware section label (India is domestic → "Colleges" / "Entrance Exams"). */
-export function categoryLabel(category: RegionCategory, region: RegionSlug): string {
+/** Section label. */
+export function categoryLabel(category: RegionCategory): string {
   switch (category) {
     case 'universities':
-      return region === 'india' ? 'Colleges' : 'Universities';
+      return 'Universities';
     case 'exams':
-      return region === 'india' ? 'Entrance Exams' : 'Exams';
+      return 'Exams';
     case 'guides':
       return 'Guides';
     case 'scholarships':
@@ -38,10 +38,10 @@ export function categoryLabel(category: RegionCategory, region: RegionSlug): str
 }
 
 /** Plural noun for body copy. */
-export function categoryNoun(category: RegionCategory, region: RegionSlug): string {
+export function categoryNoun(category: RegionCategory): string {
   switch (category) {
     case 'universities':
-      return region === 'india' ? 'colleges' : 'universities';
+      return 'universities';
     case 'exams':
       return 'exams';
     case 'guides':
@@ -89,10 +89,6 @@ export function chromeCategoryPath(
 }
 
 /** Anchor text that matches `chromeCategoryPath()` — neutral until the region is known. */
-export function chromeCategoryLabel(
-  category: RegionCategory,
-  region: RegionSlug,
-  tunedIsKnown: boolean,
-): string {
-  return tunedIsKnown ? categoryLabel(category, region) : categoryLabel(category, 'usa');
+export function chromeCategoryLabel(category: RegionCategory): string {
+  return categoryLabel(category);
 }

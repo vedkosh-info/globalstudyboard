@@ -46,7 +46,7 @@ interface Props {
 // being rendered on demand.
 export const dynamicParams = false;
 
-/** All nine destinations × four categories = 36 static section pages. */
+/** All eight destinations × four categories = 32 static section pages. */
 export function generateStaticParams() {
   return REGION_SLUGS.flatMap((region) =>
     REGION_CATEGORIES.map((category) => ({ region, category })),
@@ -58,12 +58,12 @@ export function generateStaticParams() {
  * States") and, for exams, the admissions cycle — every exam record carries a
  * verified date or falls back to the site review date. H1 = title.
  */
-function metaFor(category: RegionCategory, name: string, isIndia: boolean) {
+function metaFor(category: RegionCategory, name: string) {
   switch (category) {
     case 'universities':
       return {
-        title: `${isIndia ? 'Colleges' : 'Universities'} in ${name}: Profiles, Rankings & How to Apply`,
-        description: `Explore ${isIndia ? 'colleges' : 'universities'} in ${name}: profiles, rankings where available, the entrance tests they accept, and how to apply — each linked to its official source.`,
+        title: `Universities in ${name}: Profiles, Rankings & How to Apply`,
+        description: `Explore universities in ${name}: profiles, rankings where available, the entrance tests they accept, and how to apply — each linked to its official source.`,
       };
     case 'exams':
       return {
@@ -77,9 +77,7 @@ function metaFor(category: RegionCategory, name: string, isIndia: boolean) {
       };
     case 'scholarships':
       return {
-        title: isIndia
-          ? `Scholarships & Funding for Students in ${name}`
-          : `Scholarships & Funding for Studying in ${name}`,
+        title: `Scholarships & Funding for Studying in ${name}`,
         description: `Scholarships and funding routes for ${name}: who they are for, official links, and how to apply. Always verify amounts and deadlines on the official source.`,
       };
   }
@@ -89,17 +87,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { region, category } = await params;
   const r = getRegionBySlug(region);
   if (!r || !isRegionCategory(category)) return { title: 'Not found', robots: { index: false, follow: false } };
-  const m = metaFor(category, r.proseName, r.slug === 'india');
+  const m = metaFor(category, r.proseName);
   return pageMetadata({
     title: m.title,
     description: m.description,
     path: `/regions/${r.slug}/${category}`,
     image: regionOgImage(r.slug),
     keywords: [
-      `${categoryLabel(category, r.slug)} ${r.proseName}`,
+      `${categoryLabel(category)} ${r.proseName}`,
       `study in ${r.proseName}`,
-      `${r.shortName} ${categoryNoun(category, r.slug)}`,
-      `${categoryNoun(category, r.slug)} for international students ${r.proseName}`,
+      `${r.shortName} ${categoryNoun(category)}`,
+      `${categoryNoun(category)} for international students ${r.proseName}`,
     ],
   });
 }
@@ -110,9 +108,9 @@ export default async function RegionCategoryPage({ params }: Props) {
   if (!r || !isRegionCategory(category)) notFound();
 
   const slug = r.slug;
-  const label = categoryLabel(category, slug);
-  const noun = categoryNoun(category, slug);
-  const m = metaFor(category, r.proseName, slug === 'india');
+  const label = categoryLabel(category);
+  const noun = categoryNoun(category);
+  const m = metaFor(category, r.proseName);
 
   const universities =
     category === 'universities'
@@ -132,10 +130,8 @@ export default async function RegionCategoryPage({ params }: Props) {
     ),
     ...(unplaced.length > 0 ? [directoryGroup('more', `Also listed for ${r.proseName}`, unplaced)] : []),
   ];
-  // The place a destination's university list opens on: Delhi for India,
-  // otherwise the place with the most profiles. The others are one tap away.
+  // The place a destination's university list opens on: the place with the most profiles. The others are one tap away.
   const defaultPlaceKey =
-    placeRootsHere.find((p) => slug === 'india' && p.segments.join('-') === 'delhi')?.segments.join('-') ??
     [...placeRootsHere].sort((a, b) => b.colleges.length - a.colleges.length)[0]?.segments.join('-');
   const placeChips = placeRootsHere
     .filter((p) => p.published || slug === 'usa')
@@ -267,7 +263,7 @@ export default async function RegionCategoryPage({ params }: Props) {
                 aria-current={active ? 'page' : undefined}
                 className={active ? activeChip : chip}
               >
-                {categoryLabel(cat, slug)}
+                {categoryLabel(cat)}
               </IntentLink>
             );
           })}

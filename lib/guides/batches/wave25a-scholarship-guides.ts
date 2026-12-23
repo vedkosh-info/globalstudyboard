@@ -657,95 +657,6 @@ export const WAVE25A_SCHOLARSHIP_GUIDES: Guide[] = [
       'Central Asia CIS undergraduate scholarships AUCA',
     ],
   },
-
-  // ── 9. India — IIT Bombay Merit-cum-Means (MCM) Scholarship & Undergraduate Fee Remission
-  {
-    slug: 'iit-bombay-merit-cum-means-mcm-scholarship-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'IIT Bombay Merit-cum-Means (MCM) Scholarship & Fee Remission',
-    descriptionEn:
-      'IIT Bombay UG financial aid: Merit-cum-Means (25% intake, tuition waiver + INR 20,000–40,000/yr + Women Merit), Fee Remission & SC/ST Free Messing.',
-    readMinutes: 6,
-    keyFacts: [
-      { label: 'Provider & location', value: 'Indian Institute of Technology Bombay (IIT Bombay), Powai, Mumbai, Maharashtra, India' },
-      { label: 'MCM benefits (<= INR 5L)', value: 'Full tuition exemption + annual scholarship of INR 40,000 (<=1L), INR 30,000 (>1L–3L), or INR 20,000 (>3L–5L) + INR 10,000/yr Women Merit' },
-      { label: 'Undergraduate fee remission', value: 'Parental income < INR 1 Lakh: 100% tuition remission · INR 1 Lakh to 5 Lakhs: 2/3rd tuition remission (B.Tech, Dual Degree, B.S., B.Des.)' },
-      { label: 'SC/ST Free Messing', value: 'All SC/ST exempt from tuition; income <= INR 5L adds basic free messing, hostel rent waiver, INR 500/month (10 mos) + INR 10,000/yr Women Merit' },
-    ],
-    sections: [
-      {
-        headingEn: 'Institute Merit-cum-Means (MCM) Scholarship slabs, Women Merit supplement, and JEE/UCEED merit rules',
-        bodyEn:
-          'At **IIT Bombay**, the **Institute Merit-cum-Means (MCM) Scholarship** is awarded to a **maximum of 25% of the sanctioned undergraduate intake** across **B.Tech.**, **Dual Degree (B.Tech. + M.Tech., up to the 4th year)**, **B.S.**, and **B.Des.** programmes, combining academic merit with a parental gross annual income ceiling of **INR 5,00,000**.\n\n- **Up to INR 1 Lakh parental income:** Full tuition fee exemption plus an **INR 40,000/year** scholarship.\n- **Above INR 1 Lakh up to INR 3 Lakhs:** Full tuition fee exemption plus an **INR 30,000/year** scholarship.\n- **Above INR 3 Lakhs up to INR 5 Lakhs:** Full tuition fee exemption plus an **INR 20,000/year** scholarship.\n- **Women Merit Scholarship supplement:** Eligible women UG MCM recipients receive an additional **INR 10,000/year** Women Merit Scholarship across all three income slabs.\n- **Merit & documentation rules:** First-year selection uses **JEE (Advanced) AIR** (for B.Tech., Dual Degree, and B.S.) or **UCEED Rank** (for B.Des.), and subsequent years use preceding academic-year performance. Students must submit an annual **Parental Income Certificate** issued by a Competent Authority for the previous financial year and **cannot concurrently accept** any other government, semi-government, or private scholarship.',
-        sourceUrls: [
-          'https://acad.iitb.ac.in/academics/scholarship',
-          'https://acad.iitb.ac.in/sites/default/files/MCM_UG.pdf',
-        ],
-      },
-      {
-        headingEn: 'Undergraduate Tuition Fee Remission (100% / 2/3rd) and SC/ST Free Messing facilities',
-        bodyEn:
-          'Alongside MCM, IIT Bombay’s Academic Office publishes two core statutory support provisions for undergraduate students (B.Tech., Dual Degree B.Tech.+M.Tech., B.S., and B.Des.) alongside National Scholarship Portal (NSP) schemes:\n\n- **Remission of Tuition Fees (parental income <= INR 5,00,000 without standard deduction):** Economically backward undergraduates with gross parental income **less than INR 1 Lakh/year** receive **full (100%) tuition fee remission**, while students with gross parental income **between INR 1 Lakh and INR 5 Lakhs/year** receive **2/3rd remission of tuition fees**, verified annually via a Competent Authority Parental Income Certificate.\n- **Facilities of Free Messing (SC/ST students):** All SC/ST students are **exempt from tuition fees**. Eligible SC/ST undergraduates (Dual Degree up to 4th year) whose parental gross annual income does not exceed **INR 5,00,000** additionally receive **free basic-menu messing**, **hostel room rent exemption**, a **pocket allowance of INR 500/month** payable for **10 months per academic year**, and (for female UG students) the **INR 10,000/year Women Merit Scholarship** — subject to not concurrently holding another government or semi-government scholarship.\n\nThis guide provides general educational information, not legal or financial advice — verify active academic-year circulars, NSP comparison rules, and parental-income certificate formats directly on acad.iitb.ac.in.',
-        sourceUrls: [
-          'https://acad.iitb.ac.in/academics/scholarship',
-          'https://acad.iitb.ac.in/sites/default/files/Remission_Fees_UG.pdf',
-          'https://acad.iitb.ac.in/sites/default/files/Free_Messing_UG.pdf',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'How much does the IIT Bombay Merit-cum-Means (MCM) Scholarship pay across the three income brackets?',
-        answerEn:
-          'Eligible IIT Bombay UG students (within 25% of sanctioned intake and parental gross income up to INR 5 Lakh) receive full tuition fee exemption plus INR 40,000/year (income up to INR 1 Lakh), INR 30,000/year (above INR 1 Lakh to INR 3 Lakhs), or INR 20,000/year (above INR 3 Lakhs to INR 5 Lakhs), plus an additional INR 10,000/year Women Merit Scholarship for eligible women UG students.',
-        sourceUrls: [
-          'https://acad.iitb.ac.in/sites/default/files/MCM_UG.pdf',
-        ],
-      },
-      {
-        questionEn: 'Can an IIT Bombay MCM or Free Messing recipient also hold another government scholarship?',
-        answerEn:
-          'No. IIT Bombay’s MCM and SC/ST Free Messing policies state that students availing these institute benefits cannot concurrently accept another scholarship from government, semi-government (or private, for MCM) sources, and must declare any other scholarship application; IIT Bombay also encourages checking the National Scholarship Portal (NSP) for potentially higher benefits.',
-        sourceUrls: [
-          'https://acad.iitb.ac.in/academics/scholarship',
-          'https://acad.iitb.ac.in/sites/default/files/MCM_UG.pdf',
-          'https://acad.iitb.ac.in/sites/default/files/Free_Messing_UG.pdf',
-        ],
-      },
-    ],
-    relatedExamSlugs: ['jee-advanced', 'uceed'],
-    relatedCollegeSlugs: ['iit-bombay'],
-    relatedGuideSlugs: [
-      'how-to-get-admission-in-iit-bombay',
-      'iit-madras-merit-cum-means-mcm-scholarship-guide',
-    ],
-    sources: [
-      {
-        label: 'IIT Bombay Academic Office — Scholarships Overview (UG, Dual Degree, M.Sc. & PG)',
-        url: 'https://acad.iitb.ac.in/academics/scholarship',
-      },
-      {
-        label: 'IIT Bombay Academic Office — Undergraduate Merit-cum-Means (MCM) Scholarship Policy (PDF)',
-        url: 'https://acad.iitb.ac.in/sites/default/files/MCM_UG.pdf',
-      },
-      {
-        label: 'IIT Bombay Academic Office — Undergraduate Remission of Tuition Fees Policy (PDF)',
-        url: 'https://acad.iitb.ac.in/sites/default/files/Remission_Fees_UG.pdf',
-      },
-      {
-        label: 'IIT Bombay Academic Office — SC/ST Undergraduate Free Messing Facilities Policy (PDF)',
-        url: 'https://acad.iitb.ac.in/sites/default/files/Free_Messing_UG.pdf',
-      },
-    ],
-    lastVerified: '2026-12-14',
-    keywords: [
-      'IIT Bombay Merit-cum-Means MCM scholarship',
-      'IIT Bombay tuition fee remission 2/3rd 100 percent',
-      'IIT Bombay Women Merit Scholarship SC ST Free Messing',
-    ],
-  },
 ];
 
 /**
@@ -778,9 +689,6 @@ const WAVE25A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'american-university-of-central-asia-admission-guide': [
     'auca-bishkek-financial-aid-and-scholarships-guide',
-  ],
-  'how-to-get-admission-in-iit-bombay': [
-    'iit-bombay-merit-cum-means-mcm-scholarship-guide',
   ],
 };
 

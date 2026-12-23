@@ -1,5 +1,5 @@
 import { COLLEGES, COLLEGE_COUNTRY_INFO } from '@/lib/colleges';
-import { ENTRANCE_EXAMS } from '@/lib/admission-guides';
+import { LISTED_EXAMS } from '@/lib/admission-guides';
 import { PROGRAMMES } from '@/lib/application-check-catalogue';
 import type { CollegeOption, ExamOption, PlannerCheckLink } from '@/lib/planner';
 import { REGION_COUNTRY_NAME } from '@/lib/study-country';
@@ -21,7 +21,7 @@ export function plannerCatalogue(): { colleges: CollegeOption[]; exams: ExamOpti
     url: c.websiteUrl ?? null,
     courses: c.courses,
   })).sort((a, b) => a.name.localeCompare(b.name));
-  const exams: ExamOption[] = ENTRANCE_EXAMS.map((e) => ({
+  const exams: ExamOption[] = LISTED_EXAMS.map((e) => ({
     slug: e.slug,
     shortName: e.shortName,
     fullName: e.fullName,

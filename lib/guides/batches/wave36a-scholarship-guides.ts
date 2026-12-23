@@ -624,89 +624,6 @@ export const WAVE36A_SCHOLARSHIP_GUIDES: Guide[] = [
       'Science Tokyo Tsubame Doctoral Scholarship JPY 480000 635400',
     ],
   },
-
-  // ── 9. India — Indian Institute of Technology Roorkee (IIT Roorkee) ─────────
-  {
-    slug: 'iit-roorkee-mcm-and-tuition-fee-waiver-scholarships-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'IIT Roorkee MCM, Tuition Waiver & James Thomason Guide',
-    descriptionEn:
-      'IIT Roorkee Merit-Cum-Means (MCM) Scholarship, AY 2026–27 Full & 2/3 Tuition Fee Waiver, and James Thomason Scholarship (JEE Advanced AIR up to 250).',
-    readMinutes: 4,
-    keyFacts: [
-      { label: 'Provider & office', value: 'IIT Roorkee — Senate Committee for Scholarships and Prizes (SCSP)' },
-      { label: 'MCM Scholarship', value: 'INR 1,000/month x 10 months + remaining UG tuition refund (<= 25% class strength)' },
-      { label: 'AY 2026–27 Fee Waiver', value: 'Full waiver (< INR 1,00,000/yr) or 2/3 waiver (INR 1,00,000–5,00,000/yr gross income)' },
-      { label: 'James Thomason', value: 'Merit scholarship for JEE (Advanced) entrants with All India Rank (AIR) up to 250' },
-    ],
-    sections: [
-      {
-        headingEn: 'Merit-Cum-Means (MCM) Scholarship rules, stipend, and mandatory ITR documents',
-        bodyEn:
-          '**IIT Roorkee’s Senate Committee for Scholarships and Prizes (SCSP)** administers the **Merit-Cum-Means (MCM) Scholarship** for **General, General (EWS), and OBC** category students in **B.Tech., B.Arch., Integrated Dual Degree (IDD), Integrated Master of Technology (IMT), Integrated Master of Science (IMS), and BS-MS** programmes admitted through **JEE (Advanced)**, as well as **M.Sc.** programmes admitted through **JAM**.\n\n- **Award benefit & duration cap:** Eligible undergraduate students receive a minimum of **INR 1,000 per month for 10 months per academic year** alongside a **refund of the remaining tuition fee**; M.Sc. students receive a minimum of **INR 1,000 per month for 10 months per academic year**. Coverage runs for the normal programme duration (capped at the **4th year** for dual-degree programmes) and is limited to **up to 25% of actual class strength**.\n- **Income, merit & conduct eligibility:** Gross annual parental/guardian income (before tax deductions or exemptions) must **not exceed INR 5,00,000**. Continuing students must hold a **CGPA and YGPA of 7.00 or above** (fresh first-year entrants are ranked by JEE Advanced rank), have cleared all registered courses, have no unfair-means/indiscipline penalty, and hold **no other scholarship or freeship**.\n- **Selection & mandatory documents:** SCSP notifies eligible lists on **channel-i**. Mandatory uploads via Google Form include PAN cards and Aadhaar cards of parents/guardian, current assessment-year **Income Tax Return (ITR)** pages (1st page, Gross Total Income page, and ITR-V acknowledgement combined in one PDF), and a signed student-and-parent declaration.',
-        sourceUrls: [
-          'https://iitr.ac.in/Careers/static/SCSP/MCM.pdf',
-          'https://iitr.ac.in/Careers/static/SCSP/Merit_Cum_Means_Scholarship_Eligibility_criteria_for_first_year_students.pdf',
-          'https://iitr.ac.in/SCSP/Scholarships/Scholarship.html',
-          'https://iitr.ac.in/SCSP/Schemes/TUITION%20FEE%20WAIVER%20SCHEME.html',
-        ],
-      },
-      {
-        headingEn: 'AY 2026–27 Tuition Fee Waiver Scheme and James Thomason Scholarship',
-        bodyEn:
-          'Alongside MCM, IIT Roorkee publishes dedicated income-tiered undergraduate tuition fee waivers and a top-rank entrance merit scholarship administered through the SCSP office.\n\n- **Tuition Fee Waiver Scheme (Academic Year 2026–27):** Open to General, General (EWS), and OBC students in B.Tech., B.Arch., IDD, IMT, IMS, and BS-MS programmes admitted via JEE (Advanced) during normal programme duration (up to the **4th year** for dual-degree programmes). **Full Tuition Fee Waiver** applies where gross annual parental/guardian income (Gross Total Income before income-tax deductions/exemptions, per 72nd Senate Meeting item 72.9) is **less than INR 1,00,000**; **2/3 Tuition Fee Waiver** applies where gross annual family income lies between **INR 1,00,000 and INR 5,00,000** during AY 2026–27. The same PAN, Aadhaar, combined 3-page ITR PDF, and signed declaration rules apply, and students cannot hold a similar scheme from another source.\n- **James Thomason Scholarship:** Merit scholarship for B.Tech., B.Arch., IDD, IMT, IMS, and BS-MS students admitted via JEE (Advanced) who achieved a recent **JEE (Advanced) All India Rank (AIR) up to 250**, verified and notified by the SCSP office (subject to holding no similar external scheme).\n- **Additional First-Year Award:** SCSP’s Institute Scholarship portal also lists the **Dr. S.K. Goel and Mrs. Kusum Goel Scholarship** for General and OBC B.Tech. first-year students with annual family income between **INR 5.0 lakh and INR 6.0 lakh**.\n\nThis guide provides general educational guidance, not Indian financial or tax advice — confirm active AY 2026–27 SCSP circulars, ITR verification formats, and submission deadlines directly on iitr.ac.in.',
-        sourceUrls: [
-          'https://iitr.ac.in/SCSP/Schemes/TUITION%20FEE%20WAIVER%20SCHEME.html',
-          'https://iitr.ac.in/Careers/static/SCSP/James_Thomason_Scholarship.pdf',
-          'https://iitr.ac.in/SCSP/Scholarships/Scholarship.html',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'What is the family income ceiling for IIT Roorkee’s MCM Scholarship and AY 2026–27 Tuition Fee Waiver?',
-        answerEn:
-          'IIT Roorkee’s SCSP guidelines specify a Gross Total Income ceiling (before any income-tax deductions or exemptions) of INR 5,00,000 per annum for both the MCM Scholarship and the 2/3 Tuition Fee Waiver, and below INR 1,00,000 per annum for the Full Tuition Fee Waiver.',
-      },
-      {
-        questionEn: 'Who is eligible for the James Thomason Scholarship at IIT Roorkee?',
-        answerEn:
-          'Per SCSP’s James Thomason Scholarship instructions, B.Tech., B.Arch., IDD, IMT, IMS, and BS-MS students admitted through JEE (Advanced) with a recent JEE (Advanced) All India Rank (AIR) up to 250 are eligible, provided they do not hold a similar scheme from another source.',
-      },
-    ],
-    relatedExamSlugs: ['jee-advanced', 'iit-jam'],
-    relatedGuideSlugs: ['how-to-get-admission-in-iit-roorkee'],
-    relatedCollegeSlugs: ['iit-roorkee'],
-    sources: [
-      {
-        label: 'IIT Roorkee SCSP — Institute Scholarship / Financial Assistance Portal (MCM, James Thomason & Goel)',
-        url: 'https://iitr.ac.in/SCSP/Scholarships/Scholarship.html',
-      },
-      {
-        label: 'IIT Roorkee SCSP — Merit-Cum-Means (MCM) Scholarship Instructions (PDF)',
-        url: 'https://iitr.ac.in/Careers/static/SCSP/MCM.pdf',
-      },
-      {
-        label: 'IIT Roorkee SCSP — MCM Scholarship Eligibility Criteria for First-Year Students (PDF)',
-        url: 'https://iitr.ac.in/Careers/static/SCSP/Merit_Cum_Means_Scholarship_Eligibility_criteria_for_first_year_students.pdf',
-      },
-      {
-        label: 'IIT Roorkee SCSP — Tuition Fee Waiver Scheme for Academic Year 2026–27',
-        url: 'https://iitr.ac.in/SCSP/Schemes/TUITION%20FEE%20WAIVER%20SCHEME.html',
-      },
-      {
-        label: 'IIT Roorkee SCSP — James Thomason Scholarship Instructions (JEE Advanced AIR <= 250, PDF)',
-        url: 'https://iitr.ac.in/Careers/static/SCSP/James_Thomason_Scholarship.pdf',
-      },
-    ],
-    lastVerified: '2026-12-16',
-    keywords: [
-      'IIT Roorkee MCM scholarship 2026 27 Tuition Fee Waiver Scheme',
-      'IIT Roorkee James Thomason Scholarship JEE Advanced AIR 250 SCSP',
-    ],
-  },
 ];
 
 const WAVE36A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
@@ -733,9 +650,6 @@ const WAVE36A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'institute-of-science-tokyo-admission-guide': [
     'science-tokyo-international-undergraduate-and-tsubame-scholarships-guide',
-  ],
-  'how-to-get-admission-in-iit-roorkee': [
-    'iit-roorkee-mcm-and-tuition-fee-waiver-scholarships-guide',
   ],
 };
 

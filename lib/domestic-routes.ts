@@ -21,7 +21,7 @@ export interface DomesticRegionGuidance {
   officialLinks: readonly { label: string; url: string }[];
 }
 
-export const DOMESTIC_REGION_GUIDANCE: Record<Exclude<RegionSlug, 'india'>, DomesticRegionGuidance> = {
+export const DOMESTIC_REGION_GUIDANCE: Record<RegionSlug, DomesticRegionGuidance> = {
   usa: {
     eyebrow: 'Domestic students · U.S. citizens & eligible noncitizens',
     summary:

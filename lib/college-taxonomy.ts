@@ -194,7 +194,6 @@ export const COLLEGE_COUNTRY_INFO: Record<CollegeCountry, { label: string; iso: 
   china: { label: 'China', iso: 'CN' },
   philippines: { label: 'Philippines', iso: 'PH' },
   thailand: { label: 'Thailand', iso: 'TH' },
-  india: { label: 'India', iso: 'IN' },
 };
 
 /** Unique specializations from official organisation units, in vocabulary order. */

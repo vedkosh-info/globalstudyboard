@@ -1,5 +1,6 @@
 'use client';
 
+import RetiredRecordsNote from '@/components/tools/RetiredRecordsNote';
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { BookmarkPlus, Download, ExternalLink, Plus, RotateCw, Sparkles } from 'lucide-react';
 import IntentLink from '@/components/IntentLink';
@@ -97,6 +98,7 @@ export default function ScholarshipApp() {
   }, [catalogueRetry]);
 
   const scoped = useMemo(() => entries.filter((entry) => entry.region === effectiveRegion), [entries, effectiveRegion]);
+  const coveredElsewhere = entries.filter((entry) => entry.region !== effectiveRegion && getRegionBySlug(entry.region)).length;
   const scopeTasks = activeScholarshipTasks(entries, tasks, effectiveRegion);
   const upcoming = scopeTasks.filter((t) => !t.done && t.due_on && t.due_on >= todayIso()).length;
   const overdue = scopeTasks.filter((t) => !t.done && t.due_on && t.due_on < todayIso()).length;
@@ -176,7 +178,7 @@ export default function ScholarshipApp() {
 
   return <div className="space-y-6">
     <div className="flex flex-wrap items-start justify-between gap-3">
-      <div><p className="m-0 flex items-center gap-2 text-sm font-semibold text-forest-800"><RegionFlag slug={effectiveRegion} className="h-4" />{UI.region} {region.proseName}</p><p className="mb-0 mt-2 text-sm text-stone-600">{scoped.length} {UI.saved.toLowerCase()} · {upcoming} {UI.upcoming} {overdue > 0 ? `· ${overdue} ${UI.pastDue}` : ''}</p>{entries.length > scoped.length && <p className="mb-0 mt-1 text-sm text-stone-600">{UI.otherDestinations(entries.length - scoped.length)}</p>}</div>
+      <div><p className="m-0 flex items-center gap-2 text-sm font-semibold text-forest-800"><RegionFlag slug={effectiveRegion} className="h-4" />{UI.region} {region.proseName}</p><p className="mb-0 mt-2 text-sm text-stone-600">{scoped.length} {UI.saved.toLowerCase()} · {upcoming} {UI.upcoming} {overdue > 0 ? `· ${overdue} ${UI.pastDue}` : ''}</p><RetiredRecordsNote regions={entries.map((e) => e.region)} noun={['scholarship', 'scholarships']} />{coveredElsewhere > 0 && <p className="mb-0 mt-1 text-sm text-stone-600">{UI.otherDestinations(coveredElsewhere)}</p>}</div>
       <button type="button" className={SECONDARY} aria-disabled={data.busy} onClick={async () => { if (!data.busy && await data.reload()) notify(UI.refreshDone); }}><RotateCw className="h-4 w-4" aria-hidden="true" />{UI.refresh}</button>
     </div>
     {data.notice && <div key={data.notice.seq} role={data.notice.error ? 'alert' : 'status'} className={`rounded-xl border p-4 text-base leading-relaxed ${data.notice.error ? 'border-red-200 bg-red-50 text-red-800' : 'border-forest-200 bg-forest-50 text-forest-800'}`}>{data.notice.text}</div>}

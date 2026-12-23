@@ -38,7 +38,7 @@ export default function RegionExplore({ region }: { region: RegionSlug }) {
             href={regionCategoryPath(r.slug, cat)}
             className="inline-flex items-center rounded-full border border-forest-300 bg-white px-3 py-1.5 text-sm font-medium text-forest-700 no-underline transition-colors hover:border-forest-400 hover:bg-forest-50"
           >
-            {categoryLabel(cat, r.slug)}
+            {categoryLabel(cat)}
           </IntentLink>
         ))}
       </div>

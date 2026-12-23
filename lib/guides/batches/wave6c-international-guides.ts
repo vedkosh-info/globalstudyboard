@@ -1013,7 +1013,7 @@ export const WAVE6C_INTERNATIONAL_GUIDES: Guide[] = [
     region: 'canada',
     titleEn: 'Kwantlen Polytechnic University (KPU) Admission: Metro Vancouver',
     descriptionEn:
-      'Complete admission guide to Kwantlen Polytechnic University (KPU) across Surrey, Richmond & Langley: 7 faculties, laddered degrees, Calendar English minimums, and BC study permits.',
+      'Kwantlen Polytechnic University (KPU) admission guide across Surrey, Richmond & Langley: 7 faculties, laddered degrees, English minimums, and permits.',
     readMinutes: 6,
     keyFacts: [
       { label: 'Metro Vancouver campuses', value: 'Public BC polytechnic university established 1981 across Surrey, Richmond, Langley, Cloverdale & Civic Plaza' },
@@ -1285,7 +1285,7 @@ export const WAVE6C_INTERNATIONAL_GUIDES: Guide[] = [
     region: 'middle-east',
     titleEn: 'Canadian University Dubai (CUD) Admission: City Walk, MBA & DBA',
     descriptionEn:
-      'Step-by-step admission guide to Canadian University Dubai at City Walk: 6 schools, Canadian transfer pathways, IELTS/TOEFL/PTE-A placement, 3-intake MBA & MITM, DBA, and UAE visas.',
+      'Canadian University Dubai admission guide at City Walk: 6 schools, Canadian transfers, IELTS/TOEFL/PTE-A placement, 3-intake MBA/MITM, DBA & UAE visas.',
     readMinutes: 6,
     keyFacts: [
       { label: 'City Walk Dubai campus', value: 'Private Dubai university opened in 2006 with Canadian partner transfer pathways' },

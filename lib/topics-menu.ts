@@ -4,7 +4,7 @@
  * Server-only by convention: `lib/tracks` + `lib/topics` (≈0.35 MB) must never
  * reach the browser. Until November 2026 this projection was computed in the
  * root layout and passed to the client menu as a prop, which serialised all
- * nine destinations (~13.6 KB raw) into the HTML AND the RSC payload of every
+ * eight destinations (~13.6 KB raw) into the HTML AND the RSC payload of every
  * one of ~3,400 prerendered pages — although the menu only ever shows one
  * destination, and only once opened (its links are not in the server HTML).
  * It is now served once as a static, CDN-cached JSON file

@@ -13,7 +13,7 @@
  */
 
 import type { SupabaseClient, User } from '@supabase/supabase-js';
-import type { RegionSlug } from '@/lib/regions';
+import { getRegionBySlug, type RegionSlug } from '@/lib/regions';
 import type { AudienceChoice } from '@/lib/audience';
 
 export interface ProfileRow {
@@ -26,6 +26,18 @@ export interface ProfileRow {
   consent_tos_at: string | null;
   consent_privacy_at: string | null;
   created_at: string;
+}
+
+/**
+ * The saved preferences this site can still apply. A destination it no longer
+ * covers (India moved to bharatgrad.com) is ignored, and so is the
+ * home/international choice that was made for it.
+ */
+export function usablePreferences(
+  row: Pick<ProfileRow, 'preferred_region' | 'preferred_audience'>,
+): { region: RegionSlug | null; audience: AudienceChoice | null } {
+  if (row.preferred_region && !getRegionBySlug(row.preferred_region)) return { region: null, audience: null };
+  return { region: row.preferred_region, audience: row.preferred_audience };
 }
 
 export const DISPLAY_NAME_MAX = 80;

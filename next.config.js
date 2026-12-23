@@ -1,5 +1,42 @@
 const isDev = process.env.NODE_ENV !== 'production';
 
+/**
+ * Indian college content moved to bharatgrad.com, a separate site. Every old
+ * address forwards permanently to its page there. The slugs are grouped into
+ * patterns: Vercel allows about 1,000 redirect rules and 4,096 characters each.
+ */
+const BHARATGRAD = 'https://www.bharatgrad.com';
+// eslint-disable-next-line @typescript-eslint/no-require-imports -- this config is CommonJS
+const moved = require('./lib/bharatgrad-moved.json');
+const movedRedirects = Object.entries(moved).flatMap(([type, slugs]) => {
+  const groups = [[]];
+  for (const slug of slugs) {
+    if (groups.at(-1).join('|').length + slug.length > 3500) groups.push([]);
+    groups.at(-1).push(slug);
+  }
+  return groups.map((group) => ({
+    source: `/${type}/:slug(${group.join('|')})`,
+    destination: `${BHARATGRAD}/${type}/:slug`,
+    permanent: true,
+  }));
+});
+const bharatGradRedirects = [
+  ...movedRedirects,
+  { source: '/regions/india', destination: BHARATGRAD, permanent: true },
+  { source: '/regions/india/universities', destination: `${BHARATGRAD}/colleges`, permanent: true },
+  { source: '/regions/india/universities/:place*', destination: `${BHARATGRAD}/states/:place*`, permanent: true },
+  { source: '/regions/india/track/:track', destination: `${BHARATGRAD}/explore/:track`, permanent: true },
+  { source: '/regions/india/fields/:field', destination: `${BHARATGRAD}/fields/:field`, permanent: true },
+  { source: '/regions/india/:section(calendar|exams|guides|scholarships)', destination: `${BHARATGRAD}/:section`, permanent: true },
+  { source: '/regions/india/:rest*', destination: BHARATGRAD, permanent: true },
+  // First-release /colleges/india/* addresses, sent straight to the final page.
+  { source: '/colleges/india/iits', destination: `${BHARATGRAD}/guides/list-of-all-iits-in-india`, permanent: true },
+  { source: '/colleges/india/iims', destination: `${BHARATGRAD}/guides/top-iims-in-india-list`, permanent: true },
+  { source: '/colleges/india/nlus', destination: `${BHARATGRAD}/guides/list-of-national-law-universities`, permanent: true },
+  { source: '/colleges/india/aiims', destination: `${BHARATGRAD}/colleges/aiims-delhi`, permanent: true },
+  { source: '/colleges/india/:slug*', destination: `${BHARATGRAD}/colleges`, permanent: true },
+];
+
 // CSP for a statically-generated site (do NOT switch to a nonce here).
 // Every page on GlobalStudyBoard is statically prerendered for speed/SEO/cost.
 // A per-request nonce CANNOT coexist with static HTML: the nonce in the CSP
@@ -177,16 +214,7 @@ const nextConfig = {
       // Base + any other old abroad path → the destinations index.
       { source: '/colleges/abroad', destination: '/regions', permanent: true },
       { source: '/colleges/abroad/:slug*', destination: '/regions', permanent: true },
-      // Legacy /colleges/india/* links from the first release — still live 404s in
-      // Search Console (its "Not found" validation kept failing on them). Each
-      // maps to the page that now holds that content; anything else under the
-      // prefix lands on India's university listing.
-      { source: '/colleges/india', destination: '/regions/india/universities', permanent: true },
-      { source: '/colleges/india/iits', destination: '/guides/list-of-all-iits-in-india', permanent: true },
-      { source: '/colleges/india/iims', destination: '/guides/top-iims-in-india-list', permanent: true },
-      { source: '/colleges/india/nlus', destination: '/guides/list-of-national-law-universities', permanent: true },
-      { source: '/colleges/india/aiims', destination: '/colleges/aiims-delhi', permanent: true },
-      { source: '/colleges/india/:slug*', destination: '/regions/india/universities', permanent: true },
+      ...bharatGradRedirects,
       // /gsb-ai, including /gsb-ai?q=..., is a route handler. A redirect here
       // would keep the query and land on /ask?q=, which robots.txt blocks, so
       // Google could never see the move. The handler drops the query.
@@ -214,8 +242,6 @@ const nextConfig = {
       // Old generated-image filenames. The photographs that replaced them use a
       // content hash in the name, so these exact URLs 404. Search Console still
       // lists them under Not found.
-      { source: '/images/regions/india/campus-quad-golden-hour.avif', destination: '/images/regions/india/campus-quad-golden-hour-photo-f5680e90.avif', permanent: true },
-      { source: '/images/regions/india/campus-quad-golden-hour.webp', destination: '/images/regions/india/campus-quad-golden-hour-photo-f5680e90.webp', permanent: true },
       { source: '/images/regions/canada/maple-campus-autumn.avif', destination: '/images/regions/canada/maple-campus-autumn-photo-13122720.avif', permanent: true },
       { source: '/images/regions/canada/maple-campus-autumn.webp', destination: '/images/regions/canada/maple-campus-autumn-photo-13122720.webp', permanent: true },
     ];

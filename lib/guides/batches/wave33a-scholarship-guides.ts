@@ -600,85 +600,6 @@ export const WAVE33A_SCHOLARSHIP_GUIDES: Guide[] = [
     lastVerified: '2026-12-15',
     keywords: ['Zhejiang University scholarship 2027 CSC 10335', 'ZJU Zhejiang Government Scholarship CNY 30000'],
   },
-
-  // ── 9. India — IIT Indore MCM Scholarship & Tuition Fee Remission ────────
-  {
-    slug: 'iit-indore-mcm-scholarship-and-tuition-remission-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'IIT Indore MCM Scholarship & AY 2026–27 Tuition Remission',
-    descriptionEn:
-      'IIT Indore AY 2026–27 UG tuition remission (100% under INR 1L / 2/3rd INR 1L–5L), competent-authority income rules & B.Tech./M.Sc. MCM stipends.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & office', value: 'Indian Institute of Technology Indore — Academic Office (Simrol, Indore, Madhya Pradesh)' },
-      { label: 'AY 2026–27 UG remission', value: 'GEN/OBC-NCL/EWS: <INR 1,00,000/yr = 100% tuition remission; INR 1,00,000–5,00,000 = 2/3rd (66.67%); annual re-application' },
-      { label: 'Income proof rule', value: 'Tehsildar / SDO / BDO / MRO / Anchal Officer / Municipal Corp certificate only (ITR, Form 16 & Salary Slips NOT accepted)' },
-      { label: 'MCM stipends & CPI', value: 'B.Tech. INR 3,000/2,000 per mo (CPI 7.0 SC/ST/PwD; CPI 7.5 GEN/OBC-NC/EWS); 2-yr M.Sc. CPI 7.5/8.0; 1st-yr female B.Tech. 100% remission' },
-    ],
-    sections: [
-      {
-        headingEn: 'AY 2026–27 undergraduate tuition fee remission slabs and mandatory documents',
-        bodyEn:
-          'In **Notice/2026-27/Remission/01 (June 11, 2026)**, **IIT Indore’s Academic Office** invites annual online applications from eligible **GEN, OBC-NCL, and EWS** undergraduate students (published for batches 2023, 2024, and 2025 for AY 2026–27) for income-linked tuition remission.\n\n- **Published annual family income slabs:** Annual family income **below INR 1,00,000** qualifies for **100% full tuition fee remission**; annual family income from **INR 1,00,000 to INR 5,00,000** qualifies for **2/3rd (66.67%) tuition fee remission**; incomes **above INR 5,00,000** are not eligible for tuition remission. (Under IIT Indore’s MCM policy, all **SC, ST, and PwD** B.Tech. students receive **100% tuition fee exemption** irrespective of parental income per MHRD Order No. 24-2/2016 TS-1 dated 8 April 2016, and 2-year M.Sc. SC/ST/PwD students likewise receive 100% tuition exemption subject to verification of supporting documents.)\n- **Strict income-certificate rule:** Students upload a single Roll-Number-named PDF merging the signed online form, latest **Family Income Certificate**, and Bank Passbook photocopy. The certificate **must** be issued by a **Tehsildar, Sub-Divisional Officer (SDO), Block Development Officer (BDO), Mandal Revenue Officer (MRO), Anchal Officer, or Chairman/Executive Officer of a Municipal Corporation** — IIT Indore explicitly states that **Income Tax Return (ITR), Form 16, and Salary Slips are NOT accepted**.\n- **Not automatic — annual re-application:** Previous-year recipients must apply afresh every academic year by the published cutoff (**30 June 2026, 5:00 PM** for the AY 2026–27 continuing-batch notice; technical queries: **academicserver@iiti.ac.in**).',
-        sourceUrls: [
-          'https://academic.iiti.ac.in/Scholarship/2026/Tuition%20Fee%20Remission%20Notice_updated_11.06.2026%20Final.pdf',
-          'https://academic.iiti.ac.in/Scholarship/2019-Policy%20for%20MCM%20_Letter_Interest%20free%20loan_IIT.pdf',
-          'https://academic.iiti.ac.in/scholarship.php',
-        ],
-      },
-      {
-        headingEn: 'Merit-Cum-Means (MCM) monthly stipends, Senate 1st-year female remission, and CPI rules',
-        bodyEn:
-          'IIT Indore’s institutional **Policy for Merit-Cum-Means (MCM) Scholarship** complements tuition remission with competitive monthly stipends reviewed at the end of every Autumn and Spring semester.\n\n- **B.Tech. MCM tracks:** Top **10%** of **SC/ST/PwD** students receive **INR 3,000/month** (parental income < INR 1 lakh) or **INR 2,000/month** (INR 1–5 lakh), renewable at **CPI 7.0+** with zero un-earned credits. Top **10%** of **GEN/OBC-NC/EWS** (< INR 1 lakh) receive **INR 3,000/month** plus full tuition exemption (**CPI 7.5+**), while the top **5%** in the INR 1–5 lakh slab receive remission of the remaining **1/3rd tuition fee** (**CPI 7.5+**). Under **Senate Resolution item 14.10**, any **1st-year B.Tech. female student** outside those categories who applies for MCM receives **100% tuition remission** irrespective of parental income (subsequent years follow standard merit-means criteria).\n- **2-Year M.Sc. MCM tracks:** Top **10%** of **SC/ST/PwD** students receive **INR 3,000/month** (< INR 1 lakh) or **INR 2,000/month** (INR 1–5 lakh) at **CPI 7.5+**; top **10%** of **GEN/OBC-NC/EWS** (< INR 1 lakh) receive **100% tuition exemption + INR 2,000/month** (**CPI 8.0+**); and top **5%** (INR 1–5 lakh) receive **INR 2,000/month** (**CPI 8.0+**). UG students also remain covered by MHRD education-loan interest-subvention provisions.\n\nThis guide provides general educational information, not financial or legal advice — confirm active academic-year remission circulars, freshman filing windows, and NSP/state portal rules directly on academic.iiti.ac.in.',
-        sourceUrls: [
-          'https://academic.iiti.ac.in/Scholarship/2019-Policy%20for%20MCM%20_Letter_Interest%20free%20loan_IIT.pdf',
-          'https://academic.iiti.ac.in/scholarship.php',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'Does IIT Indore accept ITR, Form 16, or Salary Slips for AY 2026–27 tuition fee remission?',
-        answerEn:
-          'No. IIT Indore’s AY 2026–27 notice explicitly rejects ITR, Form 16, and Salary Slips and requires a valid Family Income Certificate issued by a Tehsildar, SDO, BDO, MRO, Anchal Officer, or Municipal Corporation Chairman/Executive Officer.',
-        sourceUrls: [
-          'https://academic.iiti.ac.in/Scholarship/2026/Tuition%20Fee%20Remission%20Notice_updated_11.06.2026%20Final.pdf',
-        ],
-      },
-      {
-        questionEn: 'What minimum CPI is required to retain the IIT Indore MCM scholarship?',
-        answerEn:
-          'Under IIT Indore’s MCM policy (reviewed after every Autumn and Spring semester with zero un-earned credits), B.Tech. recipients must maintain CPI 7.0+ (SC/ST/PwD) or CPI 7.5+ (GEN/OBC-NC/EWS), while 2-year M.Sc. recipients must maintain CPI 7.5+ (SC/ST/PwD) or CPI 8.0+ (GEN/OBC-NC/EWS).',
-        sourceUrls: [
-          'https://academic.iiti.ac.in/Scholarship/2019-Policy%20for%20MCM%20_Letter_Interest%20free%20loan_IIT.pdf',
-        ],
-      },
-    ],
-    relatedExamSlugs: ['jee-advanced', 'iit-jam', 'gate'],
-    relatedCollegeSlugs: ['iit-indore'],
-    relatedGuideSlugs: [
-      'how-to-get-admission-in-iit-indore',
-      'national-scholarship-portal-guide',
-    ],
-    sources: [
-      {
-        label: 'IIT Indore — Remission of Tuition Fee for AY 2026–27 (Notice/2026-27/Remission/01, PDF)',
-        url: 'https://academic.iiti.ac.in/Scholarship/2026/Tuition%20Fee%20Remission%20Notice_updated_11.06.2026%20Final.pdf',
-      },
-      {
-        label: 'IIT Indore — Policy for Merit-Cum-Means (MCM) Scholarship (B.Tech. & 2-Year M.Sc., PDF)',
-        url: 'https://academic.iiti.ac.in/Scholarship/2019-Policy%20for%20MCM%20_Letter_Interest%20free%20loan_IIT.pdf',
-      },
-      {
-        label: 'IIT Indore — Academic Office Scholarships Portal',
-        url: 'https://academic.iiti.ac.in/scholarship.php',
-      },
-    ],
-    lastVerified: '2026-12-15',
-    keywords: ['IIT Indore tuition fee remission 2026 27', 'IIT Indore MCM scholarship stipend CPI policy'],
-  },
 ];
 
 const WAVE33A_REVERSE_SCHOLARSHIP_LINKS: Readonly<Record<string, readonly string[]>> = {
@@ -705,9 +626,6 @@ const WAVE33A_REVERSE_SCHOLARSHIP_LINKS: Readonly<Record<string, readonly string
   ],
   'zhejiang-university-admission-for-international-students': [
     'zhejiang-university-international-student-scholarships-guide',
-  ],
-  'how-to-get-admission-in-iit-indore': [
-    'iit-indore-mcm-scholarship-and-tuition-remission-guide',
   ],
 };
 

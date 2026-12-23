@@ -34,6 +34,13 @@ import { WAVE35A_PROGRAMMES } from './application-check-wave35a-catalogue';
 import { WAVE36A_PROGRAMMES } from './application-check-wave36a-catalogue';
 import { WAVE37A_PROGRAMMES } from './application-check-wave37a-catalogue';
 import { WAVE38A_PROGRAMMES } from './application-check-wave38a-catalogue';
+import { WAVE39A_PROGRAMMES } from './application-check-wave39a-catalogue';
+import { WAVE40A_PROGRAMMES } from './application-check-wave40a-catalogue';
+import { WAVE41A_PROGRAMMES } from './application-check-wave41a-catalogue';
+import { WAVE42A_PROGRAMMES } from './application-check-wave42a-catalogue';
+import { WAVE43A_PROGRAMMES } from './application-check-wave43a-catalogue';
+import { WAVE44A_PROGRAMMES } from './application-check-wave44a-catalogue';
+import { WAVE45A_PROGRAMMES } from './application-check-wave45a-catalogue';
 
 const reviewed = '2026-11-04';
 const freshReview = '2026-11-29';
@@ -548,116 +555,6 @@ export const PROGRAMMES: CheckProgramme[] = [
     ]),
   },
   {
-    id: 'iimb-epgp',
-    collegeSlug: 'iim-bangalore',
-    university: 'Indian Institute of Management Bangalore',
-    name: 'Executive Post Graduate Programme in Management (MBA)',
-    region: 'india',
-    officialUrl: iimb,
-    scope: '2027–28 full-time EPGP MBA, bachelor’s-degree route. If you are applying through the CA, ICWA or CS route without a bachelor’s degree, ask IIMB how to count your experience.',
-    intake: '2027–28',
-    reviewed: '2026-11-06', validThrough: '2026-11-25',
-    rules: from(iimb, [
-      {
-        id: 'references', kind: 'prepare', title: 'Two online references',
-        detail: 'Arrange two referees to send their references directly through the IIMB system by the application deadline.',
-        action: 'Arrange two referees for the IIMB online references',
-      },
-      {
-        id: 'bachelors', kind: 'confirm', title: 'Bachelor’s degree result',
-        detail: 'The admissions page asks for a bachelor’s degree in any discipline with at least 50% marks or an equivalent CGPA. It states 45% or an equivalent CGPA for applicants in the SC, ST and persons-with-disability categories. The page decides which line applies. This check does not convert a grade.',
-        action: 'Compare your degree result with the percentage or CGPA line on the IIMB page',
-        ways: [{
-          id: 'equivalent-cgpa', title: 'Equivalent CGPA',
-          detail: 'The page accepts an equivalent cumulative grade point average in place of the percentage. It does not print a conversion table on this page.',
-          sourceUrl: iimb, checked: '2026-11-06',
-          action: 'Ask IIMB how your CGPA is read against the stated percentage',
-        }],
-      },
-      {
-        id: 'scorecard', kind: 'prepare', title: 'GMAT or GRE scorecard',
-        detail: 'Use a test-centre result that is valid when you submit. The page says an online GMAT or GRE taken at home will not be accepted for EPGP 2027. It accepts the test-taker copy while the official scorecard has not arrived, and it requires the official report for verification.',
-        action: 'Prepare your scorecard and arrange official score delivery to IIMB',
-        ways: [{
-          id: 'test-taker-copy', title: 'Test-taker copy while the official report is pending',
-          detail: 'The page says the application must include the official scorecard or the test-taker copy if the official scorecard has not yet arrived. The official report is still used for verification.',
-          sourceUrl: iimb, checked: '2026-11-06',
-          action: 'Keep a test-centre scorecard or the test-taker copy with the application',
-        }],
-      },
-      {
-        id: 'experience', kind: 'minimum', title: 'Post-degree work experience',
-        detail: 'IIMB counts work after your bachelor’s degree and requires at least five years by 31 March 2027. The same page says preferably fewer than 12 years. Check how the dates on your experience records fit this rule.',
-        action: 'Check your post-degree work dates against the IIMB experience rule',
-        minimum: {
-          value: 60,
-          unit: 'months',
-          question: 'How many months of qualifying work experience after your bachelor’s degree will you have by 31 March 2027?',
-        },
-      },
-    ]),
-  },
-  {
-    id: 'nlsiu-ba-llb-hons',
-    collegeSlug: 'nlsiu-bengaluru',
-    university: 'National Law School of India University',
-    name: '5-Year B.A., LL.B. (Hons.)',
-    region: 'india',
-    officialUrl: nlsiuBallb,
-    scope: 'July intake at NLSIU Bengaluru. Covers both the domestic CLAT counselling route and the international-student category via NLSAT-International.',
-    intake: 'July 2027',
-    reviewed: freshReview,
-    rules: from(nlsiuBallb, [
-      {
-        id: 'higher-secondary', kind: 'confirm', title: '10+2 or equivalent qualifying examination',
-        detail: 'NLSIU requires a pass in 10+2 or an equivalent higher-secondary examination with at least 45% marks or equivalent grade for General/OBC/PWD and international-category candidates, or 40% for SC/ST candidates on the CLAT route. Final-year 10+2 candidates may sit the test provisionally and must submit qualifying transcripts at admission.',
-        action: 'Check your 10+2 percentage or equivalent grade against NLSIU’s published threshold',
-      },
-      {
-        id: 'entrance-test', kind: 'confirm', title: 'CLAT (domestic) or NLSAT-International (foreign nationals)',
-        detail: 'Admission to the 5-year B.A., LL.B. (Hons.) is through the Common Law Admission Test (CLAT) conducted by the Consortium of NLUs. Citizens of countries other than India applying for the international seats sit NLSAT-International (Parts A and B plus interview).',
-        action: 'Register for CLAT (domestic) or check the NLSAT-International portal if you are a non-Indian citizen',
-        ways: [
-          {
-            id: 'nlsat-international', title: 'NLSAT-International route for non-Indian citizens',
-            detail: 'For citizens of a country other than India, NLSIU conducts the online NLSAT-International examination (Part A multiple-choice, Part B subjective evaluated in a 1:5 ratio, and an interview in a 1:3 ratio, with a 70% cumulative threshold stated on the programme page for up to 15 seats).',
-            sourceUrl: nlsiuBallb, checked: freshReview,
-            action: 'Read the NLSAT-International rules and dates on NLSIU’s programme page',
-          },
-          {
-            id: 'karnataka-category', title: 'Karnataka Students horizontal category',
-            detail: 'Candidates claiming NLSIU’s Karnataka Students horizontal reservation must hold at least seven years of study in recognised institutions in Karnataka (or meet one of the four published defence/civil-service exemptions) and keep official Study Certificates ready for counselling.',
-            sourceUrl: nlsiuBallb, checked: freshReview,
-            action: 'Collect school Study Certificates if you claim the Karnataka Students category',
-          },
-        ],
-      },
-    ]),
-  },
-  {
-    id: 'iitm-bs-data-science',
-    collegeSlug: 'iit-madras',
-    university: 'Indian Institute of Technology Madras',
-    name: 'BS in Data Science and Applications',
-    region: 'india',
-    officialUrl: iitmBs,
-    scope: 'January, May or September term entry. Multi-level 142-credit BS structure with online coursework and in-person invigilated quizzes and end-term exams.',
-    intake: '2027 (Jan / May / Sep)',
-    reviewed: freshReview,
-    rules: from(iitmBs, [
-      {
-        id: 'foundation-qualifier', kind: 'confirm', title: 'Qualifier entry and 8-course Foundation Level progression',
-        detail: 'Learners complete all 8 Foundation Level courses (32 credits) before registering for Diploma Level courses, and all Diploma courses and projects before entering the BSc/BS Degree Levels. Course registration per four-month term (up to 4 courses) depends on Credit Clearing Capability (CCC) from the Qualifier Exam or prior End Term Exams.',
-        action: 'Review IIT Madras’s Qualifier process and Foundation Level progression rules',
-      },
-      {
-        id: 'invigilated-assessments', kind: 'prepare', title: 'In-person invigilated quizzes and end-term exams',
-        detail: 'Each 12-week term combines weekly online graded assignments with two monthly in-person invigilated quizzes and an in-person End Term Exam.',
-        action: 'Check available exam centres and term dates on the IIT Madras BS portal',
-      },
-    ]),
-  },
-  {
     id: 'mbzuai-ai-machine-learning',
     collegeSlug: 'mbzuai',
     university: 'Mohamed bin Zayed University of Artificial Intelligence',
@@ -1058,4 +955,11 @@ export const PROGRAMMES: CheckProgramme[] = [
   ...WAVE36A_PROGRAMMES,
   ...WAVE37A_PROGRAMMES,
   ...WAVE38A_PROGRAMMES,
+  ...WAVE39A_PROGRAMMES,
+  ...WAVE40A_PROGRAMMES,
+  ...WAVE41A_PROGRAMMES,
+  ...WAVE42A_PROGRAMMES,
+  ...WAVE43A_PROGRAMMES,
+  ...WAVE44A_PROGRAMMES,
+  ...WAVE45A_PROGRAMMES,
 ];

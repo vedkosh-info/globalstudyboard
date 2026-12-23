@@ -30,6 +30,7 @@ import { collegePlaceTrail, placeHref } from '@/lib/college-places';
 import { SINGLE_COUNTRY_REGIONS } from '@/lib/place-registry';
 import { regionCategoryPath } from '@/lib/region-nav';
 import { rankGuidesForCollege } from '@/lib/related-guides';
+import { instructionLine } from '@/lib/college-instruction';
 import ContentActions from '@/components/ContentActions';
 import IntentLink from '@/components/IntentLink';
 import PageQuickLinks from '@/components/PageQuickLinks';
@@ -211,6 +212,7 @@ export default async function CollegeDetailPage({ params }: Props) {
   const systemLabel = college.system ? SYSTEM_LABELS[college.system] : null;
   const controlLabel = college.control ? CONTROL_LABELS[college.control] : null;
   const summary = college.category ? collegeIdentityLine(college) : college.descriptionEn;
+  const instruction = instructionLine(college);
   const specializations = college.specializations ?? [];
   const reviewedProgrammes = PROGRAMMES.filter(
     (programme) => programme.collegeSlug === college.slug && programme.region === college.region,
@@ -389,6 +391,21 @@ export default async function CollegeDetailPage({ params }: Props) {
         {summary}
       </p>
 
+      {/* 4b. Sourced overview sentence, when the profile has one */}
+      {college.overview && (
+        <p className="text-base leading-relaxed text-stone-700 max-w-prose">
+          {college.overview.text}{' '}
+          <a
+            href={college.overview.sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-xs font-normal text-forest-700 underline underline-offset-2 hover:text-forest-800"
+          >
+            Source
+          </a>
+        </p>
+      )}
+
       {/* 5. Actions bar */}
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
         <LastUpdated date={modified} />
@@ -491,10 +508,8 @@ export default async function CollegeDetailPage({ params }: Props) {
                       Source
                     </a>
                   </>
-                ) : college.englishTaught ? (
-                  'English-taught'
                 ) : (
-                  'Local language'
+                  instruction
                 )}
               </dd>
             </div>

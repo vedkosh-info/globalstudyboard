@@ -601,78 +601,6 @@ export const WAVE23A_SCHOLARSHIP_GUIDES: Guide[] = [
       'WIUT 60% IELTS 40% Math scholarship Uzbekistan',
     ],
   },
-
-  // ── 9. India — Ashoka University Undergraduate Scholarships & Financial Aid
-  {
-    slug: 'ashoka-university-undergraduate-need-based-scholarships-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'common',
-    titleEn: 'Ashoka University Undergraduate Scholarships (2027) Guide',
-    descriptionEn:
-      'Ashoka University Undergraduate Scholarships (2027 intake): 20% tuition to 100% tuition + residence + meals waivers across AY 2027–28 fees and 5 rounds.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & location', value: 'Ashoka University, Rajiv Gandhi Education City, Sonipat, Haryana, India' },
-      { label: 'AY 2027–28 Year 1 baseline', value: 'INR 11,22,000 tuition + INR 2,28,000 residence + INR 5,400 essential services = INR 13,55,400 (excl. meals & deposits)' },
-      { label: '2027 waiver brackets', value: '20% tuition (INR 2,24,400) up to 100% tuition (INR 11,22,000), +50%/100% residence (INR 13,55,400), and +meals' },
-      { label: '2027 intake rounds', value: '5 rounds: AMC (Oct 2026), Round 1 (Feb 2027), Round 2 (Apr 2027), Round 3 (tentative Jun 2027), Round 4 (tentative Jun–Jul 2027)' },
-    ],
-    sections: [
-      {
-        headingEn: 'AY 2027–28 fee baseline, waiver brackets (20% to full fee), and cohort statistics',
-        bodyEn:
-          'Since launching its Undergraduate Programme in 2014, **Ashoka University** reports that roughly **44%** of undergraduate students have received financial grants — **58%** receiving partial tuition waivers and **42%** receiving at least a **100% tuition waiver** (or tuition plus residence/meals).\n\n- **August 2027 cohort first-year fees (AY 2027–28):** Published annual charges are **INR 11,22,000** tuition, **INR 2,28,000** residence (9-month stay, utilities, pantry, and gym), and **INR 5,400** essential services (medical insurance and laundry) — totalling **INR 13,55,400**, excluding a fixed minimum meal charge of **INR 10,000/semester** (**INR 20,000/year**; full daily meals INR 400/day on actuals) and one-time confirmation payments (**INR 50,000** refundable admissions fee, **INR 85,000** refundable security/meal deposit, and **INR 10,000** non-refundable acceptance fee). Annual fees are subject to inflation revision (approximately 5%–8% annually over the past three years).\n- **2027 scholarship brackets:** Published need-based tiers scale from **20% tuition waiver (INR 2,24,400)** in 10% increments up to **100% tuition waiver (INR 11,22,000)**, **100% tuition + 50% residence (INR 12,38,700)**, **100% tuition + 100% residence (INR 13,55,400)**, and **100% tuition, residence, meals, and essential services**. For the UG 2026–30 class, **7%** also received Exceptional Scholarships covering stipend and stationery allowances.',
-        sourceUrls: [
-          'https://www.ashoka.edu.in/undergraduate-programme-scholarships/',
-        ],
-      },
-      {
-        headingEn: 'Post-offer application rule, payment-deadline extension, and 2027 round calendar',
-        bodyEn:
-          'Ashoka separates admissions offers from need-based scholarship review so applicants apply for aid **immediately upon receiving an offer of admission**.\n\n- **2027 Undergraduate Scholarships Calendar:** Scholarship forms open the day you receive an admission offer across five published rounds: **AMC Round** (open 7 Oct 2026, close 14 Oct 2026, notify 28 Oct 2026, accept 18 Nov 2026), **Round 1** (open 3 Feb 2027, close 10 Feb 2027, notify 11 Mar 2027), **Round 2** (open 14 Apr 2027, close 21 Apr 2027, notify 18 May 2027), **Round 3** (tentative: open 7 Jun 2027, close 14 Jun 2027, notify 13 Jul 2027), and **Round 4** (tentative: open 30 Jun 2027, close 7 Jul 2027, notify 28 Jul 2027, accept 30 Jul 2027).\n- **Payment deadline protection:** Admitted candidates awaiting a need-based scholarship decision are **not required to make any fee payment** until their final scholarship outcome is communicated, and their payment deadlines are extended accordingly.\n\nThis guide provides general educational information, not financial or legal advice — verify active round schedules, income documentation, and final committee offers directly on ashoka.edu.in.',
-        sourceUrls: [
-          'https://www.ashoka.edu.in/undergraduate-programme-scholarships/',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'Do I have to pay Ashoka University’s offer confirmation fee before my scholarship result is released?',
-        answerEn:
-          'No. Ashoka states that admitted applicants who have submitted the need-based scholarship form and are awaiting a decision are not required to make any payment until the final scholarship outcome is communicated, with payment deadlines extended accordingly.',
-        sourceUrls: [
-          'https://www.ashoka.edu.in/undergraduate-programme-scholarships/',
-        ],
-      },
-      {
-        questionEn: 'Can Ashoka’s undergraduate financial aid cover residence and meals in addition to tuition?',
-        answerEn:
-          'Yes. Beyond 20%–100% tuition waivers (INR 2,24,400 to INR 11,22,000 for AY 2027–28), Ashoka offers brackets covering 100% tuition plus 50% residence (INR 12,38,700), 100% tuition and residence (INR 13,55,400), and full tuition, residence, meals, and essential services.',
-        sourceUrls: [
-          'https://www.ashoka.edu.in/undergraduate-programme-scholarships/',
-        ],
-      },
-    ],
-    relatedExamSlugs: ['sat', 'act'],
-    relatedCollegeSlugs: ['ashoka-university'],
-    relatedGuideSlugs: [
-      'how-to-get-admission-in-ashoka-university',
-      'plaksha-university-undergraduate-scholarships-and-financial-aid-guide',
-    ],
-    sources: [
-      {
-        label: 'Ashoka University — Undergraduate Programme Scholarships (AY 2027–28 Fees, Brackets & Round Calendar)',
-        url: 'https://www.ashoka.edu.in/undergraduate-programme-scholarships/',
-      },
-    ],
-    lastVerified: '2026-12-14',
-    keywords: [
-      'Ashoka University undergraduate scholarships 2027',
-      'Ashoka University need-based financial aid INR 1122000',
-      'Ashoka 2027 scholarship brackets and round dates',
-    ],
-  },
 ];
 
 /**
@@ -704,9 +632,6 @@ const WAVE23A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'westminster-international-university-in-tashkent-admission-guide': [
     'wiut-tashkent-scholarship-programme-guide',
-  ],
-  'how-to-get-admission-in-ashoka-university': [
-    'ashoka-university-undergraduate-need-based-scholarships-guide',
   ],
 };
 

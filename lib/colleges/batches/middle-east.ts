@@ -1362,7 +1362,6 @@ export const MIDDLE_EAST_BATCH: College[] = [
     ],
     applicationPlatform: 'Direct via Al-Ahliyya Amman University',
     programLevels: ['bachelors', 'masters', 'professional'],
-    englishTaught: false,
     websiteUrl: 'https://www.ammanu.edu.jo/',
     descriptionEn: 'Al-Ahliyya Amman University is a private research university in Amman, Jordan, established in 1990.',
     courses: [],
@@ -1412,6 +1411,7 @@ export const MIDDLE_EAST_BATCH: College[] = [
       { url: 'https://fgs.ammanu.edu.jo/english-language/', label: 'Faculty of Graduate Studies — Master’s English language requirement (TOEFL / IELTS)', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'hashemite-university',
@@ -1426,7 +1426,6 @@ export const MIDDLE_EAST_BATCH: College[] = [
     admissionExams: ['Jordanian Tawjihi or equivalent secondary qualification'],
     applicationPlatform: 'Unified Admission (domestic) / Direct via Hashemite University',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: false,
     websiteUrl: 'https://hu.edu.jo/en/default.aspx?t=0',
     descriptionEn: 'The Hashemite University is a public research university in Zarqa, Jordan, established in 1991.',
     courses: [],
@@ -1475,6 +1474,7 @@ export const MIDDLE_EAST_BATCH: College[] = [
       { url: 'https://hu.edu.jo/en/facnew/index.aspx?t=0&typ=245&unitid=73000000', label: 'Faculty of Graduate Studies — Doctoral Degree programmes', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
+    contentUpdated: '2026-12-19',
   },
 
   // ═══════════════════════════════════════════════════════════════════════════
@@ -3048,7 +3048,6 @@ export const MIDDLE_EAST_BATCH: College[] = [
     ],
     applicationPlatform: 'Direct via Applied Science Private University',
     programLevels: ['bachelors', 'masters', 'professional'],
-    englishTaught: false,
     websiteUrl: 'https://www.asu.edu.jo/',
     descriptionEn: 'Applied Science Private University is a private research university in Amman, Jordan, established in 1989.',
     courses: [],
@@ -3094,7 +3093,7 @@ export const MIDDLE_EAST_BATCH: College[] = [
       { url: 'https://rce.mohe.gov.jo/en/RecognizedUniversities', label: 'Jordan Ministry of Higher Education & Scientific Research — Recognized Universities', readOn: '2026-11-28' },
     ],
     lastVerified: '2026-11-25',
-    contentUpdated: '2026-11-28',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'middle-east-university-jordan',
@@ -3112,7 +3111,6 @@ export const MIDDLE_EAST_BATCH: College[] = [
     ],
     applicationPlatform: 'Direct via Middle East University (Jordan)',
     programLevels: ['bachelors', 'masters'],
-    englishTaught: false,
     websiteUrl: 'https://www.meu.edu.jo/',
     descriptionEn: 'Middle East University is a private research university in Amman, Jordan, established in 2005.',
     courses: [],
@@ -3160,5 +3158,6 @@ export const MIDDLE_EAST_BATCH: College[] = [
       { url: 'https://www.meu.edu.jo/admission/masters-programmes/admission-requirements-graduate-programme/', label: 'Graduate admission requirements (Comprehensive and Thesis master’s tracks)', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
+    contentUpdated: '2026-12-19',
   },
 ];

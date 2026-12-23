@@ -103,43 +103,4 @@ export const WAVE12C_STANDALONE_EXAMS: EntranceExam[] = [
     ],
     lastVerified: '2026-12-07',
   },
-  {
-    id: 'kmat-kerala',
-    slug: 'kmat-kerala',
-    shortName: 'CEE KMAT Kerala',
-    fullName: 'Kerala Management Aptitude Test (CEE KMAT Kerala)',
-    region: 'india',
-    domain: 'management',
-    conductingBody:
-      'Office of the Commissioner for Entrance Examinations (CEE), Government of Kerala (Thiruvananthapuram)',
-    frequency: 'Typically twice a year (Session I and Session II notifications per annual MBA admission cycle)',
-    mode: 'online',
-    duration: '180 minutes (3 hours) Computer-Based Test',
-    totalMarks:
-      '720 marks across 180 objective multiple-choice questions (+4 marks per correct response, -1 mark per incorrect response, 0 for unanswered; qualifying cut-off 10% [72/720] for General/SEBC and 7.5% [54/720] for SC/ST/PwD)',
-    eligibility:
-      'Completed (or appearing in the final year of) a recognised Bachelor’s degree of at least three years’ duration in Arts, Science, Engineering, Commerce, Management, or equivalent meeting the receiving Kerala university’s aggregate minimum; Indian and non-Indian nationals may apply (Kerala state reservation/fee concessions apply only to Keralite candidates; no upper age limit).',
-    websiteUrl: 'https://cee.kerala.gov.in/kmat2026/',
-    descriptionEn:
-      'Conducted online by the Office of the Commissioner for Entrance Examinations (CEE), Government of Kerala, the Kerala Management Aptitude Test (CEE KMAT Kerala) is Kerala’s statutory state-level Computer-Based Entrance Examination for admission to Master of Business Administration (MBA) programmes across state university departments (including the University of Kerala’s Institute of Management in Kerala), autonomous colleges, and affiliated management institutions across Kerala (alongside national CAT and CMAT scores where accepted by the Admissions Supervisory Committee). Per CEE Kerala’s K-MAT 2026 Information Bulletin, the three-hour CBT comprises 180 objective questions worth 720 marks grounded in 10+2 fundamentals: English Language Usage and Reading Comprehension (50 questions, 200 marks), Quantitative Aptitude (50 questions, 200 marks), Data Sufficiency and Logical Reasoning (40 questions, 160 marks), and General Knowledge and Current Affairs (40 questions, 160 marks), scored at +4 for every correct answer and -1 negative marking for every wrong answer. General and SEBC candidates must secure at least 10% (72 out of 720 marks) to qualify — relaxed to 7.5% (54 marks) for SC/ST/PwD candidates — after which participating Kerala universities and MBA colleges compile final admission merit using the statutory 80:10:10 weighting (80% KMAT score, 10% Group Discussion, and 10% Personal Interview), with KMAT scores valid strictly for that single academic year’s MBA admission cycle. Verify active session dates, city codes, and participating MBA department rules on cee.kerala.gov.in before registering.',
-    collegesAccepting: [
-      'university-of-kerala',
-      'cusat-kochi',
-    ],
-    sources: [
-      {
-        label: 'CEE Kerala — Kerala Management Aptitude Test (K-MAT 2026) Official Candidate Portal',
-        url: 'https://cee.kerala.gov.in/kmat2026/',
-      },
-      {
-        label: 'CEE Kerala — K-MAT 2026 Official Information Bulletin (180-Question / 720-Mark Blueprint, 10% & 7.5% Cut-Offs, 80:10:10 Weighting & Single-Year Validity)',
-        url: 'https://cee.kerala.gov.in/kmat2026/pdf/InformationBulletin.pdf',
-      },
-      {
-        label: 'CEE Kerala — K-MAT 2026 Official Notifications & Government Orders',
-        url: 'https://cee.kerala.gov.in/kmat2026/notification',
-      },
-    ],
-    lastVerified: '2026-12-07',
-  },
 ];

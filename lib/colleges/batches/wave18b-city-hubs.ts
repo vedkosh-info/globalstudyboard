@@ -350,12 +350,11 @@ export const WAVE18B_CITY_HUBS_BATCH: College[] = [
     applicationPlatform:
       'Portuguese National Access Competition (via Access Office at IPC Central Services, gabinete.acesso@mail.ipc.pt) and IPC institutional portals for CTeSP, Master’s, and International Student applications',
     programLevels: ['associate', 'bachelors', 'masters'],
-    englishTaught: false,
     websiteUrl: 'https://www.ipc.pt/en/study/',
     descriptionEn:
       'Polytechnic University of Coimbra is a public polytechnic university in Coimbra, Portugal.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Headquartered at Rua da Misericórdia, Lagar dos Cortiços, S. Martinho do Bispo, 3045-093 Coimbra, IPC awards 2-year NQF Level 5 Higher Technical Professional Courses (CTeSP, 120 credits with a mandatory final-semester internship) alongside Bachelor’s and Master’s degrees, with direct exam-exempt progression for qualifying PUC CTeSP graduates into matching 1st-cycle degrees.',
       sourceUrl: 'https://www.ipc.pt/en/study/cursos/ctesp/',
       readOn: '2026-12-13',
@@ -414,6 +413,7 @@ export const WAVE18B_CITY_HUBS_BATCH: College[] = [
       { label: 'Polytechnic University of Coimbra — International Student Portal', url: 'https://www.ipc.pt/en/internacional/estudante-internacional/', readOn: '2026-12-13' },
     ],
     lastVerified: '2026-12-13',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'instituto-superior-miguel-torga',
@@ -1091,172 +1091,6 @@ export const WAVE18B_CITY_HUBS_BATCH: College[] = [
       { label: 'Kanazawa Gakuin University — Admissions Hub (2027 Guide, Web Application & Graduate)', url: 'https://www.kanazawa-gu.ac.jp/admissions/', readOn: '2026-12-13' },
       { label: 'Kanazawa Gakuin University — 2027 Admissions Outline (Common Test, General & Schedules)', url: 'https://www.kanazawa-gu.ac.jp/admissions/outline/', readOn: '2026-12-13', section: 'admission-tests' },
       { label: 'Kanazawa Gakuin University — Access Guide (10 Sue-machi, Kanazawa)', url: 'https://www.kanazawa-gu.ac.jp/accessguide/', readOn: '2026-12-13' },
-    ],
-    lastVerified: '2026-12-13',
-  },
-
-  // ───────────────── INDIA (2 -> unlocks Gorakhpur, Uttar Pradesh) ──────────────
-  {
-    id: 'mmmut-gorakhpur',
-    slug: 'mmmut-gorakhpur',
-    nameEn: 'Madan Mohan Malaviya University of Technology',
-    type: 'institute-of-technology',
-    category: 'institute-of-technology',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Uttar Pradesh',
-    city: 'Gorakhpur',
-    established: 2013,
-    admissionExams: [
-      'JEE Main',
-      'CUET UG',
-      'CUET PG',
-      'GATE',
-      'Malaviya Entrance Test (MET) for MBA and vacant M.Tech seats after GATE-qualified candidates',
-    ],
-    applicationPlatform:
-      'MMMUT Gorakhpur online counselling using NTA JEE Main, CUET UG, CUET PG, GATE, or university MET scores (mmmut.ac.in/A_UG and mmmut.ac.in/A_PG)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.mmmut.ac.in/About',
-    descriptionEn:
-      'Madan Mohan Malaviya University of Technology is an institute of technology in Gorakhpur, Uttar Pradesh, India, established in 2013.',
-    courses: [],
-    instructionNote: {
-      text: 'MMMUT Gorakhpur teaches in English across undergraduate 4-year B.Tech (eight branches), BBA, and B.Pharm degrees, 12 full-time M.Tech specialisations, 2-year MCA (offered since 1987–88), 2-year self-financed MBA (since 2001–02), 2-year M.Sc (Physics, Chemistry, Mathematics), and full-time/part-time doctoral programmes across 12 disciplines.',
-      sourceUrl: 'https://www.mmmut.ac.in/Programmes',
-      readOn: '2026-12-13',
-    },
-    organisation: [
-      {
-        name: 'Engineering Departments (Civil, Mechanical, Electrical, Electronics & Communication, ECE–IoT & Chemical Engineering)',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.mmmut.ac.in/Programmes',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Computer Science & Engineering and Information Technology & Computer Application (B.Tech CSE/IT, M.Tech & MCA)',
-        specialization: 'computing',
-        sourceUrl: 'https://www.mmmut.ac.in/Programmes',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Department of Pharmaceutical Science and Technology (4-Year B.Pharm)',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.mmmut.ac.in/Programmes',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Department of Management Studies (4-Year BBA & 2-Year MBA)',
-        specialization: 'business',
-        sourceUrl: 'https://www.mmmut.ac.in/Programmes',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Sciences & Humanities (Physics & Material Science, Chemistry & Environmental Science, Mathematics & Scientific Computing, Humanities & Social Sciences)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.mmmut.ac.in/Programmes',
-        readOn: '2026-12-13',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'B.Tech First Year (1,189 total seats: 1,035 base + 51 TFW + 103 Other State supernumerary seats) admits through NTA JEE Main 2026 (requiring 10+2 >=55% [50% SC/ST] and >=60% PCM/elective average [55% SC/ST]); B.Pharm (100 seats), BBA, and Diploma B.Tech Lateral Entry admit through NTA CUET UG 2026, while B.Sc Lateral Entry uses CUET PG 2026.',
-        sourceUrl: 'https://www.mmmut.ac.in/A_UG',
-        readOn: '2026-12-13',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'MCA (75 seats) and M.Sc (Physics 38, Mathematics 37, Chemistry 38) admit through NTA CUET PG; MBA (75 seats) admits through the Malaviya Entrance Test (MET); and all 12 M.Tech specialisations admit GATE-qualified candidates first with vacant seats offered via MET.',
-        sourceUrl: 'https://www.mmmut.ac.in/A_PG',
-        readOn: '2026-12-13',
-      },
-    ],
-    sources: [
-      { label: 'MMMUT Gorakhpur — About (State Technical University Established 2013 / MMMEC 1962)', url: 'https://www.mmmut.ac.in/About', readOn: '2026-12-13' },
-      { label: 'MMMUT Gorakhpur — Academic Programmes & Departments (UG, PG & PhD)', url: 'https://www.mmmut.ac.in/Programmes', readOn: '2026-12-13' },
-      { label: 'MMMUT Gorakhpur — UG Admissions (JEE Main 2026, CUET UG/PG & 1,189 B.Tech Seats)', url: 'https://www.mmmut.ac.in/A_UG', readOn: '2026-12-13', section: 'admission-tests' },
-      { label: 'MMMUT Gorakhpur — PG Admissions (CUET PG, GATE & MET)', url: 'https://www.mmmut.ac.in/A_PG', readOn: '2026-12-13', section: 'admission-tests' },
-    ],
-    lastVerified: '2026-12-13',
-  },
-  {
-    id: 'ddu-gorakhpur-university',
-    slug: 'ddu-gorakhpur-university',
-    nameEn: 'Deen Dayal Upadhyaya Gorakhpur University',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Uttar Pradesh',
-    city: 'Gorakhpur',
-    established: 1950,
-    admissionExams: [
-      'DDU Gorakhpur University programme-wise UG/PG entrance counselling and original-document verification (published on ddugu.ac.in/admission-notice.php)',
-      'Research Eligibility Test (RET) and departmental interview/presentation for Ph.D. admission',
-    ],
-    applicationPlatform:
-      'DDU Gorakhpur University Admission Portal and departmental counselling notices (ddugu.ac.in/admission-notice.php); International Cell / Study in India support for foreign applicants',
-    programLevels: ['associate', 'bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://ddugu.ac.in/about-us.php',
-    descriptionEn:
-      'Deen Dayal Upadhyaya Gorakhpur University is a public university in Gorakhpur, Uttar Pradesh, India, established in 1950.',
-    courses: [],
-    instructionNote: {
-      text: 'Spanning 190.96 acres in Civil Lines, Gorakhpur (273009), NAAC A++–accredited DDU Gorakhpur University comprises eight faculties and 40 departments serving more than 12,000 enrolled students (over 50% women) alongside affiliated colleges across three districts of Eastern Uttar Pradesh.',
-      sourceUrl: 'https://ddugu.ac.in/about-us.php',
-      readOn: '2026-12-13',
-    },
-    organisation: [
-      {
-        name: 'Engineering & Technology (B.Tech in IT, CSE, ECE & Mechanical Engineering; M.Sc Computer Science & Bioinformatics)',
-        specialization: 'engineering',
-        sourceUrl: 'https://ddugu.ac.in/programs-new.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Sciences, Agriculture & Pharmacy (B.Pharm, D.Pharm, M.Sc Physics, Chemistry, Mathematics, Statistics, Zoology, Botany, Biotechnology, Microbiology, Environmental Science & Agriculture)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://ddugu.ac.in/programs-new.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Commerce, Management & Hospitality (B.Com Banking & Insurance, MBA, M.Com & BHMCT/MHMCT)',
-        specialization: 'business',
-        sourceUrl: 'https://ddugu.ac.in/programs-new.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Law, Education & Social Sciences (LL.M., B.Ed., M.Ed., Economics, Political Science, Sociology, Psychology, History & Geography)',
-        specialization: 'law',
-        sourceUrl: 'https://ddugu.ac.in/programs-new.php',
-        readOn: '2026-12-13',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Domestic UG, PG, professional (B.A. LL.B., LL.B., BBA, BCA, MBA, M.Ed.), and doctoral applicants follow programme-wise counselling, spot-counselling, document-verification, and Research Eligibility Test (RET) notices posted on ddugu.ac.in/admission-notice.php.',
-        sourceUrl: 'https://ddugu.ac.in/admission-notice.php',
-        readOn: '2026-12-13',
-      },
-      {
-        audience: 'international',
-        text: 'Foreign applicants coordinate through the university’s International Cell (Study in India initiative, ddugu.ac.in/international-cell.php) for academic admission guidance and campus-settlement support, verifying active Indian student-visa requirements through official Indian government channels.',
-        sourceUrl: 'https://ddugu.ac.in/international-cell.php',
-        readOn: '2026-12-13',
-      },
-    ],
-    sources: [
-      { label: 'DDU Gorakhpur University — About Us (Founded 1950, NAAC A++, 8 Faculties & 40 Departments)', url: 'https://ddugu.ac.in/about-us.php', readOn: '2026-12-13' },
-      { label: 'DDU Gorakhpur University — Academic Programmes Directory (UG, PG, Special, Diploma & PhD)', url: 'https://ddugu.ac.in/programs-new.php', readOn: '2026-12-13' },
-      { label: 'DDU Gorakhpur University — Admission & RET PhD Notices', url: 'https://ddugu.ac.in/admission-notice.php', readOn: '2026-12-13' },
-      { label: 'DDU Gorakhpur University — International Cell (Study in India)', url: 'https://ddugu.ac.in/international-cell.php', readOn: '2026-12-13' },
     ],
     lastVerified: '2026-12-13',
   },

@@ -1,6 +1,6 @@
 /**
  * Server-only Month-by-Month Regional Admissions & Exam Calendars across all
- * nine study destinations (`/calendar` and `/regions/[region]/calendar`).
+ * eight study destinations (`/calendar` and `/regions/[region]/calendar`).
  *
  * Every milestone describes recurring annual windows or explicitly verified
  * official cycle dates, paired with a verified Tier-1 official source URL and
@@ -890,122 +890,6 @@ export const ADMISSIONS_CALENDARS: Record<RegionSlug, RegionCalendar> = {
     ],
   },
 
-  india: {
-    region: 'india',
-    cycleNote:
-      'Indian public and private universities run their primary academic intake in July–August, driven by national entrance tests from November through June and centralised counselling in June–August.',
-    milestones: [
-      {
-        month: 'September',
-        title: 'CAT, GATE & IIT JAM online registrations',
-        detail:
-          'Registration windows for CAT (MBA at IIMs), GATE (M.Tech./PSU) and IIT JAM (M.Sc. at IITs/IISc) typically run between August and October for the upcoming academic year.',
-        audience: 'common',
-        kind: 'test',
-        sourceLabel: 'GATE 2027 Information Brochure (IIT Madras)',
-        sourceUrl: 'https://gate2027ib.iitm.ac.in/GATE2027-IB.pdf',
-        examSlug: 'gate',
-      },
-      {
-        month: 'November',
-        title: 'CAT examination, JEE (Main) Session 1 registration & INI-CET January session',
-        detail:
-          'IIMs conduct CAT on the last Sunday of November; NTA opens JEE (Main) Session 1 registration; and AIIMS conducts the January-session INI-CET for MD/MS seats.',
-        audience: 'domestic',
-        kind: 'test',
-        sourceLabel: 'IIMs — CAT 2026 Information Bulletin',
-        sourceUrl: 'https://cdn.digialm.com/per/g06/pub/32842/EForms/image/CAT2026/CAT2026InformationBulletin_26-07-2026_V2.pdf',
-        examSlug: 'cat',
-      },
-      {
-        month: 'December',
-        title: 'CLAT & AILET law entrance examinations (for next July intake)',
-        detail:
-          'The Consortium of NLUs conducts CLAT (6 December 2026 for 2027–28 entry) and NLU Delhi conducts AILET (13 December 2026), followed immediately by CLAT centralized counselling.',
-        audience: 'common',
-        kind: 'test',
-        sourceLabel: 'Consortium of NLUs — CLAT 2027 FAQs',
-        sourceUrl: 'https://consortiumofnlus.ac.in/clat-2027/FAQs.html',
-        examSlug: 'clat',
-      },
-      {
-        month: 'January',
-        title: 'JEE (Main) Session 1, UCEED/CEED & IIM WAT/AWT/PI shortlists',
-        detail:
-          'NTA holds JEE (Main) Session 1 in January; IIT Bombay conducts UCEED and CEED for design admissions; and IIMs release CAT shortlists for February–April interviews.',
-        audience: 'domestic',
-        kind: 'test',
-        sourceLabel: 'IIT Bombay — Bachelors’ Programmes',
-        sourceUrl: 'https://acad.iitb.ac.in/admissions/bachelors',
-        examSlug: 'jee-main',
-      },
-      {
-        month: 'February',
-        title: 'GATE & IIT JAM examinations, Class XII boards & ICCR / Study in India',
-        detail:
-          'GATE and IIT JAM take place on February weekends; simultaneously, international applicants monitor Study in India (`studyinindia.gov.in`) and ICCR A2A scholarship portals for July entry.',
-        audience: 'common',
-        kind: 'test',
-        sourceLabel: 'Study in India — Ministry of Education',
-        sourceUrl: 'https://www.studyinindia.gov.in/',
-        examSlug: 'iit-jam',
-      },
-      {
-        month: 'March',
-        title: 'CUET (UG/PG) exams, IISc B.S. (Research) & IIT/IISc OIR international portals',
-        detail:
-          'NTA administers CUET-PG in March and opens CUET-UG/NEET-UG forms, while IISc and IIT international offices open spring portals for foreign-national and OCI(F) applicants.',
-        audience: 'common',
-        kind: 'application',
-        sourceLabel: 'IISc Bangalore — Admissions Portal',
-        sourceUrl: 'https://www.iisc.ac.in/admissions/',
-        guideSlug: 'how-to-get-admission-in-iisc-bangalore',
-      },
-      {
-        month: 'April',
-        title: 'JEE (Main) Session 2, NLSAT & BITSAT / state CET registrations',
-        detail:
-          'JEE (Main) Session 2 determines final JEE (Advanced) cut-offs and All-India Ranks for NITs/IIITs; NLSIU conducts NLSAT for 3-year LL.B., B.A. and MPP.',
-        audience: 'domestic',
-        kind: 'test',
-        sourceLabel: 'NLSIU Bengaluru — Admissions',
-        sourceUrl: 'https://www.nls.ac.in/admissions/',
-        guideSlug: 'how-to-get-admission-in-nlsiu-bengaluru',
-      },
-      {
-        month: 'May',
-        title: 'NEET-UG, JEE (Advanced), CUET-UG, BITSAT Session 1 & COAP M.Tech. rounds',
-        detail:
-          'May is peak examination month across India: NEET-UG, JEE (Advanced) (for both domestic qualifiers and direct foreign-national registrants), CUET-UG and BITSAT Session 1, while COAP begins M.Tech. GATE offer rounds.',
-        audience: 'common',
-        kind: 'test',
-        sourceLabel: 'JEE (Advanced) — Official Archive',
-        sourceUrl: 'https://jeeadv.ac.in/archive.html',
-        examSlug: 'jee-advanced',
-      },
-      {
-        month: 'June',
-        title: 'JoSAA, CCMT/CCMN & DASA / ISA counselling portals open',
-        detail:
-          'JoSAA opens choice filling for IITs, NITs, IIITs and GFTIs; CCMT/CCMN open for NIT postgraduate seats; and NRI/PIO/OCI/foreign applicants apply via DASA (`dasanit.org`) or BITS ISA.',
-        audience: 'common',
-        kind: 'application',
-        sourceLabel: 'NIT Tiruchirappalli — B.Tech. / B.Arch. Admissions',
-        sourceUrl: 'https://www.nitt.edu/home/admissions/btech/',
-        guideSlug: 'josaa-counselling-process-explained',
-      },
-      {
-        month: 'July',
-        title: 'MCC NEET-UG counselling, DU CSAS seat allocation & Indian Student Visa / FRRO',
-        detail:
-          'MCC All-India NEET counselling and university CUET portals allocate seats; IITs and IIMs begin new cohorts; and incoming foreign nationals secure their Indian Student Visa and complete FRRO registration within 14 days of arrival.',
-        audience: 'international',
-        kind: 'visa',
-        sourceLabel: 'Government of India — Indian Visa Online',
-        sourceUrl: 'https://indianvisaonline.gov.in/',
-      },
-    ],
-  },
 
   'east-southeast-asia': {
     region: 'east-southeast-asia',

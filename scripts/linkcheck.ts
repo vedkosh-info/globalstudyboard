@@ -97,6 +97,7 @@ function collect(): Map<string, string> {
     for (const r of collegeRankings(c)) add(r.url, `ranking:${c.slug}`);
     for (const u of c.organisation ?? []) add(u.sourceUrl, `college:${c.slug}`);
     if (c.instructionNote) add(c.instructionNote.sourceUrl, `college:${c.slug}`);
+    if (c.overview) add(c.overview.sourceUrl, `college:${c.slug}`);
     for (const a of c.applyLines ?? []) add(a.sourceUrl, `college:${c.slug}`);
   }
   for (const award of scholarshipCatalogue().awards) {

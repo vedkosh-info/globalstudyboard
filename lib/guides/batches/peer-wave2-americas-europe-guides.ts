@@ -132,7 +132,7 @@ export const PEER_WAVE2_AMERICAS_EUROPE_GUIDES: Guide[] = [
       'Krieger Whiting Peabody admissions',
       'apply.jhu.edu deadlines',
     ],
-    tags: ['us-admissions', 'us-private-and-tech-university-admissions', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-private-and-tech-university-admissions',],
   },
   {
     slug: 'san-diego-state-university-admission-guide',
@@ -777,7 +777,7 @@ export const PEER_WAVE2_AMERICAS_EUROPE_GUIDES: Guide[] = [
       'Sheridan Hazel McCallion Pilon Business',
       'Sheridan Davis Campus Brampton',
     ],
-    tags: ['canada-admissions', 'canadian-college-diploma-programs-in-depth', 'design-arts-media'],
+    tags: ['canada-admissions', 'canadian-college-diploma-programs-in-depth',],
   },
   {
     slug: 'conestoga-college-admission-guide',
@@ -1525,7 +1525,7 @@ export const PEER_WAVE2_AMERICAS_EUROPE_GUIDES: Guide[] = [
     region: 'europe',
     titleEn: 'VU Amsterdam Admission Guide: Studielink, VASVU & IND',
     descriptionEn:
-      'Step-by-step admissions guide to Vrije Universiteit Amsterdam (VU): Zuidas campus faculties, ACTA dentistry, Studielink + VU Dashboard, Jan 15 Numerus Fixus rules, VASVU foundation year, and IND permits.',
+      'VU Amsterdam admissions guide: Zuidas campus faculties, ACTA dentistry, Studielink + VU Dashboard, Jan 15 Numerus Fixus, VASVU foundation & IND permits.',
     readMinutes: 6,
     keyFacts: [
       { label: 'Campus & profile', value: 'Single Zuidas campus in southern Amsterdam + ACTA dentistry (est. 1880)' },

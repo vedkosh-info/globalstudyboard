@@ -3,7 +3,7 @@ import { pageMetadata } from '@/lib/seo';
 import { ShieldCheck, ExternalLink } from 'lucide-react';
 import { ArrowUpRight } from '@/components/icons/SpriteIcons';
 
-import { GUIDES } from '@/lib/guides';
+import { GUIDES, LISTED_GUIDES } from '@/lib/guides';
 import { REGIONS_ALPHABETICAL } from '@/lib/regions';
 import LastUpdated from '@/components/LastUpdated';
 import RegionFlag from '@/components/RegionFlag';
@@ -14,14 +14,12 @@ import IntentLink from '@/components/IntentLink';
 export const metadata: Metadata = pageMetadata({
   title: 'Scholarships by Study Destination: Official Programmes & How to Apply',
   description:
-    'Official scholarship and funding programmes for students heading to the USA, UK & Ireland, Canada, Europe, Australia & NZ, Asia, the Gulf, Russia and India \u2014 eligibility, official links and how to apply.',
+    'Official scholarship and funding programmes for students heading to the USA, UK & Ireland, Canada, Europe, Australia & NZ, Asia, the Gulf and Russia \u2014 eligibility, official links and how to apply.',
   path: '/scholarships',
   keywords: [
     'scholarships for students',
-    'scholarships for Indian students abroad',
-    'national scholarship portal',
-    'INSPIRE scholarship',
-    'Fulbright scholarship India',
+    'scholarships for international students',
+    'Fulbright scholarship',
     'DAAD scholarship',
     'study abroad funding',
     'government scholarships',
@@ -31,10 +29,10 @@ export const metadata: Metadata = pageMetadata({
 // Scholarship guides grouped BY DESTINATION, destinations in the site's
 // alphabetical order, so the page reads the same for every visitor and no
 // destination's awards are buried (Rhodes sat at card 70 and Chevening at 204
-// of a 208-card wall pinned behind five India-audience guides). Within a
+// of a 208-card wall). Within a
 // destination: overviews/portals first (slug contains "scholarship" + "guide"
 // or "portal"), then named awards, newest-verified first.
-const SCHOLARSHIP_GUIDES = GUIDES.filter((g) => g.category === 'scholarships');
+const SCHOLARSHIP_GUIDES = LISTED_GUIDES.filter((g) => g.category === 'scholarships');
 const SCHOLARSHIP_SECTIONS = REGIONS_ALPHABETICAL.map((r) => ({
   region: r,
   guides: SCHOLARSHIP_GUIDES.filter((g) => g.region === r.slug).sort((a, b) => {

@@ -28,7 +28,7 @@ const PATH = '/tools/compare-universities';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Compare Universities Side by Side — Verified Facts and Your Own Scores',
-  description: tool.tagline + ' Free, for all nine study destinations.',
+  description: tool.tagline + ' Free, for all eight study destinations.',
   descriptionMax: 160,
   path: PATH,
   keywords: [

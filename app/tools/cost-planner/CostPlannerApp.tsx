@@ -1,5 +1,6 @@
 'use client';
 
+import RetiredRecordsNote from '@/components/tools/RetiredRecordsNote';
 import { useCallback, useEffect, useId, useMemo, useRef, useState, type FormEvent } from 'react';
 import IntentLink from '@/components/IntentLink';
 import { Check, ChevronDown, Download, ExternalLink, Pencil, Plus, Trash2, X } from 'lucide-react';
@@ -724,6 +725,7 @@ export default function CostPlannerApp() {
             <RegionFlag slug={effectiveRegion} className="h-3.5" /> Budgets for {region.proseName}
           </p>
           <CountrySelect region={region} />
+            <RetiredRecordsNote regions={plans.map((x) => x.region)} noun={['budget', 'budgets']} />
           {otherRegions.length > 0 && (
             <p className="m-0 mt-1 text-sm text-stone-700">
               You also have {otherRegions.map(({ region: r, n }) => `${n} for ${r.proseName}`).join(', ')}.

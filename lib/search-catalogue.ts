@@ -29,8 +29,8 @@ export function searchCatalogue(region: RegionSlug): SearchCatalogue {
   const proseName = r?.proseName ?? region;
   const displayName = r?.displayName ?? region;
   const shortName = r?.shortName ?? region;
-  const instSingular = region === 'india' ? 'college' : 'university';
-  const instPlural = region === 'india' ? 'colleges' : 'universities';
+  const instSingular = 'university';
+  const instPlural = 'universities';
 
   const fields: SearchEntry[] = fieldsForRegion(region).map((entry) => {
     const meta = FIELD_META[entry.field];

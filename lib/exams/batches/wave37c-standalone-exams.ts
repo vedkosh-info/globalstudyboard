@@ -314,7 +314,7 @@ export const WAVE37C_STANDALONE_EXAMS: EntranceExam[] = [
     shortName: 'UPSC IES/ISS',
     fullName:
       'UPSC Indian Economic Service – Indian Statistical Service (IES/ISS) Examination',
-    region: 'india',
+    region: null,
     domain: 'general',
     conductingBody: 'Union Public Service Commission (UPSC)',
     frequency:

@@ -184,11 +184,7 @@ export default async function GlobalFieldHubPage({ params }: Props) {
               </div>
               <p className="m-0 text-xs font-semibold text-forest-700">
                 {regionColleges.length}{' '}
-                {region.slug === 'india'
-                  ? regionColleges.length === 1
-                    ? 'college'
-                    : 'colleges'
-                  : regionColleges.length === 1
+                {regionColleges.length === 1
                     ? 'university'
                     : 'universities'}
               </p>
@@ -357,7 +353,7 @@ export default async function GlobalFieldHubPage({ params }: Props) {
                 className="group flex flex-col rounded-2xl border border-stone-200 bg-white p-5 no-underline transition-colors hover:border-forest-300"
               >
                 <span className="mb-2 inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-stone-500">
-                  <RegionFlag slug={g.region} className="h-3" />
+                  {g.region && <RegionFlag slug={g.region} className="h-3" />}
                   {g.category.replace(/-/g, ' ')}
                 </span>
                 <h3 className="m-0 mb-2 font-display text-base font-bold leading-snug text-ink group-hover:text-forest-700">

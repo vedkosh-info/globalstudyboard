@@ -234,42 +234,4 @@ export const WAVE28C_STANDALONE_EXAMS: EntranceExam[] = [
     ],
     lastVerified: '2026-12-15',
   },
-
-  {
-    id: 'aibe-india',
-    slug: 'aibe-india',
-    shortName: 'AIBE',
-    fullName: 'All India Bar Examination (Bar Council of India Certificate of Practice)',
-    region: 'india',
-    domain: 'law',
-    conductingBody: 'Bar Council of India (BCI)',
-    frequency:
-      'Certification examination conducted twice a year across cities in India in national and regional languages (confirm each edition’s official schedule on allindiabarexamination.com)',
-    mode: 'offline',
-    duration:
-      '3 hours 30 minutes offline OMR examination (reporting by 11:30 AM, no entry after 1:15 PM per BCI Examination Guidelines; candidates with >40% certified disability receive 20 minutes extra time per hour)',
-    totalMarks:
-      'Offline multiple-choice OMR examination marked exclusively with Blue or Black ball-point pen (pencil causes disqualification); open-book strictly limited to Bare Acts without notes and comments',
-    eligibility:
-      'Approved by the Bar Council of India on 30 April 2010 under Section 49 of the Advocates Act, 1961 and mandatory for law graduates from academic year 2009–2010 onwards seeking a Certificate of Practice in Indian courts. Under BCI’s updated AIBE-XX onwards registration notification (in compliance with Supreme Court directions), eligible categories from BCI-recognised universities and BCI-approved colleges include: (1) final-semester 3-year or 5-year LL.B. students with no backlogs from previous semesters; (2) passed-out LL.B. graduates awaiting degree conferral; and (3) LL.B. graduates who have not enrolled with a State Bar Council or have surrendered their enrolment certificate (alongside advocates provisionally enrolled under Section 24 of the Advocates Act). Under BCI Resolution dated 31 January 2017, provisional enrolment confers a 2-year right to practise while candidates may take AIBE an unlimited number of times until they pass; under BCI’s AIBE-XX onwards notification undertaking, employed graduates who have not enrolled or have surrendered enrolment due to employment are eligible for enrolment for six months after passing AIBE, after which they must reappear for AIBE to practise law.',
-    websiteUrl: 'https://www.allindiabarexamination.com/about.html',
-    descriptionEn:
-      'AIBE is the Bar Council of India’s statutory offline multiple-choice examination awarding the Certificate of Practice to Indian law graduates. Framed under Section 49 of the Advocates Act, 1961 and approved by the Bar Council of India (BCI) on 30 April 2010, AIBE is mandatory for LL.B. graduates from the 2009–2010 academic year onwards who wish to practise as advocates in Indian courts, tribunals, and administrative bodies. Conducted offline in national and regional languages over three and a half hours using OMR answer sheets marked strictly with a Blue or Black ball-point pen, AIBE permits candidates to carry only Bare Acts without notes and comments into the examination hall (electronic devices, books, and annotated texts are strictly prohibited; candidates with more than 40% certified disability receive 20 minutes extra time per hour and scribe provisions under BCI guidelines). Following Supreme Court directions reflected in BCI’s AIBE-XX onwards notification, registration eligibility covers not only State Bar Council-enrolled advocates but also final-semester 3-year or 5-year LL.B. students without backlogs, passed-out LL.B. graduates awaiting degrees, and LL.B. graduates from BCI-recognised universities or BCI-approved colleges who have not yet enrolled or have surrendered enrolment certificates (employed unenrolled or surrendered-enrolment passers have six months to enrol after passing AIBE or must reappear for AIBE to practise law). Per BCI Resolution dated 31 January 2017, while provisional State Bar Council enrolment allows practice for two years, candidates face no limit on the number of AIBE attempts until they qualify. This summary provides general educational guidance, not Indian legal-practice advice — confirm active edition dates, fees, syllabus updates, and State Bar Council enrolment rules directly on allindiabarexamination.com.',
-    collegesAccepting: [],
-    sources: [
-      {
-        label: 'Bar Council of India — About AIBE (Advocates Act §49, 3.5-Hour Format & Unlimited Attempts Resolution)',
-        url: 'https://www.allindiabarexamination.com/about.html',
-      },
-      {
-        label: 'Bar Council of India — AIBE-XX Onwards Updated Eligibility Notification (Final-Year, Unenrolled & Surrendered Enrolment)',
-        url: 'https://www.allindiabarexamination.com/notification.html',
-      },
-      {
-        label: 'Bar Council of India — Official Examination Guidelines for AIBE (Bare Acts Without Notes, OMR Rules & Disability Extra Time, PDF)',
-        url: 'https://www.allindiabarexamination.com/img/ExaminationGuidelinesforAIBE.pdf',
-      },
-    ],
-    lastVerified: '2026-12-15',
-  },
 ];

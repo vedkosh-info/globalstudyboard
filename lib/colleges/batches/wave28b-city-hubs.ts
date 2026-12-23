@@ -55,7 +55,7 @@ export const WAVE28B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'University of Advancing Technology (UAT) is an institute of technology in Tempe, Arizona, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Accredited by the Higher Learning Commission (HLC), UAT is a private, 100% STEM-based technology university in Tempe, Arizona offering over 20 technology degrees across digital arts, creation and simulation, software engineering, cybersecurity, business and innovation, and game studies.',
       sourceUrl: 'https://www.uat.edu/about-uat',
       readOn: '2026-12-15',
@@ -151,7 +151,7 @@ export const WAVE28B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Sonoran University of Health Sciences is a specialist school in Tempe, Arizona, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located at 2140 E. Broadway Rd., Tempe, Arizona, Sonoran University of Health Sciences delivers on-campus and online graduate programmes through its College of Naturopathic Medicine, College of Nutrition, and School of Mental Health.',
       sourceUrl: 'https://www.sonoran.edu/programs/',
       readOn: '2026-12-15',
@@ -238,7 +238,7 @@ export const WAVE28B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Madison Area Technical College (Madison College) is a community college in Madison, Wisconsin, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1912 as the Madison Continuation School and part of the Wisconsin Technical College System (1701 Wright Street, Madison, WI 53704), Madison College serves 40 school districts with more than 180 associate degree, technical diploma, certificate, and university transfer programmes.',
       sourceUrl: 'https://madisoncollege.edu/about',
       readOn: '2026-12-15',
@@ -337,7 +337,7 @@ export const WAVE28B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Herzing University – Madison is a private university in Madison, Wisconsin, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Accredited by the Higher Learning Commission (HLC), Herzing University’s main campus at 5218 East Terrace Drive, Madison, Wisconsin has served students for over 55 years and is also the home campus associated with Herzing’s approved online programmes.',
       sourceUrl: 'https://www.herzing.edu/madison',
       readOn: '2026-12-15',
@@ -432,7 +432,7 @@ export const WAVE28B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Midlands Technical College (MTC) is a community college in Columbia, South Carolina, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Operating six campuses across the Columbia region (including Airport, Beltline, Harbison, Northeast, Batesburg-Leesville, and Fairfield) with lower in-district tuition for Richland, Lexington, and Fairfield county residents, MTC offers transferable academic credit degrees, diplomas, academic certificates, and short-term QuickJobs career training.',
       sourceUrl: 'https://www.midlandstech.edu/about',
       readOn: '2026-12-15',
@@ -532,7 +532,7 @@ export const WAVE28B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'South University, Columbia is a private university in Columbia, South Carolina, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Serving Columbia from 9 Science Court since 2002, South University, Columbia is part of South University (accredited by SACSCOC to award associate, bachelor, master, and doctorate degrees) and offers campus-clinical, hybrid, and online programmes with access to its on-campus Learning Commons and Virtual Teaching Classrooms.',
       sourceUrl: 'https://www.southuniversity.edu/columbia',
       readOn: '2026-12-15',
@@ -614,12 +614,11 @@ export const WAVE28B_CITY_HUBS_BATCH: College[] = [
     ],
     applicationPlatform: 'Institutional admissions & international collaboration portals (en.hfut.edu.cn)',
     programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: false,
     websiteUrl: 'https://en.hfut.edu.cn/ABOUT_HFUT/Profile.htm',
     descriptionEn:
       'Hefei University of Technology (HFUT) is a public research university in Hefei, China.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1945 and administered directly by China’s Ministry of Education, HFUT joined Project 211 (2005), Program 985 (2009), and the Double First-Class plan (2017); it operates three campuses and an intelligent manufacturing institute in Hefei plus its Xuancheng campus, authorizing 38 master’s and 16 doctoral first-level disciplines.',
       sourceUrl: 'https://en.hfut.edu.cn/ABOUT_HFUT/Profile.htm',
       readOn: '2026-12-15',
@@ -683,6 +682,7 @@ export const WAVE28B_CITY_HUBS_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-12-15',
+    contentUpdated: '2026-12-19',
   },
 
   {
@@ -699,12 +699,11 @@ export const WAVE28B_CITY_HUBS_BATCH: College[] = [
     ],
     applicationPlatform: 'Hefei University Admissions & School of International Education (hfuu.edu.cn/english/)',
     programLevels: ['bachelors', 'masters'],
-    englishTaught: false,
     websiteUrl: 'https://www.hfuu.edu.cn/english/zy/list.htm',
     descriptionEn:
       'Hefei University (HFU) is a public university in Hefei, China.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1980 as Hefei Union University and reorganized as Hefei University in March 2002 by China’s Ministry of Education, HFU serves as a national demonstration base for Sino-German applied-sciences (Fachhochschule) education and is among 63 pilot bachelor-granting universities authorized to offer master’s courses.',
       sourceUrl: 'https://www.hfuu.edu.cn/english/zy/list.htm',
       readOn: '2026-12-15',
@@ -781,765 +780,6 @@ export const WAVE28B_CITY_HUBS_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-12-15',
-  },
-
-  // ───────────── India — Jammu, Jammu and Kashmir (2 -> unlocks Jammu, J&K) ─────────────
-  {
-    id: 'university-of-jammu',
-    slug: 'university-of-jammu',
-    nameEn: 'University of Jammu',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Jammu and Kashmir',
-    city: 'Jammu',
-    admissionExams: [
-      'University of Jammu UG, PG, MBA, BA LLB & Ph.D. admissions (confirm active national/institutional criteria on jammuuniversity.ac.in)',
-    ],
-    applicationPlatform: 'University of Jammu Admissions Portal (jammuuniversity.ac.in/academics/academics-ju)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.jammuuniversity.ac.in/university/about-university',
-    descriptionEn:
-      'University of Jammu is a public university in Jammu, Jammu and Kashmir, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Established in 1969 under the Kashmir and Jammu Universities Act 1969 following bifurcation of the erstwhile University of Jammu and Kashmir, the University of Jammu holds NAAC A++ accreditation and confers degrees across its Jammu Tawi campus, offsite campuses, and affiliated colleges.',
-      sourceUrl: 'https://www.jammuuniversity.ac.in/university/about-university',
-      readOn: '2026-12-15',
-    },
-    organisation: [
-      {
-        name: 'Faculty of Sciences & Faculty of Life Sciences (Biotechnology, Botany, Chemistry, Environmental Science, Geography, Geology, Human Genetics, Physics, Electronics, Remote Sensing & GIS, Zoology)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.jammuuniversity.ac.in/academics/faculties',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Faculty of Mathematical Science (Mathematics, Statistics & Computer Science & IT)',
-        specialization: 'mathematics',
-        sourceUrl: 'https://www.jammuuniversity.ac.in/academics/faculties',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Faculty of Engineering (University Institute of Engineering and Technology, Kathua)',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.jammuuniversity.ac.in/academics/faculties',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Faculty of Business Studies (The Business School, School of Hospitality & Tourism Management, Commerce & ICCCR & HRM)',
-        specialization: 'business',
-        sourceUrl: 'https://www.jammuuniversity.ac.in/academics/faculties',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Faculty of Law (Department of Law & The Law School)',
-        specialization: 'law',
-        sourceUrl: 'https://www.jammuuniversity.ac.in/academics/faculties',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Faculty of Social Science, Faculty of Arts/Oriental Languages, Faculty of Education, Faculty of Medicine & Faculty of Music and Fine Arts',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://www.jammuuniversity.ac.in/academics/faculties',
-        readOn: '2026-12-15',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'all',
-        text: 'Domestic applicants use the University of Jammu’s official UG Admission, PG Admission, MBA Admission (2026–27), BA LLB, B.Ed., and Ph.D. portals linked under Academics (helpdesk@jammuuniversity.ac.in), alongside NEP and Academic Bank of Credits (ABC) registration.',
-        sourceUrl: 'https://www.jammuuniversity.ac.in/academics/academics-ju',
-        readOn: '2026-12-15',
-      },
-      {
-        audience: 'international',
-        level: 'all',
-        text: 'International applicants follow the dedicated Admission: International Students section on jammuuniversity.ac.in and verify equivalence, visa, and programme eligibility directly with the university.',
-        sourceUrl: 'https://www.jammuuniversity.ac.in/academics/academics-ju',
-        readOn: '2026-12-15',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.jammuuniversity.ac.in/university/about-university',
-        label: 'University of Jammu — About University (1969 Act & NAAC A++)',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://www.jammuuniversity.ac.in/academics/faculties',
-        label: 'University of Jammu — Faculties & Academic Departments',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://www.jammuuniversity.ac.in/academics/academics-ju',
-        label: 'University of Jammu — Academics, Admissions & International Student Links',
-        readOn: '2026-12-15',
-      },
-    ],
-    lastVerified: '2026-12-15',
-  },
-
-  {
-    id: 'cluster-university-of-jammu',
-    slug: 'cluster-university-of-jammu',
-    nameEn: 'Cluster University of Jammu',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Jammu and Kashmir',
-    city: 'Jammu',
-    admissionExams: [
-      'CLUJET (Cluster University of Jammu Entrance Test for PG & Integrated programmes)',
-      '10+2 Merit-Based Admission via Samarth eGov (FYUGP 2026–27; confirm active cycle notices on clujammu.ac.in)',
-    ],
-    applicationPlatform: 'Cluster University of Jammu & Samarth eGov portal (clujammu.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://clujammu.ac.in/v1/about-us.php',
-    descriptionEn:
-      'Cluster University of Jammu is a public university in Jammu, Jammu and Kashmir, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Established under the Srinagar and Jammu Cluster Universities Act 2016 (assent 8 July 2016; set up 1 March 2017) under the Centrally Sponsored RUSA scheme and recognized under UGC Section 2(f), Cluster University of Jammu brings together five constituent colleges across university schools.',
-      sourceUrl: 'https://clujammu.ac.in/v1/about-us.php',
-      readOn: '2026-12-15',
-    },
-    organisation: [
-      {
-        name: 'School of Sciences (Mathematics, Chemistry, Physics, Geology, Botany & Zoology)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://clujammu.ac.in/v1/science-school.php',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'School of Humanities and Liberal Arts (4-Year NEP UG Honours & 2-Year PG in English and Linguistics & Literature)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://clujammu.ac.in/v1/arts-school.php',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'School of Teacher Education (3-Year NCTE-Framed B.Ed.–M.Ed. Integrated Programme at Govt. College of Education)',
-        specialization: 'education',
-        sourceUrl: 'https://clujammu.ac.in/v1/education-school.php',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'School of Engineering and Computer Technology (established 2017 at Govt. P.G. College for Women, Gandhi Nagar)',
-        specialization: 'engineering',
-        sourceUrl: 'https://clujammu.ac.in/v1/eng-school.php',
-        readOn: '2026-12-15',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Four-Year Undergraduate Programme (FYUGP 2026–27) admissions in Jammu & Kashmir Government Degree Colleges use the Non-CUET (10+2 Merit-Based) admission system via the Samarth eGov portal alongside ABC ID registration on DigiLocker.',
-        sourceUrl: 'https://clujammu.ac.in/v1/about-us.php',
-        readOn: '2026-12-15',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Postgraduate and Integrated programme admissions run through the university’s CLUJET entrance test (clujet@clujammu.ac.in), alongside separate ITEP and Ph.D. selection notifications published on clujammu.ac.in.',
-        sourceUrl: 'https://clujammu.ac.in/v1/about-us.php',
-        readOn: '2026-12-15',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://clujammu.ac.in/v1/about-us.php',
-        label: 'Cluster University of Jammu — About Us (2016 Act, RUSA, UGC 2(f) & 2026–27 Admission Notices)',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://clujammu.ac.in/v1/science-school.php',
-        label: 'Cluster University of Jammu — School of Sciences',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://clujammu.ac.in/v1/arts-school.php',
-        label: 'Cluster University of Jammu — School of Humanities and Liberal Arts',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://clujammu.ac.in/v1/education-school.php',
-        label: 'Cluster University of Jammu — School of Teacher Education',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://clujammu.ac.in/v1/eng-school.php',
-        label: 'Cluster University of Jammu — School of Engineering and Computer Technology',
-        readOn: '2026-12-15',
-      },
-    ],
-    lastVerified: '2026-12-15',
-  },
-
-  // ───────────── India — Srinagar, Jammu and Kashmir (2 -> unlocks Srinagar, J&K) ─────────────
-  {
-    id: 'cluster-university-srinagar',
-    slug: 'cluster-university-srinagar',
-    nameEn: 'Cluster University Srinagar',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Jammu and Kashmir',
-    city: 'Srinagar',
-    admissionExams: [
-      'Class 12 Merit & Cluster University Srinagar General Aptitude Test (confirm active NEP UG/PG/Integrated notices on cusrinagar.edu.in)',
-    ],
-    applicationPlatform: 'Cluster University Srinagar Admissions Portal (cusrinagar.edu.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.cusrinagar.edu.in/Home/AboutCUS',
-    descriptionEn:
-      'Cluster University Srinagar is a public university in Srinagar, Jammu and Kashmir, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Established as an independent state university under the Srinagar and Jammu Cluster Universities Act 2016 (passed 8 July 2016) with RUSA funding, Cluster University Srinagar pools five constituent colleges — Amar Singh College, Sri Pratap College, Govt. College for Women (M. A. Road), Govt. Degree College (Bemina), and Govt. College of Education.',
-      sourceUrl: 'https://www.cusrinagar.edu.in/Home/AboutCUS',
-      readOn: '2026-12-15',
-    },
-    organisation: [
-      {
-        name: 'School of Social Sciences (SSS — Abdul Ahad Azad Memorial Degree College: Integrated Political Science, Business Administration BBA/MBA, History & Commerce; Professional BBA; Honours Political Science, History & Commerce)',
-        specialization: 'business',
-        sourceUrl: 'https://www.cusrinagar.edu.in/Course/CUSCourses',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'School of Sciences (SSC — Sri Pratap College: Chemistry, Botany, Bio-Chemistry, Environmental Science, IT, Physics, Geography & Zoology)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.cusrinagar.edu.in/Course/CUSCourses',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'School of Humanities and Liberal Arts (SHA — Amar Singh College: Integrated Economics, Geography & English; Professional BCA; Honours History, Geography, English, Commerce & Economics)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.cusrinagar.edu.in/Course/CUSCourses',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'School of Engineering & Technology (SET — Govt. College for Women: BCA/MCA Integrated, BCA & Journalism and Mass Communication)',
-        specialization: 'computing',
-        sourceUrl: 'https://www.cusrinagar.edu.in/Course/CUSCourses',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'School of Education (STE — Institute of Advanced Studies in Education: B.A. B.Ed., B.Sc. B.Ed., B.Ed.–M.Ed., B.Ed. & M.Ed.)',
-        specialization: 'education',
-        sourceUrl: 'https://www.cusrinagar.edu.in/Course/CUSCourses',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Postgraduate Departments (AI & Machine Learning, Bio-Chemistry, Botany, Business Management, Chemistry, Commerce, Computer Application, Data Science, Economics, Education, English, Environmental Science, Geography, History, IT, Journalism & Mass Communication, Music, Physics, Political Science & Zoology)',
-        specialization: 'computing',
-        sourceUrl: 'https://www.cusrinagar.edu.in/DepartmentDetails/PGDepartments',
-        readOn: '2026-12-15',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'CUS’s About page notes undergraduate admission based on Class 12 marks and integrated-programme admission weighted 50% on combined Class 10 and Class 12 marks plus 50% on the General Aptitude Test (General English, Reasoning, and Basic Mathematics); confirm active 2026 NEP UG/Integrated notices on cusrinagar.edu.in.',
-        sourceUrl: 'https://www.cusrinagar.edu.in/Home/AboutCUS',
-        readOn: '2026-12-15',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Postgraduate and Ph.D. applicants apply through the Directorate of Admissions (P.G. Admissions-2026) on cusrinagar.edu.in across CUS’s 20 listed postgraduate departments.',
-        sourceUrl: 'https://www.cusrinagar.edu.in/DepartmentDetails/PGDepartments',
-        readOn: '2026-12-15',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.cusrinagar.edu.in/Home/AboutCUS',
-        label: 'Cluster University Srinagar — About CUS, Constituent Colleges & Admission Criteria',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://www.cusrinagar.edu.in/Course/CUSCourses',
-        label: 'Cluster University Srinagar — Schools, Constituent Colleges & Courses',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://www.cusrinagar.edu.in/DepartmentDetails/PGDepartments',
-        label: 'Cluster University Srinagar — Postgraduate Departments Directory',
-        readOn: '2026-12-15',
-      },
-    ],
-    lastVerified: '2026-12-15',
-  },
-
-  {
-    id: 'skims-srinagar',
-    slug: 'skims-srinagar',
-    nameEn: 'Sher-i-Kashmir Institute of Medical Sciences (SKIMS), Srinagar',
-    type: 'medical-school',
-    category: 'specialist-school',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Jammu and Kashmir',
-    city: 'Srinagar',
-    admissionExams: [
-      'SKIMS statutory medical, postgraduate, super-specialty, nursing & allied-health admissions (confirm active national/UT counselling rules on skims.ac.in)',
-    ],
-    applicationPlatform: 'SKIMS Academics & Admissions portal (skims.ac.in/index.php/academics/admissions.html)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.skims.ac.in/index.php/home/about-us.html',
-    descriptionEn:
-      'Sher-i-Kashmir Institute of Medical Sciences (SKIMS), Srinagar is a specialist school in Srinagar, Jammu and Kashmir, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Construction at Soura, Srinagar began in 1976, the institute was partially commissioned on 5 December 1982, and Sher-i-Kashmir Institute of Medical Sciences (SKIMS) received Deemed University status by an Act of Legislature on 19 August 1983 for postgraduate medical training, research, and patient care.',
-      sourceUrl: 'https://www.skims.ac.in/index.php/home/about-us.html',
-      readOn: '2026-12-15',
-    },
-    organisation: [
-      {
-        name: 'Graduate Medical, Nursing & Allied Technology Courses (M.B.B.S., B.Sc. Nursing & B.Sc. Radiation, Radiology & Imaging, Anesthesia/OT, Medical Lab, Medical & Perfusionist Technology)',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.skims.ac.in/index.php/academics/training/graduate-courses.html',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Post Graduate (MD / MS) Specialties (General Medicine, General Surgery, Anesthesiology, Microbiology, Pathology, Radiotherapy, Radio-Diagnosis, Pediatrics, Community Medicine, OB-GYN, Hospital Administration, Orthopedics & Ophthalmology)',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.skims.ac.in/index.php/academics/training/post-graduate.html',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Post-Doctoral (DM / M.Ch.) Specialties (Cardiology, Gastroenterology, Endocrinology, Medical Oncology, Neurology, CVTS, Neurosurgery, Plastic & Reconstructive Surgery, Pediatric Surgery & Urology)',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.skims.ac.in/index.php/academics/training/post-doctoral.html',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Diplomat of National Board (DNB) Specialties (Radio-Diagnosis & Imaging & Nuclear Medicine)',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.skims.ac.in/index.php/academics/training/dnb.html',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Doctoral (Ph.D.) Specialties (Clinical Biochemistry, Clinical Pharmacology, Immunology & Molecular Medicine & Nuclear Medicine)',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.skims.ac.in/index.php/academics/training/doctoral.html',
-        readOn: '2026-12-15',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'SKIMS publishes admission and joining notices for 4-year B.Sc. Nursing, 3-year B.Sc. Technology, and Paramedical Internship programmes under Academics Admissions on skims.ac.in; verify active cycle notices before applying.',
-        sourceUrl: 'https://www.skims.ac.in/index.php/academics/admissions.html',
-        readOn: '2026-12-15',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Postgraduate admission, registration, and joining notices for MD/MS/Diploma, DM/M.Ch./DrNB, M.Sc. Nursing, and M.Sc. Technology programmes are issued under SKIMS Academics Admissions.',
-        sourceUrl: 'https://www.skims.ac.in/index.php/academics/admissions.html',
-        readOn: '2026-12-15',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.skims.ac.in/index.php/home/about-us.html',
-        label: 'SKIMS Srinagar — About Us (1982 Commissioning & 1983 Deemed University Act)',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://www.skims.ac.in/index.php/academics/training/graduate-courses.html',
-        label: 'SKIMS Srinagar — Graduate Courses (MBBS, B.Sc. Nursing & Technology)',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://www.skims.ac.in/index.php/academics/training/post-graduate.html',
-        label: 'SKIMS Srinagar — Post Graduate (MD/MS) Courses',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://www.skims.ac.in/index.php/academics/training/post-doctoral.html',
-        label: 'SKIMS Srinagar — Post-Doctoral (DM/M.Ch.) Courses',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://www.skims.ac.in/index.php/academics/training/doctoral.html',
-        label: 'SKIMS Srinagar — Doctoral (Ph.D.) Courses',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://www.skims.ac.in/index.php/academics/training/dnb.html',
-        label: 'SKIMS Srinagar — DNB Courses',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://www.skims.ac.in/index.php/academics/admissions.html',
-        label: 'SKIMS Srinagar — Admissions Notices Portal',
-        readOn: '2026-12-15',
-      },
-    ],
-    lastVerified: '2026-12-15',
-  },
-
-  // ───────────── India — Berhampur, Odisha (2 -> unlocks Berhampur, Odisha) ─────────────
-  {
-    id: 'khallikote-unitary-university-berhampur',
-    slug: 'khallikote-unitary-university-berhampur',
-    nameEn: 'Khallikote Unitary University, Berhampur',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Odisha',
-    city: 'Berhampur',
-    admissionExams: [
-      'Khallikote Unitary University UG, PG & Self-Financing online admissions (confirm active Odisha SAMS/university cycle notices on kuu.ac.in)',
-    ],
-    applicationPlatform: 'Khallikote Unitary University Online Portal (kuu.ac.in)',
-    programLevels: ['bachelors', 'masters'],
-    englishTaught: true,
-    websiteUrl: 'https://kuu.ac.in/history/',
-    descriptionEn:
-      'Khallikote Unitary University, Berhampur is a public university in Berhampur, Odisha, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Tracing its origins to a Zilla School founded in 1856 (Intermediate Union College in 1878, Khallikote College in August 1893, degree classes in 1944, government management in 1971, autonomy in 1990, UGC CPE in 2006, and NAAC A Grade in January 2017), Khallikote Unitary University operates in Berhampur, Odisha.',
-      sourceUrl: 'https://kuu.ac.in/history/',
-      readOn: '2026-12-15',
-    },
-    organisation: [
-      {
-        name: 'Science Departments (Biotechnology, Botany, Chemistry, Geology, Computer Science, Mathematics, Physics, Zoology & EVS)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://kuu.ac.in/syllabus-ug/',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Arts & Humanities Departments (English, Education, Hindi, History, Odia, Philosophy, Political Science, Economics, Anthropology & Statistics)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://kuu.ac.in/syllabus-ug/',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Undergraduate Commerce & Self-Financing Programmes (Commerce Honours, BBA, B.Sc. ETC & B.Ed.)',
-        specialization: 'business',
-        sourceUrl: 'https://kuu.ac.in/syllabus-ug/',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Postgraduate Commerce & Self-Financing Programmes (PG Commerce, MBA-FM, MFA, MCA & M.Sc. ETC)',
-        specialization: 'computing',
-        sourceUrl: 'https://kuu.ac.in/syllabus-pg/',
-        readOn: '2026-12-15',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Undergraduate syllabi span Science, Arts, Commerce Honours, and Self-Financing (B.Ed., B.Sc. ETC, BBA) subjects; confirm active regular undergraduate admission notifications on kuu.ac.in.',
-        sourceUrl: 'https://kuu.ac.in/syllabus-ug/',
-        readOn: '2026-12-15',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'For Self-Financing programmes (2026–27), applicants follow the online application procedure on kuu.ac.in/admission-for-self-finance/ — reviewing the prospectus, depositing the prescribed application fee, uploading documents, and retaining the confirmation receipt before the published deadline.',
-        sourceUrl: 'https://kuu.ac.in/admission-for-self-finance/',
-        readOn: '2026-12-15',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://kuu.ac.in/history/',
-        label: 'Khallikote Unitary University — History (1856–2017) & Campus Overview',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://kuu.ac.in/syllabus-ug/',
-        label: 'Khallikote Unitary University — Undergraduate Subjects & Syllabi',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://kuu.ac.in/syllabus-pg/',
-        label: 'Khallikote Unitary University — Postgraduate & Self-Financing Subjects',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://kuu.ac.in/admission-for-self-finance/',
-        label: 'Khallikote Unitary University — 2026–27 Self-Financing Admission Steps',
-        readOn: '2026-12-15',
-      },
-    ],
-    lastVerified: '2026-12-15',
-  },
-
-  {
-    id: 'parala-maharaja-engineering-college-berhampur',
-    slug: 'parala-maharaja-engineering-college-berhampur',
-    nameEn: 'Parala Maharaja Engineering College (PMEC), Berhampur',
-    type: 'institute-of-technology',
-    category: 'institute-of-technology',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Odisha',
-    city: 'Berhampur',
-    admissionExams: [
-      'JEE Main (B.Tech. regular undergraduate admission)',
-      'OJEE (B.Tech. lateral entry; OJEE counselling brochure)',
-    ],
-    applicationPlatform: 'OJEE Counselling & BPUT Odisha affiliation norms (pmec.ac.in/admission-2/)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://pmec.ac.in/academic-programmes/',
-    descriptionEn:
-      'Parala Maharaja Engineering College (PMEC), Berhampur is an institute of technology in Berhampur, Odisha, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Located at Sitalapalli, Brahmapur (Berhampur), Odisha, PMEC offers eight AICTE-approved full-time B.Tech. branches (726 total sanctioned intake including TFW and lateral entry), seven 2-year M.Tech. specializations (117 seats, including 2026–27 CSE AI & ML and ETC Embedded System & VLSI Design), and serves as a Ph.D. Nodal Center of Research of BPUT, Odisha.',
-      sourceUrl: 'https://pmec.ac.in/academic-programmes/',
-      readOn: '2026-12-15',
-    },
-    organisation: [
-      {
-        name: 'Computer Science & Engineering (B.Tech. & 2026–27 M.Tech. in AI & Machine Learning)',
-        specialization: 'computing',
-        sourceUrl: 'https://pmec.ac.in/academic-programmes/',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Core Engineering Departments (Automobile, Chemical, Civil, Electrical, Electronics & Telecommunication, Mechanical, Metallurgical & Materials & Production Engineering)',
-        specialization: 'engineering',
-        sourceUrl: 'https://pmec.ac.in/academic-programmes/',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Basic Science & Humanities and Social Sciences (BPUT Ph.D. Nodal Research in Physics, Chemistry, Mathematics & Management)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://pmec.ac.in/academic-programmes/',
-        readOn: '2026-12-15',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Regular undergraduate B.Tech. admissions are conducted through JEE Main only and Lateral Entry through OJEE, following BPUT Odisha and OJEE brochure eligibility and reservation rules.',
-        sourceUrl: 'https://pmec.ac.in/admission-2/',
-        readOn: '2026-12-15',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Academic progression follows BPUT’s 10-point SGPA/CGPA grading system across two semesters per year (85 net instruction days per semester), requiring at least 75% attendance in theory and practical classes and two internal tests.',
-        sourceUrl: 'https://pmec.ac.in/academic-regulation/',
-        readOn: '2026-12-15',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://pmec.ac.in/welcome-to-pmec/',
-        label: 'PMEC Berhampur — Welcome to PMEC (2009 Founding, Govt. Engineering College & Autonomous BPUT Affiliation)',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://pmec.ac.in/academic-programmes/',
-        label: 'PMEC Berhampur — AICTE-Approved B.Tech., M.Tech. & BPUT Ph.D. Programmes',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://pmec.ac.in/admission-2/',
-        label: 'PMEC Berhampur — JEE Main / OJEE Admission Criteria & Fee Structure',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://pmec.ac.in/academic-regulation/',
-        label: 'PMEC Berhampur — BPUT Academic & Examination Regulations',
-        readOn: '2026-12-15',
-      },
-    ],
-    lastVerified: '2026-12-15',
-  },
-
-  // ───────────── India — Kharagpur, West Bengal (2 -> unlocks Kharagpur, West Bengal) ─────────────
-  {
-    id: 'kharagpur-college',
-    slug: 'kharagpur-college',
-    nameEn: 'Kharagpur College',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'West Bengal',
-    city: 'Kharagpur',
-    admissionExams: [
-      'Kharagpur College merit-based UG & PG admissions under Vidyasagar University norms (confirm active cycle portal on kharagpurcollege.ac.in)',
-    ],
-    applicationPlatform: 'Kharagpur College & Vidyasagar University admission portals (kharagpurcollege.ac.in)',
-    programLevels: ['bachelors', 'masters'],
-    englishTaught: true,
-    websiteUrl: 'https://kharagpurcollege.ac.in/About-us.aspx',
-    descriptionEn:
-      'Kharagpur College is a public university in Kharagpur, West Bengal, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Founded on 29 August 1949 and relocated to its permanent Inda, Kharagpur campus (construction started 2 July 1951), Kharagpur College is affiliated with Vidyasagar University and offers undergraduate Arts, Science, Commerce, and BCA degrees alongside postgraduate courses.',
-      sourceUrl: 'https://kharagpurcollege.ac.in/About-us.aspx',
-      readOn: '2026-12-15',
-    },
-    organisation: [
-      {
-        name: 'Arts Departments — UG Honours & PG (Bengali, English, History) plus UG Hindi, Philosophy, Physical Education, Political Science, Sanskrit & Sociology',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://kharagpurcollege.ac.in/UG-course.aspx',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Science Departments (Botany, Chemistry, Economics, Geography, Mathematics, Physics, Physiology & Zoology)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://kharagpurcollege.ac.in/UG-course.aspx',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Computer Science / BCA Department (B.Sc. / BCA Honours & Pure Science Computer Science General)',
-        specialization: 'computing',
-        sourceUrl: 'https://kharagpurcollege.ac.in/UG-course.aspx',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Commerce Department (B.Com. Accountancy Honours & B.Com. General)',
-        specialization: 'business',
-        sourceUrl: 'https://kharagpurcollege.ac.in/UG-course.aspx',
-        readOn: '2026-12-15',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Undergraduate offerings span 16 Honours subjects across B.A., B.Sc., BCA, and B.Com. Accountancy plus B.A., B.Sc. (Pure & Bio Science), and B.Com. General streams under Vidyasagar University norms.',
-        sourceUrl: 'https://kharagpurcollege.ac.in/UG-course.aspx',
-        readOn: '2026-12-15',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Kharagpur College conducts 2-year postgraduate courses in Bengali (58 seats), English (60 seats), and History (55 seats) with NPTEL/UGC MOOC elective integration.',
-        sourceUrl: 'https://kharagpurcollege.ac.in/PG-course.aspx',
-        readOn: '2026-12-15',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://kharagpurcollege.ac.in/About-us.aspx',
-        label: 'Kharagpur College — About the College (1949 Founding & Vidyasagar University Affiliation)',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://kharagpurcollege.ac.in/College-history.aspx',
-        label: 'Kharagpur College — College History & Inda Campus Location',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://kharagpurcollege.ac.in/UG-course.aspx',
-        label: 'Kharagpur College — Undergraduate Honours & General Courses and Intake Capacity',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://kharagpurcollege.ac.in/PG-course.aspx',
-        label: 'Kharagpur College — Postgraduate Courses (Bengali, English & History)',
-        readOn: '2026-12-15',
-      },
-    ],
-    lastVerified: '2026-12-15',
-  },
-
-  {
-    id: 'hijli-college-kharagpur',
-    slug: 'hijli-college-kharagpur',
-    nameEn: 'Hijli College, Kharagpur',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'West Bengal',
-    city: 'Kharagpur',
-    admissionExams: [
-      'Hijli College online merit-based UG admissions (B.A., B.Sc., BCA under Vidyasagar University regulations)',
-    ],
-    applicationPlatform: 'Hijli College Online Admission Portal (hijlicollege.ac.in/admission/index.aspx)',
-    programLevels: ['bachelors'],
-    englishTaught: true,
-    websiteUrl: 'https://hijlicollege.ac.in/College-history.aspx',
-    descriptionEn:
-      'Hijli College, Kharagpur is a public university in Kharagpur, West Bengal, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Functioning since August 1995 at Kuchlachati (Hijli Co-operative, Kharagpur, Paschim Medinipur, PIN 721306), Hijli College is affiliated with Vidyasagar University, Midnapore.',
-      sourceUrl: 'https://hijlicollege.ac.in/College-history.aspx',
-      readOn: '2026-12-15',
-    },
-    organisation: [
-      {
-        name: 'Humanities & Social Sciences Honours & General Streams (Bengali, English, Sanskrit, Education, Philosophy, Sociology, History & Geography)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://hijlicollege.ac.in/Admission-norms.aspx',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Natural Sciences Honours & General Streams (Physics, Chemistry & Mathematics)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://hijlicollege.ac.in/Admission-norms.aspx',
-        readOn: '2026-12-15',
-      },
-      {
-        name: 'Computer Science Honours & Bachelor of Computer Applications (BCA)',
-        specialization: 'computing',
-        sourceUrl: 'https://hijlicollege.ac.in/Admission-norms.aspx',
-        readOn: '2026-12-15',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Undergraduate admissions follow Vidyasagar University regulations via online application on the college admission portal, published subject merit lists, government reservation rules, and mandatory original document verification.',
-        sourceUrl: 'https://hijlicollege.ac.in/Admission-norms.aspx',
-        readOn: '2026-12-15',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://hijlicollege.ac.in/College-history.aspx',
-        label: 'Hijli College — College History (1995) & Vidyasagar University Affiliation',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://hijlicollege.ac.in/Admission-norms.aspx',
-        label: 'Hijli College — Subjects Offered & Vidyasagar University Admission Norms',
-        readOn: '2026-12-15',
-      },
-      {
-        url: 'https://hijlicollege.ac.in/admission/index.aspx',
-        label: 'Hijli College — Online Admission Portal (Notices, Seat Capacity & Merit Lists)',
-        readOn: '2026-12-15',
-      },
-    ],
-    lastVerified: '2026-12-15',
+    contentUpdated: '2026-12-19',
   },
 ];

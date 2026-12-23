@@ -28,7 +28,7 @@ export default function MobileMenu() {
     { label: 'Home', href: '/' },
     { label: 'Destinations', href: '/regions' },
     ...REGION_CATEGORIES.map((cat) => ({
-      label: chromeCategoryLabel(cat, effectiveRegion, tunedIsKnown),
+      label: chromeCategoryLabel(cat),
       href: chromeCategoryPath(cat, effectiveRegion, tunedIsKnown),
     })),
     { label: 'Topics', href: '/topics' },

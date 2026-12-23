@@ -937,12 +937,11 @@ export const WAVE14B_CITY_HUBS_BATCH: College[] = [
     applicationPlatform:
       'Gosuslugi (domestic Russian state-funded & contract seats) and VVSU Admissions / International Department portal (foreign quota & contract applicants)',
     programLevels: ['associate', 'bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: false,
     websiteUrl: 'https://www.vvsu.ru/sveden/common/',
     descriptionEn:
       'Vladivostok State University (VVSU) is a public university in Vladivostok, Russia, established in 1967.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded on 13 September 1967 as the Far Eastern Technological Institute and located at 41 Gogolya Street in Vladivostok, VVSU enrols approximately 15,000 students from 60 Russian regions and 22 countries across 67 Bachelor’s, 5 Specialist, 20 Master’s, 11 doctoral (aspirantura), and vocational programmes, alongside its Institute of Training of Foreign Citizens.',
       sourceUrl: 'https://www.vvsu.ru/about/',
       readOn: '2026-12-13',
@@ -1025,6 +1024,7 @@ export const WAVE14B_CITY_HUBS_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-12-13',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'pacific-state-medical-university',
@@ -1044,12 +1044,11 @@ export const WAVE14B_CITY_HUBS_BATCH: College[] = [
     applicationPlatform:
       'Gosuslugi (domestic Russian Ministry of Health budget & contract seats) and PSMU Admissions Commission portal (tgmu.ru)',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: false,
     websiteUrl: 'https://tgmu.ru/sveden/common/',
     descriptionEn:
       'Pacific State Medical University (PSMU) is a specialist school in Vladivostok, Russia, established in 1958.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Established on 1 September 1958 at 2 Ostryakova Avenue in Vladivostok under the Ministry of Health of the Russian Federation, Pacific State Medical University delivers accredited Specialist healthcare programmes, clinical residency (ordinatura), Master’s, doctoral (aspirantura), and vocational training integrated with Primorsky Krai clinical hospitals.',
       sourceUrl: 'https://tgmu.ru/sveden/common/',
       readOn: '2026-12-13',
@@ -1109,228 +1108,6 @@ export const WAVE14B_CITY_HUBS_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-12-13',
-  },
-
-  // ─────────────────── INDIA (2 -> unlocks Lucknow, Uttar Pradesh) ───────────────────
-  {
-    id: 'iiit-lucknow',
-    slug: 'iiit-lucknow',
-    nameEn: 'Indian Institute of Information Technology, Lucknow (IIIT Lucknow)',
-    type: 'institute-of-technology',
-    category: 'institute-of-technology',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Uttar Pradesh',
-    city: 'Lucknow',
-    established: 2015,
-    admissionExams: [
-      'JEE Main (B.Tech IT, CS, CSB & CSAI via JoSAA / CSAB central counselling)',
-      'GATE (M.Tech Computer Science via CCMT central counselling)',
-      'CUET PG (MBA Digital Business registration through CUET-PG)',
-    ],
-    applicationPlatform:
-      'JoSAA / CSAB (B.Tech via JEE Main); CCMT (M.Tech via GATE); CUET-PG & IIIT Lucknow portal (MBA Digital Business, M.Sc. & PhD)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://iiitl.ac.in/index.php/at-a-glance/',
-    descriptionEn:
-      'Indian Institute of Information Technology, Lucknow (IIIT Lucknow) is an institute of technology in Lucknow, Uttar Pradesh, India, established in 2015.',
-    courses: [],
-    instructionNote: {
-      text: 'Designated an Institute of National Importance by Act of Parliament and set up in Public-Private Partnership (PPP) mode with the Government of India, Government of Uttar Pradesh, and U.P. Electronics Corporation Ltd., IIIT Lucknow admitted its first B.Tech IT batch in 2015–16 at Chak Ganjaria (C.G. City), Lucknow and teaches in English across B.Tech, M.Tech, M.Sc., MBA (Digital Business), and PhD programmes.',
-      sourceUrl: 'https://iiitl.ac.in/index.php/at-a-glance/',
-      readOn: '2026-12-13',
-    },
-    organisation: [
-      {
-        name: 'Undergraduate B.Tech Programmes (IT, Computer Science, CS & Business, CS & AI)',
-        specialization: 'computing',
-        sourceUrl: 'https://iiitl.ac.in/index.php/admission-in-b-tech-through-jossa-csab-2022/',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Postgraduate M.Tech (CS) & M.Sc. (Data Science, AI & ML) Programmes',
-        specialization: 'engineering',
-        sourceUrl: 'https://iiitl.ac.in/index.php/msc-data-science/',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Department of Management & Humanities (MBA Digital Business & M.Sc. Economics and Management)',
-        specialization: 'business',
-        sourceUrl: 'https://iiitl.ac.in/index.php/mbadigital-business/',
-        readOn: '2026-12-13',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'all',
-        text: 'Indian B.Tech candidates qualify through JEE Main and lock seats via JoSAA/CSAB, M.Tech (CS) applicants qualify via GATE through CCMT, MBA (Digital Business) candidates register via CUET-PG (50% graduation, Class X & Class XII bar; 5% relaxation for SC/ST/PwD), and M.Sc./PhD applicants follow published brochures and written/personal interview rounds on iiitl.ac.in.',
-        sourceUrl: 'https://iiitl.ac.in/index.php/mbadigital-business/',
-        readOn: '2026-12-13',
-      },
-      {
-        audience: 'international',
-        level: 'all',
-        text: 'Foreign nationals and OCI/PIO applicants should consult IIIT Lucknow’s active admissions notifications on iiitl.ac.in to verify eligible national-level or direct international intake channels and student-visa documentation before registering.',
-        sourceUrl: 'https://iiitl.ac.in/index.php/admission/',
-        readOn: '2026-12-13',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://iiitl.ac.in/index.php/at-a-glance/',
-        label: 'IIIT Lucknow — At a Glance (Institute of National Importance, PPP Mode, First Batch 2015–16)',
-        readOn: '2026-12-13',
-      },
-      {
-        url: 'https://iiitl.ac.in/index.php/admission/',
-        label: 'IIIT Lucknow — Admissions Hub (B.Tech, M.Tech, M.Sc., MBA Digital Business & PhD)',
-        readOn: '2026-12-13',
-        section: 'admission-planning',
-      },
-      {
-        url: 'https://iiitl.ac.in/index.php/admission-in-b-tech-through-jossa-csab-2022/',
-        label: 'IIIT Lucknow — B.Tech Admissions via JoSAA / CSAB',
-        readOn: '2026-12-13',
-        section: 'admission-tests',
-      },
-      {
-        url: 'https://iiitl.ac.in/index.php/admission-in-m-tech-through-ccmt/',
-        label: 'IIIT Lucknow — M.Tech Admissions via CCMT',
-        readOn: '2026-12-13',
-        section: 'admission-tests',
-      },
-      {
-        url: 'https://iiitl.ac.in/index.php/mbadigital-business/',
-        label: 'IIIT Lucknow — MBA (Digital Business) CUET-PG Registration & Eligibility',
-        readOn: '2026-12-13',
-        section: 'admission-tests',
-      },
-      {
-        url: 'https://iiitl.ac.in/index.php/msc-data-science/',
-        label: 'IIIT Lucknow — M.Sc. (Data Science) Programme Overview',
-        readOn: '2026-12-13',
-      },
-      {
-        url: 'https://iiitl.ac.in/index.php/phd-advertisement-3/',
-        label: 'IIIT Lucknow — PhD Admissions Calendar (January 2027 Cycle)',
-        readOn: '2026-12-13',
-        section: 'admission-planning',
-      },
-    ],
-    lastVerified: '2026-12-13',
-  },
-  {
-    id: 'university-of-lucknow',
-    slug: 'university-of-lucknow',
-    nameEn: 'University of Lucknow',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Uttar Pradesh',
-    city: 'Lucknow',
-    established: 1920,
-    admissionExams: [
-      'University of Lucknow Admission Cell entrance tests & merit screening via LURN/LURNS (verify active cycle brochures and any state/national test linkages on lkouniv.ac.in)',
-    ],
-    applicationPlatform:
-      'University of Lucknow Admission Cell via Lucknow University Registration Number (LURN / LURNS), plus separate International and NRI/NRI-Sponsored online application forms',
-    programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: true,
-    websiteUrl: 'https://www.lkouniv.ac.in/en/page/university-at-a-glance',
-    descriptionEn:
-      'University of Lucknow is a public university in Lucknow, Uttar Pradesh, India, established in 1920.',
-    courses: [],
-    instructionNote: {
-      text: 'Established in 1920 under the U.P. State Universities Act and spanning 219.01 acres across its Old and New campuses in Lucknow, the University of Lucknow operates 13 faculties, 51 teaching departments, 16 institutes/centres, 15 undergraduate programmes, and 67 postgraduate programmes enrolling 16,365 campus students with 478 teaching faculty and 556 associated colleges.',
-      sourceUrl: 'https://www.lkouniv.ac.in/en/page/university-at-a-glance',
-      readOn: '2026-12-13',
-    },
-    organisation: [
-      {
-        name: 'Faculty of Arts, Faculty of Fine Arts & Faculty of Education',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.lkouniv.ac.in/en/page/undergraduate-program',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Faculty of Science',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.lkouniv.ac.in/en/page/undergraduate-program',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Faculty of Commerce & Faculty of Management Studies',
-        specialization: 'business',
-        sourceUrl: 'https://www.lkouniv.ac.in/en/page/postgraduate-program',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Faculty of Law',
-        specialization: 'law',
-        sourceUrl: 'https://www.lkouniv.ac.in/en/page/undergraduate-program',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Faculty of Engineering & Technology',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.lkouniv.ac.in/en/page/postgraduate-program',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Faculty of Agriculture',
-        specialization: 'agriculture-environment',
-        sourceUrl: 'https://www.lkouniv.ac.in/en/page/dean-admissions',
-        readOn: '2026-12-13',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'all',
-        text: 'Domestic applicants register through the University of Lucknow Admission Cell using the Lucknow University Registration Number (LURN / LURNS) across Undergraduate, UG Professional (BBA, BCA, BBA Tourism & Hospitality), Postgraduate (including LLM and LLB), PG Management (MBA and MTTM), M.Ed., Engineering & Pharmacy (B.Tech., B.Pharm., MCA, M.Tech. Part-Time), and Ph.D. programmes.',
-        sourceUrl: 'https://www.lkouniv.ac.in/en/page/dean-admissions',
-        readOn: '2026-12-13',
-      },
-      {
-        audience: 'international',
-        level: 'all',
-        text: 'International and NRI/NRI-Sponsored candidates apply via the dedicated International Student Application Form or NRI/NRI-Sponsored Online Application Form listed under the University of Lucknow Admission Cell, verifying credential equivalency and Indian Student Visa rules before arrival.',
-        sourceUrl: 'https://www.lkouniv.ac.in/en/page/dean-admissions',
-        readOn: '2026-12-13',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.lkouniv.ac.in/en/page/university-at-a-glance',
-        label: 'University of Lucknow — University at a Glance (Established 1920, 13 Faculties, 51 Departments)',
-        readOn: '2026-12-13',
-      },
-      {
-        url: 'https://www.lkouniv.ac.in/en/page/history',
-        label: 'University of Lucknow — Tagore Library & 1920 Founding History',
-        readOn: '2026-12-13',
-      },
-      {
-        url: 'https://www.lkouniv.ac.in/en/page/dean-admissions',
-        label: 'University of Lucknow — Admission Cell (LURN, UG/PG/Engineering/PhD, International & NRI Forms)',
-        readOn: '2026-12-13',
-        section: 'admission-planning',
-      },
-      {
-        url: 'https://www.lkouniv.ac.in/en/page/undergraduate-program',
-        label: 'University of Lucknow — Undergraduate Programmes',
-        readOn: '2026-12-13',
-      },
-      {
-        url: 'https://www.lkouniv.ac.in/en/page/postgraduate-program',
-        label: 'University of Lucknow — Postgraduate Programmes',
-        readOn: '2026-12-13',
-      },
-    ],
-    lastVerified: '2026-12-13',
+    contentUpdated: '2026-12-19',
   },
 ];

@@ -67,7 +67,7 @@ export const WAVE36B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.syracuse.edu/about/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Tracing its history back to 1870, Syracuse University is an R1 research institution with 13 schools and colleges, more than 200 customizable majors and minors, online degrees and certificates, more than 40 research centers and institutes, and five study abroad centers with international programs in 60 countries.',
       sourceUrl: 'https://www.syracuse.edu/about/',
       readOn: '2026-12-16',
@@ -188,7 +188,7 @@ export const WAVE36B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.esf.edu/about/index.php',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Anchored in Syracuse, New York (1 Forestry Drive) across 25,000 acres of campus properties statewide, SUNY College of Environmental Science and Forestry (SUNY ESF) enrols 2,137 students (1,733 undergraduate and 404 graduate) across 26 undergraduate programs and 42 graduate programs dedicated to the environment and sustainability.',
       sourceUrl: 'https://www.esf.edu/about/fastfacts.php',
       readOn: '2026-12-16',
@@ -268,7 +268,7 @@ export const WAVE36B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.sunyocc.edu/about-college',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located on a 280-acre campus in Syracuse, New York, Onondaga Community College (SUNY OCC) is a two-year State University of New York community college locally sponsored by Onondaga County, partnering with Barnes & Noble College on the flat-rate Box of Books textbook program.',
       sourceUrl: 'https://www.sunyocc.edu/about-college',
       readOn: '2026-12-16',
@@ -340,7 +340,7 @@ export const WAVE36B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.utep.edu/about/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Designated as a Carnegie R1 public research university in El Paso, Texas, The University of Texas at El Paso (UTEP) enrols 26,297 students (Fall 2025) across eight colleges and schools offering 169 traditional and online degree programs (75 bachelor’s, 68 master’s, and 26 doctoral) with USD 162 million in annual research expenditures.',
       sourceUrl: 'https://www.utep.edu/initiatives/at-a-glance/',
       readOn: '2026-12-16',
@@ -433,7 +433,7 @@ export const WAVE36B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://ttuhscep.edu/about/index.aspx',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located at 130 Rick Francis St. in central El Paso, Texas and accredited by SACSCOC to award baccalaureate, master’s, and doctoral degrees, Texas Tech University Health Sciences Center El Paso educates 1,151 students and medical residents with 333 faculty across four health sciences schools: Foster School of Medicine, Francis Graduate School of Biomedical Sciences, Hunt School of Dental Medicine, and Hunt School of Nursing.',
       sourceUrl: 'https://ttuhscep.edu/academics/index.aspx',
       readOn: '2026-12-16',
@@ -514,7 +514,7 @@ export const WAVE36B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.epcc.edu/About',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Operating five campuses across El Paso, Texas, El Paso Community College (EPCC) has grown from an initial enrollment of 901 students to an average of 29,000 students each semester and more than 80,000 graduates.',
       sourceUrl: 'https://www.epcc.edu/About/history',
       readOn: '2026-12-16',
@@ -574,7 +574,7 @@ export const WAVE36B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.uni-stuttgart.de/en/university/profile/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Organised into ten faculties encompassing around 150 cohesive institutes in Stuttgart, the University of Stuttgart enrols nearly 26,000 students across engineering, natural sciences, mathematics, computing, humanities, management, economics, and social sciences.',
       sourceUrl: 'https://www.uni-stuttgart.de/en/university/faculties-institutes/',
       readOn: '2026-12-16',
@@ -728,7 +728,7 @@ export const WAVE36B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.hft-stuttgart.com/hft/about-us/our-mission',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located in central Stuttgart as a practice-oriented University of Applied Sciences (HAW) in Baden-Württemberg, Stuttgart University of Applied Sciences (HFT Stuttgart) enrols 4,000 students with 125 professors, 390 lecturers, about 100 researchers, and 75 partner universities worldwide across 36 Bachelor’s and Master’s degree programs.',
       sourceUrl: 'https://www.hft-stuttgart.com/hft/about-us/our-mission',
       readOn: '2026-12-16',
@@ -792,7 +792,7 @@ export const WAVE36B_CITY_HUBS_BATCH: College[] = [
     programLevels: ['bachelors', 'masters', 'phd'],
     websiteUrl: 'https://ewww.kumamoto-u.ac.jp/en/prospective/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located at 2-39-1 Kurokami, Chuo-ku, Kumamoto, Japan, Kumamoto University enrols 10,000 students at the undergraduate and graduate levels, including approximately 470 international students from 47 countries.',
       sourceUrl: 'https://ewww.kumamoto-u.ac.jp/en/prospective/',
       readOn: '2026-12-16',
@@ -884,7 +884,7 @@ export const WAVE36B_CITY_HUBS_BATCH: College[] = [
     programLevels: ['bachelors', 'masters', 'phd'],
     websiteUrl: 'https://www.pu-kumamoto.ac.jp/english/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located at 3-1-100 Tsukide, Higashi-ku, Kumamoto, Japan, the Prefectural University of Kumamoto (PUK) integrates the humanities, natural sciences, and social sciences across three undergraduate faculties—Letters (90 students), Environmental and Symbiotic Sciences (110 students), and Administrative Studies (280 students)—alongside a Center for General Education.',
       sourceUrl: 'https://www.pu-kumamoto.ac.jp/english/undergraduate/',
       readOn: '2026-12-16',
@@ -946,7 +946,7 @@ export const WAVE36B_CITY_HUBS_BATCH: College[] = [
     programLevels: ['bachelors', 'masters', 'phd'],
     websiteUrl: 'https://www.sojo-u.ac.jp/en/about/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Sojo University delivers professional education across nine departments in five undergraduate faculties: Pharmaceutical Sciences, Biotechnology and Life Sciences, Engineering, Computer and Information Sciences, and Art.',
       sourceUrl: 'https://www.sojo-u.ac.jp/en/about/',
       readOn: '2026-12-16',
@@ -1004,454 +1004,6 @@ export const WAVE36B_CITY_HUBS_BATCH: College[] = [
       { label: 'Sojo University — Faculty and Graduate School Directory', url: 'https://www.sojo-u.ac.jp/en/faculty/' },
       { label: 'Sojo University — Graduate Admissions, Intake Capacities & International Contact', url: 'https://www.sojo-u.ac.jp/en/admission/' },
       { label: 'Sojo University — For International Students (Sojo International Center)', url: 'https://www.sojo-u.ac.jp/en/international/' },
-    ],
-  }),
-
-  // ───────────── India — Salem, Tamil Nadu ───────────────────────────────────
-  makeCollege({
-    id: 'periyar-university-salem',
-    slug: 'periyar-university-salem',
-    nameEn: 'Periyar University',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Tamil Nadu',
-    city: 'Salem',
-    admissionExams: [],
-    applicationPlatform: 'Periyar University Admissions & Prospectus Portal (periyaruniversity.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.periyaruniversity.ac.in/dept',
-    courses: [],
-    instructionNote: {
-      text: 'Periyar University’s University Departments offer B.Voc. programmes (Food Science & Nutrition; Textiles & Apparel Design), part-time B.Ed., five-year integrated PG degrees (M.Sc. Environmental Science; M.A. Journalism & Mass Communication), M.A., M.Sc., M.Com., M.B.A., M.C.A., M.Ed., M.Tech. Energy Technology, M.Phil., Ph.D., D.Litt., and D.Sc. programmes.',
-      sourceUrl: 'https://www.periyaruniversity.ac.in/Programmes_offered.php',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'School of Biosciences, School of Life Sciences & School of Physical Sciences',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.periyaruniversity.ac.in/dept',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'School of Mathematics (Mathematics, Statistics, Computer Science & Library and Information Science)',
-        specialization: 'mathematics',
-        sourceUrl: 'https://www.periyaruniversity.ac.in/dept',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'School of Business Studies (Commerce, Economics & Management Studies)',
-        specialization: 'business',
-        sourceUrl: 'https://www.periyaruniversity.ac.in/dept',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'School of Languages (English & Tamil)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.periyaruniversity.ac.in/dept',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'School of Social Sciences (Sociology, Psychology, Journalism & Mass Communication, and History)',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://www.periyaruniversity.ac.in/dept',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'School of Professional Studies (Education, Food Science & Nutrition, and Textiles & Apparel Design)',
-        specialization: 'education',
-        sourceUrl: 'https://www.periyaruniversity.ac.in/dept',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'School of Energy & Environmental Sciences (Energy Science & Technology and Environmental Science)',
-        specialization: 'agriculture-environment',
-        sourceUrl: 'https://www.periyaruniversity.ac.in/dept',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'all',
-        text: 'Candidates applying to University Departments (UG/PG) or the Periyar University Centre for Post Graduate and Research Studies, Dharmapuri follow the annual Admission Process and Guidelines / Prospectus and fee refund policy published on periyaruniversity.ac.in.',
-        sourceUrl: 'https://www.periyaruniversity.ac.in/Prospectus.php',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'Periyar University — Nine Schools & Departments (NAAC A++ State Public University)', url: 'https://www.periyaruniversity.ac.in/dept', section: 'admission-planning' },
-      { label: 'Periyar University — Programmes Offered by University Departments', url: 'https://www.periyaruniversity.ac.in/Programmes_offered.php' },
-      { label: 'Periyar University — Admission Process & Prospectus Portal', url: 'https://www.periyaruniversity.ac.in/Prospectus.php' },
-    ],
-  }),
-
-  makeCollege({
-    id: 'gce-salem',
-    slug: 'gce-salem',
-    nameEn: 'Government College of Engineering, Salem',
-    category: 'institute-of-technology',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Tamil Nadu',
-    city: 'Salem',
-    established: 1966,
-    admissionExams: [],
-    applicationPlatform: 'Directorate of Technical Education (DoTE), Tamil Nadu & GCE Salem Portal (gcesalem.edu.in)',
-    programLevels: ['bachelors', 'masters'],
-    englishTaught: true,
-    websiteUrl: 'https://gcesalem.edu.in/courses-offered',
-    courses: [],
-    instructionNote: {
-      text: 'Located on NH-47 Salem–Bangalore Highway, Salem 636011, Tamil Nadu, Government College of Engineering, Salem (initial B.E. programmes launched in 1966) offers seven AICTE-approved 4-year B.E. programmes and six AICTE-approved 2-year M.E. programmes.',
-      sourceUrl: 'https://gcesalem.edu.in/courses-offered',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Departments of Civil, Mechanical, Electrical & Electronics, Electronics & Communication, and Metallurgical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://gcesalem.edu.in/courses-offered',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of Computer Science and Engineering (B.E. CSE & B.E. CSE AI and ML)',
-        specialization: 'computing',
-        sourceUrl: 'https://gcesalem.edu.in/courses-offered',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Science & Humanities (Mathematics, Physics, Chemistry & English)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://gcesalem.edu.in/principal-legacy',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Four-year AICTE-approved B.E. intakes span Civil (120 seats), Mechanical (120), EEE (60), Metallurgical (60), ECE (60), CSE (60), and CSE AI & ML (60, launched 2025) — confirm current DoTE counselling rules and fee circulars directly on gcesalem.edu.in.',
-        sourceUrl: 'https://gcesalem.edu.in/courses-offered',
-        readOn: '2026-12-16',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Two-year AICTE-approved M.E. programmes admit 18 students per specialization across Structural Engineering, CAD, Thermal Engineering, PED, Welding Technology, and Communication Systems.',
-        sourceUrl: 'https://gcesalem.edu.in/courses-offered',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'GCE Salem — Courses Offered (7 B.E. & 6 M.E. Programmes, Intakes & AICTE Approval)', url: 'https://gcesalem.edu.in/courses-offered', section: 'admission-planning' },
-      { label: 'GCE Salem — Principal’s Legacy (1966 Succession & Academic Menu)', url: 'https://gcesalem.edu.in/principal-legacy' },
-    ],
-  }),
-
-  makeCollege({
-    id: 'sona-college-of-technology',
-    slug: 'sona-college-of-technology',
-    nameEn: 'Sona College of Technology',
-    category: 'institute-of-technology',
-    control: 'private',
-    region: 'india',
-    country: 'india',
-    state: 'Tamil Nadu',
-    city: 'Salem',
-    established: 1997,
-    admissionExams: [],
-    applicationPlatform: 'Sona Admissions & Anna University / DoTE Chennai Confirmation (sonatech.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.sonatech.ac.in/about/vision-mission',
-    courses: [],
-    instructionNote: {
-      text: 'Operating since 1997 on Junction Main Road, Salem 636 005, Tamil Nadu, Sona College of Technology is an autonomous institution accredited with NAAC A++ grade serving 5,000+ students with 500+ faculty members and 30+ research and development centres across undergraduate and postgraduate engineering, computer applications, management studies, and doctoral research programmes.',
-      sourceUrl: 'https://www.sonatech.ac.in/about/vision-mission',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Engineering Departments (Mechanical, Mechatronics, EEE, ECE, Biomedical, Civil, Fashion Technology & Safety/VLSI)',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.sonatech.ac.in/admission/engineering-courses',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Computing Departments (CSE, IT, AI & Data Science, CSE AI & ML, Cyber Security, CS & Design, CSBS & MCA)',
-        specialization: 'computing',
-        sourceUrl: 'https://www.sonatech.ac.in/admission/engineering-courses',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of Master of Business Administration (MBA)',
-        specialization: 'business',
-        sourceUrl: 'https://www.sonatech.ac.in/departments',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Mathematics, Science & English Departments',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.sonatech.ac.in/departments',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Four-year B.E./B.Tech. regular and three-year lateral entry seats span 18 branches (including CSE 180 regular seats, Mechanical 150, ECE 150, EEE 120, IT 120, and AI & Data Science 120) alongside postgraduate M.E./M.Tech., MBA (180), and MCA (90) intakes; institutional selections are provisional subject to confirmation from Anna University and DoTE, Chennai.',
-        sourceUrl: 'https://www.sonatech.ac.in/admission/introduction',
-        readOn: '2026-12-16',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Admission to Ph.D. and M.S. (By Research) programmes across 10 recognised institutional research departments is conducted twice a year (January and July sessions) by the Centre for Research, Anna University, Chennai.',
-        sourceUrl: 'https://www.sonatech.ac.in/academics/research-programmes',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'Sona College of Technology — Vision & Mission (1997 Founding & 5,000+ Students)', url: 'https://www.sonatech.ac.in/about/vision-mission', section: 'admission-planning' },
-      { label: 'Sona College of Technology — Courses Offered (18 UG & 10 PG Programmes)', url: 'https://www.sonatech.ac.in/admission/engineering-courses' },
-      { label: 'Sona College of Technology — Admission Criteria & Seat Matrix (2026–2027)', url: 'https://www.sonatech.ac.in/admission/introduction' },
-      { label: 'Sona College of Technology — Departments Directory', url: 'https://www.sonatech.ac.in/departments' },
-      { label: 'Sona College of Technology — Doctoral Research Programmes (Anna University CFR)', url: 'https://www.sonatech.ac.in/academics/research-programmes' },
-    ],
-  }),
-
-  // ───────────── India — Durgapur, West Bengal ───────────────────────────────
-  makeCollege({
-    id: 'nit-durgapur',
-    slug: 'nit-durgapur',
-    nameEn: 'National Institute of Technology Durgapur',
-    category: 'institute-of-technology',
-    control: 'public',
-    system: 'nit',
-    region: 'india',
-    country: 'india',
-    state: 'West Bengal',
-    city: 'Durgapur',
-    established: 1960,
-    admissionExams: [],
-    applicationPlatform: 'NIT Durgapur Admissions Portal & Centralised National Counselling (nitdgp.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://nitdgp.ac.in/p/about-us-3',
-    courses: [],
-    instructionNote: {
-      text: 'Established in 1960 by an Act of Parliament (formerly Regional Engineering College, Durgapur) on a 187-acre fully residential and co-educational campus in Durgapur, West Bengal, National Institute of Technology Durgapur is a Government of India technological university awarding B.Tech., M.C.A., M.Sc., M.B.A., M.Tech., and Ph.D. degrees with an annual undergraduate intake exceeding 1,000 students.',
-      sourceUrl: 'https://nitdgp.ac.in/p/about-us-3',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Engineering Departments (Biotechnology, Chemical, Civil, Electrical, Electronics & Communication, Mechanical, and Metallurgical & Materials Engineering)',
-        specialization: 'engineering',
-        sourceUrl: 'https://nitdgp.ac.in/p/departments-1',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of Computer Science & Engineering',
-        specialization: 'computing',
-        sourceUrl: 'https://nitdgp.ac.in/p/departments-1',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Departments of Chemistry, Physics & Earth and Environmental Studies',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://nitdgp.ac.in/p/departments-1',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of Mathematics',
-        specialization: 'mathematics',
-        sourceUrl: 'https://nitdgp.ac.in/p/departments-1',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of Management Studies',
-        specialization: 'business',
-        sourceUrl: 'https://nitdgp.ac.in/p/departments-1',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of Humanities and Social Sciences',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://nitdgp.ac.in/p/departments-1',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Undergraduate admission notices and reporting schedules are published annually under the Admission 2026 portal on nitdgp.ac.in; verify active national entrance exam and centralised counselling circulars directly before applying.',
-        sourceUrl: 'https://nitdgp.ac.in/p/admission-2026',
-        readOn: '2026-12-16',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Postgraduate and doctoral admissions cover M.Tech. (including sponsored and self-sponsored tracks), M.Sc. (including DBT-sponsored M.Sc. Life Sciences), two-year M.B.A., M.S.W., and Odd/Even Semester Ph.D. cycles (including Visvesvaraya PhD Scheme Phase-II and TCS Research Scholar tracks) with admission tests and viva voce schedules announced on nitdgp.ac.in.',
-        sourceUrl: 'https://nitdgp.ac.in/p/admission-2026',
-        readOn: '2026-12-16',
-      },
-      {
-        audience: 'international',
-        level: 'all',
-        text: 'Beyond standard domestic intake, designated seats are reserved for foreign students nominated through the Ministry of External Affairs and the Indian Council for Cultural Relations (ICCR), Government of India; verify active international channels on nitdgp.ac.in.',
-        sourceUrl: 'https://nitdgp.ac.in/p/about-us-3',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'NIT Durgapur — About Us (1960 Establishment, 187-Acre Campus & Degrees)', url: 'https://nitdgp.ac.in/p/about-us-3', section: 'admission-planning' },
-      { label: 'NIT Durgapur — 14 Academic Departments Directory', url: 'https://nitdgp.ac.in/p/departments-1' },
-      { label: 'NIT Durgapur — Admission 2026 Notices (UG, M.Tech., M.Sc., MBA, MSW & Ph.D.)', url: 'https://nitdgp.ac.in/p/admission-2026' },
-    ],
-  }),
-
-  makeCollege({
-    id: 'durgapur-government-college',
-    slug: 'durgapur-government-college',
-    nameEn: 'Durgapur Government College',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'West Bengal',
-    city: 'Durgapur',
-    established: 1969,
-    admissionExams: [],
-    applicationPlatform: 'Durgapur Government College Admission Portal (durgapurgovtcollege.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://durgapurgovtcollege.ac.in/tuhin/',
-    courses: [],
-    instructionNote: {
-      text: 'Established in 1969 on a 25-acre campus in Durgapur, Durgapur Government College is the sole government college in Paschim Bardhaman district, affiliated with Kazi Nazrul University, Asansol (UGC 2(f)/12(B); NAAC A grade CGPA 3.02 in 2017), offering 27 undergraduate programmes across arts, science, and commerce, three postgraduate programmes, and Ph.D. programmes in Chemistry, Geology, and Conservation Biology.',
-      sourceUrl: 'https://durgapurgovtcollege.ac.in/tuhin/',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Science Departments (Botany, Chemistry, Geology, Mathematics, Physics & Zoology)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://durgapurgovtcollege.ac.in/about-the-dbt-scheme/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Arts & Humanities Departments',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://durgapurgovtcollege.ac.in/department/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Commerce Departments',
-        specialization: 'business',
-        sourceUrl: 'https://durgapurgovtcollege.ac.in/department/',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Undergraduate admissions and published fee schedules run through the De-Centralized Admission Portal 2026–2027 on durgapurgovtcollege.ac.in (Jawaharlal Nehru Avenue, Durgapur, West Bengal 713214) under West Bengal Department of Higher Education and Kazi Nazrul University norms.',
-        sourceUrl: 'https://durgapurgovtcollege.ac.in/admission/',
-        readOn: '2026-12-16',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Postgraduate programmes in Chemistry, Applied Geology, and Conservation Biology—as well as Ph.D. programmes in Chemistry, Geology, and Conservation Biology (offered since 2021)—operate under Kazi Nazrul University, Asansol affiliation.',
-        sourceUrl: 'https://durgapurgovtcollege.ac.in/tuhin/',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'Durgapur Government College — Our College (1969, 27 UG, 3 PG, Ph.D., NAAC A & KNU)', url: 'https://durgapurgovtcollege.ac.in/tuhin/', section: 'admission-planning' },
-      { label: 'Durgapur Government College — Admission 2026–2027 Portal', url: 'https://durgapurgovtcollege.ac.in/admission/' },
-      { label: 'Durgapur Government College — Academic Departments Overview', url: 'https://durgapurgovtcollege.ac.in/department/' },
-      { label: 'Durgapur Government College — DBT Star College Scheme (Six Science Departments)', url: 'https://durgapurgovtcollege.ac.in/about-the-dbt-scheme/' },
-    ],
-  }),
-
-  makeCollege({
-    id: 'dr-bc-roy-engineering-college-durgapur',
-    slug: 'dr-bc-roy-engineering-college-durgapur',
-    nameEn: 'Dr. B. C. Roy Engineering College, Durgapur',
-    category: 'institute-of-technology',
-    control: 'private',
-    region: 'india',
-    country: 'india',
-    state: 'West Bengal',
-    city: 'Durgapur',
-    established: 2000,
-    admissionExams: [],
-    applicationPlatform: 'WBJEEB / MAKAUT State Counselling & Autonomous Institute Admissions (bcrec.ac.in)',
-    programLevels: ['bachelors', 'masters'],
-    englishTaught: true,
-    websiteUrl: 'https://bcrec.ac.in/overview',
-    courses: [],
-    instructionNote: {
-      text: 'Established in August 2000 on a 17-acre campus in Durgapur, West Bengal, Dr. B. C. Roy Engineering College (BCREC) is affiliated with MAKAUT with AICTE approval and NBA accreditation, offering 10 B.Tech. programmes, four M.Tech. programmes, and two postgraduate programmes in Management and Computer Applications with a 1:15 teacher-to-student ratio.',
-      sourceUrl: 'https://bcrec.ac.in/overview',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Engineering Departments (Civil, Electrical, Electronics & Communication, and Mechanical Engineering)',
-        specialization: 'engineering',
-        sourceUrl: 'https://bcrec.ac.in/under-graduate-new-syllabus',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Computing Departments (CSE, CSE AI & ML, CSE Data Science, CSE Cyber Security, Computer Science & Design & IT)',
-        specialization: 'computing',
-        sourceUrl: 'https://bcrec.ac.in/under-graduate-new-syllabus',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Faculty of Management Studies (MBA & MBA Hospital Management)',
-        specialization: 'business',
-        sourceUrl: 'https://bcrec.ac.in/department-fms',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of Basic Science and Humanities',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://bcrec.ac.in/depertment-details/b-tech-basic-science-and-humanities',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Autonomous four-year B.Tech. streams include NBA-accredited Computer Science & Engineering (240 annual UG intake alongside 18 M.Tech. CSE seats); confirm active West Bengal counselling schedules and current seat matrices directly on bcrec.ac.in.',
-        sourceUrl: 'https://bcrec.ac.in/depertment-details/b-tech-computer-science-and-engineering',
-        readOn: '2026-12-16',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'The AICTE-approved, NAAC-accredited, MAKAUT-affiliated Faculty of Management Studies offers a two-year dual-specialization MBA (current intake 90 seats) and MBA in Hospital Management — confirm current admission criteria and fee notices on bcrec.ac.in.',
-        sourceUrl: 'https://bcrec.ac.in/department-fms',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'BCREC Durgapur — Overview (2000 Founding, 17-Acre Campus, AICTE/NBA & MAKAUT)', url: 'https://bcrec.ac.in/overview', section: 'admission-planning' },
-      { label: 'BCREC Durgapur — Undergraduate Autonomous Syllabus (10 B.Tech. Streams)', url: 'https://bcrec.ac.in/under-graduate-new-syllabus' },
-      { label: 'BCREC Durgapur — Department of CSE (240 B.Tech. / 18 M.Tech., NBA)', url: 'https://bcrec.ac.in/depertment-details/b-tech-computer-science-and-engineering' },
-      { label: 'BCREC Durgapur — Faculty of Management Studies (MBA 90 Seats & MBA Hospital Management)', url: 'https://bcrec.ac.in/department-fms' },
-      { label: 'BCREC Durgapur — Department of Basic Science and Humanities', url: 'https://bcrec.ac.in/depertment-details/b-tech-basic-science-and-humanities' },
     ],
   }),
 ];

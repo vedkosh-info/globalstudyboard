@@ -816,7 +816,6 @@ export const RUSSIA_BATCH: College[] = [
     ],
     applicationPlatform: 'National Testing Center (app.testcenter.kz) / Direct via KazNMU',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: false,
     websiteUrl: 'https://kaznmu.edu.kz/en/home-page-2/',
     descriptionEn: 'Asfendiyarov Kazakh National Medical University is a specialist school in Almaty, Kazakhstan, established in 1930.',
     courses: [],
@@ -862,6 +861,7 @@ export const RUSSIA_BATCH: College[] = [
       { url: 'https://kaznmu.edu.kz/en/doctoral-studies-phd/', label: 'PhD admissions (IELTS, TOEFL iBT/ITP, TOEIC, Duolingo, KAZTEST)', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'almaty-management-university',
@@ -878,7 +878,6 @@ export const RUSSIA_BATCH: College[] = [
     ],
     applicationPlatform: 'Direct via AlmaU Admissions Committee (Platonus)',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: false,
     websiteUrl: 'https://almau.edu.kz/en/',
     descriptionEn: 'Almaty Management University is a private research university in Almaty, Kazakhstan, established in 1989.',
     courses: [],
@@ -926,6 +925,7 @@ export const RUSSIA_BATCH: College[] = [
       { url: 'https://almau.edu.kz/en/master-s-degree/', label: 'Master’s degree programmes at AlmaU', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'astana-medical-university',
@@ -944,7 +944,6 @@ export const RUSSIA_BATCH: College[] = [
     ],
     applicationPlatform: 'Direct via Astana Medical University',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: false,
     websiteUrl: 'https://amu.edu.kz/en/',
     descriptionEn: 'Astana Medical University is a specialist school in Astana, Kazakhstan, established in 1964.',
     courses: [],
@@ -977,6 +976,7 @@ export const RUSSIA_BATCH: College[] = [
       { url: 'https://amu.edu.kz/en/about-university/Accreditation/', label: 'Institutional and specialized quality assurance accreditation', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'semey-medical-university',
@@ -994,10 +994,15 @@ export const RUSSIA_BATCH: College[] = [
     ],
     applicationPlatform: 'Direct via Semey Medical University Admission Committee',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: false,
+    englishTaught: true,
     websiteUrl: 'https://smu.edu.kz/en/',
     descriptionEn: 'Semey Medical University is a specialist school in Semey, Kazakhstan, established in 1953.',
     courses: [],
+    instructionNote: {
+      text: 'Foreign citizens are admitted to study in English medium at Semey Medical University, competitively, after an entrance interview.',
+      sourceUrl: 'https://smu.edu.kz/en/education-level/bachelor-s-degree-for-international-students/',
+      readOn: '2026-12-19',
+    },
     organisation: [
       { name: 'Medicine', specialization: 'medicine-health', sourceUrl: 'https://smu.edu.kz/en/about-us/' },
       { name: 'Public Health', specialization: 'medicine-health', sourceUrl: 'https://smu.edu.kz/en/about-us/' },
@@ -1036,6 +1041,7 @@ export const RUSSIA_BATCH: College[] = [
       { url: 'https://smu.edu.kz/en/education-level/master-s-degree/', label: 'Master’s degree tracks (scientific-pedagogical and profile) and Admission Committee', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'sdu-university',
@@ -1366,7 +1372,6 @@ export const RUSSIA_BATCH: College[] = [
     ],
     applicationPlatform: 'Direct via TUIT Admission Portal (admission.tuit.uz)',
     programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: false,
     websiteUrl: 'https://tuit.uz/en',
     descriptionEn: 'Tashkent University of Information Technologies is an institute of technology in Tashkent, Uzbekistan, established in 1955.',
     courses: [],
@@ -1400,6 +1405,7 @@ export const RUSSIA_BATCH: College[] = [
       { url: 'https://tuit.uz/en/study-in-uzbekistan', label: 'Study in Uzbekistan overview for international students', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'samarkand-state-medical-university',
@@ -1417,7 +1423,6 @@ export const RUSSIA_BATCH: College[] = [
     ],
     applicationPlatform: 'Direct via Samarkand State Medical University',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: false,
     websiteUrl: 'https://www.sammu.uz/en',
     descriptionEn: 'Samarkand State Medical University is a specialist school in Samarkand, Uzbekistan, established in 1930.',
     courses: [],
@@ -1450,6 +1455,7 @@ export const RUSSIA_BATCH: College[] = [
       { url: 'https://www.sammu.uz/en/pages/about_postgraduate_faculty', label: 'Faculty of Postgraduate Education', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'bukhara-state-medical-institute',
@@ -1467,7 +1473,6 @@ export const RUSSIA_BATCH: College[] = [
     ],
     applicationPlatform: 'Direct via Bukhara State Medical Institute',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: false,
     websiteUrl: 'https://bsmi.uz/en/custom-home/',
     descriptionEn: 'Bukhara State Medical Institute is a specialist school in Bukhara, Uzbekistan, established in 1990.',
     courses: [],
@@ -1497,6 +1502,7 @@ export const RUSSIA_BATCH: College[] = [
       { url: 'https://bsmi.uz/en/faculty-of-international-medicine/', label: 'Faculty of International Medicine in Bukhara', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
+    contentUpdated: '2026-12-19',
   },
 
   // ─────────────────────────── Kyrgyzstan (3) ───────────────────────────

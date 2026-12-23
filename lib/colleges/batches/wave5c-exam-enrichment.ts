@@ -613,7 +613,10 @@ export function applyWave5CExamEnrichments(college: College): College {
     }
   }
 
-  const needsContentUpdated = Boolean(college.lastVerified && college.lastVerified < '2026-12-04');
+  // Never move a later partial-edit date backwards.
+  const needsContentUpdated = Boolean(
+    college.lastVerified && college.lastVerified < '2026-12-04' && !(college.contentUpdated && college.contentUpdated > '2026-12-04'),
+  );
   return {
     ...college,
     admissionExams: currentExams,

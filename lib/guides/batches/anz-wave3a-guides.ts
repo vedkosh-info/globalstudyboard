@@ -289,14 +289,14 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Domestic online applications across Bay of Plenty campuses',
         audience: 'domestic',
         bodyEn:
-          'New Zealand citizens and residents select their qualification and campus on `toiohomai.ac.nz/how-apply-toi-ohomai` and upload verified birth/passport documentation plus NCEA transcripts (and clinical referee/safety disclosures for Nursing and Teaching).',
+          'New Zealand citizens and residents select their qualification and campus on toiohomai.ac.nz/how-apply-toi-ohomai and upload verified birth/passport documentation plus NCEA transcripts (and clinical referee/safety disclosures for Nursing and Teaching).',
         sourceUrls: ['https://www.toiohomai.ac.nz/how-apply-toi-ohomai'],
       },
       {
         headingEn: 'International Centres at Rotorua & Tauranga and NZ visas',
         audience: 'international',
         bodyEn:
-          'International students study at the **Rotorua (Mokoia)** or **Tauranga (Windermere)** campuses, applying directly online or via an authorised agent (`toiohomai.ac.nz/study/studying-new-zealand`) with verified transcripts and NZQA-accepted English proficiency to obtain an Offer of Place for their Immigration New Zealand Fee Paying Student Visa. Confirm current intake dates and INZ rules before acting.',
+          'International students study at the **Rotorua (Mokoia)** or **Tauranga (Windermere)** campuses, applying directly online or via an authorised agent (toiohomai.ac.nz/study/studying-new-zealand) with verified transcripts and NZQA-accepted English proficiency to obtain an Offer of Place for their Immigration New Zealand Fee Paying Student Visa. Confirm current intake dates and INZ rules before acting.',
         sourceUrls: ['https://www.toiohomai.ac.nz/study/studying-new-zealand'],
       },
     ],
@@ -354,14 +354,14 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Domestic online enrolment by trimester or monthly roll-on',
         audience: 'domestic',
         bodyEn:
-          'Domestic learners in New Zealand check course prerequisites (including NCEA University Entrance or adult 20+ entry for Level 7 degrees and practicum checks for Teaching/Social Work) and enrol online via `openpolytechnic.ac.nz/study-with-us/how-to-apply/how-to-apply/`.',
+          'Domestic learners in New Zealand check course prerequisites (including NCEA University Entrance or adult 20+ entry for Level 7 degrees and practicum checks for Teaching/Social Work) and enrol online via openpolytechnic.ac.nz/study-with-us/how-to-apply/how-to-apply/.',
         sourceUrls: ['https://www.openpolytechnic.ac.nz/study-with-us/how-to-apply/how-to-apply/'],
       },
       {
         headingEn: 'International learners & studying online from overseas (no NZ visa)',
         audience: 'international',
         bodyEn:
-          'Because Open Polytechnic is a distance-learning provider (not an on-campus classroom sponsor for full-time onshore Student Visas), it publishes specific rules on `international-and-studying-from-overseas` distinguishing international visa holders already lawfully in New Zealand from offshore learners studying eligible online qualifications **from overseas**.\n\nNon-native English speakers provide accepted IELTS, TOEFL, PTE Academic, Cambridge English, or OET scores (`english-language-requirements`). Check course availability for offshore vs onshore residents before applying.',
+          'Because Open Polytechnic is a distance-learning provider (not an on-campus classroom sponsor for full-time onshore Student Visas), it publishes specific rules on international-and-studying-from-overseas distinguishing international visa holders already lawfully in New Zealand from offshore learners studying eligible online qualifications **from overseas**.\n\nNon-native English speakers provide accepted IELTS, TOEFL, PTE Academic, Cambridge English, or OET scores (english-language-requirements). Check course availability for offshore vs onshore residents before applying.',
         sourceUrls: [
           'https://www.openpolytechnic.ac.nz/study-with-us/how-to-apply/international-and-studying-from-overseas/',
           'https://www.openpolytechnic.ac.nz/study-with-us/how-to-apply/english-language-requirements/',
@@ -372,7 +372,7 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
       {
         questionEn: 'Does Open Polytechnic sponsor onshore New Zealand Student Visas?',
         answerEn:
-          'Because Open Polytechnic delivers online distance learning rather than full-time on-campus attendance, overseas learners must review the specific onshore-visa vs studying-from-overseas eligibility rules on `openpolytechnic.ac.nz` before applying.',
+          'Because Open Polytechnic delivers online distance learning rather than full-time on-campus attendance, overseas learners must review the specific onshore-visa vs studying-from-overseas eligibility rules on openpolytechnic.ac.nz before applying.',
         sourceUrls: ['https://www.openpolytechnic.ac.nz/study-with-us/how-to-apply/international-and-studying-from-overseas/'],
       },
       {

@@ -16,7 +16,7 @@ import { toolHref } from '@/lib/tools';
 const BASE = 'https://www.globalstudyboard.com';
 const TITLE = 'Global University Admissions & Exam Calendar by Destination';
 const DESCRIPTION =
-  'Month-by-month university application, entrance exam, scholarship and student-visa calendars across all nine study destinations — for domestic and international students.';
+  'Month-by-month university application, entrance exam, scholarship and student-visa calendars across all eight study destinations — for domestic and international students.';
 
 export const metadata: Metadata = pageMetadata({
   title: TITLE,

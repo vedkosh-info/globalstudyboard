@@ -14,22 +14,23 @@ silently. These rules outrank convenience, speed, or design preferences.
 
 ---
 
+**Indian colleges live on bharatgrad.com, not here (BINDING, owner directive December 2026).** GSB covers eight destinations: the USA, the UK & Ireland, Canada, Europe, Australia & New Zealand, the Middle East, Russia & CIS, and East & Southeast Asia. It carries no pages about colleges, exams, counselling or places in India. BharatGrad (own repo, own site) covers them, and the only link is "Colleges in India: BharatGrad" in the footer. Never add Indian college content back here. Old addresses are permanent redirects built from `lib/bharatgrad-moved.json` in `next.config.js`: never reuse one of those slugs. Guides for Indian students going ABROAD stay on GSB. Government-recruitment guides and exams have `region: null`: they stay at their addresses but in no menu, list or destination until bharatapply.com is open to search engines. `DEFAULT_REGION` is `usa`. Any older rule in this file that names India as a destination is out of date.
+
 ## 1. Purpose & Scope (what GlobalStudyBoard IS)
 GlobalStudyBoard is an **educational guidance resource** for students choosing
 universities, entrance exams, scholarships, and study destinations worldwide.
 
 **It is a GLOBAL resource, not a regional one (BINDING, owner directive September
-2026).** Its audience is students **worldwide**, across all nine destinations we
-cover — India, USA, UK & Ireland, Canada, Europe, Australia & New Zealand, the
-Middle East, Russia & CIS, and East & Southeast Asia. India is one destination
-among them (and, today, the default view a visitor gets before choosing — see
-§16.3), never the site's subject. The **site's own voice is global**: never write
+2026).** Its audience is students **worldwide**, across all eight destinations we
+cover — USA, UK & Ireland, Canada, Europe, Australia & New Zealand, the
+Middle East, Russia & CIS, and East & Southeast Asia. Colleges in
+India are covered by bharatgrad.com, not here. The **site's own voice is global**: never write
 site-level copy, metadata, `/about` or home framing that
 positions GlobalStudyBoard as "for Indian students". Destination- and
 audience-specific *content* is written for its own reader — that is what the §16
 personalisation axes exist for — but shared UI, shared copy and new features treat
-the nine destinations as peers and are checked on an abroad destination as well as
-on India before they are called done.
+the eight destinations as peers and are checked on more than one
+destination before they are called done.
 
 The site is **English only** — a single-language resource with NO multilingual or
 locale-specific architecture (no `/hi`, no `[lang]` segment, no hreflang, no i18n),
@@ -417,7 +418,7 @@ non-duplicated source of truth.
   instead of hiding 108/118 universities behind the India default; `/guides` is a
   destination-grouped DIRECTORY (each destination's tracks + newest guides,
   linking to `/regions/{r}/guides`), not a card grid — one document of 2,701
-  cards was 8.6 MB. The default destination is **India** (`DEFAULT_REGION`) until
+  cards was 8.6 MB. The default destination is the **USA** (`DEFAULT_REGION`) until
   the student picks another. Common / cross-region content appears **inside each
   region it is relevant to** — there is NO separate "worldwide" bucket in the
   filtered view.
@@ -662,7 +663,7 @@ site's primary organizing axis. (Adopted June 2026.)
   remains forbidden — it has no content to serve and would double onboarding
   friction). See **§16.7**.
 - The canonical region set + helpers live in `lib/regions.ts` (`RegionSlug`,
-  `DEFAULT_REGION = 'india'`, `resolveDisplayRegions`, `matchesRegion`,
+  `DEFAULT_REGION = 'usa'`, `resolveDisplayRegions`, `matchesRegion`,
   `REGION_TAGLINES`). Never re-implement region logic per component.
 
 ### 16.2 The region engine (client-only; SSG-safe)
@@ -683,7 +684,7 @@ site's primary organizing axis. (Adopted June 2026.)
 
 ### 16.3 Default shown, never asked; ONE control (SEO-critical)
 - **A destination is always already shown — the site never asks before it serves.**
-  India (`DEFAULT_REGION`) is the default view for a visitor who has chosen nothing;
+  The USA (`DEFAULT_REGION`) is the default view for a visitor who has chosen nothing;
   a destination-specific page shows its own. There is **no** welcome modal and no
   onboarding interstitial (owner decision, September 2026 — the once-per-session
   `DestinationPicker` dialog was removed). NEVER gate or hide content behind a region
@@ -761,7 +762,7 @@ audience-specific. (Owner decision, June 2026.)
 - **One binary toggle, smart default, NO popup.** `Audience = 'common' | 'domestic'
   | 'international'` (`lib/audience.ts`). The toggle lives in the context bar; there
   is **no** identity prompt/modal. The default is **per the page's own region**:
-  India → `domestic`, every other destination → `international`
+  every destination → `international`
   (`defaultAudienceFor(region)`).
 - **Client-only + SSG-safe, exactly like the region engine (§16.2–§16.3).** Held in
   `AudienceProvider` as the remembered cookie `gsb_audience`, `max-age` one year, so

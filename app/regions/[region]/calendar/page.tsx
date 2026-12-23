@@ -151,7 +151,7 @@ export default async function RegionCalendarPage({ params }: Props) {
           </IntentLink>
           {REGION_CATEGORIES.map((cat) => (
             <IntentLink key={cat} href={regionCategoryPath(r.slug, cat)} className={chip}>
-              {categoryLabel(cat, r.slug)}
+              {categoryLabel(cat)}
             </IntentLink>
           ))}
           <span

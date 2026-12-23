@@ -295,12 +295,11 @@ export const WAVE21B_CITY_HUBS_BATCH: College[] = [
     applicationPlatform:
       'ENS Paris-Saclay Competitive Examination registration (first-year civil-servant route) and application-on-file portal (normalien-student Master & international routes)',
     programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: false,
     websiteUrl: 'https://ens-paris-saclay.fr/en/school-higher-education-and-research',
     descriptionEn:
       'ENS Paris-Saclay is a public university in Gif-sur-Yvette, France.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located at 4, avenue des Sciences, 91190 Gif-sur-Yvette, École normale supérieure Paris-Saclay trains future professors and researchers through a research-led multidisciplinary diploma spanning science, engineering, the social sciences, and design, with 80% of normalien students pursuing a PhD.',
       sourceUrl: 'https://ens-paris-saclay.fr/en/studying-ens-paris-saclay',
       readOn: '2026-12-14',
@@ -359,6 +358,7 @@ export const WAVE21B_CITY_HUBS_BATCH: College[] = [
       { label: 'ENS Paris-Saclay — Competitive Admission', url: 'https://ens-paris-saclay.fr/en/application/competitive-admission', readOn: '2026-12-14' },
     ],
     lastVerified: '2026-12-14',
+    contentUpdated: '2026-12-19',
   },
 
   // ───────────────── EUROPE #2 (2 -> unlocks Espoo, Finland) ────────────────────
@@ -1168,177 +1168,6 @@ export const WAVE21B_CITY_HUBS_BATCH: College[] = [
       { label: 'NYU Shanghai — Admissions Overview', url: 'https://shanghai.nyu.edu/admissions', readOn: '2026-12-14' },
       { label: 'NYU Shanghai — Undergraduate Education & Study Away', url: 'https://shanghai.nyu.edu/undergraduate', readOn: '2026-12-14' },
       { label: 'NYU Shanghai — Graduate Education', url: 'https://shanghai.nyu.edu/academics/graduate-education', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-
-  // ───────────────── INDIA (2 -> unlocks Mohali, Punjab) ────────────────────────
-  {
-    id: 'plaksha-university',
-    slug: 'plaksha-university',
-    nameEn: 'Plaksha University',
-    type: 'institute-of-technology',
-    category: 'institute-of-technology',
-    control: 'private',
-    region: 'india',
-    country: 'india',
-    state: 'Punjab',
-    city: 'Mohali',
-    admissionExams: [
-      'Holistic Grade 12 (10+2) review from a recognized national or international board (AIU-recognized for international students) plus shortlisted Virtual Interaction (personal interview and technical assessment)',
-      'English proficiency (school English-as-Medium-of-Instruction letter or English proficiency test score for international undergraduate applicants)',
-    ],
-    applicationPlatform:
-      'Plaksha University online application portals on plaksha.edu.in (5 undergraduate rounds from Nov 2026 to Jun 2027)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://plaksha.edu.in/about-us',
-    descriptionEn:
-      'Plaksha University is an institute of technology in Mohali, Punjab, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Established by the Government of Punjab under the Punjab Private Universities Policy, 2010 and recognized under Section 2(f) of the UGC Act, 1956 at Alpha, Sector 101, IT City Rd, Sahibzada Ajit Singh Nagar (Mohali), Punjab 140306, Plaksha University delivers English-taught interdisciplinary BTech, Master of Science in Artificial Intelligence, Master of Science (Research), and PhD programmes.',
-      sourceUrl: 'https://plaksha.edu.in/about-us',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Harish and Bina Shah School of AI & Computer Science; BTech in Computer Science & Artificial Intelligence',
-        specialization: 'computing',
-        sourceUrl: 'https://plaksha.edu.in/about-us',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Binny Bansal Institute for Inventing the Future; BTech in Robotics & Autonomous Systems & Biological Systems Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://plaksha.edu.in/about-us',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'BTech in Data Science, Economics & Business',
-        specialization: 'business',
-        sourceUrl: 'https://plaksha.edu.in/about-us',
-        readOn: '2026-12-14',
-      },
-      {
-        name: '1-Year MS in AI, 2-Year Part-Time MS (Research) (40 Credits incl. 28 Research Credits) & Interdisciplinary PhD',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://plaksha.edu.in/programs/postgraduate',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Indian citizens and NRIs holding an Indian passport apply online across five undergraduate rounds (Round 1 opens 14 Nov 2026 through Round 5 opening 3 May 2027 and closing 6 June 2027; single form only; 15% Punjab domicile seats and 25%–100% tuition waivers available); Aug 2027 first-year BTech tuition is INR 8,82,000 plus hostel (INR 1,63,000), meal plan (INR 75,000), one-time admission fee (INR 55,000), and security deposit (INR 50,000).',
-        sourceUrl: 'https://plaksha.edu.in/admissions/undergraduate/domestic',
-        readOn: '2026-12-14',
-      },
-      {
-        audience: 'international',
-        text: 'Foreign nationals (including OCI/PIO) with AIU-recognized Grade 12 credentials, an English-medium letter or English test score, and age at least 18 as of 31 July of the admission year apply through Plaksha’s holistic international route (shortlisted candidates complete a two-part personal interview and technical assessment); Aug 2027 first-year tuition is INR 8,82,000 plus a INR 1,50,000 international supplementary fee alongside hostel, meal, admission, and refundable deposit charges.',
-        sourceUrl: 'https://plaksha.edu.in/admissions/undergraduate/international',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'Plaksha University — About Us (UGC Section 2(f) & Mohali Campus)', url: 'https://plaksha.edu.in/about-us', readOn: '2026-12-14' },
-      { label: 'Plaksha University — BTech & Undergraduate Programs', url: 'https://plaksha.edu.in/programs/undergraduate', readOn: '2026-12-14' },
-      { label: 'Plaksha University — Domestic Undergraduate Admissions & Aug 2027 Fees', url: 'https://plaksha.edu.in/admissions/undergraduate/domestic', readOn: '2026-12-14' },
-      { label: 'Plaksha University — International Undergraduate Admissions & Aug 2027 Fees', url: 'https://plaksha.edu.in/admissions/undergraduate/international', readOn: '2026-12-14' },
-      { label: 'Plaksha University — Postgraduate Programs (MS in AI & MS by Research)', url: 'https://plaksha.edu.in/programs/postgraduate', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'amity-university-punjab',
-    slug: 'amity-university-punjab',
-    nameEn: 'Amity University Punjab',
-    type: 'private-university',
-    category: 'private-university',
-    region: 'india',
-    country: 'india',
-    state: 'Punjab',
-    city: 'Mohali',
-    admissionExams: [
-      'Programme-specific Class XII / undergraduate eligibility and Amity University Punjab admission evaluation published on mohali.amity.edu (confirm programme-level entrance test and interview criteria per degree)',
-    ],
-    applicationPlatform:
-      'Amity University Punjab online admission portal & Admission Microsite on mohali.amity.edu (toll-free 1800-20-26489; admissions@pb.amity.edu)',
-    programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: true,
-    websiteUrl: 'https://mohali.amity.edu/about.aspx',
-    descriptionEn:
-      'Amity University Punjab is a private university in Mohali, Punjab, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Set on a 40-acre campus at Sector 82A, IT City, International Airport Road, Mohali, Punjab (140306), Amity University Punjab delivers English-taught undergraduate and postgraduate programmes across 13 academic schools including Engineering & Technology, Business Administration, Law, Architecture & Planning, Pharmacy, Health Sciences, Sciences, and Social Sciences.',
-      sourceUrl: 'https://mohali.amity.edu/campus-infrastructure.aspx',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Amity School of Engineering and Technology',
-        specialization: 'engineering',
-        sourceUrl: 'https://mohali.amity.edu/about.aspx',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Amity School of Business Administration',
-        specialization: 'business',
-        sourceUrl: 'https://mohali.amity.edu/about.aspx',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Amity Law School (LLB & LL.M.)',
-        specialization: 'law',
-        sourceUrl: 'https://mohali.amity.edu/pg-programe.aspx',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Amity School of Architecture and Planning',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://mohali.amity.edu/about.aspx',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Amity School of Health Sciences & Amity Institute of Pharmacy (B.Pharm)',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://mohali.amity.edu/ug-programe.aspx',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Amity School of Biological Sciences, Chemical Sciences, Physical Sciences, Forensic Sciences & Earth & Environmental Sciences',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://mohali.amity.edu/about.aspx',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Amity School of Languages and Culture & Amity School of Social Sciences',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://mohali.amity.edu/about.aspx',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Apply online via Amity University Punjab’s admission portal for postgraduate degrees including MBA, MCA, M.Tech Computer Science & Engineering (AI & Machine Learning), LLB, LL.M., M.Sc., M.A., and M.Phil (Clinical Psychology) under a Choice Based Credit System, with an optional simultaneous online second degree (admissions@pb.amity.edu; 1800-20-26489).',
-        sourceUrl: 'https://mohali.amity.edu/pg-programe.aspx',
-        readOn: '2026-12-14',
-      },
-      {
-        audience: 'international',
-        text: 'International applicants apply through Amity University Punjab’s International Students admissions channel (admissions@pb.amity.edu), confirming degree equivalence, eligibility, hostel availability, and Indian student visa requirements directly on mohali.amity.edu.',
-        sourceUrl: 'https://mohali.amity.edu/about.aspx',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'Amity University Punjab — About Us & 13 Schools (Mohali)', url: 'https://mohali.amity.edu/about.aspx', readOn: '2026-12-14' },
-      { label: 'Amity University Punjab — Undergraduate Programs', url: 'https://mohali.amity.edu/ug-programe.aspx', readOn: '2026-12-14' },
-      { label: 'Amity University Punjab — Postgraduate Programs', url: 'https://mohali.amity.edu/pg-programe.aspx', readOn: '2026-12-14' },
-      { label: 'Amity University Punjab — Campus Infrastructure (40-Acre Mohali Campus)', url: 'https://mohali.amity.edu/campus-infrastructure.aspx', readOn: '2026-12-14' },
     ],
     lastVerified: '2026-12-14',
   },

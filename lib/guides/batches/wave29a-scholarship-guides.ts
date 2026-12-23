@@ -646,83 +646,6 @@ export const WAVE29A_SCHOLARSHIP_GUIDES: Guide[] = [
       'SZGMU enhanced scholarship 18170 residency 11157',
     ],
   },
-
-  // ── 9. India — IIM Indore Need Based Financial Assistance (NBFA) ───────────
-  {
-    slug: 'iim-indore-need-based-financial-assistance-nbfa-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'IIM Indore Need Based Financial Assistance (NBFA)',
-    descriptionEn:
-      'IIM Indore Need Based Financial Assistance (NBFA) for PGP, PGP-HRM, and IPM participants with annual family income below INR 12,00,000, plus 2026–28 PGP fees.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & location', value: 'Indian Institute of Management Indore (IIM Indore), Madhya Pradesh, India' },
-      { label: 'Eligible programmes', value: 'Post-Graduate Programme in Management (PGP), PGP-HRM (PGPH), and Five-Year Integrated Programme in Management (IPM)' },
-      { label: 'Income threshold', value: 'Annual family income below INR 12,00,000 (open across General, EWS, SC, ST, OBC, and PwD admitted participants)' },
-      { label: 'Selection workflow', value: 'Two-stage NBFA Committee review: written need application followed by personal interaction and asset/income verification' },
-    ],
-    sections: [
-      {
-        headingEn: 'INR 12 lakh income eligibility, covered programmes, and 2026–28 PGP fee context',
-        bodyEn:
-          '**IIM Indore** administers **Need Based Financial Assistance (NBFA)** so admitted participants are not deprived of management education for financial reasons.\n\n- **Eligible cohorts & INR 12,00,000 income ceiling:** All participants admitted to the **Post-Graduate Programme in Management (PGP)**, **PGP-HRM (PGPH)**, and **Integrated Programme in Management (IPM)** whose **annual family income is below INR 12,00,000** are eligible to apply.\n- **Inclusive admission-category access:** IIM Indore explicitly confirms that participants admitted under **General**, **EWS** (including EWS applicants who secured a General or other seat), **SC**, **ST**, **OBC**, or **physically handicapped (PwD)** categories who meet the income criterion may apply for NBFA.\n- **2026–28 PGP fee benchmark:** For the **PGP Batch 2026–28** (and IPM Years IV–V), IIM Indore’s updated fee schedule (9 January 2026) sets the **Course Fee** for Indian students admitted through CAT at **INR 12,00,000 per academic year** (payable in three INR 4,00,000 instalments each year), alongside a one-time refundable **Caution Deposit of INR 50,000**, Year 1 **Mess Deposit of INR 54,000**, and Year 2 **Alumni Fee of INR 11,800** (including 18% GST). For NRI/Foreign National entrants admitted via GMAT/SAT, the published Course Fee is **INR 18,00,000 per academic year**.',
-        sourceUrls: [
-          'https://iimidr.ac.in/programmes/academic-programmes/post-graduate-programme-in-management-pgp/need-based-financial-assistance-nbfa/',
-          'https://iimidr.ac.in/programmes/academic-programmes/post-graduate-programme-in-management-pgp/feestructure/',
-        ],
-      },
-      {
-        headingEn: 'Two-stage NBFA Committee evaluation, quantum formula, and filing rules',
-        bodyEn:
-          'Rather than publishing fixed flat slabs, IIM Indore determines the number of recipients and the percentage of assistance annually through a structured two-step committee review.\n\n- **Stage 1 — Application assessment:** Eligible participants must submit the prescribed application form obtained **directly from the respective PGP or IPM Office**, completed in all respects so the NBFA Committee can evaluate declared family income and financial need.\n- **Stage 2 — Personal interaction & verification:** Based on Stage 1 screening, shortlisted candidates are invited for a **personal interaction with the NBFA Committee** to evaluate financial need in depth and verify the genuineness of submitted income and asset disclosures.\n- **How aid quantum is set:** Each recipient’s actual award is set as a **percentage of the maximum financial assistance** the institute establishes for that academic year, determined from **family income, family assets, and the participant’s disciplinary record**.\n\nThis guide provides general educational guidance, not financial or legal advice — confirm active NBFA filing windows, required income-verification certificates, and current batch fees directly on iimidr.ac.in.',
-        sourceUrls: [
-          'https://iimidr.ac.in/programmes/academic-programmes/post-graduate-programme-in-management-pgp/need-based-financial-assistance-nbfa/',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'What is the family income limit for IIM Indore Need Based Financial Assistance (NBFA)?',
-        answerEn:
-          'IIM Indore states that all participants admitted to PGP, PGP-HRM (PGPH), and IPM with an annual family income below INR 12,00,000 are eligible to apply for NBFA, across General, EWS, SC, ST, OBC, and physically handicapped categories.',
-        sourceUrls: [
-          'https://iimidr.ac.in/programmes/academic-programmes/post-graduate-programme-in-management-pgp/need-based-financial-assistance-nbfa/',
-        ],
-      },
-      {
-        questionEn: 'How does the IIM Indore NBFA Committee decide the scholarship amount?',
-        answerEn:
-          'The NBFA Committee conducts a two-stage process: evaluating the prescribed application from the PGP/IPM Office, followed by a personal interaction to assess need and verify disclosures. The award is a percentage of the year’s maximum aid based on family income, family assets, and disciplinary record.',
-        sourceUrls: [
-          'https://iimidr.ac.in/programmes/academic-programmes/post-graduate-programme-in-management-pgp/need-based-financial-assistance-nbfa/',
-        ],
-      },
-    ],
-    relatedExamSlugs: ['cat', 'ipmat'],
-    relatedCollegeSlugs: ['iim-indore'],
-    relatedGuideSlugs: [
-      'how-to-get-admission-in-iim-indore',
-      'iim-kozhikode-nbfa-and-merit-scholarships-guide',
-    ],
-    sources: [
-      {
-        label: 'IIM Indore — Need Based Financial Assistance (NBFA) Scheme',
-        url: 'https://iimidr.ac.in/programmes/academic-programmes/post-graduate-programme-in-management-pgp/need-based-financial-assistance-nbfa/',
-      },
-      {
-        label: 'IIM Indore — PGP Batch 2026–28 & IPM Years IV–V Fee Structure (Updated 9 January 2026)',
-        url: 'https://iimidr.ac.in/programmes/academic-programmes/post-graduate-programme-in-management-pgp/feestructure/',
-      },
-    ],
-    lastVerified: '2026-12-15',
-    keywords: [
-      'IIM Indore Need Based Financial Assistance NBFA 12 lakh',
-      'IIM Indore PGP IPM PGP-HRM financial aid committee',
-      'IIM Indore 2026 28 MBA fee structure NBFA',
-    ],
-  },
 ];
 
 // Bidirectional reverse links: attach each Wave 29A scholarship guide to its paired existing admission guide
@@ -751,9 +674,6 @@ const WAVE29A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'north-western-state-medical-university-admission-guide': [
     'nwsmu-mechnikov-state-academic-and-social-stipends-guide',
-  ],
-  'how-to-get-admission-in-iim-indore': [
-    'iim-indore-need-based-financial-assistance-nbfa-guide',
   ],
 };
 

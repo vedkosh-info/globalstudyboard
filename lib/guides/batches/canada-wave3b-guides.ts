@@ -198,7 +198,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
     region: 'canada',
     titleEn: 'UNBC (Prince George) Guide: EducationPlannerBC, Science & Grad',
     descriptionEn:
-      'University of Northern British Columbia in Prince George (1990 UNBC Act): Environment, Engineering, Medical Sciences, EducationPlannerBC UG/Grad, and CELPIP/IELTS.',
+      'UNBC Prince George admission guide (1990 UNBC Act): Environment, Engineering, Medical Sciences, EducationPlannerBC applications, and English rules.',
     readMinutes: 6,
     keyFacts: [
       { label: 'Main campus & statute', value: 'Prince George, British Columbia (established under the 1990 UNBC Act)' },
@@ -415,7 +415,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'ApplyAlberta undergraduate windows & Alberta Student Aid',
         audience: 'domestic',
         bodyEn:
-          'Calgary, Alberta, and out-of-province Canadian secondary or post-secondary transfer applicants submit MRU choices on ApplyAlberta after verifying subject-group requirements and competitive averages on `mtroyal.ca`.\n\nDomestic students fund tuition and living costs through Alberta Student Aid or their home provincial student-loan body.',
+          'Calgary, Alberta, and out-of-province Canadian secondary or post-secondary transfer applicants submit MRU choices on ApplyAlberta after verifying subject-group requirements and competitive averages on mtroyal.ca.\n\nDomestic students fund tuition and living costs through Alberta Student Aid or their home provincial student-loan body.',
         sourceUrls: [
           'https://www.mtroyal.ca/Admission/Apply/index.htm',
           CANADA_PROVINCIAL_AID,

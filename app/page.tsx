@@ -124,7 +124,7 @@ export default function HomePage() {
       {/* Region-tuned universities + key tests for the chosen destination */}
       <HomeSpotlight examsBySlug={HOME_EXAMS_BY_SLUG} universitiesByRegion={HOME_UNIVERSITIES_BY_REGION} />
 
-      {/* Destination-neutral, server-rendered directory of all nine destinations */}
+      {/* Destination-neutral, server-rendered directory of all eight destinations */}
       <HomeDestinations />
 
       {/* Why GSB — editorial pitch */}

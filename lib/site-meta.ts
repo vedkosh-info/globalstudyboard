@@ -24,20 +24,20 @@ import { splitSentences } from './readable';
 export const ADMISSIONS_CYCLE = '2026–2027';
 
 /**
- * The site's one-sentence description, naming ALL nine destinations so that no
+ * The site's one-sentence description, naming ALL eight destinations so that no
  * site-level snippet, social card or manifest can quietly omit a destination
  * again (three were missing from the previous copy). ≤160 chars.
  */
 export const SITE_DESCRIPTION =
-  'Official-source guides to universities, exams, scholarships and student visas: USA, UK & Ireland, Canada, Europe, Australia & NZ, Asia, the Gulf, Russia, India.';
+  'Official-source guides to universities, exams, scholarships and student visas: USA, UK & Ireland, Canada, Europe, Australia & NZ, Asia, the Gulf, and Russia.';
 
 /**
- * The nine destinations on one line, for surfaces with no room for a sentence
+ * The eight destinations on one line, for surfaces with no room for a sentence
  * (the site social card, the web-app manifest). Same rule as SITE_DESCRIPTION:
  * every destination named, none left to "and more".
  */
 export const DESTINATION_LINE =
-  'USA · UK & Ireland · Canada · Europe · Australia & NZ · East & SE Asia · Middle East · Russia & CIS · India';
+  'USA · UK & Ireland · Canada · Europe · Australia & NZ · East & SE Asia · Middle East · Russia & CIS';
 
 /**
  * The site's official contact address — single source of truth. Used by the
@@ -49,9 +49,9 @@ export const DESTINATION_LINE =
 export const CONTACT_EMAIL = 'contact@globalstudyboard.com';
 
 /** Month the catalogue was last broadly reviewed (ISO 'YYYY-MM'). */
-// 2026-12: 9-region catalogue & Wave 2 / Wave 3A–3C / Wave 4A–4C / Wave 5–38C
-// expansion and independent QA review across 1,376 colleges, 315 exams, 489 place
-// directories, 4,140 guides, 9 regions and 6 tools (see the audit log).
+// 2026-12: 9-region catalogue & Wave 2 / Wave 3A–3C / Wave 4A–4C / Wave 5–45C
+// expansion and independent QA review across 1,152 colleges, 299 exams, 406 place
+// directories, 3,597 guides, 8 regions and 6 tools (see the audit log).
 export const SITE_REVIEWED = '2026-12';
 
 /**
@@ -65,7 +65,7 @@ export const SITE_REVIEWED = '2026-12';
  * `contentUpdated` when their content changed without a full re-check
  * (`guideModified()` / `examModified()`).
  */
-export const SITE_LASTMOD = '2026-12-18';
+export const SITE_LASTMOD = '2026-12-23';
 
 /**
  * The publisher logo for Organization / Article structured data. Google's

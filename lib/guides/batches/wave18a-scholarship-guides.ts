@@ -495,67 +495,6 @@ export const WAVE18A_SCHOLARSHIP_GUIDES: Guide[] = [
     lastVerified: '2026-12-13',
     keywords: ['SPbPU Russian Government scholarship', 'Peter the Great Polytechnic education-in-russia', 'SPbPU quota scholarship recommendation letter'],
   },
-
-  // ── 9. India — IIT Kanpur Merit-cum-Means (MCM) & Institute Scholarships ──
-  {
-    slug: 'iit-kanpur-merit-cum-means-mcm-scholarship-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'IIT Kanpur Merit-cum-Means (MCM) Scholarship Guide',
-    descriptionEn:
-      'Official 2026–27 guide to IIT Kanpur’s Merit-cum-Means (MCM) Scholarship: revised INR 8.0 lakh family-income ceiling, 25% batch quota, 6.5 CPI bar, and annual SSPC application rounds.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & office', value: 'IIT Kanpur Senate Scholarships and Prizes Committee (SSPC), FB 272 E, DoSA Office, Kanpur, India' },
-      { label: '2026–27 income limit', value: 'Total Family Annual Income (TFAI) up to INR 8.0 lakhs from all sources (applicable from AY 2026–27 onwards)' },
-      { label: 'Batch quota & reservation', value: 'Up to 25% of students per batch; 20% of MCM awards reserved for SC/ST students (evaluated separately from GN/OBC)' },
-      { label: 'Academic standing & renewal', value: 'CPI >= 6.5 for full MCM (tuition freeship + pocket allowance); CPI below 6.5 (above 6.0) withdraws pocket allowance; zero “F” grades in last 2 regular semesters; renew annually (Aug & Jan notices)' },
-    ],
-    sections: [
-      {
-        headingEn: 'Revised 2026–27 MCM income ceiling (INR 8.0 lakhs), 25% batch cap, and CPI thresholds',
-        bodyEn:
-          'At the **Indian Institute of Technology Kanpur (IIT Kanpur)**, the **Merit-cum-Means (MCM) Scholarship** is administered by the **Senate Scholarships and Prizes Committee (SSPC)** to combine tuition-fee relief with a pocket allowance for financially eligible undergraduates:\n\n- **Revised AY 2026–27 family-income cap:** Starting from **Academic Year 2026–27**, a student’s **Total Family Annual Income (TFAI)** from all sources must be **up to INR 8.0 lakhs**.\n- **Batch quota & category reservation:** Up to **25% of students in a batch** may receive the MCM scholarship. Within that pool, **20%** is reserved for **SC/ST students** (assessed independently rather than compared against General/OBC candidates), while unutilised slots in a batch or category may be transferred under institute rules.\n- **Academic criteria & non-stacking rule:** First-year undergraduates are selected using **common JEE-AIR or entrance marks**. Continuing students must hold a **CPI of 6.5 or above** for the full MCM package (**freeship plus pocket allowance**); if CPI falls below **6.5** while staying above **6.0**, the **pocket allowance is withdrawn**. Recipients must have **no “F” grade** across the preceding **two regular semesters** and must **not hold any other scholarship** from IIT Kanpur or external sources.',
-        sourceUrls: [
-          'https://www.iitk.ac.in/sspc/sspc-mcm-scholarship',
-        ],
-      },
-      {
-        headingEn: 'Annual SSPC application calendar and companion IIT Kanpur scholarship schemes',
-        bodyEn:
-          'IIT Kanpur’s Office of the Dean of Student Affairs (**DoSA**) clarifies how undergraduate scholarships operate across each academic year (helpline: **0512-259-6187**, SSPC Office **FB 272 E**, c/o DoSA Office):\n\n- **Four institute-run undergraduate schemes:** Alongside **Merit-cum-Means (MCM)**, IIT Kanpur administers **Free Basic Mess (FBM)**, **INSPIRE scholarships**, and **Donor scholarships** (whereas postgraduate M.Tech/MSR/Ph.D. assistantships and stipends are handled separately through the **DOAA Office**).\n- **Yearly application & renewal cycle:** All institute scholarships are awarded **yearly rather than semester-wise**, and students must **re-apply separately every academic year**. SSPC sends the first announcement notice in **August** and a second announcement in **January** for MCM, Free Basic Mess, and INSPIRE.\n- **External scholarship verification:** Students seeking institute signatures or bonafide certificates for external awards (such as KVPY, NTSE, or corporate scholarships) submit filled forms with 1st-semester fee receipts and prior-year grade sheets to the SSPC Office.\n\nThis guide is general educational information, not financial or legal advice — always verify current academic-year forms, income-certificate formats, and pocket-allowance figures directly on iitk.ac.in/sspc/.',
-        sourceUrls: [
-          'https://www.iitk.ac.in/dosa/scholarships',
-          'https://www.iitk.ac.in/sspc/',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'What is the family income limit for the IIT Kanpur Merit-cum-Means (MCM) Scholarship from AY 2026–27?',
-        answerEn:
-          'IIT Kanpur’s SSPC page states that Total Family Annual Income (TFAI) from all sources must be up to INR 8.0 lakhs, applicable from Academic Year 2026–27 onwards.',
-        sourceUrls: ['https://www.iitk.ac.in/sspc/sspc-mcm-scholarship'],
-      },
-      {
-        questionEn: 'Do IIT Kanpur students have to re-apply for the MCM scholarship every year?',
-        answerEn:
-          'Yes. IIT Kanpur’s DoSA Scholarships FAQ confirms that institute scholarships are yearly rather than semester-wise, so students must apply separately for each academic year following the August or January SSPC announcement emails.',
-        sourceUrls: ['https://www.iitk.ac.in/dosa/scholarships'],
-      },
-    ],
-    relatedExamSlugs: ['jee-advanced', 'jee-main'],
-    relatedCollegeSlugs: ['iit-kanpur', 'hbtu-kanpur', 'csjmu-kanpur'],
-    relatedGuideSlugs: ['how-to-get-admission-in-iit-kanpur', 'hbtu-kanpur-admission-guide'],
-    sources: [
-      { label: 'IIT Kanpur SSPC — Merit-cum-Means (MCM) Scholarship Criteria (AY 2026–27 INR 8.0 Lakh Cap & 6.5 CPI)', url: 'https://www.iitk.ac.in/sspc/sspc-mcm-scholarship' },
-      { label: 'IIT Kanpur DoSA — Undergraduate Scholarships FAQ (MCM, FBM, INSPIRE & Annual August/January Cycle)', url: 'https://www.iitk.ac.in/dosa/scholarships' },
-      { label: 'IIT Kanpur — Senate Scholarships and Prizes Committee (SSPC) Portal', url: 'https://www.iitk.ac.in/sspc/' },
-    ],
-    lastVerified: '2026-12-13',
-    keywords: ['IIT Kanpur MCM scholarship 2026-27', 'IIT Kanpur 8 lakh income limit scholarship', 'IIT Kanpur SSPC Free Basic Mess'],
-  },
 ];
 
 /**
@@ -572,7 +511,6 @@ const WAVE18A_REVERSE_SCHOLARSHIP_LINKS: Readonly<Record<string, string>> = {
   'american-university-in-dubai-admission-guide': 'aud-sheikh-mohammed-bin-rashid-and-merit-scholarships-guide',
   'tohoku-university-admission-guide': 'tohoku-university-international-excellence-scholarship-guide',
   'spbstu-admission-guide': 'spbstu-russian-government-quota-scholarship-guide',
-  'how-to-get-admission-in-iit-kanpur': 'iit-kanpur-merit-cum-means-mcm-scholarship-guide',
 };
 
 export function applyWave18AReverseScholarshipLinks(guide: Guide): Guide {

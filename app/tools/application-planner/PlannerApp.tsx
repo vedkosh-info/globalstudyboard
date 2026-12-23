@@ -1,5 +1,6 @@
 'use client';
 
+import RetiredRecordsNote from '@/components/tools/RetiredRecordsNote';
 import { useCallback, useEffect, useId, useMemo, useRef, useState, type FormEvent } from 'react';
 import IntentLink from '@/components/IntentLink';
 import { CalendarDays, Check, ChevronDown, ClipboardList, Download, ExternalLink, Plus, RotateCw, Search, Trash2, X } from 'lucide-react';
@@ -893,7 +894,8 @@ export default function PlannerApp() {
               <RegionFlag slug={effectiveRegion} className="h-3.5" /> Applications for {region.proseName}
             </p>
             <CountrySelect region={region} />
-            {otherRegions.length > 0 && (
+            <RetiredRecordsNote regions={apps.map((x) => x.region)} noun={['application', 'applications']} />
+          {otherRegions.length > 0 && (
               <p className="m-0 mt-1 text-sm text-stone-700">
                 You also have{' '}
                 {joinList(

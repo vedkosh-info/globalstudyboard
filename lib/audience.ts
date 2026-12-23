@@ -30,11 +30,11 @@ export const AUDIENCE_LABEL: Record<AudienceChoice, string> = {
 
 /**
  * The default audience for a page, derived from the page's OWN destination:
- * India is a domestic-first home market; every other destination is served to
- * international students by default. (content-policy.md §16.)
+ * every destination is served to international students by default. A page that
+ * belongs to no destination (`null`) speaks to domestic candidates.
  */
-export function defaultAudienceFor(region: RegionSlug): AudienceChoice {
-  return region === 'india' ? 'domestic' : 'international';
+export function defaultAudienceFor(region: RegionSlug | null): AudienceChoice {
+  return region === null ? 'domestic' : 'international';
 }
 
 /** True if a block of `blockAudience` should be visible to the `active` audience. */

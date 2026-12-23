@@ -61,7 +61,7 @@ export const WAVE25B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Medical University of South Carolina (MUSC) is a specialist school in Charleston, South Carolina, USA, established in 1824.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1824 in Charleston, MUSC is South Carolina’s comprehensive academic health system, educating more than 3,200 students across 42 health sciences degree programs in six colleges and training 1,183 residents and fellows.',
       sourceUrl: 'https://www.musc.edu/about',
       readOn: '2026-12-14',
@@ -149,7 +149,7 @@ export const WAVE25B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'The Citadel is a public university in Charleston, South Carolina, USA, established in 1842.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located on a 300-acre campus at 171 Moultrie Street in Charleston, The Citadel educates approximately 2,300 cadets in the South Carolina Corps of Cadets (military service after graduation is not required) and roughly 1,000 civilian evening and online students in The Citadel Graduate College.',
       sourceUrl: 'https://www.citadel.edu/about-the-citadel/',
       readOn: '2026-12-14',
@@ -255,7 +255,7 @@ export const WAVE25B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Cincinnati State Technical and Community College is a community college in Cincinnati, Ohio, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Operating across four locations in Clifton, Middletown, Evendale, and Harrison, Cincinnati State pairs small classes (13 students on average) with one of the largest cooperative learning programs among U.S. two-year colleges, recording 2,400 co-op placements each year with over 600 business and industry partners.',
       sourceUrl: 'https://www.cincinnatistate.edu/about-cincinnati-state/',
       readOn: '2026-12-14',
@@ -333,7 +333,7 @@ export const WAVE25B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Art Academy of Cincinnati is a specialist school in Cincinnati, Ohio, USA, established in 1869.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1869 as the McMicken School of Drawing and Design and a charter member of NASAD since 1948, this private not-for-profit art college operates from its Over-the-Rhine campus at 1212 Jackson Street with 24-hour access to over 100 student studio spaces.',
       sourceUrl: 'https://www.artacademy.edu/about-aac/',
       readOn: '2026-12-14',
@@ -399,7 +399,7 @@ export const WAVE25B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Pellissippi State Community College is a community college in Knoxville, Tennessee, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Serving Greater Knoxville across four campuses (Hardin Valley, Blount County, Magnolia Avenue, and Strawberry Plains) plus online learning, Pellissippi State awards A.A., A.F.A., A.S., A.S.T., and A.A.S. degrees alongside certificates.',
       sourceUrl: 'https://www.pstcc.edu/academics/',
       readOn: '2026-12-14',
@@ -487,7 +487,7 @@ export const WAVE25B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'South College is a private university in Knoxville, Tennessee, USA, established in 1882.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'South College offers 150+ programs and concentrations across its campuses in Knoxville and nine additional U.S. cities plus Online and Competency-Based Education (CBE), operating on the quarter system with terms starting in September/October, January, April, and June.',
       sourceUrl: 'https://www.south.edu/admissions/',
       readOn: '2026-12-14',
@@ -579,7 +579,7 @@ export const WAVE25B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'College for Creative Studies is a specialist school in Detroit, Michigan, USA, established in 1906.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1906 as the Detroit Society of Arts and Crafts in Midtown Detroit (201 E. Kirby), CCS enrolls 1,123 undergraduate and 70 graduate students (Fall 2026) across BFA (120–121 credits), 3-year BA (90 credits), BDes, MFA (60 credits), MA (30–36 credits), and online MPS UX Design degrees.',
       sourceUrl: 'https://www.ccsdetroit.edu/about-us/',
       readOn: '2026-12-14',
@@ -675,7 +675,7 @@ export const WAVE25B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Wayne County Community College District is a community college in Detroit, Michigan, USA, established in 1967.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Established in 1967 by the Michigan Legislature and headquartered at 801 W. Fort Street in Detroit, WCCCD serves metropolitan Wayne County across six campuses with occupational, technical, and four-year transfer programs.',
       sourceUrl: 'https://www.wcccd.edu/history-and-profile',
       readOn: '2026-12-14',
@@ -775,7 +775,7 @@ export const WAVE25B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'University of Tennessee Health Science Center is a specialist school in Memphis, Tennessee, USA, established in 1911.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Launched in Memphis in 1911 as Tennessee’s statewide public academic health system, UTHSC is accredited by the Southern Association of Colleges and Schools and educates over 3,100 students and 1,416+ residents and fellows across campuses in Memphis, Knoxville, Chattanooga, and Nashville.',
       sourceUrl: 'https://www.uthsc.edu/about/',
       readOn: '2026-12-14',
@@ -861,7 +861,7 @@ export const WAVE25B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Southwest Tennessee Community College is a community college in Memphis, Tennessee, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'A Tennessee Board of Regents institution based at 5983 Macon Cove in Memphis, Southwest offers 110+ programs of study and 150+ on-campus, online, and hybrid credentials, including stacked “2-for-1” certificate-to-degree pathways and Prior Learning Assessment.',
       sourceUrl: 'https://www.southwest.tn.edu/academics/',
       readOn: '2026-12-14',
@@ -934,7 +934,7 @@ export const WAVE25B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Far Eastern University is a private university in Manila, Philippines, established in 1928.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1928 as the Institute of Accountancy and formed in November 1933 through the fusion of Far Eastern College (1919) and the Institute of Accounts, Business and Finance (1929), FEU reopened after World War II in 1945 and operates its main campus in Manila alongside FEU Makati.',
       sourceUrl: 'https://www.feu.edu.ph/about/the-story-of-feu/',
       readOn: '2026-12-14',
@@ -1024,7 +1024,7 @@ export const WAVE25B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Technological University of the Philippines is a public university in Manila, Philippines, established in 1901.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Established in 1901 as the Manila Trade School under Act No. 74 and relocated in 1916 to its 36,000-square-meter Ermita, Manila campus bounded by Calle San Marcelino, Estero Balete, and Ayala Boulevard, TUP evolved from PSAT and PCAT (RA No. 2237) into a national technological university.',
       sourceUrl: 'https://www.tup.edu.ph/page/about',
       readOn: '2026-12-14',
@@ -1087,329 +1087,6 @@ export const WAVE25B_CITY_HUBS_BATCH: College[] = [
       { label: 'TUP — The TUP Mandate (Presidential Decree No. 1518)', url: 'https://www.tup.edu.ph/pages/about/tup-mandate', readOn: '2026-12-14' },
       { label: 'TUP — Graduate Programs Admission Procedure (TUPGPAT)', url: 'https://www.tup.edu.ph/pages/admission/graduate-programs', readOn: '2026-12-14' },
       { label: 'TUP — Foreign Students Admission & Fee Schedule', url: 'https://www.tup.edu.ph/pages/admission/foreign-students', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-
-  // ───────────── INDIA (4 -> unlocks Rohtak, Haryana; Madurai, Tamil Nadu) ─────────────
-  {
-    id: 'pt-b-d-sharma-university-of-health-sciences-rohtak',
-    slug: 'pt-b-d-sharma-university-of-health-sciences-rohtak',
-    nameEn: 'Pandit Bhagwat Dayal Sharma University of Health Sciences, Rohtak',
-    type: 'medical-school',
-    category: 'specialist-school',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Haryana',
-    city: 'Rohtak',
-    established: 2008,
-    admissionExams: [
-      'UHSR Rohtak admission portal and programme-wise Haryana state health sciences prospectuses published on uhsr.ac.in',
-    ],
-    applicationPlatform: 'UHSR Admission Portal & Programme Prospectuses (uhsr.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    websiteUrl: 'https://www.uhsr.ac.in/about-university',
-    descriptionEn:
-      'Pandit Bhagwat Dayal Sharma University of Health Sciences, Rohtak is a specialist school in Rohtak, Haryana, India, established in 2008.',
-    courses: [],
-    instructionNote: {
-      text: 'Established on 2 June 2008 under Haryana Act 26 of 2008 (UGC Section 2(f) and 12(B) recognised; NAAC Grade A in its first cycle), UHSR builds on PGIMS Rohtak (originating as Medical College in 1960) across a 350-acre residential campus with 12 hostels.',
-      sourceUrl: 'https://www.uhsr.ac.in/about-university',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Pt. B.D. Sharma Postgraduate Institute of Medical Sciences (PGIMS)',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.uhsr.ac.in/about-university',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'PGIDS (Dental Institution)',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.uhsr.ac.in/about-university',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'College of Pharmacy',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.uhsr.ac.in/about-university',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'College of Nursing',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.uhsr.ac.in/about-university',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'College of Physiotherapy (5-year BPT [66 seats] & 4-speciality MPT under NCAHP 2025 curriculum)',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.uhsr.ac.in/college-physiotherapy',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'SIMH',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.uhsr.ac.in/about-university',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Review course-specific prospectuses, admission portal notices, and academic notifications published on uhsr.ac.in (including the 2026–27 prospectus announcements) before applying to UHSR Rohtak programmes.',
-        sourceUrl: 'https://www.uhsr.ac.in/prospectus',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'UHSR Rohtak — About University', url: 'https://www.uhsr.ac.in/about-university', readOn: '2026-12-14' },
-      { label: 'UHSR Rohtak — Vision and Mission', url: 'https://www.uhsr.ac.in/vision-and-mission', readOn: '2026-12-14' },
-      { label: 'UHSR Rohtak — College of Physiotherapy (BPT & MPT)', url: 'https://www.uhsr.ac.in/college-physiotherapy', readOn: '2026-12-14' },
-      { label: 'UHSR Rohtak — Admission Prospectus Notices', url: 'https://www.uhsr.ac.in/prospectus', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'dlcsupva-rohtak',
-    slug: 'dlcsupva-rohtak',
-    nameEn: 'Dada Lakhmi Chand State University of Performing and Visual Arts, Rohtak',
-    type: 'research-university',
-    category: 'specialist-school',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Haryana',
-    city: 'Rohtak',
-    established: 2014,
-    admissionExams: [
-      'DLCSUPVA online admission application, reservation policy, and faculty-wise UG, PG, Ph.D., Diploma, and Certificate prospectuses',
-    ],
-    applicationPlatform: 'DLCSUPVA Rohtak Apply Online & Fee Portal (dlcsupva.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    websiteUrl: 'https://www.dlcsupva.ac.in/UI/AboutUS/History.aspx',
-    descriptionEn:
-      'Dada Lakhmi Chand State University of Performing and Visual Arts, Rohtak is a specialist school in Rohtak, Haryana, India, established in 2014.',
-    courses: [],
-    instructionNote: {
-      text: 'Established on 5 August 2014 under Haryana Act No. 24 of 2014 (AISHE code U-0751), DLCSUPVA integrated four Haryana government technical institutes — SIFA, SID, SIFT, and SIUPA — into a dedicated state university for performing arts, visual arts, design, film, and planning.',
-      sourceUrl: 'https://www.dlcsupva.ac.in/UI/AboutUS/History.aspx',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Faculty of Design (Fashion Design, Product Design, Fashion & Lifestyle Design, Textile Design)',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://www.dlcsupva.ac.in/UI/AboutUS/History.aspx',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Film and Television (Acting, Audiography, Cinematography, Direction, Editing)',
-        specialization: 'media-communication',
-        sourceUrl: 'https://www.dlcsupva.ac.in/UI/AboutUS/History.aspx',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Planning and Architecture',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://www.dlcsupva.ac.in/UI/AboutUS/History.aspx',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Visual Arts (Animation & Multimedia, Applied Art, Painting, Sculpture, Printmaking)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.dlcsupva.ac.in/UI/AboutUS/History.aspx',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Apply through the DLCSUPVA Apply Online portal following the university’s UG/PG and Ph.D. prospectuses, CBCS and National Education Policy (NEP) 2020 ordinances, and state reservation policy.',
-        sourceUrl: 'https://www.dlcsupva.ac.in/programmeprofile',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'DLCSUPVA Rohtak — History & Four Faculties', url: 'https://www.dlcsupva.ac.in/UI/AboutUS/History.aspx', readOn: '2026-12-14' },
-      { label: 'DLCSUPVA Rohtak — Vision & Mission', url: 'https://www.dlcsupva.ac.in/UI/AboutUS/VisionMission.aspx', readOn: '2026-12-14' },
-      { label: 'DLCSUPVA Rohtak — Programme Profile & NEP 2020', url: 'https://www.dlcsupva.ac.in/programmeprofile', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'madurai-kamaraj-university',
-    slug: 'madurai-kamaraj-university',
-    nameEn: 'Madurai Kamaraj University',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Tamil Nadu',
-    city: 'Madurai',
-    established: 1966,
-    admissionExams: [
-      'Madurai Kamaraj University postgraduate, M.Phil., and Ph.D. admission procedures and International Students Affairs online application',
-    ],
-    applicationPlatform: 'Madurai Kamaraj University Portal & International Students Online Application',
-    programLevels: ['masters', 'phd'],
-    websiteUrl: 'https://mkuniversity.ac.in/new/University/About_University',
-    descriptionEn:
-      'Madurai Kamaraj University is a public university in Madurai, Tamil Nadu, India, established in 1966.',
-    courses: [],
-    instructionNote: {
-      text: 'Established in 1966 as a Tamil Nadu state university, Madurai Kamaraj University achieved University with Potential for Excellence status in 2007 and NAAC A++ accreditation in its 4th cycle (2021).',
-      sourceUrl: 'https://mkuniversity.ac.in/new/University/About_University',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Schools of Biological Sciences, Biomedical Sciences, Biotechnology, Chemistry, Earth and Atmospheric Sciences, Energy/Environment, Mathematics & Physics',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://mkuniversity.ac.in/new/University/Programme_Offered',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'School of Business Studies & Centre for Tourism and Hotel Management',
-        specialization: 'business',
-        sourceUrl: 'https://mkuniversity.ac.in/new/University/Programme_Offered',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'School of Information Technology (MCA, M.Sc. Computer Science, M.Lib.I.Sc.)',
-        specialization: 'computing',
-        sourceUrl: 'https://mkuniversity.ac.in/new/University/Programme_Offered',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Schools of Economics, Social Sciences & Youth Empowerment',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://mkuniversity.ac.in/new/University/Programme_Offered',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'School of Education (M.Ed., M.P.Ed.)',
-        specialization: 'education',
-        sourceUrl: 'https://mkuniversity.ac.in/new/University/Programme_Offered',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Schools of English & Foreign Languages, Historical Studies, Indian Languages, Performing Arts & Tamil Studies',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://mkuniversity.ac.in/new/University/Programme_Offered',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'School of Linguistics and Communication & Centre for Film and Electronic Media Studies',
-        specialization: 'media-communication',
-        sourceUrl: 'https://mkuniversity.ac.in/new/University/Programme_Offered',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'School of Energy, Environment and Natural Resources',
-        specialization: 'agriculture-environment',
-        sourceUrl: 'https://mkuniversity.ac.in/new/University/Programme_Offered',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Apply to Madurai Kamaraj University’s campus postgraduate (M.A., M.Sc., M.B.A., M.C.A., M.Com., M.Ed., M.P.Ed.), PG Diploma, and Ph.D. programmes under CBCS regulations through mkuniversity.ac.in.',
-        sourceUrl: 'https://mkuniversity.ac.in/new/University/Programme_Offered',
-        readOn: '2026-12-14',
-      },
-      {
-        audience: 'international',
-        text: 'International applicants apply online through MKU’s International Students portal and coordinate admission guidelines and scholarship enquiries with the Director of International Students Affairs (Madurai 625 021).',
-        sourceUrl: 'https://mkuniversity.ac.in/new/international/index',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'Madurai Kamaraj University — About University (NAAC A++ & UPE)', url: 'https://mkuniversity.ac.in/new/University/About_University', readOn: '2026-12-14' },
-      { label: 'Madurai Kamaraj University — Programmes Offered (PG, M.Phil., Ph.D.)', url: 'https://mkuniversity.ac.in/new/University/Programme_Offered', readOn: '2026-12-14' },
-      { label: 'Madurai Kamaraj University — International Students Affairs', url: 'https://mkuniversity.ac.in/new/international/index', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'thiagarajar-college-of-engineering-madurai',
-    slug: 'thiagarajar-college-of-engineering-madurai',
-    nameEn: 'Thiagarajar College of Engineering, Madurai',
-    type: 'institute-of-technology',
-    category: 'institute-of-technology',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Tamil Nadu',
-    city: 'Madurai',
-    established: 1957,
-    admissionExams: [
-      'Anna University single window counselling (based on Tamil Nadu Higher Secondary Examination state-wise rank for B.E. and B.Tech.)',
-      'NATA (minimum 70 marks out of 200 plus 10+2 with 50% aggregate and Mathematics for B.Arch. through Anna University single window counselling)',
-    ],
-    applicationPlatform: 'Anna University Single Window System & TCE Madurai Admissions (tce.edu)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    websiteUrl: 'https://www.tce.edu/about/about-the-college',
-    descriptionEn:
-      'Thiagarajar College of Engineering, Madurai is an institute of technology in Madurai, Tamil Nadu, India, established in 1957.',
-    courses: [],
-    instructionNote: {
-      text: 'Established in 1957 as a Government-Aided Autonomous Institution affiliated to Anna University, Chennai and approved by AICTE, TCE Madurai implements Outcome-Based Education and the CDIO framework (since 2018) across engineering, architecture, design, and science degrees.',
-      sourceUrl: 'https://www.tce.edu/about/about-the-college',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Engineering Departments (Civil, Electrical & Electronics, Electronics & Communication, Mechanical, Mechatronics, Fashion Technology)',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.tce.edu/academics/departments',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Computing Departments (Computer Science & Engineering, Computer Science & Business Systems, Artificial Intelligence, Information Technology, Computer Applications)',
-        specialization: 'computing',
-        sourceUrl: 'https://www.tce.edu/academics/departments',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'T’SEDA (Architecture, Design, Planning)',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://www.tce.edu/academics/departments',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Applied Sciences & Mathematics (Chemistry, Physics, Mathematics, Applied Mathematics & Computational Science)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.tce.edu/academics/departments',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Department of Languages',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.tce.edu/academics/departments',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Undergraduate B.E. and B.Tech. seats are allotted via the Anna University single window system using state-wise ranks calculated from Tamil Nadu Higher Secondary Examination marks, with Government of Tamil Nadu reservations and other-state candidate provisions.',
-        sourceUrl: 'https://www.tce.edu/admission/be-btech',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'TCE Madurai — About the College (1957, Anna University, AICTE, CDIO)', url: 'https://www.tce.edu/about/about-the-college', readOn: '2026-12-14' },
-      { label: 'TCE Madurai — Academic Departments', url: 'https://www.tce.edu/academics/departments', readOn: '2026-12-14' },
-      { label: 'TCE Madurai — B.E. / B.Tech. Admission', url: 'https://www.tce.edu/admission/be-btech', readOn: '2026-12-14' },
-      { label: 'TCE Madurai — B.Arch. Admissions (NATA)', url: 'https://www.tce.edu/admission/barch', readOn: '2026-12-14' },
-      { label: 'TCE Madurai — Vision & Mission', url: 'https://www.tce.edu/about/vision-mission', readOn: '2026-12-14' },
     ],
     lastVerified: '2026-12-14',
   },

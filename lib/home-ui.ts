@@ -18,7 +18,7 @@ export const HOME_UI = {
   planningDescription: 'Find application guides, funding information and personal planning tools for your destination.',
   whyEyebrow: 'Why GlobalStudyBoard',
   whyHeading: 'One reference, every destination.',
-  whyDescription: 'Start with where you want to study. Explore universities, exams, admissions, costs and scholarships across the United States, the UK and Ireland, Canada, Europe, Australia and New Zealand, East and Southeast Asia, the Middle East, Russia and the CIS, and India. Follow the official sources linked in our guides to check the details before you apply.',
+  whyDescription: 'Start with where you want to study. Explore universities, exams, admissions, costs and scholarships across the United States, the UK and Ireland, Canada, Europe, Australia and New Zealand, East and Southeast Asia, the Middle East, and Russia and the CIS. Follow the official sources linked in our guides to check the details before you apply.',
   tools: 'Application tools',
   toolsIntroduction: 'A little structure for your next big move.',
   regions: 'See all destinations',

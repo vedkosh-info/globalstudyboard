@@ -30,7 +30,7 @@ export interface RegionSection {
 }
 
 /**
- * The /topics index — the region-first Track spine for ALL nine destinations.
+ * The /topics index — the region-first Track spine for ALL eight destinations.
  *
  * Every destination's tracks and hubs are in the server HTML (this component
  * receives a fully computed, serialisable projection from the server page, so

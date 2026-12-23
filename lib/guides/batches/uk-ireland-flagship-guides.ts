@@ -282,7 +282,7 @@ export const UK_IRELAND_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Think Big scholarships, on-campus IFP & UK visa sponsorship',
         audience: 'international',
         bodyEn:
-          'Overseas sixth-formers presenting A-levels, IB, AP exams or approved national boards apply on UCAS, whereas students needing pre-university preparation apply directly to Bristol’s on-campus International Foundation Programme; admitted overseas applicants can also compete for Think Big tuition awards.\n\nBristol issues Student visa CAS sponsorship once offer and deposit steps clear. GOV.UK’s Graduate visa currently awards 2 years for applications submitted on or before 31 December 2026, 18 months from 1 January 2027 onwards, and 3 years for doctorates — confirm live rules on GOV.UK.',
+          'Overseas sixth-formers presenting A-levels, IB, AP exams or approved national boards apply on UCAS, whereas students needing pre-university preparation apply directly to Bristol’s on-campus International Foundation Programme; admitted overseas applicants can also compete for Think Big tuition awards.\n\nBristol issues Student visa CAS sponsorship once offer and deposit steps clear. GOV.UK’s Graduate visa awards 18 months for applications submitted from 1 January 2027 (2 years for applications submitted on or before 31 December 2026), and 3 years for doctorates — confirm live rules on GOV.UK.',
         sourceUrls: [
           'https://www.bristol.ac.uk/study/undergraduate/apply/',
           'https://www.bristol.ac.uk/study/postgraduate/apply/',
@@ -317,7 +317,7 @@ export const UK_IRELAND_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Graduate Visa Overview — GOV.UK', url: GOVUK_GRADUATE_VISA },
     ],
     lastVerified: '2026-11-30',
-    contentUpdated: '2026-12-01',
+    contentUpdated: '2026-12-19',
     keywords: ['how to get into University of Bristol', 'Bristol LNAT Law', 'Bristol UCAT Medicine', 'Bristol contextual offer'],
     tags: ['uk-ireland-admissions', 'uk-ireland-universities'],
   },
@@ -1167,7 +1167,7 @@ export const UK_IRELAND_FLAGSHIP_GUIDES: Guide[] = [
     region: 'uk-ireland',
     titleEn: 'How to Get into SOAS University of London: Law, Languages & Dev',
     descriptionEn:
-      'SOAS University of London admissions guide: Bloomsbury specialist colleges for Asia, Africa & Middle East studies, LNAT Law, UCAS entry, master’s portals and visas.',
+      'SOAS University of London admissions: Bloomsbury colleges for Asia, Africa & Middle East studies, LNAT Law, UCAS entry, master’s portals, and visas.',
     readMinutes: 6,
     sections: [
       {

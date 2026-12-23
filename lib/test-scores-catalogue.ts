@@ -1,5 +1,5 @@
 import { COLLEGES } from '@/lib/colleges';
-import { ENTRANCE_EXAMS } from '@/lib/admission-guides';
+import { LISTED_EXAMS } from '@/lib/admission-guides';
 import type { CollegeTests, ExamPick, ScoresCatalogue } from '@/lib/test-scores';
 import { REGION_COUNTRY_NAME } from '@/lib/study-country';
 
@@ -10,7 +10,7 @@ import { REGION_COUNTRY_NAME } from '@/lib/study-country';
  * chunk on mount, so none of it rides the public shell's payload.
  */
 export function scoresCatalogue(): ScoresCatalogue {
-  const exams: ExamPick[] = ENTRANCE_EXAMS.map((e) => ({
+  const exams: ExamPick[] = LISTED_EXAMS.map((e) => ({
     slug: e.slug,
     shortName: e.shortName,
     fullName: e.fullName,

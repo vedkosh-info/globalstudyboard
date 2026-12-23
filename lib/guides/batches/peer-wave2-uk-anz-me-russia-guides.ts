@@ -524,7 +524,7 @@ export const PEER_WAVE2_UK_ANZ_ME_RUSSIA_GUIDES: Guide[] = [
         sourceUrls: ['https://www.rcsi.com/bahrain/undergraduate/medicine/entry-requirements'],
       },
     ],
-    relatedExamSlugs: ['casper', 'ielts', 'toefl', 'sat', 'neet-ug'],
+    relatedExamSlugs: ['casper', 'ielts', 'toefl', 'sat',],
     relatedCollegeSlugs: ['rcsi-medical-university-of-bahrain', 'university-of-bahrain'],
     relatedGuideSlugs: [
       'university-of-bahrain-admission-guide',
@@ -870,7 +870,7 @@ export const PEER_WAVE2_UK_ANZ_ME_RUSSIA_GUIDES: Guide[] = [
         sourceUrls: ['https://ssmu.ru/en/education/programs/'],
       },
     ],
-    relatedExamSlugs: ['neet-ug', 'torfl'],
+    relatedExamSlugs: [ 'torfl'],
     relatedCollegeSlugs: ['siberian-state-medical-university', 'tomsk-state-university', 'sechenov-university'],
     relatedGuideSlugs: [
       'sechenov-university-admission-guide',
@@ -936,7 +936,7 @@ export const PEER_WAVE2_UK_ANZ_ME_RUSSIA_GUIDES: Guide[] = [
         sourceUrls: ['https://kaznmu.edu.kz/en/doctoral-studies-phd/'],
       },
     ],
-    relatedExamSlugs: ['unt-kazakhstan', 'neet-ug', 'ielts', 'toefl', 'duolingo-english-test'],
+    relatedExamSlugs: ['unt-kazakhstan', 'ielts', 'toefl', 'duolingo-english-test'],
     relatedCollegeSlugs: ['kazakh-national-medical-university', 'al-farabi-kazakh-national-university'],
     relatedGuideSlugs: ['al-farabi-kazakh-national-university-admission-guide'],
     sources: [

@@ -654,13 +654,13 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
     region: 'middle-east',
     titleEn: 'Alfaisal University (Riyadh) Admission: Medicine, SAT & Qiyas',
     descriptionEn:
-      'Complete admissions guide to Alfaisal University in Riyadh, Saudi Arabia: six English-medium colleges including Medicine, Pharmacy & Engineering/Computing, SAT/ACT/MCAT/UCAT vs Qiyas Qudurat/Tahseely, and Saudi visas.',
+      'Alfaisal University Riyadh admission guide: six English-medium colleges (Medicine, Pharmacy, Engineering, Business), SAT/ACT/Qiyas tests, and visas.',
     readMinutes: 5,
     keyFacts: [
       { label: 'Riyadh campus', value: 'Diplomatic Quarter / Al Zahrawi corridor, Riyadh, Saudi Arabia (founded 2002; private non-profit university)' },
       { label: 'Six colleges', value: 'Medicine, Pharmacy, Engineering & Advanced Computing, Business, Science & General Studies, Law & International Relations' },
       { label: 'Accepted undergrad tests', value: 'SAT, ACT, IB, A-Levels, MCAT/UCAT (Medicine), or Saudi ETEC Qudurat & Tahseely + IELTS/TOEFL' },
-      { label: 'Postgraduate portal', value: 'Alfaisal Graduate School (`gradschool.alfaisal.edu`)' },
+      { label: 'Postgraduate portal', value: 'Alfaisal Graduate School (gradschool.alfaisal.edu)' },
     ],
     sections: [
       {
@@ -676,7 +676,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic Saudi & Iqama-resident admission via Qiyas or SAT/ACT',
         audience: 'domestic',
         bodyEn:
-          'Saudi citizens and Iqama-holding residents in the Kingdom apply directly through Alfaisal’s online portal (`oise.alfaisal.edu/ug-programs`), combining high-school GPA with either Saudi ETEC Qudurat and Tahseely scores or international equivalents (SAT, ACT, A-Levels, IB) plus IELTS Academic or TOEFL iBT.\n\nGraduate applicants for Master’s, MBA, MPH, Biomedical Sciences, and PhD tracks apply via `gradschool.alfaisal.edu`.',
+          'Saudi citizens and Iqama-holding residents in the Kingdom apply directly through Alfaisal’s online portal (oise.alfaisal.edu/ug-programs), combining high-school GPA with either Saudi ETEC Qudurat and Tahseely scores or international equivalents (SAT, ACT, A-Levels, IB) plus IELTS Academic or TOEFL iBT.\n\nGraduate applicants for Master’s, MBA, MPH, Biomedical Sciences, and PhD tracks apply via gradschool.alfaisal.edu.',
         sourceUrls: [
           'https://oise.alfaisal.edu/ug-programs',
           'https://gradschool.alfaisal.edu/faq',
@@ -686,7 +686,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Out-of-Kingdom international admissions, MBBS/MD tests & Saudi visas',
         audience: 'international',
         bodyEn:
-          'International applicants applying from outside Saudi Arabia lodge online applications directly with Alfaisal University, presenting secondary transcripts along with SAT, ACT, IB, British A-Levels, or MCAT/UCAT (for clinical medicine candidates) and official IELTS Academic or TOEFL iBT results unless exempt; students needing academic bridging can also be placed into Alfaisal’s University Preparatory Program (UPP).\n\nAdmitted out-of-Kingdom students coordinate Saudi Educational Visa issuance through Alfaisal and Saudi Ministry of Education / diplomatic channels; rules change frequently, so verify current tuition, merit scholarships, and visa requirements on `alfaisal.edu` and `moe.gov.sa` before acting.',
+          'International applicants applying from outside Saudi Arabia lodge online applications directly with Alfaisal University, presenting secondary transcripts along with SAT, ACT, IB, British A-Levels, or MCAT/UCAT (for clinical medicine candidates) and official IELTS Academic or TOEFL iBT results unless exempt; students needing academic bridging can also be placed into Alfaisal’s University Preparatory Program (UPP).\n\nAdmitted out-of-Kingdom students coordinate Saudi Educational Visa issuance through Alfaisal and Saudi Ministry of Education / diplomatic channels; rules change frequently, so verify current tuition, merit scholarships, and visa requirements on alfaisal.edu and moe.gov.sa before acting.',
         sourceUrls: [
           'https://oise.alfaisal.edu/ug-programs',
           'https://gradschool.alfaisal.edu/faq',

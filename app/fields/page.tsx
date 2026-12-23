@@ -22,7 +22,7 @@ import { toolsIndexHref } from '@/lib/tool-hint';
 const BASE = 'https://www.globalstudyboard.com';
 const TITLE = 'Fields of Study Worldwide: Universities, Entrance Exams & Guides';
 const DESCRIPTION =
-  'Browse 13 academic fields across nine study destinations — university faculties linked to official sources, entrance exams, and admissions guides.';
+  'Browse 13 academic fields across eight study destinations — university faculties linked to official sources, entrance exams, and admissions guides.';
 
 export const metadata: Metadata = pageMetadata({
   title: TITLE,
@@ -87,7 +87,7 @@ export default function FieldsIndexPage() {
           Fields of study worldwide
         </h1>
         <p className="m-0 text-lg leading-relaxed text-stone-700">
-          Explore universities organised around 13 academic fields across all nine study
+          Explore universities organised around 13 academic fields across all eight study
           destinations. Every university listed in a field records a verified faculty, school,
           college or academic division on its official website, paired with the entrance tests and
           admissions guides that apply.

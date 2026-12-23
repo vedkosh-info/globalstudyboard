@@ -66,7 +66,7 @@ export const WAVE34B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.cudenver.edu/about-cu-denver',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located in downtown Denver (1201 Larimer Street), the University of Colorado Denver (CU Denver) is a public urban research university accredited by the Higher Learning Commission across seven schools and colleges, enrolling 13,000 students across 41 bachelor’s, 59 master’s, and 14 doctoral degrees.',
       sourceUrl: 'https://www.cudenver.edu/about-cu-denver/who-we-are',
       readOn: '2026-12-16',
@@ -158,7 +158,7 @@ export const WAVE34B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.msudenver.edu/about/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Metropolitan State University of Denver (MSU Denver) offers 195 majors and minors, 42 certificate programmes, 40+ PreK–12 licensure options, and 10+ graduate programmes organised across six major academic colleges and schools in Denver.',
       sourceUrl: 'https://www.msudenver.edu/academics/',
       readOn: '2026-12-16',
@@ -243,7 +243,7 @@ export const WAVE34B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.du.edu/about/overview',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'The University of Denver is a private university in Denver, Colorado, recognised with Very High Research (R1) classification by the Carnegie Classification of Institutions of Higher Education, combining undergraduate and graduate mentorship with its 4D Experience.',
       sourceUrl: 'https://www.du.edu/about/overview',
       readOn: '2026-12-16',
@@ -342,7 +342,7 @@ export const WAVE34B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.vcu.edu/about-vcu/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located in Richmond, Virginia, Virginia Commonwealth University (VCU) is a public urban research university and the only Virginia school offering degrees across dentistry, health professions, medicine, nursing, pharmacy, and public health.',
       sourceUrl: 'https://www.vcu.edu/about-vcu/',
       readOn: '2026-12-16',
@@ -433,7 +433,7 @@ export const WAVE34B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.richmond.edu/about/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'The University of Richmond is accredited by the Southern Association of Colleges and Schools Commission on Colleges (SACSCOC) to award associate, baccalaureate, master’s, and doctoral degrees, alongside AACSB business accreditation and ABA law approval.',
       sourceUrl: 'https://www.richmond.edu/about/accreditation.html',
       readOn: '2026-12-16',
@@ -512,7 +512,7 @@ export const WAVE34B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.reynolds.edu/who_we_are/about/default.html',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Serving Greater Richmond since 1972 across its Parham Road, Downtown, Kitchens at Reynolds, and Goochland locations, Reynolds Community College offers over 100 transfer degree, career certificate, and workforce programmes with guaranteed admission agreements to more than 50 four-year institutions.',
       sourceUrl: 'https://www.reynolds.edu/who_we_are/about/default.html',
       readOn: '2026-12-16',
@@ -590,7 +590,7 @@ export const WAVE34B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.uni-hamburg.de/en/uhh/profil.html',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'One of Germany’s 11 Universities of Excellence (with 4 federal and state research clusters), the University of Hamburg enrols 43,134 students across 8 faculties and 187 degree programmes, supported by 720 professors and 899 doctoral studies.',
       sourceUrl: 'https://www.uni-hamburg.de/en/uhh/profil/fakten.html',
       readOn: '2026-12-16',
@@ -746,7 +746,7 @@ export const WAVE34B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.haw-hamburg.de/en/university/about-us/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Enrolling 16,675 students (including 3,098 international students and 177 doctoral students in Winter Semester 2025/2026), Hamburg University of Applied Sciences (HAW Hamburg) offers 39 Bachelor’s courses (plus 3 joint Shanghai Bachelor’s courses) and 37 Master’s courses.',
       sourceUrl: 'https://www.haw-hamburg.de/en/university/about-us/',
       readOn: '2026-12-16',
@@ -833,7 +833,7 @@ export const WAVE34B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.ynu.ac.jp/english/about/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Established in 1949 under Japan’s National School Establishment Law and incorporated as National University Corporation Yokohama National University in 2004, YNU operates undergraduate colleges and Master’s and Doctoral graduate schools in Yokohama.',
       sourceUrl: 'https://www.ynu.ac.jp/english/about/overview/history/',
       readOn: '2026-12-16',
@@ -917,10 +917,10 @@ export const WAVE34B_CITY_HUBS_BATCH: College[] = [
     ],
     applicationPlatform: 'Yokohama City University Admissions Portal (yokohama-cu.ac.jp)',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: false,
     websiteUrl: 'https://www.yokohama-cu.ac.jp/english/about/index.html',
+    contentUpdated: '2026-12-19',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Tracing its recognized founding institution to the 1928 Yokohama Municipal Yokohama Commercial College (celebrating its centennial in 2028), Yokohama City University (YCU) is a municipal public university at 22-2 Seto, Kanazawa-ku, Yokohama, comprising five faculties, six graduate schools, two affiliated research institutes, and two affiliated hospitals.',
       sourceUrl: 'https://www.yokohama-cu.ac.jp/english/about/index.html',
       readOn: '2026-12-16',
@@ -990,10 +990,10 @@ export const WAVE34B_CITY_HUBS_BATCH: College[] = [
     ],
     applicationPlatform: 'Kanagawa University Admissions Center Online Portal (kanagawa-u.ac.jp)',
     programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: false,
     websiteUrl: 'https://www.kanagawa-u.ac.jp/aboutus/',
+    contentUpdated: '2026-12-19',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in Yokohama in 1928 as Yokohama Gakuin and chartered as Kanagawa University in 1949, Kanagawa University opened its Minato Mirai Campus in 2021 and consolidated all university faculties in the Yokohama area in 2023.',
       sourceUrl: 'https://www.kanagawa-u.ac.jp/aboutus/timeline/',
       readOn: '2026-12-16',
@@ -1065,367 +1065,6 @@ export const WAVE34B_CITY_HUBS_BATCH: College[] = [
       { label: 'Kanagawa University — Minato Mirai Campus (3 Faculties & 2 Graduate Schools)', url: 'https://www.kanagawa-u.ac.jp/aboutus/information/facilities/minatomirai/' },
       { label: 'Kanagawa University — Admissions Guidelines & Entrance Systems', url: 'https://www.kanagawa-u.ac.jp/admissions/faculty/about_application/' },
       { label: 'Kanagawa University — International Exchange, Support & Dormitory', url: 'https://www.kanagawa-u.ac.jp/international/about/' },
-    ],
-  }),
-
-  // ───────────── India — Noida, Uttar Pradesh (unlocks UP's 8th city hub) ─────────────
-  makeCollege({
-    id: 'jiit-noida',
-    slug: 'jiit-noida',
-    nameEn: 'Jaypee Institute of Information Technology (JIIT), Noida',
-    category: 'institute-of-technology',
-    control: 'private',
-    region: 'india',
-    country: 'india',
-    state: 'Uttar Pradesh',
-    city: 'Noida',
-    established: 2001,
-    admissionExams: ['JEE Main', 'GAT-B', 'JIIT 10+2 Merit & Direct Online Application'],
-    applicationPlatform: 'JIIT Noida Online Admission Portal (jiit.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.jiit.ac.in/about-jiit',
-    courses: [],
-    instructionNote: {
-      text: 'Established in 2001 in Noida, Uttar Pradesh, and declared a Deemed-to-be University under Section 3 of the UGC Act 1956 in 2004, Jaypee Institute of Information Technology (JIIT) operates a 46.94-acre campus focused on IT, engineering, and emerging technology education.',
-      sourceUrl: 'https://www.jiit.ac.in/about-jiit',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Department of Computer Science & Engineering and Information Technology (B.Tech., Integrated M.Tech., M.Tech., Diploma & Ph.D.)',
-        specialization: 'computing',
-        sourceUrl: 'https://www.jiit.ac.in/academics/computer-science-and-it',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'B.Tech. & Integrated M.Tech. Biotechnology Engineering Programmes',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.jiit.ac.in/prospective-student/admission/admission-procedures',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Jaypee Business School (BBA 3-Year & MBA 2-Year Management Programmes)',
-        specialization: 'business',
-        sourceUrl: 'https://www.jiit.ac.in/academics/academic-system-ordinances',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Sciences, Computer Applications & Mass Communication (B.Sc., M.Sc., BCA, MCA, BA-JMC, MA-JMC & Ph.D.)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.jiit.ac.in/academics/academic-system-ordinances',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'JIIT admits B.Tech. students through both JEE-based and 10+2-based online/offline application tracks (plus B.Tech. Lateral Entry and Integrated M.Tech. Biotechnology), alongside BCA, B.Sc., BBA, and B.Com. programmes.',
-        sourceUrl: 'https://www.jiit.ac.in/prospective-student/admission/admission-procedures',
-        readOn: '2026-12-16',
-      },
-      {
-        audience: 'international',
-        level: 'postgraduate',
-        text: 'Postgraduate and doctoral routes cover M.Tech. (including GAT-B for M.Tech. Biotechnology), MBA, MCA, M.Sc., M.Des., Ph.D., and a dedicated Foreign Nationals application track.',
-        sourceUrl: 'https://www.jiit.ac.in/prospective-student/admission/admission-procedures',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'JIIT Noida — About JIIT (2001 & UGC Section 3 Deemed University 2004)', url: 'https://www.jiit.ac.in/about-jiit' },
-      { label: 'JIIT Noida — Admission Procedures (JEE, 10+2, GAT-B, PG, Ph.D. & Foreign Nationals)', url: 'https://www.jiit.ac.in/prospective-student/admission/admission-procedures' },
-      { label: 'JIIT Noida — Academic System & Ph.D. Ordinances', url: 'https://www.jiit.ac.in/academics/academic-system-ordinances' },
-      { label: 'JIIT Noida — Department of Computer Science & Engineering and IT', url: 'https://www.jiit.ac.in/academics/computer-science-and-it' },
-    ],
-  }),
-
-  makeCollege({
-    id: 'amity-university-noida',
-    slug: 'amity-university-noida',
-    nameEn: 'Amity University Uttar Pradesh, Noida',
-    category: 'private-university',
-    region: 'india',
-    country: 'india',
-    state: 'Uttar Pradesh',
-    city: 'Noida',
-    admissionExams: [
-      'CUET UG',
-      'Amity University Online Application & Admission Microsite Selection',
-    ],
-    applicationPlatform: 'Amity University Admission Microsite (amity.edu)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.amity.edu/about-university.aspx',
-    courses: [],
-    instructionNote: {
-      text: 'Established by an Act of the State Legislature and recognised by the University Grants Commission (UGC), Amity University operates multidisciplinary academic campuses supported by 4,500+ faculty, scientists, and researchers and libraries exceeding 100,000 books, journals, and digital resources.',
-      sourceUrl: 'https://www.amity.edu/about-university.aspx',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Engineering, Computer Science/IT & Biotechnology Programmes',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.amity.edu/scholarships/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Amity Business School & Management Programmes',
-        specialization: 'business',
-        sourceUrl: 'https://www.amity.edu/about-university.aspx',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Law Programmes',
-        specialization: 'law',
-        sourceUrl: 'https://www.amity.edu/scholarships/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Fashion, Liberal Arts, Sciences & Allied Multi-Disciplinary Programmes',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.amity.edu/faqsAdmission.aspx',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'UG and PG admissions open in January/February via online application (INR 1,500 non-refundable form fee at Noida; Class 10 mark sheet and photo uploaded; 2–3 working days processing), accepting CUET scores alongside Non-Sponsored and Sponsored selection tracks and INR 20,000 one-time academic security deposit.',
-        sourceUrl: 'https://www.amity.edu/faqsAdmission.aspx',
-        readOn: '2026-12-16',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Amity publishes tiered 2026 academic-fee withdrawal refunds processed via Amizone plus physical submission: 100% (minus up to 5%, max INR 5,000) up to 15 days before session start, 90% under 15 days pre-start, 80% up to 15 days post-start, 50% at 16–30 days, and security deposit only from day 30 onward.',
-        sourceUrl: 'https://www.amity.edu/admissions_guidelines.aspx',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'Amity University — About University & State Legislature / UGC Recognition', url: 'https://www.amity.edu/about-university.aspx' },
-      { label: 'Amity University Noida — Admission FAQs, CUET Acceptance & Microsite Process', url: 'https://www.amity.edu/faqsAdmission.aspx' },
-      { label: 'Amity University Noida — 2026 Academic & Hostel Fee Withdrawal Guidelines', url: 'https://www.amity.edu/admissions_guidelines.aspx' },
-      { label: 'Amity University — Scholarship Scheme Criteria (Noida & Campuses)', url: 'https://www.amity.edu/scholarships/' },
-    ],
-  }),
-
-  makeCollege({
-    id: 'fddi-noida',
-    slug: 'fddi-noida',
-    nameEn: 'Footwear Design and Development Institute (FDDI), Noida',
-    category: 'specialist-school',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Uttar Pradesh',
-    city: 'Noida',
-    established: 1986,
-    admissionExams: [
-      'FDDI All India Selection Test (AIST 2027)',
-      'CUET UG',
-      'CUET PG',
-      'UCEED',
-      'CEED',
-      'CAT',
-      'MAT',
-    ],
-    applicationPlatform: 'FDDI Online Admission Portal (fddiindia.com)',
-    programLevels: ['bachelors', 'masters'],
-    englishTaught: true,
-    websiteUrl: 'https://fddiindia.com/about-us',
-    courses: [],
-    instructionNote: {
-      text: 'Established in 1986 under the Ministry of Commerce and Industry, Government of India, FDDI’s 10-acre Noida Centre of Excellence offers four-year Bachelor’s and two-year Master’s degrees in footwear, fashion, leather/lifestyle design, and retail & fashion merchandise.',
-      sourceUrl: 'https://fddiindia.com/campus-noida',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Footwear Design & Production (B.Des. 80 seats; M.Des. 50 seats at Noida)',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://fddiindia.com/campus-noida',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Fashion Design & Leather, Lifestyle & Product Design (B.Des. 80+80 seats; M.Des. Fashion 30 seats)',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://fddiindia.com/campus-noida',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Retail & Fashion Merchandise (BBA 3+1 Years 50 seats; MBA 50 seats at Noida)',
-        specialization: 'business',
-        sourceUrl: 'https://fddiindia.com/campus-noida',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Admission for 2027–28 runs through the Paper-Based FDDI AIST 2027 across 40 cities on May 9, 2027 (applications open November 16, 2026 to April 20, 2027; edit window April 21–22; admit cards May 3; non-refundable fee INR 600 General/OBC-NCL/GEN-EWS, INR 300 SC/ST/PwD).',
-        sourceUrl: 'https://fddiindia.com/admission-process',
-        readOn: '2026-12-16',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Candidates holding valid national-level entrance scores (UG: CUET, UCEED; PG: CUET-PG, MAT, CAT, CEED) may apply online for 2027–28 with AIST exemption via percentile mapping against AIST ranks (or for vacant post-counselling seats).',
-        sourceUrl: 'https://fddiindia.com/Admission-in-UG&PG',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'FDDI — About Us (1986 & FDDI Act 2017 Institution of National Importance)', url: 'https://fddiindia.com/about-us' },
-      { label: 'FDDI — Noida Campus (10-Acre Campus & Programme Seat Matrix)', url: 'https://fddiindia.com/campus-noida' },
-      { label: 'FDDI — Admission Process & AIST 2027–28 Calendar (40 Cities)', url: 'https://fddiindia.com/admission-process' },
-      { label: 'FDDI — Admission in UG & PG via National-Level Entrance Examinations', url: 'https://fddiindia.com/Admission-in-UG&PG' },
-    ],
-  }),
-
-  // ───────────── India — Kashipur, Uttarakhand (unlocks Uttarakhand's 5th city hub with IIM Kashipur) ─────────────
-  makeCollege({
-    id: 'radhey-hari-government-pg-college-kashipur',
-    slug: 'radhey-hari-government-pg-college-kashipur',
-    nameEn: 'Radhey Hari Government Postgraduate College, Kashipur',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Uttarakhand',
-    city: 'Kashipur',
-    established: 1973,
-    admissionExams: [
-      'Kumaun University Merit-Based UG/PG Admissions',
-      'Kumaun University B.Ed. Entrance Examination',
-    ],
-    applicationPlatform: 'Radhey Hari Govt PG College / Kumaun University Portal (rhgpgckashipur.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: false,
-    websiteUrl: 'https://rhgpgckashipur.ac.in/about-college/',
-    courses: [],
-    instructionNote: {
-      text: 'Established in 1973 on a 33-acre Bazpur Road campus in Kashipur (Udham Singh Nagar, Uttarakhand), Radhey Hari Government Postgraduate College is a co-educational state college affiliated to Kumaun University, Nainital, and recognised by the UGC under Sections 2(f) and 12(B), offering UG, 13 PG, and Ph.D. programmes across Arts, Science, and Commerce.',
-      sourceUrl: 'https://rhgpgckashipur.ac.in/about-college/',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Faculty of Arts (B.A. across 10 subjects & 7 M.A. subjects)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://rhgpgckashipur.ac.in/academic-courses/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Faculty of Science (B.Sc. & M.Sc. in Maths, Physics, Chemistry, Botany and Zoology)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://rhgpgckashipur.ac.in/academic-courses/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Faculty of Commerce (B.Com. 480 seats & M.Com. 96 seats)',
-        specialization: 'business',
-        sourceUrl: 'https://rhgpgckashipur.ac.in/academic-courses/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of B.Ed. (NCTE Jaipur Approved, Two-Year Self-Financed Programme)',
-        specialization: 'education',
-        sourceUrl: 'https://rhgpgckashipur.ac.in/department-of-b-ed/',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Regular 3-year B.A., B.Sc., and B.Com. admissions are merit-based under Kumaun University norms requiring 10+2 with at least 40% marks (5% relaxation for SC/ST candidates), alongside M.A./M.Com. (40% UG) and M.Sc. (45% B.Sc.).',
-        sourceUrl: 'https://rhgpgckashipur.ac.in/academic-courses/',
-        readOn: '2026-12-16',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Published professional and IGNOU offerings include B.Ed. via the Kumaun University entrance exam (published fee INR 35,000), Diploma in Tourism Studies & Hotel Management (INR 4,000), M.A. in Yoga (INR 7,500), and 32 IGNOU programmes/certificate courses.',
-        sourceUrl: 'https://rhgpgckashipur.ac.in/professional-courses/',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'RHGPGC Kashipur — About College (1973, UGC 2(f)/12(B) & Kumaun University)', url: 'https://rhgpgckashipur.ac.in/about-college/' },
-      { label: 'RHGPGC Kashipur — Academic Courses, Seats & Merit Eligibility', url: 'https://rhgpgckashipur.ac.in/academic-courses/' },
-      { label: 'RHGPGC Kashipur — Professional Courses, Fees & IGNOU Centre', url: 'https://rhgpgckashipur.ac.in/professional-courses/' },
-      { label: 'RHGPGC Kashipur — Department of B.Ed. (NCTE Jaipur Approved)', url: 'https://rhgpgckashipur.ac.in/department-of-b-ed/' },
-    ],
-  }),
-
-  makeCollege({
-    id: 'government-polytechnic-kashipur',
-    slug: 'government-polytechnic-kashipur',
-    nameEn: 'Government Polytechnic, Kashipur',
-    category: 'institute-of-technology',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Uttarakhand',
-    city: 'Kashipur',
-    established: 1975,
-    admissionExams: [
-      'UBTER Joint Entrance Examination Polytechnics (JEEP) & Counselling',
-    ],
-    applicationPlatform: 'Uttarakhand Board of Technical Education Roorkee (UBTER) Counselling',
-    programLevels: ['professional'],
-    englishTaught: false,
-    websiteUrl: 'https://gpkashipur.in/about-us/',
-    courses: [],
-    instructionNote: {
-      text: 'Established in 1975 on Manpur Road, Kashipur (Udham Singh Nagar, Uttarakhand), Government Polytechnic, Kashipur is a state government technical institute affiliated to the Uttarakhand Board of Technical Education (UBTE), Roorkee, admitting students through the annual JEEP entrance exam and counselling.',
-      sourceUrl: 'https://gpkashipur.in/about-us/',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Chemical Engineering, Chemical Engineering (Paint), Civil, Electrical, Electronics & Mechanical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://gpkashipur.in/courses/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Computer Science and Engineering & Information Technology',
-        specialization: 'computing',
-        sourceUrl: 'https://gpkashipur.in/courses/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Agricultural Engineering',
-        specialization: 'agriculture-environment',
-        sourceUrl: 'https://gpkashipur.in/courses/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Pharmacy',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://gpkashipur.in/courses/',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Admission is conducted annually through the Uttarakhand Board of Technical Education (UBTE), Roorkee Joint Entrance Examination Polytechnics (JEEP) and counselling across technical diploma branches including Chemical Engineering, Agricultural Engineering, Computer Science, and Information Technology.',
-        sourceUrl: 'https://gpkashipur.in/about-us/',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'Government Polytechnic Kashipur — About Us (1975 & UBTE Roorkee JEEP)', url: 'https://gpkashipur.in/about-us/' },
-      { label: 'Government Polytechnic Kashipur — Ten Diploma Courses Offered', url: 'https://gpkashipur.in/courses/' },
-      { label: 'Government Polytechnic Kashipur — Campus Address & Contact', url: 'https://gpkashipur.in/contact/' },
     ],
   }),
 ];

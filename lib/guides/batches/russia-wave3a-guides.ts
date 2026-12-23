@@ -825,13 +825,13 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
     region: 'russia',
     titleEn: 'Kyrgyz-Turkish Manas University (KTMU) Bishkek Guide',
     descriptionEn:
-      'Applying to Kyrgyz-Turkish Manas University in Bishkek (1995 interstate charter): Manas-ÖSYM & ORT exams, Turkish/Kyrgyz preparatory year & Graduate Institute.',
+      'Applying to Kyrgyz-Turkish Manas University in Bishkek (1995 charter): Manas-ÖSYM & ORT exams, Turkish/Kyrgyz preparatory year, and Graduate Institute.',
     readMinutes: 6,
     sections: [
       {
         headingEn: 'Interstate Bologna-aligned campus in Bishkek (1995 charter)',
         bodyEn:
-          'Founded in 1995 in Bishkek by intergovernmental charter between the Kyrgyz Republic and the Republic of Türkiye across 12 faculties on its Jal campus, Kyrgyz-Turkish Manas University (KTMU) delivers tuition-free interstate public education (confirm current tuition, housing, and living-cost terms on `manas.edu.kg`) primarily in **Turkish and Kyrgyz** — with English-supported courses in selected departments such as Computer Engineering, Management, and International Relations — plus a compulsory language **Preparatory Year** where needed.',
+          'Founded in 1995 in Bishkek by intergovernmental charter between the Kyrgyz Republic and the Republic of Türkiye across 12 faculties on its Jal campus, Kyrgyz-Turkish Manas University (KTMU) delivers tuition-free interstate public education (confirm current tuition, housing, and living-cost terms on manas.edu.kg) primarily in **Turkish and Kyrgyz** — with English-supported courses in selected departments such as Computer Engineering, Management, and International Relations — plus a compulsory language **Preparatory Year** where needed.',
         sourceUrls: [
           'https://www.manas.edu.kg/en/about_manas/history',
           'https://www.manas.edu.kg/en/about_manas/ktmu_at_a_glance',
@@ -849,7 +849,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'International placements, Turkish YKS & Institute of Graduate Studies',
         audience: 'international',
         bodyEn:
-          'Citizens of Türkiye place via Türkiye’s ÖSYM YKS central system, while applicants from other countries apply under KTMU Senate international quotas (`manas.edu.kg/en/students/admission`) and complete Turkish/Kyrgyz preparatory training before starting major courses.\n\nMaster’s (MS/MA) and PhD candidates apply directly through KTMU’s **Institute of Graduate Studies** (`lee.manas.edu.kg/en/apply`). Rules change frequently — verify annual application windows, fee/scholarship terms, and Kyrgyz visa registration rules with the International Relations Office before acting.',
+          'Citizens of Türkiye place via Türkiye’s ÖSYM YKS central system, while applicants from other countries apply under KTMU Senate international quotas (manas.edu.kg/en/students/admission) and complete Turkish/Kyrgyz preparatory training before starting major courses.\n\nMaster’s (MS/MA) and PhD candidates apply directly through KTMU’s **Institute of Graduate Studies** (lee.manas.edu.kg/en/apply). Rules change frequently — verify annual application windows, fee/scholarship terms, and Kyrgyz visa registration rules with the International Relations Office before acting.',
         sourceUrls: [
           'https://www.manas.edu.kg/en/students/admission',
           'https://iro.manas.edu.kg/en/students',
@@ -867,7 +867,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
       {
         questionEn: 'How do Master’s and PhD applicants apply to Manas University?',
         answerEn:
-          'Postgraduate applicants apply directly to KTMU’s Institute of Graduate Studies via `lee.manas.edu.kg/en/apply`.',
+          'Postgraduate applicants apply directly to KTMU’s Institute of Graduate Studies via lee.manas.edu.kg/en/apply.',
         sourceUrls: ['https://lee.manas.edu.kg/en/apply'],
       },
     ],

@@ -68,7 +68,7 @@ export const WAVE35B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.wpi.edu/about',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Worcester Polytechnic Institute (WPI) combines theory and practice across 18 academic departments offering 70+ undergraduate and graduate degree programs (BA, BS, MS, ME, MBA, MFA, and PhD) in science, engineering, technology, business, social sciences, and humanities and arts, with a 13:1 student-to-faculty ratio.',
       sourceUrl: 'https://www.wpi.edu/academics',
       readOn: '2026-12-16',
@@ -165,7 +165,7 @@ export const WAVE35B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.clarku.edu/about/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1887 in Worcester, Massachusetts (950 Main Street) as the first all-graduate school in the United States, Clark University is a private research university with a liberal arts core enrolling 2,112 undergraduate and 1,163 graduate students with a 9:1 student-to-faculty ratio and an average undergraduate class size of 18 across 44 undergraduate majors.',
       sourceUrl: 'https://www.clarku.edu/about/',
       readOn: '2026-12-16',
@@ -272,7 +272,7 @@ export const WAVE35B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.worcester.edu/about/history/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Worcester State University (486 Chandler Street, Worcester, Massachusetts) is a public university enrolling 5,611 students (15:1 student-to-faculty ratio) across 95+ undergraduate majors and minors (B.A., B.S., B.S.N.) and 30+ graduate programs (M.S., M.A., M.Ed., Ed.S.).',
       sourceUrl: 'https://www.worcester.edu/admissions-aid/at-a-glance/',
       readOn: '2026-12-16',
@@ -359,7 +359,7 @@ export const WAVE35B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.usf.edu/about-usf/index.aspx',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1956, the University of South Florida (USF) is an Association of American Universities (AAU) member public research university serving nearly 50,000 students across its main campus in Tampa and its St. Petersburg branch campus, offering 200+ programs across 14 colleges and SACSCOC accredited.',
       sourceUrl: 'https://www.usf.edu/about-usf/index.aspx',
       readOn: '2026-12-16',
@@ -442,7 +442,7 @@ export const WAVE35B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.ut.edu/about-utampa',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'The University of Tampa (UTampa) is a medium-sized private university on a riverfront campus in Tampa, Florida, enrolling approximately 11,429 students from all 50 states and countries worldwide across more than 200 academic programs.',
       sourceUrl: 'https://www.ut.edu/about-utampa',
       readOn: '2026-12-16',
@@ -513,7 +513,7 @@ export const WAVE35B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.hcfl.edu/about-us/index.php',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1968, Hillsborough College (HC) is a public college in Florida’s State College System serving more than 47,000 students annually across five campuses in Hillsborough County (Tampa Bay), three satellite locations, and HC Online, offering 200+ pathways including a B.S. in Nursing, Associate in Arts, Associate in Science, and technical certificates.',
       sourceUrl: 'https://www.hcfl.edu/about-us/index.php',
       readOn: '2026-12-16',
@@ -613,7 +613,7 @@ export const WAVE35B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://uni-koeln.de/en/university/at-a-glance',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Re-founded as a comprehensive public research university in 1919 in Cologne, the University of Cologne (Universität zu Köln) enrols around 44,000 students with approximately 610 professors across six faculties, five Clusters of Excellence, and 46 graduate schools.',
       sourceUrl: 'https://uni-koeln.de/en/university/at-a-glance',
       readOn: '2026-12-16',
@@ -808,7 +808,7 @@ export const WAVE35B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.dshs-koeln.de/en/university/profile/',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1947, the German Sport University Cologne (GSU / Spoho) is Germany’s only university dedicated exclusively to sport and physical activity, enrolling 5,964 students across 19 academic institutes in Cologne’s green belt.',
       sourceUrl: 'https://www.dshs-koeln.de/en/university/profile/',
       readOn: '2026-12-16',
@@ -902,7 +902,7 @@ export const WAVE35B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.pusan.ac.kr/eng/CMS/OrganizationMgr/Undergraduate.do?mCode=MN019',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Pusan National University (PNU), located in Geumjeong-gu, Busan, is a national public research university structured into 16 undergraduate colleges encompassing 100 departments across humanities, sciences, engineering, health sciences, business, and the arts.',
       sourceUrl: 'https://www.pusan.ac.kr/eng/CMS/OrganizationMgr/Undergraduate.do?mCode=MN019',
       readOn: '2026-12-16',
@@ -1014,7 +1014,7 @@ export const WAVE35B_CITY_HUBS_BATCH: College[] = [
     englishTaught: true,
     websiteUrl: 'https://www.pknu.ac.kr/eng/12',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Pukyong National University (PKNU) in Nam-gu, Busan was formed in 1996 through the integration of Busan National University of Technology (founded 1924) and the National Fisheries University of Busan (opened 1941), serving approximately 22,000 students across Daeyeon, Yongdang, Gijang, and Goseong campuses.',
       sourceUrl: 'https://www.pknu.ac.kr/eng/12',
       readOn: '2026-12-16',
@@ -1099,10 +1099,10 @@ export const WAVE35B_CITY_HUBS_BATCH: College[] = [
     admissionExams: [],
     applicationPlatform: 'Dong-Eui University Office of External and International Affairs (deu.ac.kr/eng)',
     programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: false,
     websiteUrl: 'https://www.deu.ac.kr/eng/sub01_02.do',
+    contentUpdated: '2026-12-19',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1977 in Busan, South Korea’s second-largest city and maritime capital, Dong-Eui University (DEU) is a comprehensive private university focused on industry-academia collaboration across engineering, computing, health sciences, business, humanities, and the arts.',
       sourceUrl: 'https://www.deu.ac.kr/eng/sub01_02.do',
       readOn: '2026-12-16',
@@ -1179,489 +1179,6 @@ export const WAVE35B_CITY_HUBS_BATCH: College[] = [
       { label: 'Dong-Eui University — Graduate School Departments', url: 'https://www.deu.ac.kr/eng/sub02_02.do' },
       { label: 'Dong-Eui University — Specialized Graduate Schools', url: 'https://www.deu.ac.kr/eng/sub02_03.do' },
       { label: 'Dong-Eui University — Office of External & International Affairs (Admission & Dormitory)', url: 'https://www.deu.ac.kr/eng/sub04_01.do' },
-    ],
-  }),
-
-  // ───────────── India — Coimbatore, Tamil Nadu (Tamil Nadu's 5th city hub) ─────────────
-  makeCollege({
-    id: 'bharathiar-university',
-    slug: 'bharathiar-university',
-    nameEn: 'Bharathiar University',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Tamil Nadu',
-    city: 'Coimbatore',
-    established: 1982,
-    admissionExams: [],
-    applicationPlatform: 'Bharathiar University Online Admission Portal (fms.b-u.ac.in/admission & b-u.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://b-u.ac.in/273/about-bu',
-    courses: [],
-    instructionNote: {
-      text: 'Established in February 1982 by the Government of Tamil Nadu under the Bharathiar University Act, 1981 (UGC-recognised in 1985), Bharathiar University is a NAAC A++ (4th cycle) state public affiliating university in Coimbatore with 39 university departments offering 54 postgraduate, M.Phil., and Ph.D. programmes and 147 affiliated colleges across Coimbatore, Erode, Tirupur, and The Nilgiris.',
-      sourceUrl: 'https://b-u.ac.in/273/about-bu',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'B.Sc. (Blended) Physics, Chemistry & Bio-sciences (with University of Melbourne)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://b-u.ac.in/146/ug-admission',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'B.Voc. Business Process and Data Analytics',
-        specialization: 'computing',
-        sourceUrl: 'https://b-u.ac.in/146/ug-admission',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'B.Voc. Multimedia and Animation',
-        specialization: 'media-communication',
-        sourceUrl: 'https://b-u.ac.in/146/ug-admission',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'University Postgraduate & Research Departments (39 Departments)',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://b-u.ac.in/273/about-bu',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'For Academic Year 2026–27 PG admissions, applicants register online separately per programme at fms.b-u.ac.in/admission (INR 400 per application; INR 200 for SC/ST candidates with community certificate); selection is based on entrance examination or UG marks up to Semester V / Year II.',
-        sourceUrl: 'https://b-u.ac.in/146/pg-admission',
-        readOn: '2026-12-16',
-      },
-      {
-        audience: 'international',
-        level: 'all',
-        text: 'International students seeking admission to university departments, affiliated colleges, or research centres apply through Bharathiar University’s Centre for International Affairs (BU-CIA), including via Study in India (SII) and ICCR channels.',
-        sourceUrl: 'https://b-u.ac.in/148/about-us-centre-international-affairs',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'Bharathiar University — About BU (1982, NAAC A++, 39 Departments & 147 Affiliated Colleges)', url: 'https://b-u.ac.in/273/about-bu' },
-      { label: 'Bharathiar University — UG / B.Voc. & B.Sc. (Blended) Admission', url: 'https://b-u.ac.in/146/ug-admission' },
-      { label: 'Bharathiar University — PG Admission Procedure (AY 2026–27)', url: 'https://b-u.ac.in/146/pg-admission' },
-      { label: 'Bharathiar University — Research (Ph.D.) Admission', url: 'https://b-u.ac.in/297/research-admission', section: 'admission-planning' },
-      { label: 'Bharathiar University — Centre for International Affairs (SII & ICCR Admissions)', url: 'https://b-u.ac.in/148/about-us-centre-international-affairs' },
-    ],
-  }),
-
-  makeCollege({
-    id: 'tamil-nadu-agricultural-university',
-    slug: 'tamil-nadu-agricultural-university',
-    nameEn: 'Tamil Nadu Agricultural University',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Tamil Nadu',
-    city: 'Coimbatore',
-    established: 1971,
-    admissionExams: [],
-    applicationPlatform: 'TNAU Online Counselling Portal (tnau.ac.in/admission/) & ICAR for Other-State Quota',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://tnau.ac.in/about-tnau/',
-    courses: [],
-    instructionNote: {
-      text: 'Tracing its genesis to an 1868 agricultural school at Saidapet later relocated to Coimbatore (recognised as a Postgraduate Centre in 1958 and formally established as Tamil Nadu Agricultural University in 1971 at Lawley Road, Coimbatore 641003), TNAU is Tamil Nadu’s public agricultural research university.',
-      sourceUrl: 'https://tnau.ac.in/about-tnau/',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Agriculture, Horticulture, Forestry & Sericulture (B.Sc. Hons.)',
-        specialization: 'agriculture-environment',
-        sourceUrl: 'https://tnau.ac.in/bachelors-degree/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Agricultural, Energy & Environmental and Food Technology Engineering (B.Tech.)',
-        specialization: 'engineering',
-        sourceUrl: 'https://tnau.ac.in/bachelors-degree/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Biotechnology, Bioinformatics & Agricultural Information Technology',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://tnau.ac.in/bachelors-degree/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Agri-Business Management',
-        specialization: 'business',
-        sourceUrl: 'https://tnau.ac.in/bachelors-degree/',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Food, Nutrition and Dietetics',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://tnau.ac.in/bachelors-degree/',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'For undergraduate programmes, TNAU states there is no separate university entrance examination for Tamil Nadu native candidates — admission is based on qualifying 10+2 performance through TNAU online counselling after board results; candidates from other Indian states apply through the ICAR entrance examination.',
-        sourceUrl: 'https://tnau.ac.in/admission/',
-        readOn: '2026-12-16',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'The School of Post Graduate Studies (SPGS) at TNAU Coimbatore offers 28 doctoral (Ph.D.) programmes across agriculture, horticulture, forestry, agricultural engineering, biotechnology, and community science; confirm current admission notices directly on tnau.ac.in.',
-        sourceUrl: 'https://tnau.ac.in/doctoral-programmes/',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'Tamil Nadu Agricultural University — About TNAU (1868 Genesis & 1971 Establishment)', url: 'https://tnau.ac.in/about-tnau/' },
-      { label: 'Tamil Nadu Agricultural University — Bachelor’s Degree Programmes (B.Sc. Hons. & B.Tech.)', url: 'https://tnau.ac.in/bachelors-degree/' },
-      { label: 'Tamil Nadu Agricultural University — Undergraduate Admission Rules (10+2 Counselling & ICAR)', url: 'https://tnau.ac.in/admission/' },
-      { label: 'Tamil Nadu Agricultural University — School of Post Graduate Studies (28 Ph.D. Programmes)', url: 'https://tnau.ac.in/doctoral-programmes/' },
-    ],
-  }),
-
-  makeCollege({
-    id: 'government-college-of-technology-coimbatore',
-    slug: 'government-college-of-technology-coimbatore',
-    nameEn: 'Government College of Technology, Coimbatore',
-    category: 'institute-of-technology',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Tamil Nadu',
-    city: 'Coimbatore',
-    established: 1945,
-    admissionExams: [],
-    applicationPlatform: 'Government College of Technology, Coimbatore (gct.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://gct.ac.in/about-institute',
-    courses: [],
-    instructionNote: {
-      text: 'Started in July 1945 (formerly Arthur Hope College of Technology), Government College of Technology, Coimbatore (GCT) is a public engineering institution offering 10 undergraduate and 11 postgraduate programmes plus Ph.D. research across all branches, supported under World Bank TEQIP Phase II.',
-      sourceUrl: 'https://gct.ac.in/about-institute',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Department of Civil Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://gct.ac.in/departments',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of Mechanical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://gct.ac.in/departments',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of Electrical and Electronics Engineering (EEE)',
-        specialization: 'engineering',
-        sourceUrl: 'https://gct.ac.in/departments',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of Electronics and Communication Engineering (ECE)',
-        specialization: 'engineering',
-        sourceUrl: 'https://gct.ac.in/departments',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of Electronics and Instrumentation Engineering (EIE) & Production Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://gct.ac.in/departments',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of CSE, CSE (AIML) & Department of IT',
-        specialization: 'computing',
-        sourceUrl: 'https://gct.ac.in/departments',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of Industrial Biotechnology',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://gct.ac.in/departments',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Department of Mathematics',
-        specialization: 'mathematics',
-        sourceUrl: 'https://gct.ac.in/departments',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'all',
-        text: 'Official 2026–2027 academic-year bonafide and fee-structure schedules (loan and scholarship fee schedules across FG/SC/ST and NFG/BC/MBC categories) are published under gct.ac.in; confirm current admission and fee circulars directly on gct.ac.in.',
-        sourceUrl: 'https://gct.ac.in/2026-2027-academic-year-bonafide-fee-structure',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'GCT Coimbatore — About the Institute (1945, 10 UG & 11 PG Programmes, TEQIP II)', url: 'https://gct.ac.in/about-institute' },
-      { label: 'GCT Coimbatore — Academic Departments & B.E./B.Tech./M.E. Programmes', url: 'https://gct.ac.in/departments' },
-      { label: 'GCT Coimbatore — 2026–2027 Academic Year Bonafide & Fee Structure', url: 'https://gct.ac.in/2026-2027-academic-year-bonafide-fee-structure' },
-    ],
-  }),
-
-  // ───────────── India — Vadodara, Gujarat (Gujarat's 4th city hub) ─────────────
-  makeCollege({
-    id: 'maharaja-sayajirao-university-of-baroda',
-    slug: 'maharaja-sayajirao-university-of-baroda',
-    nameEn: 'The Maharaja Sayajirao University of Baroda',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Gujarat',
-    city: 'Vadodara',
-    established: 1949,
-    admissionExams: [],
-    applicationPlatform: 'MSU Baroda Admission Portal / MSUIS (msubaroda.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://msubaroda.ac.in/Accreditation',
-    courses: [],
-    instructionNote: {
-      text: 'Established on April 30, 1949 in Vadodara (Pratapgunj, Vadodara 390002), The Maharaja Sayajirao University of Baroda (MSUB) is an English-medium unitary residential State University recognised under the Indian Universities Act, 1958 and accredited NAAC A+ (CGPA 3.43, Cycle IV).',
-      sourceUrl: 'https://msubaroda.ac.in/Accreditation',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Faculty of Arts & Faculty of Performing Arts',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://msubaroda.ac.in/Academic_Structure_of_MSU',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Faculty of Science',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://msubaroda.ac.in/Academic_Structure_of_MSU',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Faculty of Education and Psychology',
-        specialization: 'education',
-        sourceUrl: 'https://msubaroda.ac.in/Academic_Structure_of_MSU',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Faculty of Commerce & Faculty of Management Studies',
-        specialization: 'business',
-        sourceUrl: 'https://msubaroda.ac.in/Academic_Structure_of_MSU',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Faculty of Medicine & Faculty of Pharmacy',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://msubaroda.ac.in/Academic_Structure_of_MSU',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Faculty of Technology and Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://msubaroda.ac.in/academics/FTE',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Faculty of Law',
-        specialization: 'law',
-        sourceUrl: 'https://msubaroda.ac.in/Academic_Structure_of_MSU',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Faculty of Fine Arts',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://msubaroda.ac.in/Academic_Structure_of_MSU',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Faculty of Family and Community Sciences & Faculty of Social Work',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://msubaroda.ac.in/Academic_Structure_of_MSU',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Faculty of Journalism and Communication',
-        specialization: 'media-communication',
-        sourceUrl: 'https://msubaroda.ac.in/Academic_Structure_of_MSU',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'all',
-        text: 'Spread over 274.81 acres, MSU Baroda comprises 14 faculties, 111 departments, three constituent colleges, eight institutes, and 13 centers of specialized studies serving more than 46,000 students under a Choice Based Credit System (CBCS) across Grant-in-Aid and value-added programmes from undergraduate through Ph.D. level.',
-        sourceUrl: 'https://msubaroda.ac.in/Brief_Profile_of_MSUB',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'MSU Baroda — Accreditation (1949, NAAC A+ CGPA 3.43 Cycle IV, 2022)', url: 'https://msubaroda.ac.in/Accreditation' },
-      { label: 'MSU Baroda — Brief Profile (14 Faculties, 111 Departments, 46,000+ Students)', url: 'https://msubaroda.ac.in/Brief_Profile_of_MSUB' },
-      { label: 'MSU Baroda — Academic Structure (14 Faculties, Institutes & Constituent Colleges)', url: 'https://msubaroda.ac.in/Academic_Structure_of_MSU' },
-      { label: 'MSU Baroda — Faculty of Technology and Engineering (Departments & Programmes)', url: 'https://msubaroda.ac.in/academics/FTE' },
-    ],
-  }),
-
-  makeCollege({
-    id: 'gati-shakti-vishwavidyalaya',
-    slug: 'gati-shakti-vishwavidyalaya',
-    nameEn: 'Gati Shakti Vishwavidyalaya',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Gujarat',
-    city: 'Vadodara',
-    established: 2022,
-    admissionExams: ['JEE Main', 'CUET PG', 'CAT', 'XAT', 'MAT'],
-    applicationPlatform: 'JoSAA / CSAB (B.Tech.) & GSV Samarth Portal (gsvadm.samarth.edu.in for PG/Ph.D.)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://gsv.ac.in/about-gsv',
-    courses: [],
-    instructionNote: {
-      text: 'Established by Act of Parliament (Central Universities Amendment Act, 2022) as a Central University under the Ministry of Railways at Lalbaug, Vadodara (390004), Gati Shakti Vishwavidyalaya (GSV) delivers interdisciplinary transport and logistics education across B.Tech., M.Tech. (Working Professionals), MBA, and Ph.D. programmes.',
-      sourceUrl: 'https://gsv.ac.in/about-gsv',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'Technology Programs — Rail, Aviation & Maritime B.Tech. and Transport M.Tech.',
-        specialization: 'engineering',
-        sourceUrl: 'https://gsv.ac.in/about-gsv',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Technology Programs — B.Tech. Artificial Intelligence & Data Science (Transportation and Logistics)',
-        specialization: 'computing',
-        sourceUrl: 'https://gsv.ac.in/about-gsv',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'Management Programs — MBA (Regular & Working Professionals) in Logistics, Ports, Metro Rail & Aviation',
-        specialization: 'business',
-        sourceUrl: 'https://gsv.ac.in/about-gsv',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'all',
-        text: 'B.Tech. admissions are conducted strictly via JEE (Main) scores through JoSAA / CSAB counselling (no separate GSV B.Tech. entrance test). Regular MBA applicants are screened on valid IMU-CET, CUET-PG, CAT, XAT, or MAT scores followed by online Entrance Test and Personal Interview via gsvadm.samarth.edu.in.',
-        sourceUrl: 'https://gsv.ac.in/admissionprocedure',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'Gati Shakti Vishwavidyalaya — About GSV (Central University under Ministry of Railways)', url: 'https://gsv.ac.in/about-gsv' },
-      { label: 'Gati Shakti Vishwavidyalaya — Admission Procedure (JEE Main / JoSAA-CSAB & PG Samarth)', url: 'https://gsv.ac.in/admissionprocedure' },
-      { label: 'Gati Shakti Vishwavidyalaya — Fee Structure AY 2026–27 (B.Tech. & MBA)', url: 'https://www.gsv.ac.in/fee-structure', section: 'admission-planning' },
-    ],
-  }),
-
-  makeCollege({
-    id: 'central-university-of-gujarat',
-    slug: 'central-university-of-gujarat',
-    nameEn: 'Central University of Gujarat',
-    category: 'public-research-university',
-    region: 'india',
-    country: 'india',
-    state: 'Gujarat',
-    city: 'Vadodara',
-    established: 2009,
-    admissionExams: ['CUET UG', 'CUET PG'],
-    applicationPlatform: 'NTA CUET & CUG Samarth Admission Portal (cug.ac.in/admission.php)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.cug.ac.in/about.php',
-    courses: [],
-    instructionNote: {
-      text: 'Established by the Parliament of India through the Central Universities Act (2009), Central University of Gujarat (CUG) operates from its main campus in Kundhela, Vadodara, Gujarat, offering interdisciplinary undergraduate, postgraduate, and doctoral programmes across 11 academic schools.',
-      sourceUrl: 'https://www.cug.ac.in/about.php',
-      readOn: '2026-12-16',
-    },
-    organisation: [
-      {
-        name: 'School of Applied Material Sciences (SAMS) & School of Chemical Sciences (SCS)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.cug.ac.in/schools.php',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'School of Life Sciences (SLS)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.cug.ac.in/schools.php',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'School of Nano Sciences (SNS)',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.cug.ac.in/schools.php',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'School of Education (SE)',
-        specialization: 'education',
-        sourceUrl: 'https://www.cug.ac.in/schools.php',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'School of Environment and Sustainable Development (SESD)',
-        specialization: 'agriculture-environment',
-        sourceUrl: 'https://www.cug.ac.in/schools.php',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'School of International Studies (SIS) & School of Social Sciences (SSS)',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://www.cug.ac.in/schools.php',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'School of Language, Literature and Culture Studies (SLL&CS)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.cug.ac.in/schools.php',
-        readOn: '2026-12-16',
-      },
-      {
-        name: 'School of Library and Information Science (SLIS)',
-        specialization: 'media-communication',
-        sourceUrl: 'https://www.cug.ac.in/schools.php',
-        readOn: '2026-12-16',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'all',
-        text: 'Central University of Gujarat conducts Academic Year 2026–27 undergraduate and postgraduate admissions through the National Testing Agency’s Common University Entrance Test (CUET UG and CUET PG), followed by university counselling via the CUG Samarth portal.',
-        sourceUrl: 'https://www.cug.ac.in/admission.php',
-        readOn: '2026-12-16',
-      },
-    ],
-    sources: [
-      { label: 'Central University of Gujarat — About CUG (Central Universities Act 2009 & Kundhela, Vadodara Campus)', url: 'https://www.cug.ac.in/about.php' },
-      { label: 'Central University of Gujarat — Academic Schools and Programmes', url: 'https://www.cug.ac.in/schools.php' },
-      { label: 'Central University of Gujarat — Admissions (NTA CUET UG & PG)', url: 'https://www.cug.ac.in/admission.php' },
     ],
   }),
 ];

@@ -74,7 +74,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         sourceUrls: ['https://www.sechenov.ru/eng/education-study/postgraduate/'],
       },
     ],
-    relatedExamSlugs: ['torfl', 'neet-ug', 'ielts', 'toefl'],
+    relatedExamSlugs: ['torfl', 'ielts', 'toefl'],
     relatedCollegeSlugs: [
       'sechenov-university',
       'lomonosov-moscow-state-university',
@@ -413,7 +413,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         sourceUrls: ['https://www.dvfu.ru/en/admission/undergraduate/'],
       },
     ],
-    relatedExamSlugs: ['torfl', 'neet-ug', 'ielts', 'toefl'],
+    relatedExamSlugs: ['torfl', 'ielts', 'toefl'],
     relatedCollegeSlugs: ['far-eastern-federal-university', 'kazan-federal-university', 'tomsk-state-university', 'rudn-university'],
     relatedGuideSlugs: [
       'how-to-get-admission-in-kazan-federal-university',
@@ -493,7 +493,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         sourceUrls: ['https://farabi.university/university/about?lang=en', 'https://farabi.university/programs?lang=en'],
       },
     ],
-    relatedExamSlugs: ['unt-kazakhstan', 'ielts', 'toefl', 'neet-ug'],
+    relatedExamSlugs: ['unt-kazakhstan', 'ielts', 'toefl',],
     relatedCollegeSlugs: [
       'al-farabi-kazakh-national-university',
       'nazarbayev-university',

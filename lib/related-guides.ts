@@ -130,7 +130,7 @@ export function rankGuidesForExam(exam: EntranceExam): RankedGuide[] {
     }
     if (g.category === 'exam-prep') score += 20;
     else if (g.category === 'admissions') score += 5;
-    if (exam.region !== 'global' && matchesRegion(exam.region, g.region, g.regions)) score += 10;
+    if (exam.region && exam.region !== 'global' && matchesRegion(exam.region, g.region, g.regions)) score += 10;
     // Specificity: a guide that references fewer exams is more about this one.
     score += Math.max(0, 6 - g.relatedExamSlugs.length);
     return { guide: g, score, dedicated, explainer };
@@ -154,7 +154,7 @@ export function primaryGuideForExam(exam: EntranceExam, ranked: RankedGuide[] = 
   const hit =
     region === 'global'
       ? ranked.find((r) => r.explainer && !namesDestination(r.guide.titleEn))
-      : ranked.find((r) => r.dedicated && matchesRegion(region, r.guide.region, r.guide.regions));
+      : ranked.find((r) => r.dedicated && (region === null || matchesRegion(region, r.guide.region, r.guide.regions)));
   return hit?.guide ?? null;
 }
 

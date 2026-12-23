@@ -178,7 +178,21 @@ alter table public.test_scores add constraint test_scores_exam_slug_check check 
     'optometry-sfr-uk', 'ncees-fs-ps-usa', 'nca-exams-canada',
     'cpa-australia-anz', 'edic-esicm-europe', 'upsc-ies-iss-india',
     'danb-usa', 'nacor-optician-canada', 'frcs-jcie-uk',
-    'facrrm-acrrm-australia', 'ebeem-eusem-europe', 'upsc-ifos-india'
+    'facrrm-acrrm-australia', 'ebeem-eusem-europe', 'upsc-ifos-india',
+    'nbrc-respiratory-usa', 'cfpc-em-canada', 'fph-dfph-mfph-uk',
+    'franzcog-ranzcog-anz', 'esra-dra-europe', 'upsc-cms-india',
+    'nbcrna-nce-usa', 'cbeps-canada', 'cai-aca-ireland',
+    'fcicm-cicm-anz', 'ebir-cirse-europe', 'upsc-cse-india',
+    'ardms-spi-usa', 'fp-canada-cfp-qafp', 'dental-council-ireland-exam',
+    'nzlpe-nzcle-nz', 'ebopras-europe', 'ibbi-lie-india',
+    'abgc-cgc-usa', 'carb-tcmpa-pce-canada', 'ciot-cta-uk',
+    'racds-gdp-anz', 'eborl-hns-europe', 'ibbi-valuation-india',
+    'nmtcb-cnmt-usa', 'cdre-dietetics-canada', 'att-tax-uk',
+    'msc-nz-exam', 'efog-ebcog-europe', 'upsc-nda-na-india',
+    'asbog-geology-usa', 'cmto-rmt-canada', 'icas-ca-uk',
+    'actuaries-australia-anz', 'esegh-ebgh-europe', 'nism-sebi-india',
+    'meimad-israel', 'oge-russia', 'vseros-russia',
+    'finra-sie-usa', 'cfa-global', 'garp-frm-global'
   ));
 
 alter table public.test_scores enable row level security;

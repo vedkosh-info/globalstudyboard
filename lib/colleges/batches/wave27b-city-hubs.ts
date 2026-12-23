@@ -50,7 +50,7 @@ export const WAVE27B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'University of Wales Trinity Saint David (UWTSD) is a public university in Swansea, Wales, UK.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Part of the UWTSD Group (with constituent colleges Coleg Sir Gâr and Coleg Ceredigion) and integrated with the University of Wales in August 2017, UWTSD traces its history to 1822 and its 1828 Royal Charter and operates campuses in Swansea, Carmarthen, Lampeter, Cardiff, London, and Birmingham.',
       sourceUrl: 'https://www.uwtsd.ac.uk/about',
       readOn: '2026-12-14',
@@ -171,7 +171,7 @@ export const WAVE27B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Gower College Swansea is a community college in Swansea, Wales, UK.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Operating a dedicated Higher Education University Centre alongside Sketty Hall Business School in Swansea, Gower College Swansea offers Degrees, Foundation Degrees, HNCs, HNDs, Degree Apprenticeships, and professional qualifications (CMI, CIM, CIPD) — with many higher education courses validated by Welsh universities — as well as Access to Higher Education pathways.',
       sourceUrl: 'https://www.gcs.ac.uk/higher-education',
       readOn: '2026-12-14',
@@ -261,7 +261,7 @@ export const WAVE27B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Metropolitan State University is a public university in Saint Paul, Minnesota, USA, established in 1971.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Established in 1971 as a member of the Minnesota State higher education system, Metro State serves more than 8,000 students across three Twin Cities locations (including its Saint Paul Campus at 700 East Seventh Street) with more than 60 undergraduate programs, more than 20 graduate programs, and individualized bachelor’s and master’s degree tracks.',
       sourceUrl: 'https://www.metrostate.edu/about',
       readOn: '2026-12-14',
@@ -368,7 +368,7 @@ export const WAVE27B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Saint Paul College is a community college in Saint Paul, Minnesota, USA, established in 1910.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located in Saint Paul, Minnesota, Saint Paul College is an accredited two-year community and technical college enrolling 8.4K students across 54 academic programs and 72 certificates and degrees, including Associate Degrees, transfer pathways, and certificate programs.',
       sourceUrl: 'https://www.saintpaul.edu/about-us/',
       readOn: '2026-12-14',
@@ -455,7 +455,7 @@ export const WAVE27B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'University of Arkansas for Medical Sciences (UAMS) is a public research university in Little Rock, Arkansas, USA, established in 1879.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1879 by eight physicians, UAMS is Arkansas’s only academic health center within the University of Arkansas System, enrolling 3,553 students (Fall 2025) plus 1,030 medical residents and fellows across its Colleges of Medicine, Nursing, Pharmacy, Health Professions, and Public Health, Graduate School, and Northwest Regional Campus.',
       sourceUrl: 'https://web.uams.edu/about/fast-facts/',
       readOn: '2026-12-14',
@@ -540,7 +540,7 @@ export const WAVE27B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'University of Arkansas Clinton School of Public Service is a specialist school in Little Rock, Arkansas, USA, established in 2004.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Established by the University of Arkansas Board of Trustees on January 29, 2004 as a collaborative academic institution of the University of Arkansas System (with UAF, UA Little Rock, and UAMS) in Little Rock, the Clinton School was the first in the United States to offer a Master of Public Service (MPS), a two-year graduate program integrating classroom study with public service projects.',
       sourceUrl: 'https://clintonschool.uasys.edu/about/',
       readOn: '2026-12-14',
@@ -604,7 +604,7 @@ export const WAVE27B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'National University of Tainan (NUTN) is a public university in Tainan, Taiwan.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located at 33, Sec. 2, Shu-Lin St., West Central District in Tainan (Main Campus and Rongyu Campus), National University of Tainan awards Bachelor’s, Master’s, Executive Master’s, and Ph.D. degrees across six academic colleges spanning Education, Humanities, Science and Engineering, Environment and Ecology, Arts, and Management.',
       sourceUrl: 'https://www.nutn.edu.tw/en/teaching.html',
       readOn: '2026-12-14',
@@ -774,7 +774,7 @@ export const WAVE27B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Maejo University is a public university in Chiang Mai, Thailand.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located in San Sai District, Chiang Mai Province (with regional campuses at Phrae and Chumphon), Maejo University organizes its academic units across faculties of agricultural production, engineering and agro-industry, sciences, fisheries, animal sciences, architecture, business, economics, liberal arts, information and communication, nursing, veterinary medicine, and an International College.',
       sourceUrl: 'https://www.mju.ac.th/en/organization.html',
       readOn: '2026-12-14',
@@ -867,7 +867,7 @@ export const WAVE27B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Rajamangala University of Technology Lanna (RMUTL) is a public university in Chiang Mai, Thailand.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded on August 8, 1957 as Payap Technical College in Chiang Mai (128 Huay Kaew Road, Chang Phueak Subdistrict, Mueang District), RMUTL operates six northern campuses (Chiang Mai, Chiang Rai, Tak, Nan, Phitsanulok, and Lampang) organized into four faculties and one college.',
       sourceUrl: 'https://en.rmutl.ac.th/history/',
       readOn: '2026-12-14',
@@ -918,406 +918,6 @@ export const WAVE27B_CITY_HUBS_BATCH: College[] = [
       { label: 'RMUTL — Vision, Mission & Goals', url: 'https://en.rmutl.ac.th/vision/', readOn: '2026-12-14' },
       { label: 'RMUTL — EEF High Vocational Innovation Scholarships (2025)', url: 'https://en.rmutl.ac.th/scholarship2025/', readOn: '2026-12-14' },
       { label: 'RMUTL — Campus Life', url: 'https://en.rmutl.ac.th/campus-life/', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-
-  // ───────────── India (6 -> unlocks Sambalpur, Vijayawada, Warangal) ─────────────
-  {
-    id: 'gangadhar-meher-university-sambalpur',
-    slug: 'gangadhar-meher-university-sambalpur',
-    nameEn: 'Gangadhar Meher University (GMU)',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Odisha',
-    city: 'Sambalpur',
-    admissionExams: ['GMU UG, PG & Ph.D. Admission Notifications (gmuniversity.ac.in)'],
-    applicationPlatform: 'Gangadhar Meher University Admission Notices & Ph.D. Portal (gmuniversity.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.gmuniversity.ac.in/about-the-university.php',
-    descriptionEn:
-      'Gangadhar Meher University (GMU) is a public university in Sambalpur, Odisha, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Elevated into a state unitary university on 30 May 2015 by Government of Odisha order (No. 11598/HE) from the erstwhile Gangadhar Meher Autonomous College (originally founded in 1944 as Sambalpur College; NAAC A grade in 2015), GMU serves 6,449 students across 28 UG, 26 PG, and 23 Ph.D. programmes.',
-      sourceUrl: 'https://www.gmuniversity.ac.in/about-the-university.php',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'UG & PG Arts and Social Sciences (Anthropology, Economics, Geography, History, Philosophy, Political Science, Psychology, Sociology)',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://www.gmuniversity.ac.in/programme-offered.php',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Languages & Humanities (English, Hindi, Odia, Sanskrit, Library and Information Science)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.gmuniversity.ac.in/programme-offered.php',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'UG & PG Sciences (Biotechnology, Botany, Chemistry, Physics, Zoology)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.gmuniversity.ac.in/programme-offered.php',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Computer Science, B.Sc.-IST & MCA',
-        specialization: 'computing',
-        sourceUrl: 'https://www.gmuniversity.ac.in/programme-offered.php',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Mathematics & Statistics',
-        specialization: 'mathematics',
-        sourceUrl: 'https://www.gmuniversity.ac.in/programme-offered.php',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Commerce & Management (B.Com., PG Commerce, Self-Finance BBA, MBA, MBA (FM))',
-        specialization: 'business',
-        sourceUrl: 'https://www.gmuniversity.ac.in/programme-offered.php',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Education & Integrated Teacher Education (Education, B.A. B.Ed. & B.Sc. B.Ed. Integrated)',
-        specialization: 'education',
-        sourceUrl: 'https://www.gmuniversity.ac.in/programme-offered.php',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'GMU publishes annual Ph.D. Admission Bulletins and application forms (including Ph.D. Admission 2026–27) alongside UG self-financing course prospectuses and application forms on gmuniversity.ac.in (Amruta Vihar, Sambalpur; info@gmuniversity.ac.in).',
-        sourceUrl: 'https://www.gmuniversity.ac.in/phd-admission-2025-26.php',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'GMU Sambalpur — About the University', url: 'https://www.gmuniversity.ac.in/about-the-university.php', readOn: '2026-12-14' },
-      { label: 'GMU Sambalpur — UGC 2(f) & 12(B) Recognition', url: 'https://www.gmuniversity.ac.in/recognition-approval.php', readOn: '2026-12-14' },
-      { label: 'GMU Sambalpur — Programmes Offered (UG, PG & Ph.D.)', url: 'https://www.gmuniversity.ac.in/programme-offered.php', readOn: '2026-12-14' },
-      { label: 'GMU Sambalpur — OIC of Admission', url: 'https://www.gmuniversity.ac.in/oic-admission.php', readOn: '2026-12-14' },
-      { label: 'GMU Sambalpur — Ph.D. Admission 2026–27 Bulletins & Forms', url: 'https://www.gmuniversity.ac.in/phd-admission-2025-26.php', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'vssut-burla-sambalpur',
-    slug: 'vssut-burla-sambalpur',
-    nameEn: 'Veer Surendra Sai University of Technology (VSSUT)',
-    type: 'institute-of-technology',
-    category: 'institute-of-technology',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Odisha',
-    city: 'Sambalpur',
-    admissionExams: [
-      'OJEE (4-year B.Tech., Lateral Entry, MCA, 5-year B.Arch. & Integrated M.Sc.)',
-      'JEE Main (4-year B.Tech. & 5-year B.Arch.)',
-      'GATE (2-year M.Tech. programmes)',
-    ],
-    applicationPlatform: 'OJEE / JEE (Main) state counselling, GATE M.Tech. admission, & VSSUT entrance exam (vssut.ac.in/admission.php)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.vssut.ac.in/history.php',
-    descriptionEn:
-      'Veer Surendra Sai University of Technology (VSSUT) is an institute of technology in Sambalpur, Odisha, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Constituted as a non-affiliating state unitary technological university under Orissa Act 9 of 2009 (effective 1 July 2009; UGC Section 22 and 12(B) recognized) from Odisha’s first engineering college, University College of Engineering (UCE), Burla (founded 12 August 1956), VSSUT occupies nearly 300 acres in Burla, Sambalpur.',
-      sourceUrl: 'https://www.vssut.ac.in/history.php',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Engineering Departments (Chemical, Civil, Electrical, EEE, Electronics & TC, Mechanical, Metallurgical & Materials, Production)',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.vssut.ac.in/academic-courses.php',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Computer Science & Engineering (B.Tech. CSE, B.Tech. CSE AI & ML, M.Tech. CSE, MCA)',
-        specialization: 'computing',
-        sourceUrl: 'https://www.vssut.ac.in/academic-courses.php',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Department of Architecture (5-Year CoA-Approved B.Arch. & Ph.D.)',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://www.vssut.ac.in/academic-courses.php',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Departments of Chemistry & Physics (2-Year M.Sc. & 5-Year Integrated M.Sc.)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.vssut.ac.in/academic-courses.php',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Department of Mathematics (2-Year Applied Mathematics M.Sc. & 5-Year Integrated M.Sc.)',
-        specialization: 'mathematics',
-        sourceUrl: 'https://www.vssut.ac.in/academic-courses.php',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Admission to 4-year B.Tech., B.Tech. Lateral Entry, and 5-year B.Arch. is conducted through OJEE / JEE (Main); 5-year Integrated M.Sc. admits through the entrance exam conducted by VSSUT / OJEE / OJEE(Main) in July.',
-        sourceUrl: 'https://www.vssut.ac.in/admission.php',
-        readOn: '2026-12-14',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: '2-year M.Tech. requires a valid GATE score (vacant seats filled by Non-GATE candidates); MCA admits through OJEE / JEE (Main); 2-year M.Sc. uses Career Assessment in July; Ph.D. admits via VSSUT entrance exam and interview in July and January.',
-        sourceUrl: 'https://www.vssut.ac.in/admission.php',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'VSSUT Burla — About the University & History', url: 'https://www.vssut.ac.in/history.php', readOn: '2026-12-14' },
-      { label: 'VSSUT Burla — Academic Courses & Sanctioned Intake', url: 'https://www.vssut.ac.in/academic-courses.php', readOn: '2026-12-14' },
-      { label: 'VSSUT Burla — Mode of Admission (OJEE, JEE Main, GATE, Ph.D.)', url: 'https://www.vssut.ac.in/admission.php', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'dr-ntr-university-of-health-sciences-vijayawada',
-    slug: 'dr-ntr-university-of-health-sciences-vijayawada',
-    nameEn: 'Dr. NTR University of Health Sciences (NTRUHS)',
-    type: 'medical-school',
-    category: 'specialist-school',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Andhra Pradesh',
-    city: 'Vijayawada',
-    established: 1986,
-    admissionExams: ['NTRUHS State Health Sciences Counselling & Web-Options Allotments (Competent Authority & Management Quotas)'],
-    applicationPlatform: 'Dr. NTR University of Health Sciences Admission Notifications Portal (drntr.uhsap.in/index/notification_admission)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://drntr.uhsap.in/index/About',
-    descriptionEn:
-      'Dr. NTR University of Health Sciences (NTRUHS) is a specialist school in Vijayawada, Andhra Pradesh, India, established in 1986.',
-    courses: [],
-    instructionNote: {
-      text: 'Constituted under Andhra Pradesh Act 6 of 1986 (effective 1 November 1986) with headquarters at Vijayawada, Dr. NTR University of Health Sciences regulates undergraduate, postgraduate, super-speciality, Ph.D., and Post-Doctoral Fellowship health sciences education across 503 affiliated colleges.',
-      sourceUrl: 'https://drntr.uhsap.in/index/About',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Modern Medicine, Dental Surgery, AYUSH (Ayurveda, Unani, Homeopathy, Naturopathy), Nursing, Physiotherapy & Paramedical Sciences',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://drntr.uhsap.in/index/About',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Monitor official Competent Authority Quota (CQ) and Management Quota (MQ) admission notifications, provisional merit lists, certificate verification notices, and phase-wise web-options allotments across MBBS, BDS, PG Medical/Dental, AYUSH, Nursing, MPT, and Allied Healthcare courses on drntr.uhsap.in.',
-        sourceUrl: 'https://drntr.uhsap.in/index/notification_admission',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'Dr. NTR University of Health Sciences — About Us', url: 'https://drntr.uhsap.in/index/About', readOn: '2026-12-14' },
-      { label: 'Dr. NTR University of Health Sciences — Academic Wing & NTR MEDNET', url: 'https://drntr.uhsap.in/index/Academics', readOn: '2026-12-14' },
-      { label: 'Dr. NTR University of Health Sciences — Admissions Notifications (2026–27)', url: 'https://drntr.uhsap.in/index/notification_admission', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'siddhartha-academy-of-higher-education-vijayawada',
-    slug: 'siddhartha-academy-of-higher-education-vijayawada',
-    nameEn: 'Siddhartha Academy of Higher Education (SAHE)',
-    type: 'private-university',
-    category: 'private-university',
-    region: 'india',
-    country: 'india',
-    state: 'Andhra Pradesh',
-    city: 'Vijayawada',
-    admissionExams: ['SAHE B.Tech. SEEE Entrance Test & Programme-Specific Counselling (B.Tech., Law, MBA, MCA, Ph.D.)'],
-    applicationPlatform: 'Siddhartha Academy of Higher Education Admissions (admissions@siddhartha.edu.in; siddhartha.edu.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://siddhartha.edu.in/overview/',
-    descriptionEn:
-      'Siddhartha Academy of Higher Education (SAHE) is a private university in Vijayawada, Andhra Pradesh, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Originating in 1977 as Velagapudi Ramakrishna Siddhartha Engineering College (VRSEC), Siddhartha Academy of Higher Education was declared a Deemed-to-be-University under Section 3 of the UGC Act, 1956 by the Ministry of Education, Government of India, effective 11 March 2024, with five specialized schools in Vijayawada.',
-      sourceUrl: 'https://siddhartha.edu.in/overview/',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'V.R. Siddhartha School of Engineering (Civil, ECE, EEE, EIE, Mechanical)',
-        specialization: 'engineering',
-        sourceUrl: 'https://siddhartha.edu.in/school-of-eng/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'V.R. Siddhartha School of Engineering & School of Science (CSE, AI & DS, AI & ML, B.Sc. Hons. CS, MCA)',
-        specialization: 'computing',
-        sourceUrl: 'https://siddhartha.edu.in/academic-programs/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'School of Management & School of Arts & Commerce (BBA, B.Com. Hons. Computer Applications, MBA)',
-        specialization: 'business',
-        sourceUrl: 'https://siddhartha.edu.in/academic-programs/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'School of Law (3-Year LL.B., 5-Year B.A. LL.B., 5-Year B.B.A. LL.B., LL.M., Ph.D. in Law)',
-        specialization: 'law',
-        sourceUrl: 'https://siddhartha.edu.in/school-of-law/',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'SAHE publishes 2026–27 sanctioned intakes across 4-year B.Tech. (with Minors and Honours options), BBA, Law (LL.B., B.A. LL.B., B.B.A. LL.B., LL.M.), B.Com. Honours, B.Sc. Honours, M.Tech., MBA, MCA, and Ph.D. tracks, with B.Tech. SEEE exam pattern/counselling and admissions inquiries handled via admissions@siddhartha.edu.in.',
-        sourceUrl: 'https://siddhartha.edu.in/academic-programs/',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'SAHE Vijayawada — University Overview (1977 VRSEC Legacy & 2024 Deemed Status)', url: 'https://siddhartha.edu.in/overview/', readOn: '2026-12-14' },
-      { label: 'SAHE Vijayawada — Five Schools', url: 'https://siddhartha.edu.in/schools/', readOn: '2026-12-14' },
-      { label: 'SAHE Vijayawada — Academic Programs (2026–27 Intakes)', url: 'https://siddhartha.edu.in/academic-programs/', readOn: '2026-12-14' },
-      { label: 'SAHE Vijayawada — School of Engineering', url: 'https://siddhartha.edu.in/school-of-eng/', readOn: '2026-12-14' },
-      { label: 'SAHE Vijayawada — School of Law', url: 'https://siddhartha.edu.in/school-of-law/', readOn: '2026-12-14' },
-      { label: 'SAHE Vijayawada — Ph.D. Programmes', url: 'https://siddhartha.edu.in/ph-d-programmes/', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'knruhs-warangal',
-    slug: 'knruhs-warangal',
-    nameEn: 'Kaloji Narayana Rao University of Health Sciences (KNRUHS)',
-    type: 'medical-school',
-    category: 'specialist-school',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Telangana',
-    city: 'Warangal',
-    established: 2014,
-    admissionExams: ['KNRUHS State Health Sciences Counselling (Competent Authority, Management & All India Quotas) / MPT Entrance Test'],
-    applicationPlatform: 'KNRUHS Telangana Admission Notifications Portal (knruhs.telangana.gov.in/admission-notification/)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.knruhs.telangana.gov.in/university-overview/',
-    descriptionEn:
-      'Kaloji Narayana Rao University of Health Sciences (KNRUHS) is a specialist school in Warangal, Telangana, India, established in 2014.',
-    courses: [],
-    instructionNote: {
-      text: 'Established by the Government of Telangana in 2014 under the KNR University of Health Sciences Act, 2014 (G.O. Ms. No. 20 dated 26.09.2014) with headquarters at Warangal, KNRUHS regulates undergraduate, postgraduate, super-speciality, doctoral, diploma, and allied health sciences education across affiliated colleges statewide.',
-      sourceUrl: 'https://www.knruhs.telangana.gov.in/university-overview/',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Medicine (MBBS, MD/MS, PG Diplomas, DM/M.Ch., PDF), Dentistry (BDS, MDS), AYUSH, Nursing, Physiotherapy (BPT, MPT), MPH & Allied Health Sciences',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.knruhs.telangana.gov.in/courses/',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Monitor official Competent Authority Quota (CQ), Management Quota (MQ), and All India Quota counselling notifications, web-options schedules, and entrance tests (such as the MPT entrance test) on knruhs.telangana.gov.in/admission-notification/.',
-        sourceUrl: 'https://www.knruhs.telangana.gov.in/admission-notification/',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'KNRUHS Warangal — University Overview', url: 'https://www.knruhs.telangana.gov.in/university-overview/', readOn: '2026-12-14' },
-      { label: 'KNRUHS Warangal — Courses Offered (UG, PG, Super Speciality & PDF)', url: 'https://www.knruhs.telangana.gov.in/courses/', readOn: '2026-12-14' },
-      { label: 'KNRUHS Warangal — Eligibility Criteria Index', url: 'https://www.knruhs.telangana.gov.in/eligibility-criteria/', readOn: '2026-12-14' },
-      { label: 'KNRUHS Warangal — Admission Notifications (AY 2026–27)', url: 'https://www.knruhs.telangana.gov.in/admission-notification/', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'kits-warangal',
-    slug: 'kits-warangal',
-    nameEn: 'Kakatiya Institute of Technology & Science, Warangal (KITSW)',
-    type: 'institute-of-technology',
-    category: 'institute-of-technology',
-    control: 'private',
-    region: 'india',
-    country: 'india',
-    state: 'Telangana',
-    city: 'Warangal',
-    established: 1980,
-    admissionExams: [
-      'TS EAMCET (Category A B.Tech. admissions)',
-      'GATE (M.Tech. admissions alongside TS-PGECET)',
-      'TS-ECET (B.Tech. Lateral Entry) & TS-ICET (M.B.A.)',
-    ],
-    applicationPlatform: 'Telangana state counselling (TS-EAMCET, TS-ECET, GATE/TS-PGECET, TS-ICET) & KITSW Category-B portal (kitsw.ac.in/admissions.html)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.kitsw.ac.in/about_kitsw/about_kitsw.html',
-    descriptionEn:
-      'Kakatiya Institute of Technology & Science, Warangal (KITSW) is an institute of technology in Warangal, Telangana, India, established in 1980.',
-    courses: [],
-    instructionNote: {
-      text: 'Starting operations in 1980, KITSW is approved by AICTE, recognized by the UGC under Sections 2(f) and 12(B) of the UGC Act, 1956, and holds UGC Autonomous status under Kakatiya University, Warangal (first granted with effect from June 2014).',
-      sourceUrl: 'https://www.kitsw.ac.in/homepage_pages/Autonomous.html',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Engineering Departments (Civil, Mechanical, EEE, ECE, ECE VLSI Design & Technology, Electronics Communication & Instrumentation)',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.kitsw.ac.in/departments/departments.html',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Computing Departments (CSE, IT, CSE Networks, CSE IoT, CSE AI & ML, CSE Data Science)',
-        specialization: 'computing',
-        sourceUrl: 'https://www.kitsw.ac.in/departments/departments.html',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Department of Management (M.B.A.)',
-        specialization: 'business',
-        sourceUrl: 'https://www.kitsw.ac.in/departments/departments.html',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Category A seats admit via TS-EAMCET (B.Tech.), TS-ECET (B.Tech.), GATE and TS-PGECET (M.Tech.), and TS-ICET (M.B.A.); KITSW also conducts Category-B admissions for B.Tech., M.Tech., and M.B.A. courses.',
-        sourceUrl: 'https://www.kitsw.ac.in/admissions.html',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'KITSW Warangal — About KITSW', url: 'https://www.kitsw.ac.in/about_kitsw/about_kitsw.html', readOn: '2026-12-14' },
-      { label: 'KITSW Warangal — UGC Autonomous Status & Approvals', url: 'https://www.kitsw.ac.in/homepage_pages/Autonomous.html', readOn: '2026-12-14' },
-      { label: 'KITSW Warangal — NBA Accreditation Status', url: 'https://www.kitsw.ac.in/homepage_pages/Accreditation.html', readOn: '2026-12-14' },
-      { label: 'KITSW Warangal — Departments & Programmes Offered', url: 'https://www.kitsw.ac.in/departments/departments.html', readOn: '2026-12-14' },
-      { label: 'KITSW Warangal — Academics & Lateral Entry', url: 'https://www.kitsw.ac.in/academics/home.html', readOn: '2026-12-14' },
-      { label: 'KITSW Warangal — Admissions Details (TS-EAMCET, TS-ECET, GATE, TS-PGECET, TS-ICET)', url: 'https://www.kitsw.ac.in/admissions.html', readOn: '2026-12-14' },
     ],
     lastVerified: '2026-12-14',
   },

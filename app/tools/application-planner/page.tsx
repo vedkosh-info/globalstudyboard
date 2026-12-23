@@ -26,7 +26,7 @@ const PATH = '/tools/application-planner';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Application Planner — Track University Applications, Deadlines & Documents',
-  description: tool.tagline + ' Free, for all nine study destinations.',
+  description: tool.tagline + ' Free, for all eight study destinations.',
   descriptionMax: 160,
   path: PATH,
   keywords: [
@@ -42,8 +42,8 @@ const FEATURES = [
   {
     icon: ClipboardList,
     title: 'A shortlist for each destination',
-    // The nine peers, named from the registry so the list can never drift from the site's destinations.
-    text: `Pick from our university profiles or add any university, for any of our nine destinations — ${REGIONS_ALPHABETICAL.map((r) => r.shortName).join(', ')}. The planner shows the one chosen in the header and counts your applications for the others.`,
+    // The eight peers, named from the registry so the list can never drift from the site's destinations.
+    text: `Pick from our university profiles or add any university, for any of our eight destinations — ${REGIONS_ALPHABETICAL.map((r) => r.shortName).join(', ')}. The planner shows the one chosen in the header and counts your applications for the others.`,
   },
   { icon: CalendarDays, title: 'Your deadlines on one timeline', text: 'Application, scholarship, visa and test dates you enter, sorted by what is due next, with overdue items flagged.' },
   { icon: ListChecks, title: 'A checklist per application', text: 'Start from a common document list, edit it to match the university, tick items off as you go.' },

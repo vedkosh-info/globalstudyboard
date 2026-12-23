@@ -628,78 +628,6 @@ export const WAVE27A_SCHOLARSHIP_GUIDES: Guide[] = [
       'SibMed ex-Compatriot state funded places',
     ],
   },
-
-  // ── 9. India — VIT Vellore VITEEE-GVSDP & Institutional Scholarships ──────
-  {
-    slug: 'vit-vellore-viteee-gvsdp-and-institutional-scholarships-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'common',
-    titleEn: 'VIT Vellore VITEEE-GVSDP & Institutional Scholarships',
-    descriptionEn:
-      'VIT Vellore scholarships: VITEEE-GVSDP 100%/75%/50%/25% 4-year B.Tech tuition waivers (ranks 1–500), Merit Awards, NRI/Foreign & need-based aid.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & 2025–26 spend', value: 'Vellore Institute of Technology (VIT), Vellore, India (4,352 institutional awardees; INR 5,85,64,500 in 2025–2026)' },
-      { label: 'VITEEE-GVSDP waivers', value: 'VITEEE rank 1–10: 100%; rank 11–50: 75%; rank 51–100: 50%; rank 101–500: 25% tuition fee waiver for all four years' },
-      { label: 'In-course & NRI/Foreign', value: 'Merit Awards (top 10/branch, >75% attendance, no arrears); NRI/Foreign Merit Awards (CGPA >8, first attempt, no arrears)' },
-      { label: 'Need-based & district aid', value: 'Smt. Rajeswari Viswanathan Memorial Scholarship (VTOP from mid-January) & GVSDP UG Science/Humanities district scholarship' },
-    ],
-    sections: [
-      {
-        headingEn: 'VITEEE-GVSDP four-year tuition fee waivers (ranks 1 to 500)',
-        bodyEn:
-          '**Vellore Institute of Technology (VIT)** disbursed **INR 5,85,64,500** across **4,352 institutional awardees** in **2025–2026**, anchored by the **VITEEE Scholarship** under the **GV School Development Programme (GVSDP)** (**485 recipients**, **INR 3,14,27,500** in 2025–2026). Four-year B.Tech tuition fee waivers follow these VITEEE rank brackets:\n\n- **VITEEE rank 1 to 10:** **100% tuition fee waiver** for all four years.\n- **VITEEE rank 11 to 50:** **75% tuition fee waiver** for all four years.\n- **VITEEE rank 51 to 100:** **50% tuition fee waiver** for all four years.\n- **VITEEE rank 101 to 500:** **25% tuition fee waiver** for all four years.\n- **Continuation requirement:** Entry awards are based on meritorious **VITEEE** rank in the first year, and continuation across subsequent years depends on meeting the academic and conduct criteria stated in the admission award letter (terms and conditions apply).',
-        sourceUrls: [
-          'https://vit.ac.in/scholarship',
-        ],
-      },
-      {
-        headingEn: 'Merit Awards, NRI/Foreign awards, need-based aid, and government schemes',
-        bodyEn:
-          'Beyond entrance-rank tuition waivers, VIT’s published scholarship schedule covers continuing academic excellence, local district students, international/NRI cohorts, and financial need.\n\n- **Institutional Merit & Attendance Awards:** **Merit Awards** recognise the **top 10 students of each branch** from first to final year who maintain **above 75% attendance**, no history of arrears, and no code-of-conduct violations (**2,011 awardees** in 2025–2026). **Cent percent Attendance Awards** recognise students maintaining 100% attendance each semester, and **Sports Scholarships** support students with record sports performance.\n- **NRI & Foreign Student Merit Awards:** Selected across engineering branches for students with **no standing arrears**, all registered courses completed on the first attempt with a **CGPA above 8**, and no disciplinary violations, alongside **Best Outgoing** and **Best Performing NRI / Foreign** student awards (INR 10,000 cash award each for Best Performing NRI and Best Performing Foreign students).\n- **Need-based & district GVSDP aid:** The **Smt. Rajeswari Viswanathan Memorial Scholarship** assists meritorious students from economically weak backgrounds (applications open on **VTOP from mid-January**; 261 awardees in 2025–2026), while the **GVSDP UG Science & Humanities Scholarship** supports higher-secondary graduates from **Vellore, Ranipet, Tirupattur, and Tiruvannamalai** districts.\n- **Central & State Government Schemes:** VIT also facilitates national and state schemes including **AICTE–GATE M.Tech**, **AICTE Pragati/Swanath**, **Central Sector Scheme**, **National Scholarship for PG Studies**, and Tamil Nadu’s **Pudhumai Penn** scheme.\n\nThis guide provides general educational information, not financial or regulatory advice — verify active VITEEE-GVSDP rank cutoffs, VTOP application windows, and continuation criteria directly on vit.ac.in.',
-        sourceUrls: [
-          'https://vit.ac.in/scholarship',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'What VITEEE rank is needed for a 100% or 50% tuition waiver under VIT’s GVSDP scholarship?',
-        answerEn:
-          'Under VIT’s published VITEEE-GVSDP schedule, rank holders 1 to 10 receive a 100% tuition fee waiver, ranks 11 to 50 receive 75%, ranks 51 to 100 receive 50%, and ranks 101 to 500 receive 25% for all four years, subject to the continuation criteria in the admission award letter.',
-        sourceUrls: [
-          'https://vit.ac.in/scholarship',
-        ],
-      },
-      {
-        questionEn: 'Are NRI and Foreign students eligible for scholarships at VIT Vellore?',
-        answerEn:
-          'Yes. VIT publishes institutional Merit Awards for NRI and Foreign students who complete registered courses on the first attempt with a CGPA above 8, no standing arrears, and a clean disciplinary record, as well as Best Outgoing NRI and Foreign student awards.',
-        sourceUrls: [
-          'https://vit.ac.in/scholarship',
-        ],
-      },
-    ],
-    relatedExamSlugs: ['viteee', 'gate'],
-    relatedCollegeSlugs: ['vit-vellore'],
-    relatedGuideSlugs: [
-      'how-to-get-admission-in-vit-vellore',
-      'iit-hyderabad-merit-cum-means-and-sc-st-scholarships-guide',
-    ],
-    sources: [
-      {
-        label: 'Vellore Institute of Technology (VIT) — Scholarships & VITEEE-GVSDP Eligibility (2025–2026)',
-        url: 'https://vit.ac.in/scholarship',
-      },
-    ],
-    lastVerified: '2026-12-14',
-    keywords: [
-      'VIT Vellore VITEEE GVSDP scholarship rank 1 to 500',
-      'VIT tuition fee waiver 100 75 50 25 percent',
-      'VIT Vellore Merit Awards NRI Foreign VTOP financial aid',
-    ],
-  },
 ];
 
 // Bidirectional reverse links: attach each Wave 27A scholarship guide to its paired existing admission guide
@@ -713,7 +641,6 @@ const WAVE27A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   'weizmann-institute-of-science-admission-guide': ['weizmann-institute-of-science-msc-and-phd-fellowships-guide'],
   'nagoya-university-admission-guide': ['nagoya-university-global-30-undergraduate-scholarship-and-waivers-guide'],
   'siberian-state-medical-university-admission-guide': ['siberian-state-medical-university-funding-and-scholarships-guide'],
-  'how-to-get-admission-in-vit-vellore': ['vit-vellore-viteee-gvsdp-and-institutional-scholarships-guide'],
 };
 
 export function applyWave27AReverseScholarshipLinks(guide: Guide): Guide {

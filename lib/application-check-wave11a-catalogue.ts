@@ -635,33 +635,4 @@ export const WAVE11A_PROGRAMMES: CheckProgramme[] = [
       },
     ]),
   },
-
-  // ── India (1 — Manipal Academy of Higher Education MET Route) ──────────────
-  {
-    id: 'mahe-manipal-btech-and-met-admissions',
-    collegeSlug: 'manipal-academy-of-higher-education',
-    university: 'Manipal Academy of Higher Education',
-    name: 'B.Tech in Computer Science and Engineering — MIT Manipal (MET & JEE Mains Routes)',
-    region: 'india',
-    officialUrl: maheBtechCse,
-    scope: 'Four-year B.Tech CSE at Manipal Institute of Technology (MIT), MAHE via the Manipal Entrance Test (MET) 50:50 composite merit list, JEE Mains 2027 CRL rank route, or International Admissions Path.',
-    intake: '2026 / 2027 B.Tech counselling',
-    reviewed: reviewedWave11a,
-    rules: [
-      ...from(maheBtechCse, [{
-        id: 'met-fifty-fifty-composite-or-jee-mains-crl-route',
-        kind: 'prepare',
-        title: '10+2 Physics, Mathematics & optional aggregate (≥50% MET route; ≥75% + ≥90%ile JEE Mains 2027 route)',
-        detail: 'Indian Board applicants pass 10+2 with compulsory Physics, Mathematics & English plus Chemistry/Biotechnology/Biology/technical vocational optional: the MET route requires ≥50% aggregate in Physics, Mathematics & optional (merit weights 50% MET score + 50% 10+2 marks across Physics, Mathematics, Chemistry/Optional & English), while the JEE Mains 2027 CRL route requires ≥75% aggregate plus ≥90 percentile in JEE Mains 2027 (separate A-Level D/A and IB 24-pt/HL rules apply, alongside a dedicated International Admissions Path).',
-        action: 'Compare your 10+2 (or A-Level/IB) aggregate against MAHE’s 50% MET composite route or 75% + 90%ile JEE Mains 2027 route',
-      }]),
-      ...from(maheNeet, [{
-        id: 'neet-medical-boundary-and-foreign-nri-category-check',
-        kind: 'confirm',
-        title: 'Separate NTA/NBE NEET counselling (DGHS/MCC, KEA & JCECEB) for MBBS, BDS, MD/MS, MDS & DM/MCh',
-        detail: 'All General, Foreign, NRI and NRI-Sponsored admissions to MBBS, BDS, MD/MS, MDS and DM/MCh across MAHE medical and dental colleges (KMC Manipal/Mangalore, MCODS Manipal/Mangalore, MTMC Jamshedpur) run strictly on NEET ranks via DGHS/MCC, KEA or JCECEB counselling rather than MET.',
-        action: 'Confirm whether your target MAHE programme uses MIT’s MET/JEE/International path or statutory NEET (DGHS/MCC/KEA/JCECEB) counselling',
-      }]),
-    ],
-  },
 ];

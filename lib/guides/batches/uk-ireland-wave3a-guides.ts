@@ -101,7 +101,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Overseas / recorded auditions, English standards & UK Student visa',
         audience: 'international',
         bodyEn:
-          'International performers apply via UCAS Conservatoires / RCS portals and complete auditions in Glasgow, at RCS international audition hubs, or by digital video upload via Acceptd.\n\nAdmitted overseas students satisfy programme-specific IELTS / UKVI SELT thresholds and financial documentation to receive a CAS for the UK Student visa. Rules change frequently — verify October/January audition deadlines on `rcs.ac.uk` and GOV.UK before acting.',
+          'International performers apply via UCAS Conservatoires / RCS portals and complete auditions in Glasgow, at RCS international audition hubs, or by digital video upload via Acceptd.\n\nAdmitted overseas students satisfy programme-specific IELTS / UKVI SELT thresholds and financial documentation to receive a CAS for the UK Student visa. Rules change frequently — verify October/January audition deadlines on rcs.ac.uk and GOV.UK before acting.',
         sourceUrls: [
           'https://www.rcs.ac.uk/study/how-to-apply/',
           'https://www.rcs.ac.uk/study/international-students/',
@@ -112,7 +112,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         questionEn: 'Do all Royal Conservatoire of Scotland degrees use the January UCAS deadline?',
         answerEn:
-          'No. Programmes routed through UCAS Conservatoires (particularly Music) close earlier in October, whereas Drama/Dance/Production/Film deadlines vary by course on `rcs.ac.uk/study/how-to-apply/`.',
+          'No. Programmes routed through UCAS Conservatoires (particularly Music) close earlier in October, whereas Drama/Dance/Production/Film deadlines vary by course on rcs.ac.uk/study/how-to-apply/.',
         sourceUrls: ['https://www.rcs.ac.uk/study/how-to-apply/'],
       },
       {

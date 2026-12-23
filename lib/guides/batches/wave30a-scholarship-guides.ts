@@ -621,78 +621,6 @@ export const WAVE30A_SCHOLARSHIP_GUIDES: Guide[] = [
       'Keio Design the Future pre-admission international scholarship',
     ],
   },
-
-  // ── 9. India — NLU Delhi Financial Assistance & Fee Waiver Scholarships ──
-  {
-    slug: 'nlu-delhi-financial-assistance-and-fee-waiver-scholarships-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'NLU Delhi Financial Assistance & Fee Waiver Scholarships',
-    descriptionEn:
-      'NLU Delhi financial support: institutional Need-cum-Merit Financial Assistance, Vice-Chancellor Fee Waiver, and Central Sector SC/ST Top Class schemes.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & location', value: 'National Law University Delhi (NLU Delhi), Sector 14, Dwarka, New Delhi, India' },
-      { label: 'Institutional schemes', value: 'Need-cum-Merit Financial Assistance for B.A.LL.B. (Hons.) students and Vice-Chancellor Fee Waiver for students with financial need' },
-      { label: 'Hosted Central SC Top Class', value: '5 slots/year (INR 8.00 lakh income ceiling): full tuition, non-refundable charges, INR 3,000/mo lodging, INR 5,000/yr books, up to INR 45,000 computer' },
-      { label: 'Hosted Central ST Top Class', value: 'INR 6.00 lakh income ceiling (no fixed slot cap): full tuition, non-refundable charges, INR 2,220/mo living, INR 3,000/yr books, up to INR 45,000 computer' },
-    ],
-    sections: [
-      {
-        headingEn: 'NLU Delhi institutional Need-cum-Merit Financial Assistance and Fee Waiver',
-        bodyEn:
-          '**National Law University Delhi (NLU Delhi)** publishes two university-administered institutional financial support mechanisms alongside central and state scholarship portals for its law students.\n\n- **Need-cum-Merit Financial Assistance (B.A.LL.B. Hons.):** Funded from an institutional endowment at NLU Delhi, this assistance supports deserving **B.A.LL.B. (Hons.)** students. A committee constituted by the **Vice-Chancellor** scrutinizes applications, evaluating both financial need and students’ performance in previous examinations.\n- **Vice-Chancellor Fee Waiver:** NLU Delhi also provides a **Fee Waiver** to deserving and needy students granted by the **Vice-Chancellor** upon the recommendation of the university’s **Financial Assistance / Scholarship Committee** (students also review NLU Delhi’s published Financial Assistance Policy on nludelhi.ac.in).',
-        sourceUrls: [
-          'https://nludelhi.ac.in/students/scholarships/',
-        ],
-      },
-      {
-        headingEn: 'Central Sector SC/ST Top Class schemes and NSP / e-District routes at NLU Delhi',
-        bodyEn:
-          'In addition to university-level waivers, NLU Delhi’s Scholarships page details major Government of India and Government of NCT of Delhi scholarship schemes administered through the **National Scholarship Portal (NSP)** and Delhi **e-District** portal.\n\n- **Central Sector Scholarship of Top Class Education for SC Students:** Administered by the Ministry of Social Justice & Empowerment with a total family income ceiling of **INR 8.00 lakh** and **five slots per year** at NLU Delhi, covering **full tuition**, **non-refundable charges**, **INR 3,000/month** boarding and lodging, **INR 5,000/year** for books and stationery, and one-time computer assistance up to **INR 45,000**.\n- **National Fellowship & Scholarship for Higher Education of ST Students:** Administered by the Ministry of Tribal Affairs with a **INR 6.00 lakh** family income ceiling and no institution-level slot cap, covering **full tuition**, **non-refundable charges**, **INR 2,220/month** living expenses, **INR 3,000/year** books and stationery, and one-time computer assistance up to **INR 45,000**.\n- **Other listed national & state portals:** NLU Delhi also lists the **Central Sector Scheme of Scholarship for College and University Students**, **PM-YASASVI** (OBC/others), **Students with Disabilities** scholarships via **NSP 2.0**, **Delhi e-District** Merit-cum-Means linked financial assistance, and **MEA SPDC** for NRI/PIO students.\n\nThis guide provides general educational guidance, not legal or financial advice — confirm current academic-year income ceilings, NSP opening dates, and NLU Delhi committee notices directly on nludelhi.ac.in and scholarships.gov.in.',
-        sourceUrls: [
-          'https://nludelhi.ac.in/students/scholarships/',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'Does NLU Delhi offer its own institutional fee waiver and financial assistance?',
-        answerEn:
-          'Yes. NLU Delhi publishes both Need-cum-Merit Financial Assistance for B.A.LL.B. (Hons.) students and a Vice-Chancellor Fee Waiver for students in financial need, each awarded on the recommendation of a committee constituted by the Vice-Chancellor.',
-        sourceUrls: [
-          'https://nludelhi.ac.in/students/scholarships/',
-        ],
-      },
-      {
-        questionEn: 'What does the Central Sector Top Class SC Scholarship cover at NLU Delhi?',
-        answerEn:
-          'NLU Delhi lists five slots per year (with an INR 8.00 lakh family income ceiling) covering full tuition, non-refundable charges, INR 3,000/month boarding and lodging, INR 5,000/year for books and stationery, and one-time computer assistance up to INR 45,000.',
-        sourceUrls: [
-          'https://nludelhi.ac.in/students/scholarships/',
-        ],
-      },
-    ],
-    relatedExamSlugs: ['ailet', 'clat'],
-    relatedCollegeSlugs: ['nlu-delhi'],
-    relatedGuideSlugs: [
-      'how-to-get-admission-in-nlu-delhi',
-      'how-to-fund-higher-education-in-india',
-    ],
-    sources: [
-      {
-        label: 'National Law University Delhi — Institutional & Government Scholarships',
-        url: 'https://nludelhi.ac.in/students/scholarships/',
-      },
-    ],
-    lastVerified: '2026-12-15',
-    keywords: [
-      'NLU Delhi Financial Assistance Fee Waiver Scholarship',
-      'National Law University Delhi Top Class SC ST scholarship',
-      'NLUD BA LLB need cum merit financial assistance',
-    ],
-  },
 ];
 
 const WAVE30A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
@@ -719,9 +647,6 @@ const WAVE30A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'keio-university-admission-guide': [
     'keio-university-design-the-future-award-scholarship-guide',
-  ],
-  'how-to-get-admission-in-nlu-delhi': [
-    'nlu-delhi-financial-assistance-and-fee-waiver-scholarships-guide',
   ],
 };
 

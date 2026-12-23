@@ -1227,7 +1227,7 @@ export const MIDDLE_EAST_WAVE3B_GUIDES: Guide[] = [
         sourceUrls: ['https://www.spjain.ae/programs/undergraduate/bba/admissions'],
       },
     ],
-    relatedExamSlugs: ['sat', 'act', 'gmat', 'gre', 'cat', 'ielts', 'toefl', 'pte-academic', 'duolingo-english-test'],
+    relatedExamSlugs: ['sat', 'act', 'gmat', 'gre', 'ielts', 'toefl', 'pte-academic', 'duolingo-english-test'],
     relatedCollegeSlugs: ['sp-jain-school-of-global-management-dubai', 'murdoch-university-dubai', 'university-of-dubai'],
     relatedGuideSlugs: [
       'business-and-management-studies-in-the-gulf',

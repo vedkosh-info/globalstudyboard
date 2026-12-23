@@ -10,9 +10,9 @@
 // at least that many) and avoids false precision, per the Content Constitution
 // Rule A. Destinations are shown exactly (a small, meaningful number).
 
-import { GUIDES } from './guides';
+import { LISTED_GUIDES } from './guides';
 import { COLLEGES } from './colleges';
-import { ENTRANCE_EXAMS } from './admission-guides';
+import { LISTED_EXAMS } from './admission-guides';
 import { REGIONS } from './regions';
 
 /** Round down to a "nice" threshold so the "+" claim is always true. */
@@ -23,9 +23,9 @@ function floorTo(n: number): number {
   return n;
 }
 
-const guideCount = GUIDES.length;
+const guideCount = LISTED_GUIDES.length;
 const collegeCount = COLLEGES.length;
-const examCount = ENTRANCE_EXAMS.length;
+const examCount = LISTED_EXAMS.length;
 const regionCount = REGIONS.length;
 
 export interface SiteStat {
@@ -41,7 +41,7 @@ export const SITE_STATS: SiteStat[] = [
   {
     value: `${regionCount}`,
     label: 'study destinations',
-    detail: 'Countries and regions covered side by side, from India to the USA, UK, Europe and the Gulf.',
+    detail: 'Countries and regions covered side by side, from the USA, UK and Canada to Europe, Asia and the Gulf.',
   },
   {
     value: `${floorTo(guideCount).toLocaleString('en-US')}+`,

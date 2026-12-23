@@ -70,7 +70,7 @@ export interface ExamPick {
   shortName: string;
   fullName: string;
   region: RegionSlug | 'global';
-  regions?: RegionSlug[];
+  regions?: readonly RegionSlug[];
   domain: string;
   /** The board's own scale, as text ("1600 (Reading & Writing 800 + Math 800)"). */
   totalMarks: string;
@@ -122,16 +122,6 @@ export function pickerGroups(region: RegionSlug, exams: ExamPick[], shortlistSlu
  * a pointer to the official requirements page — never dropped.
  */
 export const EXAM_PATTERNS: ReadonlyArray<{ slug: string; re: RegExp }> = [
-  { slug: 'jee-advanced', re: /\bJEE[\s-]*\(?Advanced\)?/i },
-  { slug: 'jee-main', re: /\bJEE\b(?![\s-]*\(?Advanced)/i },
-  { slug: 'neet-pg', re: /\bNEET[\s-]*PG\b/i },
-  { slug: 'neet-ug', re: /\bNEET\b(?![\s-]*(?:PG|MDS|SS)\b)/i },
-  { slug: 'cuet-pg', re: /\bCUET[\s-]*PG\b/i },
-  { slug: 'cuet-ug', re: /\bCUET\b(?![\s-]*PG)/i },
-  { slug: 'ugc-net', re: /\bUGC[\s-]*NET\b/i },
-  { slug: 'csir-net', re: /\bCSIR[\s-]*NET\b/i },
-  { slug: 'ap-eapcet', re: /\bAP[\s-]*EAPCET\b/i },
-  { slug: 'ts-eamcet', re: /\b(TS[\s-]*EAMCET|TG[\s-]*EAPCET)\b/i },
   // Case-sensitive bare "AP" ("SAT / ACT / AP / IB", "SAT with AP"), but never AP EAPCET (Andhra Pradesh).
   { slug: 'ap-exams', re: /\bAdvanced Placement\b|\bAP\b(?![\s-]*EAPCET)/ },
   { slug: 'sat', re: /\bSAT\b/ },
@@ -157,22 +147,6 @@ export const EXAM_PATTERNS: ReadonlyArray<{ slug: string; re: RegExp }> = [
   { slug: 'toefl', re: /\bTOEFL\b/ },
   { slug: 'duolingo-english-test', re: /\bDuolingo\b/i },
   { slug: 'pte-academic', re: /\bPTE\b/ },
-  { slug: 'cat', re: /\bCAT\b/ },
-  { slug: 'clat', re: /\bCLAT\b/ },
-  { slug: 'ailet', re: /\bAILET\b/ },
-  { slug: 'gate', re: /\bGATE\b/ },
-  { slug: 'mht-cet', re: /\bMHT[\s-]*CET\b/i },
-  { slug: 'kcet', re: /\bKCET\b/ },
-  { slug: 'wbjee', re: /\bWBJEE\b/ },
-  { slug: 'keam', re: /\bKEAM\b/ },
-  { slug: 'gujcet', re: /\bGUJCET\b/ },
-  { slug: 'bitsat', re: /\bBITSAT\b/ },
-  { slug: 'viteee', re: /\bVITEEE\b/ },
-  { slug: 'comedk-uget', re: /\bCOMEDK\b/i },
-  { slug: 'nata', re: /\bNATA\b/ },
-  { slug: 'iit-jam', re: /\b(IIT[\s-]*)?JAM\b/ },
-  { slug: 'nchm-jee', re: /\bNCHM/i },
-  { slug: 'ipmat', re: /\bIPMAT\b/ },
   { slug: 'ctet', re: /\bCTET\b/ },
 ];
 
@@ -183,7 +157,7 @@ export const EXAM_PATTERNS: ReadonlyArray<{ slug: string; re: RegExp }> = [
  * Safari (< 16.4) cannot parse — a syntax error there would break the whole
  * tool chunk.
  */
-const COMPOUNDS: ReadonlyArray<{ slug: string; re: RegExp }> = [{ slug: 'nchm-jee', re: /\bNCHM[\s-]*JEE\b/gi }];
+const COMPOUNDS: ReadonlyArray<{ slug: string; re: RegExp }> = [];
 
 /** The exam slugs one profile line names, in pattern order, each once. */
 export function matchExamMentions(text: string, known: ReadonlySet<string>): string[] {
@@ -207,6 +181,9 @@ export function sortAttempts(scores: TestScore[]): TestScore[] {
 }
 
 /** Attempts grouped by exam, each group newest first; groups in `examOrder` order, unknown exams last. */
+/** A test no longer in our list (it moved to bharatgrad.com) still reads as a name: "JEE MAIN", not "jee-main". */
+export const examFallbackName = (slug: string): string => slug.replace(/-/g, ' ').toUpperCase();
+
 export function groupByExam(scores: TestScore[], examOrder: string[]): Array<{ slug: string; attempts: TestScore[] }> {
   const groups = new Map<string, TestScore[]>();
   for (const s of sortAttempts(scores)) {
@@ -331,7 +308,7 @@ export function scoresCsv(scores: TestScore[], sections: TestScoreSection[], exa
       .sort((a, b) => a.position - b.position)
       .map((x) => `${x.label} ${x.value}`)
       .join('; ');
-    return [exam?.shortName ?? s.exam_slug, s.test_date, s.score_text, secs, validityStatus(validityFor(s.exam_slug), s.test_date, today, exam?.shortName ?? s.exam_slug).text, s.note];
+    return [exam?.shortName ?? examFallbackName(s.exam_slug), s.test_date, s.score_text, secs, validityStatus(validityFor(s.exam_slug), s.test_date, today, exam?.shortName ?? examFallbackName(s.exam_slug)).text, s.note];
   });
   rows.push([`Your own records — scores and dates as you entered them; GlobalStudyBoard verifies none of them and never says whether a score meets a requirement. Generated ${today}; any "days left" counts from that date.`, '', '', '', '', '']);
   return csvDocument([header, ...rows]);

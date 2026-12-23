@@ -645,74 +645,6 @@ export const WAVE32A_SCHOLARSHIP_GUIDES: Guide[] = [
     lastVerified: '2026-12-15',
     keywords: ['NCKU Distinguished International Student Scholarship Taiwan', 'NCKU Elite Doctoral Scholarship TWD 25000'],
   },
-
-  // ── 9. India — NIT Tiruchirappalli Institutional, NSP & State Scholarships ─
-  {
-    slug: 'nit-trichy-scholarships-nsp-and-student-aid-fund-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'NIT Tiruchirappalli Scholarships, NSP & Aid Guide',
-    descriptionEn:
-      'NIT Tiruchirappalli scholarships (AY 2026–27): Bonafide verification, National Scholarship Portal (NSP), state portals & Student Aid Fund.',
-    readMinutes: 4,
-    keyFacts: [
-      { label: 'Provider & office', value: 'National Institute of Technology, Tiruchirappalli (NIT Trichy) — Scholarship Section, Academic Office' },
-      { label: 'Central portal (2026–27)', value: 'National Scholarship Portal (NSP, scholarships.gov.in) with Direct Benefit Transfer (DBT) disbursement' },
-      { label: 'State & institutional aid', value: 'Tamil Nadu UMIS (2026–27 fresh/renewal), MP & Jharkhand state portals, plus Student Aid Fund (NITT)' },
-      { label: 'Verification & scale', value: 'Academic Office Bonafide Certificate required; 994 scholarship Bonafide certificates issued in 2025–26' },
-    ],
-    sections: [
-      {
-        headingEn: 'National Scholarship Portal (NSP) AY 2026–27 schemes facilitated at NIT Trichy',
-        bodyEn:
-          'The **Scholarship Section of the Academic Office** at **National Institute of Technology, Tiruchirappalli (NIT Trichy)** coordinates institutional verification, Bonafide certification, and government disbursement workflows across central, state, and campus welfare schemes (issuing **994** scholarship Bonafide certificates in **2025–26**, up from **839** in 2024–25).\n\n- **Central Sector schemes on NSP (AY 2026–27):** Eligible students register and apply online via the **National Scholarship Portal (scholarships.gov.in)** for Direct Benefit Transfer (DBT) directly into their bank accounts. Schemes listed on NIT Trichy’s Scholarship Section include the **Central Sector Scholarship of Top Class Education for SC Students**, **National Fellowship and Scholarship for Higher Education of ST Students**, **Central Sector Scheme of Scholarships for College and University Students**, **Top Class Education & Post Matric Scholarships for Students with Disabilities**, **Ishan Uday Special Scholarship Scheme for NER**, and **National Scholarship for Post Graduate Studies** (alongside additional state-specific NSP schemes).\n- **Defective-application rectification:** NIT Trichy publishes dedicated **AY 2026–27 NSP circulars** and rectification instructions so students can correct verification errors before portal closing dates.',
-        sourceUrls: [
-          'https://www.nitt.edu/home/academics/scholarship_section/',
-        ],
-      },
-      {
-        headingEn: 'State scholarship portals, Student Aid Fund (NITT), and Bonafide workflow',
-        bodyEn:
-          'Students ineligible for or applying outside central NSP schemes can access state portals and institute-facilitated welfare funds through the Academic Office.\n\n- **State portals facilitated:** NIT Trichy’s Scholarship Section links directly to the **Tamil Nadu Scholarship portal (UMIS)** — alongside separate **State Scholarship (TN) 2026–27 Fresh and Renewal Application Forms** — as well as the **Madhya Pradesh State Scholarship** (MMVY) and **Jharkhand e-Kalyan** portals, plus other state SC/ST/OBC and merit programmes.\n- **Institutional & diaspora/loan links:** Campus-level support includes the **Student Aid Fund (NITT)** and historical public-sector/alumni awards alongside the **Scholarship Programme for Diaspora Children (SPDC)** and **NSTFDC** education-loan guidance.\n- **Mandatory Bonafide Certificate step:** Students applying for central, state, or external scholarships must request an official **Bonafide Certificate** from the Academic Office well ahead of portal deadlines as verified proof of admission and current student status (contact **scholarship@nitt.edu** for verification queries).\n\nThis guide provides general educational guidance, not government eligibility advice — confirm active AY 2026–27 income ceilings, category rules, and portal cutoffs directly on nitt.edu and scholarships.gov.in.',
-        sourceUrls: [
-          'https://www.nitt.edu/home/academics/scholarship_section/',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'How do NIT Tiruchirappalli students verify their enrolment for NSP and state scholarships?',
-        answerEn:
-          'Students obtain an official Bonafide Certificate from NIT Trichy’s Academic Office (Scholarship Section) as proof of admission and active student status before submitting fresh or renewal applications on the National Scholarship Portal (scholarships.gov.in) or state portals.',
-        sourceUrls: [
-          'https://www.nitt.edu/home/academics/scholarship_section/',
-        ],
-      },
-      {
-        questionEn: 'Which major central and institutional scholarship routes does NIT Trichy’s Scholarship Section list for 2026–27?',
-        answerEn:
-          'NIT Trichy lists Central Sector Top Class Education scholarships for SC, ST, and PwD students, College and University Students scholarships, Ishan Uday (NER), National Scholarship for PG Studies, Tamil Nadu UMIS and 2026–27 fresh/renewal forms, MP and Jharkhand state portals, and the Student Aid Fund (NITT).',
-        sourceUrls: [
-          'https://www.nitt.edu/home/academics/scholarship_section/',
-        ],
-      },
-    ],
-    relatedExamSlugs: ['jee-main', 'gate'],
-    relatedCollegeSlugs: ['nit-trichy'],
-    relatedGuideSlugs: [
-      'how-to-get-admission-in-nit-trichy',
-      'national-scholarship-portal-guide',
-    ],
-    sources: [
-      {
-        label: 'NIT Tiruchirappalli — Scholarship Section (AY 2026–27 NSP, State Portals, Student Aid Fund & Bonafide Workflow)',
-        url: 'https://www.nitt.edu/home/academics/scholarship_section/',
-      },
-    ],
-    lastVerified: '2026-12-15',
-    keywords: ['NIT Trichy scholarships NSP 2026-27', 'NIT Tiruchirappalli Student Aid Fund Bonafide Certificate'],
-  },
 ];
 
 const WAVE32A_REVERSE_SCHOLARSHIP_LINKS: Readonly<Record<string, readonly string[]>> = {
@@ -739,9 +671,6 @@ const WAVE32A_REVERSE_SCHOLARSHIP_LINKS: Readonly<Record<string, readonly string
   ],
   'national-cheng-kung-university-admission-guide': [
     'ncku-distinguished-and-elite-doctoral-scholarships-taiwan-guide',
-  ],
-  'how-to-get-admission-in-nit-trichy': [
-    'nit-trichy-scholarships-nsp-and-student-aid-fund-guide',
   ],
 };
 

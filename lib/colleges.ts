@@ -7,10 +7,6 @@ import {
   type Specialization,
 } from './college-taxonomy';
 import { USA_BATCH } from './colleges/batches/usa';
-import { INDIA_BATCH } from './colleges/batches/india';
-import { INDIA_STATE_COVERAGE_BATCH } from './colleges/batches/india-state-coverage';
-import { INDIA_INI_WAVE2_BATCH } from './colleges/batches/india-ini-wave2';
-import { INDIA_AIIMS_NLU_STATES_WAVE2_BATCH } from './colleges/batches/india-aiims-nlu-states-wave2';
 import { AUSTRALIA_NZ_BATCH } from './colleges/batches/australia-nz';
 import { ANZ_EXPANSION_BATCH } from './colleges/batches/anz-expansion';
 import { UK_IRELAND_BATCH } from './colleges/batches/uk-ireland';
@@ -54,6 +50,13 @@ import { WAVE35B_CITY_HUBS_BATCH } from './colleges/batches/wave35b-city-hubs';
 import { WAVE36B_CITY_HUBS_BATCH } from './colleges/batches/wave36b-city-hubs';
 import { WAVE37B_CITY_HUBS_BATCH } from './colleges/batches/wave37b-city-hubs';
 import { WAVE38B_CITY_HUBS_BATCH } from './colleges/batches/wave38b-city-hubs';
+import { WAVE39B_CITY_HUBS_BATCH } from './colleges/batches/wave39b-city-hubs';
+import { WAVE40B_CITY_HUBS_BATCH } from './colleges/batches/wave40b-city-hubs';
+import { WAVE41B_CITY_HUBS_BATCH } from './colleges/batches/wave41b-city-hubs';
+import { WAVE42B_CITY_HUBS_BATCH } from './colleges/batches/wave42b-city-hubs';
+import { WAVE43B_CITY_HUBS_BATCH } from './colleges/batches/wave43b-city-hubs';
+import { WAVE44B_CITY_HUBS_BATCH } from './colleges/batches/wave44b-city-hubs';
+import { WAVE45B_CITY_HUBS_BATCH } from './colleges/batches/wave45b-city-hubs';
 import { applyWave4BExamEnrichments } from './colleges/batches/wave4b-exam-enrichment';
 import { applyWave5CExamEnrichments } from './colleges/batches/wave5c-exam-enrichment';
 import { applyWave6AExamNormalization } from './colleges/batches/wave6a-exam-normalization';
@@ -135,8 +138,7 @@ export type CollegeCountry =
   | 'taiwan'
   | 'china'
   | 'philippines'
-  | 'thailand'
-  | 'india';
+  | 'thailand';
 
 export type ProgramLevel = 'associate' | 'bachelors' | 'masters' | 'phd' | 'research-doctorate' | 'professional';
 
@@ -189,7 +191,6 @@ export const COLLEGE_COUNTRY_INFO: Record<CollegeCountry, { label: string; iso: 
   china: { label: 'China', iso: 'CN' },
   philippines: { label: 'Philippines', iso: 'PH' },
   thailand: { label: 'Thailand', iso: 'TH' },
-  india: { label: 'India', iso: 'IN' },
 };
 
 export interface CollegeOrganisationUnit {
@@ -238,7 +239,7 @@ export interface College {
    * usually sit in one place, so this is rarely needed; when present, the unit
    * also surfaces under every listed region. See `resolveDisplayRegions()`.
    */
-  regions?: RegionSlug[];
+  regions?: readonly RegionSlug[];
   country: CollegeCountry;
   /** Campus locality used in the directory and other student-facing locations. */
   city: string;
@@ -295,10 +296,18 @@ export interface College {
    */
   specializations?: Specialization[];
   /**
-   * One sourced clause when instruction is not "all English" or "not English".
-   * Omit rather than reuse descriptionEn.
+   * One sourced clause about the TEACHING LANGUAGE only, when instruction is not
+   * "all English" or "not English". Omit rather than reuse descriptionEn. A
+   * sentence that describes the institution goes in `overview` — check-colleges
+   * refuses a note that does not match INSTRUCTION_NOTE_RE (lib/college-instruction.ts).
    */
   instructionNote?: { text: string; sourceUrl: string; readOn?: string };
+  /**
+   * One sourced sentence describing the institution, read on its own pages.
+   * Rendered under the identity line on the profile. Never the teaching
+   * language (that is `instructionNote`), never a rank, fee or deadline.
+   */
+  overview?: { text: string; sourceUrl: string; readOn?: string };
   /**
    * Undergraduate and postgraduate routes, each one short line, only when
    * the admissions page states them. No dates here.
@@ -787,7 +796,6 @@ const LEGACY_COLLEGES: College[] = [
     established: 1946,
     admissionExams: ['CSAT / Suneung or Early Admission (Domestic)', 'TOPIK (Korean proficiency)', 'TOEFL / IELTS / TEPS (English proficiency)'],
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: false,
     websiteUrl: 'https://en.snu.ac.kr',
     descriptionEn:
       'Seoul National University is a public research university in Seoul, South Korea, established in 1946.',
@@ -878,6 +886,7 @@ const LEGACY_COLLEGES: College[] = [
       },
     ],
     lastVerified: '2026-11-23',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'um-malaya',
@@ -7741,12 +7750,12 @@ const LEGACY_COLLEGES: College[] = [
     admissionExams: ['Each programme page states the documents and any test it asks for'],
     applicationPlatform: 'Direct via the university',
     programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: false,
     websiteUrl: 'https://www.ulisboa.pt/en/info/university',
     descriptionEn:
       'The University of Lisbon (ULisboa) is in Lisbon. Its university page states that it is heir to a university tradition spanning over seven centuries, and that it acquired its current status in July 2013 after the merger of the former Universidade Técnica de Lisboa and Universidade de Lisboa. The same page names science, technology, arts and humanities among the areas it brings together. Its tuition page states that the fee is set each year by the General Council. For 2026/2027 it sets the fee for cycles leading to a bachelor’s degree, and to a master’s degree within an integrated master’s programme, at 697 EUR. The same page states that second-cycle master’s fees and doctorate fees vary by school, and that international-student fees are a separate General Council decision listed on each course page. The 697 EUR figure is not the international-student fee and it is not one fee for every programme.',
     courses: ['Science', 'Technology', 'Arts', 'Humanities'],
     lastVerified: '2026-10-04',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'unibuc',
@@ -7760,12 +7769,12 @@ const LEGACY_COLLEGES: College[] = [
     admissionExams: ['Each programme page states the documents and any test it asks for'],
     applicationPlatform: 'Direct via the university',
     programLevels: [],
-    englishTaught: false,
     websiteUrl: 'https://unibuc.ro/despre-ub/istoric/repere-istorice/?lang=en',
     descriptionEn:
       'The University of Bucharest is in Bucharest. Its English history page states that on 4/16 July 1864 it was created by bringing together the Faculties of Law, Sciences and Letters. The page gives two different decree numbers for that date, so neither number is repeated here. The same page dates an earlier Academy of Saint Sava to 1694. That is not the year used here for the university. A line on the page for the year 2000 lists 19 faculties and over 30,000 students. That line is a snapshot for that year, not a current figure. The page does not state a tuition fee.',
     courses: [],
     lastVerified: '2026-10-04',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'sofia',
@@ -8080,6 +8089,11 @@ const LEGACY_COLLEGES: College[] = [
         specialization: 'natural-sciences',
         sourceUrl: 'https://www.sydney.edu.au/about-us/faculties-and-schools.html',
       },
+      {
+        name: 'School of Mathematics and Statistics',
+        specialization: 'mathematics',
+        sourceUrl: 'https://www.sydney.edu.au/science/schools/school-of-mathematics-and-statistics.html',
+      },
     ],
     applyLines: [
       {
@@ -8130,8 +8144,14 @@ const LEGACY_COLLEGES: College[] = [
         label: 'How to apply as an international student — The University of Sydney',
         readOn: '2026-11-22',
       },
+      {
+        url: 'https://www.sydney.edu.au/science/schools/school-of-mathematics-and-statistics.html',
+        label: 'School of Mathematics and Statistics — The University of Sydney',
+        readOn: '2026-12-21',
+      },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-12-21',
   },
   {
     id: 'unsw',
@@ -8187,6 +8207,11 @@ const LEGACY_COLLEGES: College[] = [
         specialization: 'engineering',
         sourceUrl: 'https://www.unsw.edu.au/about-us/excellence/faculties-schools',
       },
+      {
+        name: 'School of Mathematics & Statistics',
+        specialization: 'mathematics',
+        sourceUrl: 'https://www.unsw.edu.au/science/our-schools/maths',
+      },
     ],
     applyLines: [
       {
@@ -8237,8 +8262,14 @@ const LEGACY_COLLEGES: College[] = [
         label: 'Applying as an international student — UNSW Sydney',
         readOn: '2026-11-22',
       },
+      {
+        url: 'https://www.unsw.edu.au/science/our-schools/maths',
+        label: 'School of Mathematics & Statistics — UNSW Sydney',
+        readOn: '2026-12-21',
+      },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-12-21',
   },
   {
     id: 'anu',
@@ -8288,6 +8319,11 @@ const LEGACY_COLLEGES: College[] = [
         name: 'ANU College of Systems & Society',
         specialization: 'engineering',
         sourceUrl: 'https://www.anu.edu.au/about/academic-colleges',
+      },
+      {
+        name: 'Mathematical Sciences Institute',
+        specialization: 'mathematics',
+        sourceUrl: 'https://maths.anu.edu.au/about',
       },
     ],
     applyLines: [
@@ -8339,8 +8375,14 @@ const LEGACY_COLLEGES: College[] = [
         label: 'International undergraduate & postgraduate applications — Australian National University',
         readOn: '2026-11-22',
       },
+      {
+        url: 'https://maths.anu.edu.au/about',
+        label: 'About — ANU Mathematical Sciences Institute',
+        readOn: '2026-12-21',
+      },
     ],
     lastVerified: '2026-11-22',
+    contentUpdated: '2026-12-21',
   },
   {
     id: 'u-auckland',
@@ -8837,7 +8879,6 @@ const LEGACY_COLLEGES: College[] = [
     admissionExams: [],
     applicationPlatform: 'Study in Uzbekistan portal / daraja.ilmiy.uz (doctoral) / National admissions',
     programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: false,
     websiteUrl: 'https://nuu.uz/en/',
     descriptionEn:
       'National University of Uzbekistan named after Mirzo Ulugbek is a public research university in Tashkent, Uzbekistan, established in 1918.',
@@ -8882,6 +8923,7 @@ const LEGACY_COLLEGES: College[] = [
       },
     ],
     lastVerified: '2026-11-29',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'knu',
@@ -8895,12 +8937,12 @@ const LEGACY_COLLEGES: College[] = [
     admissionExams: ['Each programme page states the documents and any test it asks for'],
     applicationPlatform: 'Direct via the university',
     programLevels: [],
-    englishTaught: false,
     websiteUrl: 'https://www.knu.kg/ky/archives/795',
     descriptionEn:
       'Kyrgyz National University named after Jusup Balasagyn publishes its general-information page in Kyrgyz. That page gives the full name as Жусуп Баласагын атындагы Кыргыз улуттук университети and an opening date of October 1925. It states that in October 1925 the Kyrgyz Institute of Education opened in Pishpek, that in 1927 it became the Central Pedagogical Technical School, that on 13 January 1932 a decision was taken to open the Kyrgyz State Pedagogical Institute in Pishpek, and that on 24 May 1951 the Council of Ministers created the Kyrgyz State University on that base, with a ceremonial opening on 31 August 1951. A short history on the same page states that in May 2002 the university received the name above. The page does not state a tuition fee. Fact files for 2025 and 2026 are linked there and were not read for this profile.',
     courses: [],
     lastVerified: '2026-10-04',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'sechenov',
@@ -9747,7 +9789,6 @@ const LEGACY_COLLEGES: College[] = [
     admissionExams: ['Kuwait University Aptitude Test', 'IELTS / TOEFL'],
     applicationPlatform: 'Direct via Kuwait University',
     programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: false,
     websiteUrl: 'https://www.ku.edu.kw',
     descriptionEn:
       'Kuwait\'s main public research university, established in 1966 and spanning around 15 colleges including engineering and petroleum, medicine, pharmacy, business, law, and the sciences. Technical and health programs are commonly taught in English, while many humanities and social-science programs are taught in Arabic.',
@@ -9813,1335 +9854,6 @@ const LEGACY_COLLEGES: College[] = [
       { url: 'https://www.uob.edu.bh/deanship-of-graduate-studies-scientific-research/', label: 'Deanship of Graduate Studies and Scientific Research', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
-  },
-
-  // ─────────────────────────── India (10) ───────────────────────────
-  {
-    id: 'iit-bombay',
-    slug: 'iit-bombay',
-    nameEn: 'Indian Institute of Technology Bombay',
-    type: 'iit',
-    category: 'institute-of-technology',
-    system: 'iit',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    city: 'Mumbai',
-    state: 'Maharashtra',
-    established: 1958,
-    admissionExams: ['JEE Advanced', 'GATE', 'IIT JAM', 'CAT'],
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.iitb.ac.in',
-    descriptionEn:
-      'Indian Institute of Technology Bombay is an institute of technology in Mumbai, Maharashtra, India, established in 1958.',
-    courses: [],
-    organisation: [
-      {
-        name: 'Department of Aerospace Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'Department of Biosciences and Bioengineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'Department of Chemical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'Department of Chemistry',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'Department of Civil Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'Department of Computer Science and Engineering',
-        specialization: 'computing',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'Department of Earth Sciences',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'Department of Economics',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'Department of Electrical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'Department of Humanities and Social Sciences (HSS)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'Department of Mathematics',
-        specialization: 'mathematics',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'Department of Mechanical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'Department of Physics',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'IDC School of Design (IDC SoD)',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-      {
-        name: 'Shailesh J. Mehta School of Management (SJMSoM)',
-        specialization: 'business',
-        sourceUrl: 'https://www.iitb.ac.in/divisions',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Undergraduate admission to B.Tech., B.S. and five-year Dual Degree programmes is managed through the Academic Office following JEE (Advanced) and UCEED for B.Des.',
-        sourceUrl: 'https://acad.iitb.ac.in/admissions/bachelors',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Postgraduate admission to M.Tech., M.Sc., M.Des., MBA and M.S. by Research programmes is administered through the Academic Office.',
-        sourceUrl: 'https://acad.iitb.ac.in/admissions/masters',
-      },
-      {
-        audience: 'international',
-        level: 'all',
-        text: 'Foreign nationals apply for undergraduate admission through JEE (Advanced) once a year, and for postgraduate and Ph.D. programmes through IIT Bombay’s international admissions channel.',
-        sourceUrl: 'https://acad.iitb.ac.in/admissions/international',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.iitb.ac.in/about',
-        label: 'About IIT Bombay',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.iitb.ac.in/divisions',
-        label: 'Academic Divisions — Departments, Centres and Schools',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://acad.iitb.ac.in/admissions/bachelors',
-        label: 'Academic Office — Bachelors Programmes',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://acad.iitb.ac.in/admissions/international',
-        label: 'Academic Office — International Students',
-        readOn: '2026-11-21',
-      },
-    ],
-    lastVerified: '2026-11-21',
-  },
-  {
-    id: 'iit-delhi',
-    slug: 'iit-delhi',
-    nameEn: 'Indian Institute of Technology Delhi',
-    type: 'iit',
-    category: 'institute-of-technology',
-    system: 'iit',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    city: 'New Delhi',
-    state: 'Delhi',
-    established: 1961,
-    admissionExams: ['JEE Advanced', 'GATE', 'IIT JAM', 'CAT'],
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://home.iitd.ac.in',
-    descriptionEn:
-      'Indian Institute of Technology Delhi is an institute of technology in New Delhi, India, established in 1961.',
-    courses: [],
-    organisation: [
-      {
-        name: 'Department of Applied Mechanics',
-        specialization: 'engineering',
-        sourceUrl: 'https://home.iitd.ac.in/departments.php',
-      },
-      {
-        name: 'Department of Biochemical Engineering and Biotechnology',
-        specialization: 'engineering',
-        sourceUrl: 'https://home.iitd.ac.in/departments.php',
-      },
-      {
-        name: 'Department of Chemical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://home.iitd.ac.in/departments.php',
-      },
-      {
-        name: 'Department of Chemistry',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://home.iitd.ac.in/departments.php',
-      },
-      {
-        name: 'Department of Civil and Environmental Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://home.iitd.ac.in/departments.php',
-      },
-      {
-        name: 'Department of Computer Science and Engineering',
-        specialization: 'computing',
-        sourceUrl: 'https://home.iitd.ac.in/departments.php',
-      },
-      {
-        name: 'Department of Design',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://home.iitd.ac.in/departments.php',
-      },
-      {
-        name: 'Department of Electrical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://home.iitd.ac.in/departments.php',
-      },
-      {
-        name: 'Department of Humanities and Social Sciences',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://home.iitd.ac.in/departments.php',
-      },
-      {
-        name: 'Department of Management Studies',
-        specialization: 'business',
-        sourceUrl: 'https://home.iitd.ac.in/departments.php',
-      },
-      {
-        name: 'Department of Mathematics',
-        specialization: 'mathematics',
-        sourceUrl: 'https://home.iitd.ac.in/departments.php',
-      },
-      {
-        name: 'Department of Mechanical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://home.iitd.ac.in/departments.php',
-      },
-      {
-        name: 'Department of Physics',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://home.iitd.ac.in/departments.php',
-      },
-      {
-        name: 'Kusuma School of Biological Sciences',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://home.iitd.ac.in/schools.php',
-      },
-      {
-        name: 'School of Artificial Intelligence',
-        specialization: 'computing',
-        sourceUrl: 'https://home.iitd.ac.in/schools.php',
-      },
-      {
-        name: 'School of Public Policy',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://home.iitd.ac.in/schools.php',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Undergraduate entrants join B.Tech., B.Tech. + M.Tech. Dual Degree, B.S. and B.Des. programmes through JEE (Advanced) and UCEED.',
-        sourceUrl: 'https://academics.iitd.ac.in/ug-admissions/',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Postgraduate and doctoral admissions (M.Tech., M.S.(R), M.Sc., MBA, M.Des. and Ph.D.) are processed through IIT Delhi’s postgraduate admissions portal.',
-        sourceUrl: 'https://home.iitd.ac.in/pg-admissions.php',
-      },
-      {
-        audience: 'international',
-        level: 'postgraduate',
-        text: 'Foreign nationals apply for Ph.D. and M.S. (Research) programmes through the foreign nationals admission portal on IIT Delhi’s postgraduate admissions page.',
-        sourceUrl: 'https://home.iitd.ac.in/pg-admissions.php',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://home.iitd.ac.in/about.php',
-        label: 'About Us — IIT Delhi',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://home.iitd.ac.in/departments.php',
-        label: 'Departments — IIT Delhi',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://home.iitd.ac.in/schools.php',
-        label: 'Schools — IIT Delhi',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://academics.iitd.ac.in/ug-admissions/',
-        label: 'UG Admissions — Academics, IIT Delhi',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://home.iitd.ac.in/pg-admissions.php',
-        label: 'PG and Foreign National Admissions — IIT Delhi',
-        readOn: '2026-11-22',
-      },
-    ],
-    lastVerified: '2026-11-22',
-  },
-  {
-    id: 'iit-madras',
-    slug: 'iit-madras',
-    nameEn: 'Indian Institute of Technology Madras',
-    type: 'iit',
-    category: 'institute-of-technology',
-    system: 'iit',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    city: 'Chennai',
-    state: 'Tamil Nadu',
-    established: 1959,
-    admissionExams: ['JEE Advanced', 'GATE', 'IIT JAM', 'CAT'],
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.iitm.ac.in',
-    descriptionEn:
-      'Indian Institute of Technology Madras is an institute of technology in Chennai, Tamil Nadu, India, established in 1959.',
-    courses: [],
-    organisation: [
-      {
-        name: 'Department of Aerospace Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-aerospace-engineering',
-      },
-      {
-        name: 'Department of Applied Mechanics and Biomedical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-applied-mechanics',
-      },
-      {
-        name: 'Department of Biotechnology',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-biotechnology',
-      },
-      {
-        name: 'Department of Chemical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-chemical-engineering',
-      },
-      {
-        name: 'Department of Chemistry',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-chemistry',
-      },
-      {
-        name: 'Department of Civil Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-civil-engineering',
-      },
-      {
-        name: 'Department of Computer Science and Engineering',
-        specialization: 'computing',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-computer-science-engineering',
-      },
-      {
-        name: 'Department of Electrical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-electrical-engineering',
-      },
-      {
-        name: 'Department of Engineering Design',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-engineering-design',
-      },
-      {
-        name: 'Department of Humanities and Social Sciences',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-humanities-and-social-sciences',
-      },
-      {
-        name: 'Department of Management Studies',
-        specialization: 'business',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-management-studies',
-      },
-      {
-        name: 'Department of Mathematics',
-        specialization: 'mathematics',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-mathematics',
-      },
-      {
-        name: 'Department of Mechanical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-mechanical-engineering',
-      },
-      {
-        name: 'Department of Metallurgical and Materials Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitm.ac.in/academics/departments/department-of-metallurgical-and-materials-engineering',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Entry to the four-year B.Tech. and five-year Dual Degree programmes is through JEE (Main) and JEE (Advanced).',
-        sourceUrl: 'https://www.iitm.ac.in/academics/study-at-iitm/undergraduate-programmes',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Admission to M.Tech. and two-year M.A. programmes is through GATE, and admission to two-year M.Sc. programmes is through JAM.',
-        sourceUrl: 'https://www.iitm.ac.in/academics/study-at-iitm/postgraduate-programmes',
-      },
-      {
-        audience: 'international',
-        level: 'postgraduate',
-        text: 'International applicants apply for M.Tech., the International Interdisciplinary Masters Program (I2MP), M.A., M.Sc., MS and Ph.D. programmes through the Office of Global Engagement.',
-        sourceUrl: 'https://ge.iitm.ac.in/programs/student-inbound',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.iitm.ac.in/the-institute/about-iit-madras/overview',
-        label: 'About IIT Madras — Overview',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.iitm.ac.in/academics/study-at-iitm/undergraduate-programmes',
-        label: 'Study at IITM — Undergraduate Programmes',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.iitm.ac.in/academics/study-at-iitm/postgraduate-programmes',
-        label: 'Study at IITM — Postgraduate Programmes',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://ge.iitm.ac.in/programs/student-inbound',
-        label: 'Office of Global Engagement — Inbound Student Programs',
-        readOn: '2026-11-21',
-      },
-    ],
-    lastVerified: '2026-11-21',
-  },
-  {
-    id: 'iit-kanpur',
-    slug: 'iit-kanpur',
-    nameEn: 'Indian Institute of Technology Kanpur',
-    type: 'iit',
-    category: 'institute-of-technology',
-    system: 'iit',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    city: 'Kanpur',
-    state: 'Uttar Pradesh',
-    established: 1959,
-    admissionExams: ['JEE Advanced', 'GATE', 'IIT JAM', 'CAT'],
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.iitk.ac.in',
-    descriptionEn:
-      'Indian Institute of Technology Kanpur is an institute of technology in Kanpur, Uttar Pradesh, India, established in 1959.',
-    courses: [],
-    organisation: [
-      {
-        name: 'Department of Aerospace Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Biological Sciences and Bioengineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Chemical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Chemistry',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Civil Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Computer Science and Engineering',
-        specialization: 'computing',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Design',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Earth Sciences',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Economic Sciences',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Electrical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Humanities and Social Sciences',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Management Sciences',
-        specialization: 'business',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Materials Science and Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Mathematics and Statistics',
-        specialization: 'mathematics',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Mechanical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Department of Physics',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-      {
-        name: 'Wadhwani School of AI and Intelligent Systems (WSAIS)',
-        specialization: 'computing',
-        sourceUrl: 'https://www.iitk.ac.in/department',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Undergraduate admissions to B.Tech. and B.S. degree programmes are through the Joint Entrance Examination (JEE Advanced).',
-        sourceUrl: 'https://www.iitk.ac.in/admissions',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Postgraduate admissions to M.Tech., M.S. (by Research), M.Des. and Ph.D. programmes are managed through the Dean of Academic Affairs postgraduate admission portal.',
-        sourceUrl: 'https://www.iitk.ac.in/doaa/pgadmission/',
-      },
-      {
-        audience: 'international',
-        level: 'all',
-        text: 'Candidates who are not citizens of India apply for postgraduate and doctoral programmes through the Office of International Relations portal, and for undergraduate programmes through JEE (Advanced).',
-        sourceUrl: 'https://www.iitk.ac.in/oir/how-to-apply',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.iitk.ac.in/institute-overview',
-        label: 'Institute Overview — IIT Kanpur',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.iitk.ac.in/department',
-        label: 'Departments and Schools — IIT Kanpur',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.iitk.ac.in/admissions',
-        label: 'Admissions — IIT Kanpur',
-        readOn: '2026-11-28',
-      },
-      {
-        url: 'https://www.iitk.ac.in/doaa/pgadmission/',
-        label: 'Dean of Academic Affairs — PG Admissions',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.iitk.ac.in/oir/how-to-apply',
-        label: 'Office of International Relations — How to Apply',
-        readOn: '2026-11-21',
-      },
-    ],
-    lastVerified: '2026-11-21',
-    contentUpdated: '2026-11-28',
-  },
-  {
-    id: 'iit-kharagpur',
-    slug: 'iit-kharagpur',
-    nameEn: 'Indian Institute of Technology Kharagpur',
-    type: 'iit',
-    category: 'institute-of-technology',
-    system: 'iit',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    city: 'Kharagpur',
-    state: 'West Bengal',
-    established: 1951,
-    admissionExams: ['JEE Advanced', 'GATE', 'IIT JAM', 'CAT'],
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.iitkgp.ac.in',
-    descriptionEn:
-      'Indian Institute of Technology Kharagpur is an institute of technology in Kharagpur, West Bengal, India, established in 1951.',
-    courses: [],
-    organisation: [
-      {
-        name: 'Department of Aerospace Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Agricultural and Food Engineering',
-        specialization: 'agriculture-environment',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Architecture and Regional Planning',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Artificial Intelligence',
-        specialization: 'computing',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Bioscience and Biotechnology',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Chemical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Chemistry',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Civil Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Computer Science and Engineering',
-        specialization: 'computing',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Education',
-        specialization: 'education',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Electrical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Electronics and Electrical Communication Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Geology and Geophysics',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Humanities and Social Sciences',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Mathematics',
-        specialization: 'mathematics',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Mechanical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Department of Physics',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Rajiv Gandhi School of Intellectual Property Law',
-        specialization: 'law',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-      {
-        name: 'Vinod Gupta School of Management',
-        specialization: 'business',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/academics',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Undergraduate admission to B.Tech., B.Arch. and Dual Degree programmes is through the Joint Entrance Examination (Advanced).',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/admissions',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Postgraduate admissions include M.Sc. through JAM, M.Tech. and MCP through GATE, MBA and MHRM, LLB and LLM, MMST, and Ph.D. programmes.',
-        sourceUrl: 'https://www.iitkgp.ac.in/navpage/admissions',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.iitkgp.ac.in/about-iitkgp',
-        label: 'About IIT Kharagpur',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.iitkgp.ac.in/navpage/academics',
-        label: 'Academic Units — Departments, Centres and Schools',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.iitkgp.ac.in/navpage/admissions',
-        label: 'Admissions — Undergraduate, Postgraduate and Ph.D.',
-        readOn: '2026-11-21',
-      },
-    ],
-    lastVerified: '2026-11-21',
-  },
-  {
-    id: 'nit-trichy',
-    slug: 'nit-trichy',
-    nameEn: 'National Institute of Technology Tiruchirappalli',
-    type: 'nit',
-    category: 'institute-of-technology',
-    system: 'nit',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    city: 'Tiruchirappalli',
-    state: 'Tamil Nadu',
-    established: 1964,
-    admissionExams: ['JEE Main', 'GATE', 'IIT JAM', 'CAT'],
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.nitt.edu',
-    descriptionEn:
-      'National Institute of Technology Tiruchirappalli is an institute of technology in Tiruchirappalli, Tamil Nadu, India, established in 1964.',
-    courses: [],
-    organisation: [
-      {
-        name: 'Department of Architecture',
-        specialization: 'architecture-design',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Chemical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Chemistry',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Civil Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Computer Applications',
-        specialization: 'computing',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Computer Science and Engineering',
-        specialization: 'computing',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Electrical and Electronics Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Electronics and Communication Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Energy and Environment',
-        specialization: 'agriculture-environment',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Humanities and Social Sciences',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Instrumentation and Control Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Management Studies',
-        specialization: 'business',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Mathematics',
-        specialization: 'mathematics',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Mechanical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Metallurgical and Materials Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-      {
-        name: 'Department of Physics',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.nitt.edu/home/academics/departments/',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Admission to B.Tech. and B.Arch. programmes is based on JEE (Main) through JoSAA and CSAB counselling, and B.Sc. B.Ed. admission is based on NCET.',
-        sourceUrl: 'https://www.nitt.edu/home/about/ataglance/',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Admission to M.Tech., M.Arch. and M.Plan. programmes is based on GATE through Centralized Counselling for M.Tech./M.Arch./M.Plan. Admissions (CCMT).',
-        sourceUrl: 'https://www.nitt.edu/home/about/ataglance/',
-      },
-      {
-        audience: 'international',
-        level: 'undergraduate',
-        text: 'Foreign nationals, Persons of Indian Origin (PIOs) and Non-Resident Indians (NRIs) apply for undergraduate programmes through DASA, ICCR or Study in India (SII).',
-        sourceUrl: 'https://www.nitt.edu/home/admissions/btech/',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.nitt.edu/home/about/ataglance/',
-        label: 'NITT at a Glance — Academic Programmes and Admissions',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.nitt.edu/home/academics/departments/',
-        label: 'Academic Departments — NIT Tiruchirappalli',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.nitt.edu/home/admissions/btech/',
-        label: 'B.Tech. / B.Arch. Admissions — NIT Tiruchirappalli',
-        readOn: '2026-11-21',
-      },
-    ],
-    lastVerified: '2026-11-21',
-  },
-  {
-    id: 'iim-ahmedabad',
-    slug: 'iim-ahmedabad',
-    nameEn: 'Indian Institute of Management Ahmedabad',
-    type: 'iim',
-    category: 'specialist-school',
-    system: 'iim',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    city: 'Ahmedabad',
-    state: 'Gujarat',
-    established: 1961,
-    admissionExams: ['CAT', 'GMAT', 'GRE'],
-    programLevels: ['masters', 'phd', 'professional'],
-    englishTaught: true,
-    websiteUrl: 'https://www.iima.ac.in',
-    descriptionEn:
-      'Indian Institute of Management Ahmedabad is a specialist school in Ahmedabad, Gujarat, India, established in 1961.',
-    courses: [],
-    organisation: [
-      {
-        name: 'Centre for Management in Agriculture',
-        specialization: 'agriculture-environment',
-        sourceUrl: 'https://www.iima.ac.in/faculty-research/areas',
-      },
-      {
-        name: 'Communication Area',
-        specialization: 'media-communication',
-        sourceUrl: 'https://www.iima.ac.in/faculty-research/areas',
-      },
-      {
-        name: 'Economics Area',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://www.iima.ac.in/faculty-research/areas',
-      },
-      {
-        name: 'Finance and Accounting Area',
-        specialization: 'business',
-        sourceUrl: 'https://www.iima.ac.in/faculty-research/areas',
-      },
-      {
-        name: 'Human Resources Management Area',
-        specialization: 'business',
-        sourceUrl: 'https://www.iima.ac.in/faculty-research/areas',
-      },
-      {
-        name: 'Information Systems Area',
-        specialization: 'computing',
-        sourceUrl: 'https://www.iima.ac.in/faculty-research/areas',
-      },
-      {
-        name: 'Marketing Area',
-        specialization: 'business',
-        sourceUrl: 'https://www.iima.ac.in/faculty-research/areas',
-      },
-      {
-        name: 'Operations and Decision Sciences Area',
-        specialization: 'business',
-        sourceUrl: 'https://www.iima.ac.in/faculty-research/areas',
-      },
-      {
-        name: 'Organisational Behaviour Area',
-        specialization: 'business',
-        sourceUrl: 'https://www.iima.ac.in/faculty-research/areas',
-      },
-      {
-        name: 'Public Systems Group',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://www.iima.ac.in/faculty-research/areas',
-      },
-      {
-        name: 'Ravi J. Matthai Centre for Educational Innovation',
-        specialization: 'education',
-        sourceUrl: 'https://www.iima.ac.in/faculty-research/areas',
-      },
-      {
-        name: 'Strategy Area',
-        specialization: 'business',
-        sourceUrl: 'https://www.iima.ac.in/faculty-research/areas',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Domestic applicants for the two-year Post Graduate Programme in Management (MBA) apply through the Common Admission Test (CAT), followed by an Analytical Writing Test and Personal Interview for shortlisted candidates.',
-        sourceUrl: 'https://www.iima.ac.in/academics/mba/admissions',
-      },
-      {
-        audience: 'international',
-        level: 'postgraduate',
-        text: 'Overseas Indian applicants and foreign nationals (supernumerary quota) apply for the two-year MBA using GMAT scores, followed by the Analytical Writing Test and Personal Interview.',
-        sourceUrl: 'https://www.iima.ac.in/academics/mba/admissions',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.iima.ac.in/the-institute/about-iima',
-        label: 'About IIMA — Indian Institute of Management Ahmedabad',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.iima.ac.in/faculty-research/areas',
-        label: 'Academic Areas — IIM Ahmedabad',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.iima.ac.in/academics/mba/admissions',
-        label: 'MBA Admissions — Domestic, Overseas and Supernumerary Quota',
-        readOn: '2026-11-21',
-      },
-    ],
-    lastVerified: '2026-11-21',
-  },
-  {
-    id: 'iim-bangalore',
-    slug: 'iim-bangalore',
-    nameEn: 'Indian Institute of Management Bangalore',
-    type: 'iim',
-    category: 'specialist-school',
-    system: 'iim',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    city: 'Bengaluru',
-    state: 'Karnataka',
-    established: 1973,
-    admissionExams: ['CAT', 'GMAT', 'GRE'],
-    programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: true,
-    websiteUrl: 'https://www.iimb.ac.in',
-    descriptionEn:
-      'Indian Institute of Management Bangalore is a specialist school in Bengaluru, Karnataka, India, established in 1973.',
-    courses: [],
-    organisation: [
-      {
-        name: 'Decision Sciences Area',
-        specialization: 'mathematics',
-        sourceUrl: 'https://www.iimb.ac.in/areas',
-      },
-      {
-        name: 'Economics Area',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://www.iimb.ac.in/areas',
-      },
-      {
-        name: 'Entrepreneurship Area',
-        specialization: 'business',
-        sourceUrl: 'https://www.iimb.ac.in/areas',
-      },
-      {
-        name: 'Finance and Accounting Area',
-        specialization: 'business',
-        sourceUrl: 'https://www.iimb.ac.in/areas',
-      },
-      {
-        name: 'Information Systems Area',
-        specialization: 'computing',
-        sourceUrl: 'https://www.iimb.ac.in/areas',
-      },
-      {
-        name: 'Management Communication Area',
-        specialization: 'media-communication',
-        sourceUrl: 'https://www.iimb.ac.in/areas',
-      },
-      {
-        name: 'Marketing Area',
-        specialization: 'business',
-        sourceUrl: 'https://www.iimb.ac.in/areas',
-      },
-      {
-        name: 'Organizational Behavior and Human Resources Management Area',
-        specialization: 'business',
-        sourceUrl: 'https://www.iimb.ac.in/areas',
-      },
-      {
-        name: 'Production and Operations Management Area',
-        specialization: 'business',
-        sourceUrl: 'https://www.iimb.ac.in/areas',
-      },
-      {
-        name: 'Public Policy Area',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://www.iimb.ac.in/areas',
-      },
-      {
-        name: 'Strategy Area',
-        specialization: 'business',
-        sourceUrl: 'https://www.iimb.ac.in/areas',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Domestic candidates for the two-year MBA (PGP) apply through the Common Admission Test (CAT), followed by a Writing Ability Test, Personal Interview and reference letters for shortlisted applicants.',
-        sourceUrl: 'https://www.iimb.ac.in/programmes/pgp/admissions-domestic',
-      },
-      {
-        audience: 'international',
-        level: 'postgraduate',
-        text: 'Foreign passport holders and qualifying overseas Indian applicants apply directly to IIM Bangalore for the PGP using a valid GMAT or GRE score, followed by a Writing Ability Test and remote video interview.',
-        sourceUrl: 'https://www.iimb.ac.in/programmes/pgp/admissions-international',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.iimb.ac.in/about-institute',
-        label: 'About IIMB — Indian Institute of Management Bangalore',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.iimb.ac.in/areas',
-        label: 'IIMB Academic Areas and Programmes',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.iimb.ac.in/programmes/pgp/admissions-domestic',
-        label: 'PGP Domestic Admissions — IIM Bangalore',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.iimb.ac.in/programmes/pgp/admissions-international',
-        label: 'PGP International Admissions — IIM Bangalore',
-        readOn: '2026-11-21',
-      },
-    ],
-    lastVerified: '2026-11-21',
-  },
-  {
-    id: 'aiims-delhi',
-    slug: 'aiims-delhi',
-    nameEn: 'All India Institute of Medical Sciences Delhi',
-    type: 'aiims',
-    category: 'specialist-school',
-    system: 'aiims',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    city: 'New Delhi',
-    state: 'Delhi',
-    established: 1956,
-    admissionExams: ['NEET UG', 'INI-CET (MD / MS / DM / MCh / MDS)'],
-    programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: true,
-    websiteUrl: 'https://www.aiims.edu',
-    descriptionEn:
-      'All India Institute of Medical Sciences Delhi is a specialist school in New Delhi, India, established in 1956.',
-    courses: [],
-    organisation: [
-      {
-        name: 'Department of Anaesthesiology, Pain Medicine and Critical Care',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'Department of Anatomy',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'Department of Biochemistry',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'Department of Biomedical Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'Department of Biophysics',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'Department of Biostatistics',
-        specialization: 'mathematics',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'Department of Biotechnology',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'Department of Cardiology',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'Centre for Community Medicine',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'College of Nursing',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'Department of Pediatrics',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'Department of Pathology',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'Department of Pharmacology',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'Department of Physiology',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-      {
-        name: 'Department of Surgical Disciplines',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'Indian nationals are admitted to the MBBS programme on merit through the National Eligibility cum Entrance Test (NEET UG) conducted by the National Testing Agency.',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/about-us/teaching',
-      },
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Admission to MD, MS, MDS, DM, MCh, M.Sc., M.Biotech and Ph.D. programmes is through AIIMS’s All-India Entrance Examination system administered by the Examination Section.',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/about-us/teaching',
-      },
-      {
-        audience: 'international',
-        level: 'all',
-        text: 'Foreign national seats are allocated for MBBS and B.Sc. Nursing, and foreign nationals seeking postgraduate courses apply under the sponsored category through the All-India Entrance Examination.',
-        sourceUrl: 'https://www.aiims.edu/index.php/en/about-us/teaching',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.aiims.edu/index.php/en/about-us',
-        label: 'About Us — AIIMS New Delhi',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.aiims.edu/index.php/en/about-us/teaching',
-        label: 'Teaching — Undergraduate and Postgraduate Education at AIIMS',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://www.aiims.edu/index.php/en/departments-and-centers/departments',
-        label: 'Departments and Centers — AIIMS New Delhi',
-        readOn: '2026-11-21',
-      },
-    ],
-    lastVerified: '2026-11-21',
-  },
-  {
-    id: 'nlu-delhi',
-    slug: 'nlu-delhi',
-    nameEn: 'National Law University Delhi',
-    type: 'nlu',
-    category: 'specialist-school',
-    system: 'nlu',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    city: 'New Delhi',
-    state: 'Delhi',
-    established: 2008,
-    admissionExams: ['AILET'],
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://nludelhi.ac.in',
-    descriptionEn:
-      'National Law University Delhi is a specialist school in New Delhi, India, established in 2008.',
-    courses: [],
-    organisation: [
-      {
-        name: 'Centre for Post Graduate Legal Studies',
-        specialization: 'law',
-        sourceUrl: 'https://nludelhi.ac.in/nlud-committees/centre-for-post-graduate-legal-studies/',
-      },
-      {
-        name: 'Centre for Constitutional Law, Policy and Governance',
-        specialization: 'law',
-        sourceUrl: 'https://nludelhi.ac.in/research/centre-for-constitutional-law-policy-and-governance/',
-      },
-      {
-        name: 'Centre for Criminology and Victimology',
-        specialization: 'law',
-        sourceUrl: 'https://nludelhi.ac.in/research/centre-for-criminology-and-victimology/',
-      },
-      {
-        name: 'Centre for Innovation, Intellectual Property and Competition (CIIPC)',
-        specialization: 'law',
-        sourceUrl: 'https://nludelhi.ac.in/research/centre-for-innovation-intellectual-property-and-competition-ciipc/',
-      },
-      {
-        name: 'Centre for Communication Governance',
-        specialization: 'law',
-        sourceUrl: 'https://nludelhi.ac.in/research/centre-for-communication-governance-at-nlu-delhi/',
-      },
-      {
-        name: 'Centre for Transnational Commercial Law (CTCL)',
-        specialization: 'law',
-        sourceUrl: 'https://nludelhi.ac.in/research/centre-for-transnational-commercial-law-ctcl/',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'all',
-        text: 'Indian nationals apply for the five-year B.A.LL.B. (Hons.), one-year LL.M. and Ph.D. programmes through the All India Law Entrance Test (AILET) on NLU Delhi’s admission portal.',
-        sourceUrl: 'https://nationallawuniversitydelhi.in/notification/Admision%20Notice_AILET%202027.pdf',
-      },
-      {
-        audience: 'international',
-        level: 'all',
-        text: 'Foreign nationals and OCI/PIO candidates are exempt from AILET and apply directly on NLU Delhi’s admission portal for the foreign-national and OCI/PIO seats in B.A.LL.B. (Hons.) and LL.M.',
-        sourceUrl: 'https://nationallawuniversitydelhi.in/notification/Admision%20Notice_AILET%202027.pdf',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://nludelhi.ac.in/about/vision-mission/',
-        label: 'Vision and Mission — National Law University Delhi',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://nludelhi.ac.in/nlud-committees/centre-for-post-graduate-legal-studies/',
-        label: 'Centre for Post Graduate Legal Studies — NLU Delhi',
-        readOn: '2026-11-21',
-      },
-      {
-        url: 'https://nationallawuniversitydelhi.in/notification/Admision%20Notice_AILET%202027.pdf',
-        label: 'NLU Delhi — AILET 2027 Admission Notice (PDF)',
-        readOn: '2026-11-21',
-      },
-    ],
-    lastVerified: '2026-11-21',
   },
   // ───────────── UK & Ireland top-100 build — 9 web-verified additions (region: 'uk-ireland') ─────────────
   {
@@ -12127,10 +10839,6 @@ const LEGACY_COLLEGES: College[] = [
 export const COLLEGES: College[] = [
   ...LEGACY_COLLEGES,
   ...USA_BATCH,
-  ...INDIA_BATCH,
-  ...INDIA_STATE_COVERAGE_BATCH,
-  ...INDIA_INI_WAVE2_BATCH,
-  ...INDIA_AIIMS_NLU_STATES_WAVE2_BATCH,
   ...AUSTRALIA_NZ_BATCH,
   ...ANZ_EXPANSION_BATCH,
   ...UK_IRELAND_BATCH,
@@ -12174,6 +10882,13 @@ export const COLLEGES: College[] = [
   ...WAVE36B_CITY_HUBS_BATCH,
   ...WAVE37B_CITY_HUBS_BATCH,
   ...WAVE38B_CITY_HUBS_BATCH,
+  ...WAVE39B_CITY_HUBS_BATCH,
+  ...WAVE40B_CITY_HUBS_BATCH,
+  ...WAVE41B_CITY_HUBS_BATCH,
+  ...WAVE42B_CITY_HUBS_BATCH,
+  ...WAVE43B_CITY_HUBS_BATCH,
+  ...WAVE44B_CITY_HUBS_BATCH,
+  ...WAVE45B_CITY_HUBS_BATCH,
 ]
   .map(applyWave4BExamEnrichments)
   .map(applyWave5CExamEnrichments)

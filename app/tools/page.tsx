@@ -56,7 +56,7 @@ export default function ToolsPage() {
         <h1 className="font-display text-4xl font-bold tracking-editorial text-ink sm:text-5xl">Tools for your applications</h1>
         <p className="mt-4 text-lg leading-relaxed text-stone-700">
           Reading tells you what to do. These tools help you actually do it. Each one tunes itself to the destination you
-          choose in the header — any of the nine we cover — from one free account.
+          choose in the header — any of the eight we cover — from one free account.
         </p>
       </header>
 

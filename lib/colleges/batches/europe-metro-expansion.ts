@@ -1176,7 +1176,6 @@ export const EUROPE_METRO_EXPANSION_BATCH: College[] = [
     city: 'Kraków',
     admissionExams: [],
     programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: false,
     websiteUrl: 'https://uek.krakow.pl/en/',
     descriptionEn: 'Krakow University of Economics is a public university in Kraków, Poland.',
     courses: [],
@@ -1231,6 +1230,7 @@ export const EUROPE_METRO_EXPANSION_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-12-01',
+    contentUpdated: '2026-12-19',
   },
 
   // ─────────────────────────── Spain (2 — unlocks Barcelona) ───────────────────────────

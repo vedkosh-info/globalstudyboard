@@ -375,7 +375,7 @@ export const WAVE35A_SCHOLARSHIP_GUIDES: Guide[] = [
           'Continuing B.E. students with a previous-semester CGPA of 8.00–8.49 receive a 10% semester tuition waiver, 8.50–8.99 receive 15%, and above 9.00 receive 25% on a 10.00 scale.',
       },
     ],
-    relatedExamSlugs: ['bitsat'],
+    relatedExamSlugs: [],
     relatedGuideSlugs: ['how-to-get-admission-in-bits-pilani-dubai'],
     relatedCollegeSlugs: ['bits-pilani-dubai'],
     sources: [
@@ -611,74 +611,6 @@ export const WAVE35A_SCHOLARSHIP_GUIDES: Guide[] = [
       'YNU international graduate scholarship JPY 535800',
     ],
   },
-
-  // ── 9. India — JIIT Noida ───────────────────────────────────────────────────
-  {
-    slug: 'jiit-noida-fee-waiver-scholarship-and-mtech-ta-scheme-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'JIIT Noida Fee Waiver Scholarships & M.Tech TA (2027–28)',
-    descriptionEn:
-      'JIIT Noida AY 2027–28 Fee Waiver Scholarships (10%–100% via JEE Main AIR / 10+2), MBA/MCA/B.Sc./M.Sc. waivers, Girl Students 50% award & M.Tech TA.',
-    readMinutes: 4,
-    keyFacts: [
-      { label: 'Provider & campus', value: 'Jaypee Institute of Information Technology (JIIT), Noida (Uttar Pradesh, India)' },
-      { label: 'UG entry waivers', value: '10%–100% tuition waiver via JEE Main AIR (<= 30,000) or 10+2 aggregate (>= 95%); max 200 awards' },
-      { label: 'PG & Girl Students', value: 'B.Sc./M.Sc./MCA 20%–50%; MBA 15%–50% (60 awards); M.Tech TA INR 15,000/mo; B.Tech Girl Students 50%' },
-      { label: 'Continuation rule', value: 'UG renewal: CGPA >= 9.75 (50%), 9.50–<9.75 (25%), 9.00–<9.50 (10%) every semester; permanent forfeiture if missed' },
-    ],
-    sections: [
-      {
-        headingEn: 'AY 2027–28 undergraduate JEE Main / 10+2 Fee Waiver tiers and strict renewal rules',
-        bodyEn:
-          '**Jaypee Institute of Information Technology (JIIT), Noida** publishes an **Academic Year 2027–28 Fee Waiver Scholarship Scheme** covering up to **200 undergraduate scholarships** at admission against published Year-1 annual fees (for example, INR 417,000 for B.Tech / Integrated M.Tech, INR 264,000 for BBA / B.Com., and INR 196,000 for B.Sc. / BCA).\n\n- **JEE Main AIR tiers (B.Tech & Integrated M.Tech):** AIR up to **15,000** receives **100%** waiver; **15,001–20,000** receives **50%**; **20,001–25,000** receives **25%**; and **25,001–30,000** receives **10%**.\n- **10+2 Aggregate tiers (5 subjects — B.Tech, BBA, BCA, B.Com., BA & Integrated M.Tech):** **100%** aggregate receives **100%** waiver; **97.5% to < 100%** receives **50%**; and **95.0% to < 97.5%** receives **10%**.\n- **Strict semester-by-semester continuation:** First-year recipients must meet all continuation conditions in **every semester**: CGPA **>= 9.75** continues at **50%**, **9.50 to < 9.75** at **25%**, and **9.00 to < 9.50** at **10%**, with **no backlogs** in the semester considered, **no attendance debarment**, and **no disciplinary award**. JIIT specifies that failing any condition in any semester permanently ends scholarship entitlement even if conditions are met in a later semester.',
-        sourceUrls: [
-          'https://www.jiit.ac.in/prospective-student/admission/scholarships',
-          'https://www.jiit.ac.in/prospective-student/admission/fee-structure',
-        ],
-      },
-      {
-        headingEn: 'B.Sc./M.Sc./MCA/MBA merit waivers, M.Tech Teaching Assistantship, and Girl Students scheme',
-        bodyEn:
-          'Beyond flagship JEE/10+2 undergraduate waivers, JIIT Noida’s AY 2027–28 scheme covers postgraduate programmes, M.Tech teaching assistantships, and targeted B.Tech support.\n\n- **B.Sc., M.Sc., and MCA merit waivers:** Qualifying CGPA or equivalent percentage awards **20%** (7.50–7.99), **30%** (8.00–8.49), **40%** (8.50–8.99), and **50%** (>= 9.00), capped at **10** scholarships for MCA and **50% of approved intake (max 10 per branch)** for M.Sc. and B.Sc. (fresh departmental merit list prepared each semester).\n- **MBA merit waivers (60 awards):** Qualifying CGPA or CAT percentile tiers award **15%** (CGPA 6.00–7.49, Jaypee Higher Education System [JHES] students only), **20%** (CGPA 7.50–7.99 / CAT 60.00–70.00), **30%** (8.00–8.49 / 70.01–80.00), **40%** (8.50–8.99 / 80.01–90.00), and **50%** (>= 9.00 / >= 90.01).\n- **M.Tech Teaching Assistantship (INR 15,000/month):** Awarded to **GATE-qualified** M.Tech entrants and to non-GATE entrants with **CGPA >= 7.5** (or equivalent) at admission (initial award for Semester 1; continuation requires **CGPA >= 7.5** in the preceding semester; Integrated M.Tech students are eligible in Year 5 at CGPA >= 7.5).\n- **Scholarship to Girl Students (B.Tech only):** **50% tuition fee waiver** for the minimum degree duration for **two girl students per B.Tech course** by admission merit (one via JEE AIR and one via 10+2 where both modes apply, else 10+2) whose parents’ total income from all sources is **<= INR 8 lakh per annum** (supported by a valid Income Certificate issued by State Authorities only), subject to maintaining a minimum **CGPA >= 7.50** in every semester for continuation.\n\nThis guide provides general educational guidance, not Indian financial or tax advice — confirm active AY 2027–28 scholarship circulars and fee schedules directly on jiit.ac.in.',
-        sourceUrls: [
-          'https://www.jiit.ac.in/prospective-student/admission/scholarships',
-          'https://www.jiit.ac.in/prospective-student/admission/fee-structure',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'Can a JIIT Noida student regain the undergraduate Fee Waiver Scholarship if their CGPA drops for one semester?',
-        answerEn:
-          'No. JIIT Noida explicitly states that if a student fails to meet any continuation condition (CGPA tier, zero backlogs, no attendance debarment, and no disciplinary award) in any semester, they will not be entitled to the scholarship again even if they qualify in a later semester.',
-      },
-      {
-        questionEn: 'What is the monthly stipend for the JIIT Noida M.Tech Teaching Assistantship?',
-        answerEn:
-          'JIIT Noida publishes a Teaching Assistantship of INR 15,000 per month for GATE-qualified M.Tech students and for other M.Tech entrants holding a qualifying CGPA of at least 7.5 (renewed each semester with CGPA >= 7.5; Integrated M.Tech students qualify in Year 5).',
-      },
-    ],
-    relatedExamSlugs: ['jee-main', 'cat', 'gate'],
-    relatedGuideSlugs: ['jiit-noida-admission-guide'],
-    relatedCollegeSlugs: ['jiit-noida'],
-    sources: [
-      {
-        label: 'JIIT Noida — Scholarships: Academic Year 2027–28 (Fee Waiver, M.Tech TA & Girl Students Scheme)',
-        url: 'https://www.jiit.ac.in/prospective-student/admission/scholarships',
-      },
-      {
-        label: 'JIIT Noida — Fee Structure: Academic Year 2027–28 (Annual INR Tuition & Development Fees)',
-        url: 'https://www.jiit.ac.in/prospective-student/admission/fee-structure',
-      },
-    ],
-    lastVerified: '2026-12-16',
-    keywords: [
-      'JIIT Noida scholarship 2027 28 JEE Main AIR fee waiver',
-      'JIIT Noida M.Tech Teaching Assistantship INR 15000 Girl Students scholarship',
-    ],
-  },
 ];
 
 const WAVE35A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
@@ -705,9 +637,6 @@ const WAVE35A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'yokohama-national-university-admission-guide': [
     'yokohama-national-university-tuition-waiver-and-scholarships-guide',
-  ],
-  'jiit-noida-admission-guide': [
-    'jiit-noida-fee-waiver-scholarship-and-mtech-ta-scheme-guide',
   ],
 };
 

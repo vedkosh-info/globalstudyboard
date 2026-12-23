@@ -42,6 +42,7 @@ export type SitemapId =
   | 'colleges'
   | 'exams'
   | 'topics'
+  | 'guides-other'
   | `guides-${RegionSlug}`;
 
 export const SITEMAP_IDS: SitemapId[] = [
@@ -50,6 +51,7 @@ export const SITEMAP_IDS: SitemapId[] = [
   'colleges',
   'exams',
   'topics',
+  'guides-other',
   ...REGION_SLUGS.map((r) => `guides-${r}` as const),
 ];
 
@@ -157,7 +159,8 @@ export function sitemapEntries(id: SitemapId): MetadataRoute.Sitemap {
       }));
 
     default: {
-      const region = id.replace(/^guides-/, '') as RegionSlug;
+      // 'guides-other' = guides whose home is no single destination.
+      const region = id === 'guides-other' ? null : (id.replace(/^guides-/, '') as RegionSlug);
       return GUIDES.filter((g) => g.region === region).map((g) => ({
         url: `${BASE}/guides/${g.slug}`,
         lastModified: guideModified(g),

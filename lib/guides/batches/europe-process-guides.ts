@@ -90,7 +90,7 @@ export const EUROPE_PROCESS_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-12-01',
     keywords: ['BAföG Germany', 'BAföG rates 2024 2025', 'Zuschuss Darlehen Germany student aid', 'Auslands-BAföG tuition grant'],
-    tags: ['europe-tuition-scholarships', 'country-scholarships-in-europe-in-depth', 'scholarships'],
+    tags: ['europe-tuition-scholarships', 'country-scholarships-in-europe-in-depth',],
   },
   {
     slug: 'crous-bcs-student-social-criteria-grants-france',
@@ -172,7 +172,7 @@ export const EUROPE_PROCESS_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-12-01',
     keywords: ['CROUS BCS grant France', 'Dossier Social Etudiant DSE France', 'France student social criteria scholarship'],
-    tags: ['europe-tuition-scholarships', 'country-scholarships-in-europe-in-depth', 'scholarships'],
+    tags: ['europe-tuition-scholarships', 'country-scholarships-in-europe-in-depth',],
   },
   {
     slug: 'nordic-domestic-student-aid-kela-finland-and-lanekassen-norway',
@@ -266,7 +266,7 @@ export const EUROPE_PROCESS_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-12-01',
     keywords: ['Kela student financial aid Finland', 'Lanekassen Norway student loan grant conversion', 'opintoraha opintolaina Finland'],
-    tags: ['europe-tuition-scholarships', 'country-scholarships-in-europe-in-depth', 'scholarships'],
+    tags: ['europe-tuition-scholarships', 'country-scholarships-in-europe-in-depth',],
   },
   {
     slug: 'belgium-master-mind-and-ares-government-scholarships-guide',
@@ -349,6 +349,6 @@ export const EUROPE_PROCESS_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-12-01',
     keywords: ['Master Mind Scholarship Belgium', 'ARES scholarship Wallonia Brussels', 'Flanders government scholarship Belgium'],
-    tags: ['europe-tuition-scholarships', 'country-scholarships-in-europe-in-depth', 'scholarships'],
+    tags: ['europe-tuition-scholarships', 'country-scholarships-in-europe-in-depth',],
   },
 ];

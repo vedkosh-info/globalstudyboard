@@ -22,7 +22,7 @@ const propTok = tokenSet(title, 2);
 
 interface Cand {
   slug: string;
-  region: string;
+  region: string | null;
   title: string;
   score: number;
   conceptExact: boolean;

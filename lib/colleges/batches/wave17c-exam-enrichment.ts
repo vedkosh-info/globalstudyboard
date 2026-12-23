@@ -57,7 +57,7 @@ export function applyWave17CExamEnrichment(college: College): College {
           section: 'admission-tests',
         },
       ]),
-      ...(!college.lastVerified || college.lastVerified < '2026-12-13' ? { contentUpdated: '2026-12-13' } : {}),
+      ...((!college.lastVerified || college.lastVerified < '2026-12-13') && !(college.contentUpdated && college.contentUpdated > '2026-12-13') ? { contentUpdated: '2026-12-13' } : {}),
     };
   }
 

@@ -442,63 +442,6 @@ export const WAVE12A_PROGRAMMES: CheckProgramme[] = [
     ],
   },
 
-  // ── India (2 — The ICFAI University, Sikkim & NLSIU MPP) ───────────────────
-  {
-    id: 'icfai-sikkim-bba-llb-hons',
-    collegeSlug: 'icfai-university-sikkim',
-    university: 'The ICFAI University, Sikkim',
-    name: '5-Year Integrated BBA-LL.B (Hons.) — BCI-Approved Faculty of Law',
-    region: 'india',
-    officialUrl: iusikkimLaw,
-    scope: 'Five-year full-time integrated business and law degree at Ranka Road, Lower Sichey, Gangtok, Sikkim (Non-Domicile, Domicile incl. NE states/WB/Bihar/Jharkhand/Bhutan/Nepal, and Sikkim Govt. Quota categories).',
-    intake: 'August–September intake (Gangtok)',
-    reviewed: reviewedWave12a,
-    rules: [
-      ...from(iusikkimLaw, [{
-        id: 'plus-two-fifty-percent-and-law-test-weightage',
-        kind: 'confirm',
-        title: '10+2 pass with >= 50% aggregate marks + CLAT / LSAT / ILSAT weightage & BCI age norms',
-        detail: 'Applicants need a pass in 10+2 (any discipline) from a recognised board with at least 50% aggregate marks (final-year 10+2 examinees may apply provisionally); scores in CLAT, LSAT or ILSAT carry admissions weightage, and Bar Council of India age norms apply.',
-        action: 'Verify >= 50% aggregate in 10+2 and attach any CLAT, LSAT or ILSAT scorecard for admissions weightage',
-      }]),
-      ...from(iusikkimFees, [{
-        id: 'domicile-tier-and-original-scrutiny-gangtok',
-        kind: 'prepare',
-        title: 'One-time INR 3,000 admission fee, domicile/quota proof & in-person original certificate scrutiny',
-        detail: 'Applicants submit the application with the INR 3,000 one-time admission fee, document eligibility if claiming Sikkim Government Quota or Domicile fee category (which covers specified eastern/north-eastern states plus Bhutan and Nepal nationals), and present original certificates at Faculty of Law registration in Gangtok.',
-        action: 'Prepare original 10+2 marksheets, domicile/nationality proof (if claiming Domicile or Govt. Quota tier), and INR 3,000 admission fee',
-      }]),
-    ],
-  },
-  {
-    id: 'nlsiu-bengaluru-master-public-policy',
-    collegeSlug: 'nlsiu-bengaluru',
-    university: 'National Law School of India University',
-    name: '2-Year Master’s Programme in Public Policy (MPP — 91 Credits)',
-    region: 'india',
-    officialUrl: nlsMpp,
-    scope: 'Full-time six-trimester Master’s Programme in Public Policy at NLSIU Bengaluru (commencing 1 July 2027; maximum domestic intake 60 seats via NLSAT-MPP plus international category via NLSAT-International).',
-    intake: 'July 2027 (apply by 23 Mar 2027)',
-    reviewed: reviewedWave12a,
-    validThrough: '2027-03-23',
-    rules: from(nlsMpp, [
-      {
-        id: 'bachelor-forty-five-percent-minimum',
-        kind: 'confirm',
-        title: 'Bachelor’s degree in any discipline (45% General; 40% SC/ST/OBC-NCL/PWD; 70%+ note on international notice)',
-        detail: 'Domestic applicants hold a Bachelor’s degree in any discipline from a recognised national or international university with >= 45% aggregate marks for General category or >= 40% for SC, ST, OBC-NCL or PWD (final-year undergraduates must submit degree completion proof by 31 December 2027). Foreign nationals applying under the international PG category follow the NLSAT-International notification on internationaladmissions.nls.ac.in.',
-        action: 'Confirm your bachelor’s percentage meets NLSIU’s category threshold (or check internationaladmissions.nls.ac.in if a foreign national)',
-      },
-      {
-        id: 'nlsat-mpp-two-part-written-exam',
-        kind: 'prepare',
-        title: 'Online application by 23 March 2027 & 150-minute NLSAT-MPP (Parts A & B) on 25 April 2027',
-        detail: 'All domestic MPP candidates sit the 150-minute single-paper NLSAT-MPP on 25 April 2027: Part A (75 marks MCQs on Reading Comprehension, General Awareness & Critical Reasoning, with -0.25 deduction for each wrong AND each unanswered question) and Part B (75 marks on Policy & Quantitative Skills, used as the tie-breaker).',
-        action: 'Submit your MPP application by 23 March 2027 and prepare for both Part A (-0.25 wrong/unanswered penalty) and Part B of NLSAT-MPP',
-      },
-    ]),
-  },
-
   // ── USA (2 — University of Miami & Rensselaer Polytechnic Institute) ───────
   {
     id: 'university-of-miami-first-year-undergraduate',

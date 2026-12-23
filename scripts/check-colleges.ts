@@ -19,10 +19,13 @@
  *       * a `qs` or `the` ranking number without `qsYear` / `theYear`,
  *       * fewer than two `sources` entries, or every source URL is only an apex/front page,
  *       * latest source read is inconsistent with `lastVerified` and any later partial edit date,
- *       * banned editorial tokens in `descriptionEn`, `instructionNote.text`, or `applyLines[].text`.
+ *       * banned editorial tokens in `descriptionEn`, `instructionNote.text`, `overview.text`, or `applyLines[].text`;
+ *   - an `instructionNote` that does not state a teaching language (INSTRUCTION_NOTE_RE) —
+ *     a description of the institution belongs in `overview`.
  */
 
 import { COLLEGES } from '../lib/colleges';
+import { INSTRUCTION_NOTE_RE } from '../lib/college-instruction';
 import { GUIDES } from '../lib/guides';
 import { DEDICATED_COLLEGE_GUIDE } from '../lib/college-guides';
 import {
@@ -159,6 +162,21 @@ for (const c of COLLEGES) {
       const p = dateProblem(c.instructionNote.readOn);
       if (p) problems.push(`${where}: instructionNote.readOn (${c.instructionNote.readOn}) ${p}`);
     }
+    if (!INSTRUCTION_NOTE_RE.test(c.instructionNote.text)) {
+      problems.push(`${where}: instructionNote.text does not state a teaching language — move a description to overview`);
+    }
+  }
+
+  if (c.overview) {
+    if (!c.overview.text.trim()) problems.push(`${where}: overview.text is empty`);
+    checkHttpsUrl(`${where}/overview`, c.overview.sourceUrl);
+    if (BANNED_COLLEGE_PROSE_RE.test(c.overview.text)) {
+      problems.push(`${where}: overview.text contains a banned editorial token`);
+    }
+    if (c.overview.readOn !== undefined) {
+      const p = dateProblem(c.overview.readOn);
+      if (p) problems.push(`${where}: overview.readOn (${c.overview.readOn}) ${p}`);
+    }
   }
 
   const applySlot = new Set<string>();
@@ -265,6 +283,7 @@ for (const c of COLLEGES) {
       ...(c.sources ?? []).map((s) => s.readOn),
       ...(c.organisation ?? []).map((u) => u.readOn).filter((d): d is string => Boolean(d)),
       ...(c.instructionNote?.readOn ? [c.instructionNote.readOn] : []),
+      ...(c.overview?.readOn ? [c.overview.readOn] : []),
       ...(c.applyLines ?? []).map((a) => a.readOn).filter((d): d is string => Boolean(d)),
     ];
     if (readDates.length === 0) {

@@ -17,13 +17,13 @@ export interface GuideCard {
   /** Topic category key — used to group within the list. */
   category: string;
   /** Primary home region. */
-  region: RegionSlug;
+  region: RegionSlug | null;
   /** Every region this guide displays under (resolved server-side). */
-  regions: RegionSlug[];
+  regions: readonly RegionSlug[];
 }
 
 function GuideLink({ g, hidden }: { g: GuideCard; hidden: boolean }) {
-  const meta = getRegionBySlug(g.region);
+  const meta = g.region ? getRegionBySlug(g.region) : undefined;
   return (
     <IntentLink
       href={`/guides/${g.slug}`}
@@ -32,7 +32,7 @@ function GuideLink({ g, hidden }: { g: GuideCard; hidden: boolean }) {
       <div className="flex items-center gap-2 mb-2">
         {meta && (
           <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-stone-500">
-            <RegionFlag slug={g.region} className="h-3.5" />
+            <RegionFlag slug={meta.slug} className="h-3.5" />
             {meta.displayName}
           </span>
         )}

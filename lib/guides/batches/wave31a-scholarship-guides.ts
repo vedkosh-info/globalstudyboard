@@ -707,84 +707,6 @@ export const WAVE31A_SCHOLARSHIP_GUIDES: Guide[] = [
       'Kobe University admission fee exemption deferral Japan',
     ],
   },
-
-  // ── 9. India — NITK Surathkal Institute Merit-cum-Means (MCM) Scholarship ──
-  {
-    slug: 'nitk-surathkal-institute-merit-cum-means-scholarship-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'NITK Surathkal Institute Merit-cum-Means (MCM) Scholarship',
-    descriptionEn:
-      'NITK Surathkal Institute Merit-cum-Means Scholarship (2026–27): top 50 Year 1 UG students by JEE Main AIR, < INR 4.50 lakh income & CGPA 7.0 renewal.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & circular', value: 'National Institute of Technology Karnataka (NITK), Surathkal — Circular No. NITK/SCH/2026-27/E4/036 (14 Dec 2026)' },
-      { label: 'Annual seats & merit basis', value: 'Top 50 meritorious first-year UG students annually in order of JEE (Main) All India Rank' },
-      { label: 'Income & academic thresholds', value: 'Parents’ annual income < INR 4.50 lakhs & >= 70% in 10+2 (Fresh); CGPA >= 7.0 for MCM renewal (>= 9.0 for Merit renewal)' },
-      { label: '2026–27 submission window', value: '14 December 2026 – 27 December 2026 (strictly no extensions); single submission via official Institute email ID' },
-    ],
-    sections: [
-      {
-        headingEn: '2026–27 fresh eligibility, top-50 JEE Main merit cap, and exclusions',
-        bodyEn:
-          'Under **Circular No. NITK/SCH/2026-27/E4/036 (dated 14 December 2026)**, the **National Institute of Technology Karnataka (NITK), Surathkal** invites online applications for its **Institute Merit-cum-Means (MCM) Scholarship (Fresh and Renewal)** for first- through fourth-year undergraduate students.\n\n- **Fresh award eligibility (First Year / 2026 batch):** Awarded annually to the **top 50 meritorious students** in order of **JEE (Main) All India Rank**, provided **parents’ annual income is below INR 4.50 lakhs** and the student secured **at least 70% marks at the 10+2 level** (or equivalent qualifying examination). Required uploads for fresh applicants are the **10+2 marks card, income certificate, JEE score card, bank passbook copy, and caste certificate (where applicable)**.\n- **Published category exclusions:** Students admitted under **DASA, ICCR, and MEA** channels are explicitly **not eligible** for the Institute Merit-cum-Means Scholarship.\n- **Mid-course family-income contingency:** If a Merit scholarship holder’s earning parent passes away or suffers permanent income reduction (such as retirement or unforeseen circumstances) bringing annual family income below **INR 4.50 lakhs**, the student may be considered for MCM support (subject to availability) upon submitting a fresh supported Income Affidavit.',
-        sourceUrls: [
-          'https://www.nitk.ac.in/document/attachments/10448/Eligibility_Criteria_for_Instiutute_Scholarship_for_the_academic_year_2026-27.pdf',
-          'https://www.nitk.ac.in/Scholarships',
-        ],
-      },
-      {
-        headingEn: 'Renewal CGPA, suspension/termination rules, and 2026–27 submission instructions',
-        bodyEn:
-          'NITK Surathkal enforces strict academic continuation rules and single-submission portal procedures across years II, III, and IV.\n\n- **Annual renewal criteria (2025, 2024, and 2023 batches):** Renewal requires parents’ annual income below **INR 4.50 lakhs**, good conduct, and a **CGPA of at least 7.0** at the end of the preceding academic year for **Institute Merit-cum-Means** renewal (or **CGPA >= 9.0** for **Institute Merit Scholarship** renewal), supported by the previous years’ grade card and bank passbook copy.\n- **One-year suspension grace & grade-termination rules:** A scholar who misses continuation criteria has the award **suspended for one academic year** and renewed if requirements are met the following year (this concession is allowed **once** during the entire course). An **I/FF grade** cleared in the subsequent make-up exam preserves eligibility, whereas failing the make-up exam or receiving an **FA grade** in any course **terminates** the scholarship.\n- **2026–27 filing rules (14–27 December 2026):** Eligible students submit **once only** using their **official NITK Institute email ID** via the circular’s Google Form (uploaded documents cannot be edited after submission, and **no deadline extensions** are granted). Students must furnish their **own bank account details** — **parents’ bank accounts are not admissible**.\n\nThis guide provides general educational guidance, not financial advice — confirm active sanction amounts, IRIS notices, and scholarship circulars directly on nitk.ac.in.',
-        sourceUrls: [
-          'https://www.nitk.ac.in/document/attachments/10448/Eligibility_Criteria_for_Instiutute_Scholarship_for_the_academic_year_2026-27.pdf',
-          'https://www.nitk.ac.in/Scholarships',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'Who qualifies for the fresh NITK Surathkal Institute Merit-cum-Means Scholarship?',
-        answerEn:
-          'Per Circular No. NITK/SCH/2026-27/E4/036, the fresh MCM scholarship is awarded annually to the top 50 meritorious first-year UG students by JEE (Main) All India Rank who have parents’ annual income below INR 4.50 lakhs and at least 70% in 10+2. DASA, ICCR, and MEA entrants are not eligible.',
-        sourceUrls: [
-          'https://www.nitk.ac.in/document/attachments/10448/Eligibility_Criteria_for_Instiutute_Scholarship_for_the_academic_year_2026-27.pdf',
-        ],
-      },
-      {
-        questionEn: 'What CGPA is required to renew the NITK Surathkal MCM Scholarship and can parents’ bank accounts be used?',
-        answerEn:
-          'Renewal requires a CGPA of at least 7.0 (with parents’ income below INR 4.50 lakhs; Merit Scholarship renewal requires CGPA >= 9.0), and receiving an FA grade terminates the award. All applicants must submit their own bank account details — parents’ bank accounts are not admissible.',
-        sourceUrls: [
-          'https://www.nitk.ac.in/document/attachments/10448/Eligibility_Criteria_for_Instiutute_Scholarship_for_the_academic_year_2026-27.pdf',
-        ],
-      },
-    ],
-    relatedExamSlugs: ['jee-main'],
-    relatedCollegeSlugs: ['nit-surathkal'],
-    relatedGuideSlugs: [
-      'how-to-get-admission-in-nit-surathkal',
-      'merit-cum-means-scholarships-guide',
-    ],
-    sources: [
-      {
-        label: 'NITK Surathkal — Institute Scholarships 2026–27 Circular & Eligibility Criteria (No. NITK/SCH/2026-27/E4/036, PDF)',
-        url: 'https://www.nitk.ac.in/document/attachments/10448/Eligibility_Criteria_for_Instiutute_Scholarship_for_the_academic_year_2026-27.pdf',
-      },
-      {
-        label: 'NITK Surathkal — Scholarships Portal (2026–27 Notices)',
-        url: 'https://www.nitk.ac.in/Scholarships',
-      },
-    ],
-    lastVerified: '2026-12-15',
-    keywords: [
-      'NITK Surathkal Institute Merit cum Means Scholarship 2026 27',
-      'NIT Surathkal MCM scholarship top 50 JEE Main 4.5 lakh',
-      'NITK Surathkal CGPA 7.0 scholarship renewal rules',
-    ],
-  },
 ];
 
 const WAVE31A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
@@ -811,9 +733,6 @@ const WAVE31A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'kobe-university-admission-guide': [
     'kobe-university-tuition-fee-exemption-and-international-scholarships-guide',
-  ],
-  'how-to-get-admission-in-nit-surathkal': [
-    'nitk-surathkal-institute-merit-cum-means-scholarship-guide',
   ],
 };
 

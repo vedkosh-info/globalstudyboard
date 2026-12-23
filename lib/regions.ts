@@ -6,7 +6,6 @@ export type RegionSlug =
   | 'australia-nz'
   | 'russia'
   | 'middle-east'
-  | 'india'
   | 'east-southeast-asia';
 
 export interface Region {
@@ -274,35 +273,6 @@ export const REGIONS: Region[] = [
     ],
   },
   {
-    slug: 'india',
-    displayName: 'India',
-    proseName: 'India',
-    shortName: 'India',
-    flag: '🇮🇳',
-    countries: ['India'],
-    currency: { code: 'INR', symbol: '₹' },
-    primaryApplicationPlatform: 'JoSAA / CSAB (engineering), CAT/CAP (MBA), CLAT consortium (law), NEET counselling (medicine)',
-    educationSystemSummary:
-      'Centralized entrance exams gate admission to public institutions: JEE (engineering — IITs, NITs, IIITs), NEET (medicine — AIIMS, government colleges), CAT (MBA — IIMs), CLAT (law — NLUs). Bachelor\'s programs run three years (arts/sciences/commerce) or four years (engineering, B.Tech). The IITs, IIMs, AIIMS, NLUs, and IISc are federally funded public institutions, while private universities (Ashoka, Manipal, BITS) admit via their own entrance tests.',
-    keyExamSlugs: ['jee-main', 'jee-advanced', 'neet-ug', 'cat', 'clat', 'gate'],
-    popularQueries: [
-      'how-to-get-into-iit',
-      'drop-year-for-jee-neet-worth-it',
-      'iit-vs-nit-which-is-better',
-      'cat-percentile-vs-marks-explained',
-      'mbbs-abroad-from-india-guide',
-      'how-to-choose-engineering-college',
-    ],
-    intakes: ['July/August'],
-    averageTuitionRangeUsd: { undergrad: [500, 8000], grad: [600, 12000] },
-    visaName: 'N/A (domestic) / Student Visa for international applicants',
-    worksWhileStudying: 'On-campus only at most institutions; internships standard in summer.',
-    sources: [
-      { label: 'Study in India — Ministry of Education', url: 'https://www.studyinindia.gov.in/' },
-      { label: 'Indian Visa Online — Government of India', url: 'https://indianvisaonline.gov.in/' },
-    ],
-  },
-  {
     slug: 'east-southeast-asia',
     displayName: 'East & Southeast Asia',
     proseName: 'East & Southeast Asia',
@@ -357,11 +327,13 @@ export const REGION_SLUGS: RegionSlug[] = REGIONS.map((r) => r.slug);
 export const ALL_REGION_SLUGS: readonly RegionSlug[] = REGION_SLUGS;
 
 /**
- * The default study destination. When a visitor has not (yet) chosen one, the
- * whole site is tuned to India — our primary audience — so it always feels
- * tailored from the first paint. Common / cross-region content is filed here too.
+ * The destination a visitor sees before choosing one. The destinations are
+ * peers; this is only the first view, and the header control changes it.
  */
-export const DEFAULT_REGION: RegionSlug = 'india';
+export const DEFAULT_REGION: RegionSlug = 'usa';
+
+/** For a guide or award that is equally useful for every destination. */
+
 
 /**
  * Regions in alphabetical order by display name — the canonical order for every
@@ -380,26 +352,29 @@ export const REGIONS_ALPHABETICAL: Region[] = [...REGIONS].sort((a, b) =>
  * `primary` home region plus an optional `extra` set of additional regions:
  *   - `extra` present  → that explicit set (always including the primary home).
  *   - primary `'global'` (legacy exams) → ALL regions.
+ *   - primary `null` without `extra` → none: the page is reachable at its URL
+ *     but is listed under no destination.
  *   - otherwise        → just the primary region.
  * The result is returned in canonical region order.
  */
 export function resolveDisplayRegions(
-  primary: RegionSlug | 'global',
+  primary: RegionSlug | 'global' | null,
   extra?: readonly RegionSlug[],
 ): RegionSlug[] {
   if (extra && extra.length > 0) {
     const set = new Set<RegionSlug>(extra);
-    if (primary !== 'global') set.add(primary);
+    if (primary && primary !== 'global') set.add(primary);
     return REGION_SLUGS.filter((s) => set.has(s));
   }
   if (primary === 'global') return [...REGION_SLUGS];
+  if (!primary) return [];
   return [primary];
 }
 
 /** True if `selected` is one of the regions the unit displays under. */
 export function matchesRegion(
   selected: RegionSlug,
-  primary: RegionSlug | 'global',
+  primary: RegionSlug | 'global' | null,
   extra?: readonly RegionSlug[],
 ): boolean {
   return resolveDisplayRegions(primary, extra).includes(selected);
@@ -410,7 +385,6 @@ export function matchesRegion(
  * surface; user-facing pickers use REGIONS_ALPHABETICAL instead.
  */
 export const PRIMARY_REGION_SLUGS: RegionSlug[] = [
-  'india',
   'usa',
   'uk-ireland',
   'canada',
@@ -421,7 +395,6 @@ export const PRIMARY_REGION_SLUGS: RegionSlug[] = [
 
 /** Short, second-person tagline used across the personalised UI. */
 export const REGION_TAGLINES: Record<RegionSlug, string> = {
-  india: 'IITs, NITs, IIMs, AIIMS & NLUs — cracked exam by exam.',
   usa: 'Common App, the SAT, and need-blind aid — decoded.',
   canada: 'Study permits, co-op terms, and a 3-year work runway.',
   'uk-ireland': 'UCAS, A-Levels, and UK & Irish post-study routes.',

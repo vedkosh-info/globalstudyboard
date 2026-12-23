@@ -101,7 +101,7 @@ export const USA_PROCESS_GUIDES: Guide[] = [
     lastVerified: '2026-11-29',
     contentUpdated: '2026-12-13',
     keywords: ['Federal Pell Grant explained', 'FSEOG vs Pell Grant', 'Federal Work Study how it works', 'FAFSA grant amounts'],
-    tags: ['financial-aid-usa', 'us-financial-aid-deep-dive', 'scholarships', 'scholarships-deep-dive-usa'],
+    tags: ['financial-aid-usa', 'us-financial-aid-deep-dive', 'scholarships-deep-dive-usa'],
   },
   {
     slug: 'nsf-grfp-and-federal-stem-phd-fellowships-explained',
@@ -181,7 +181,7 @@ export const USA_PROCESS_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['NSF GRFP explained', 'NSF Graduate Research Fellowship stipend', 'Research.gov GRFP deadlines', 'STEM PhD fellowships USA'],
-    tags: ['us-grad-school', 'scholarships', 'scholarships-deep-dive-usa', 'graduate-programs-by-field-usa'],
+    tags: ['us-grad-school', 'scholarships-deep-dive-usa', 'graduate-programs-by-field-usa'],
   },
   {
     slug: 'aacomas-and-tmdsas-medical-school-applications-explained',

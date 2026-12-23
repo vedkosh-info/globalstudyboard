@@ -70,7 +70,7 @@ export const ANZ_PROCESS_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-12-01',
     keywords: ['StudyLink New Zealand Student Allowance', 'NZ Student Loan living costs', 'Fees Free New Zealand 2026'],
-    tags: ['anz-tuition-scholarships', 'scholarships-and-funding-anz-in-depth', 'scholarships'],
+    tags: ['anz-tuition-scholarships', 'scholarships-and-funding-anz-in-depth',],
   },
   {
     slug: 'acer-isat-and-stat-admission-tests-australia-explained',
@@ -137,6 +137,6 @@ export const ANZ_PROCESS_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-12-01',
     keywords: ['ISAT vs STAT Australia', 'ACER ISAT medicine Australia', 'Skills for Tertiary Admissions Test STAT'],
-    tags: ['anz-admissions', 'health-and-medical-professions-anz-in-depth', 'exam-preparation'],
+    tags: ['anz-admissions', 'health-and-medical-professions-anz-in-depth',],
   },
 ];

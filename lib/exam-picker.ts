@@ -14,7 +14,7 @@ export interface PickableExam {
   slug: string;
   shortName: string;
   region: RegionSlug | 'global';
-  regions?: RegionSlug[];
+  regions?: readonly RegionSlug[];
 }
 
 export function groupExamsForDestination<T extends PickableExam>(

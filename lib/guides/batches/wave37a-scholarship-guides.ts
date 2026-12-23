@@ -584,68 +584,6 @@ export const WAVE37A_SCHOLARSHIP_GUIDES: Guide[] = [
       'Kumamoto University MEXT JASSO Honjo CWAJ scholarships Japan',
     ],
   },
-
-  // ── 9. India — IIT Delhi ────────────────────────────────────────────────────
-  {
-    slug: 'iit-delhi-mcm-donor-scholarships-and-phd-assistantships-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'IIT Delhi MCM Donor Scholarships & PhD Assistantships',
-    descriptionEn:
-      'IIT Delhi donor Merit-Cum-Means undergraduate scholarships (INR 22,500–INR 1,00,000) and full-time PhD Teaching Assistantships (INR 31,000–35,000/mo).',
-    readMinutes: 4,
-    keyFacts: [
-      { label: 'Provider & campus', value: 'Indian Institute of Technology Delhi — IIT Delhi (Hauz Khas, New Delhi, India)' },
-      { label: 'UG donor MCM catalogue', value: '125 listed donor awards (examples INR 22,500–INR 1,00,000; JEE Adv & income criteria)' },
-      { label: 'PhD Teaching Assistantship', value: 'INR 31,000/month (first 2 yrs) -> INR 35,000/month (next 2 yrs; 8 hrs/wk TA duty)' },
-      { label: 'PhD extension & travel', value: '5th-year extension subject to review; conference travel support per institute norms' },
-    ],
-    sections: [
-      {
-        headingEn: 'Undergraduate Merit-Cum-Means (MCM) and donor scholarships',
-        bodyEn:
-          '**Indian Institute of Technology Delhi (IIT Delhi)** publishes an official **125-award Donor Scholarships catalogue** administered primarily on **Merit-Cum-Means (MCM)**, **JEE (Advanced) rank**, academic department, parental income ceilings, and semester CGPA/SGPA renewal standards.\n\n- **INR 1,00,000 donor awards (selected published examples):** **Budhwanti Mrig Memorial Educational Scholarships** (2 first-year female B.Tech./Dual Degree students, MCM + JEE Advanced rank, family income **INR 5–9 lakh** paying full tuition, renewable with **CGPA 7.0+**), **1968 Electrical Batch Endowment Scholarship** (2 first-year B.Tech. students with lowest family income and highest JEE Advanced rank, awarded afresh each year), **Nikunj Agarwal Scholarship** (3rd-year B.Tech./Dual Degree Mathematics & Computing, **CGPA 7.0+**, family income up to **INR 12 lakh**, paying full tuition and not on a Vidhya Laxmi loan), **Shri Surendra Narayan Scholarship** (2nd-year Electrical Engineering B.Tech., income **INR 5–10 lakh**, paying 100% tuition, renewable 3 years with **CGPA 6.0**), and **Nirmal Prasad Jain Scholarship** (2nd-year B.Tech., income **INR 5–10 lakh**, renewable 3 years with **CGPA 6.0**).\n- **Additional published undergraduate donor tiers:** **Buti Foundation Scholarship** (**INR 45,000**, 1st-year B.Tech., income up to **INR 8 lakh**, renewable **CGPA 8.0**), **Kalpna Chawla Scholarship** (**INR 35,000 / INR 25,000**), **Bhatia Scholarship** (**INR 30,000**, income up to **INR 8 lakh**, **CGPA 8.0**), **INR 25,000** awards including **ABB** (2nd-year Electrical Power & Automation), **Bina Dewan Singh** (1st-year UG, income up to **INR 6 lakh**), **Gyan** & **IITDAA** (1st-year UG, income up to **INR 4.5 lakh**, **CGPA 7.5** & 22 credits), **CS&E 1998 Batch** (2nd-year CSE, non-stackable with other MCM), and **Gobind H. Keswani** (income up to **INR 5 lakh**, non-waiver students), plus **G.S. Bhasin Scholarship** (**INR 22,500**, Chemical Engineering, income up to **INR 5 lakh**).',
-        sourceUrls: ['https://academics.iitd.ac.in/wp-content/uploads/2024/11/scholarships.pdf'],
-      },
-      {
-        headingEn: 'Full-time PhD Teaching Assistantships and conference support',
-        bodyEn:
-          'For full-time doctoral scholars holding a **B.E., B.Tech., M.Sc., M.Tech., or equivalent qualification**, IIT Delhi’s Financial Aid portal publishes structured **Teaching Assistantship (TA)** stipends.\n\n- **Published monthly TA stipends:** **INR 31,000 per month** during the **first 2 years of registration**, rising to **INR 35,000 per month** during the **next 2 years of registration**.\n- **Academic duty & fifth-year extension:** Teaching Assistants perform **8 hours per week** of academic duty (excluding their own research work), assisting faculty with course content development, tutorials, and grading. Fellowship extension into the **fifth year** is granted strictly on the basis of academic work review.\n- **Conference travel support:** Full-time doctoral students are also eligible for financial support to attend national and international conferences in accordance with IIT Delhi institute norms.\n\nThis guide provides general educational guidance, not financial or legal advice — confirm active donor scholarship portals, income-verification affidavits, and Ministry/Institute doctoral fellowship revisions directly on iitd.ac.in.',
-        sourceUrls: ['https://home.iitd.ac.in/financial-aid.php'],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'What Teaching Assistantship stipend does IIT Delhi list for full-time PhD students?',
-        answerEn:
-          'IIT Delhi’s Financial Aid page lists INR 31,000 per month for the first two years of registration and INR 35,000 per month for the next two years (with 8 hours per week of academic TA duty excluding research), with fifth-year extension subject to review.',
-      },
-      {
-        questionEn: 'Are IIT Delhi undergraduate donor scholarships open to students already receiving full tuition waivers?',
-        answerEn:
-          'Eligibility varies by donor deed. Several INR 1,00,000 awards (such as Budhwanti Mrig, Nikunj Agarwal, Shri Surendra Narayan, and Nirmal Prasad Jain) specifically target students required to pay 100% tuition within INR 5–12 lakh parental income bands, while others (such as G.S. Bhasin and Gobind H. Keswani) explicitly exclude students availing external tuition fee support.',
-      },
-    ],
-    relatedExamSlugs: ['jee-advanced', 'gate'],
-    relatedGuideSlugs: ['how-to-get-admission-in-iit-delhi'],
-    relatedCollegeSlugs: ['iit-delhi'],
-    sources: [
-      {
-        label: 'IIT Delhi Academics — List of 125 Donor & MCM Scholarships (PDF)',
-        url: 'https://academics.iitd.ac.in/wp-content/uploads/2024/11/scholarships.pdf',
-      },
-      {
-        label: 'IIT Delhi — Full-Time Doctoral Financial Aid & Teaching Assistantships',
-        url: 'https://home.iitd.ac.in/financial-aid.php',
-      },
-    ],
-    lastVerified: '2026-12-16',
-    keywords: [
-      'IIT Delhi donor scholarships MCM INR 100000 JEE Advanced',
-      'IIT Delhi PhD Teaching Assistantship INR 31000 INR 35000',
-    ],
-  },
 ];
 
 const WAVE37A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
@@ -672,9 +610,6 @@ const WAVE37A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'kumamoto-university-admission-guide': [
     'kumamoto-university-tuition-exemption-and-mext-scholarships-guide',
-  ],
-  'how-to-get-admission-in-iit-delhi': [
-    'iit-delhi-mcm-donor-scholarships-and-phd-assistantships-guide',
   ],
 };
 

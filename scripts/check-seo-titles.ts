@@ -2,6 +2,17 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { SEARCH_TITLE_LIMIT, SITE_URL } from '../lib/seo';
 import { SEARCH_TITLE_OVERRIDES } from '../lib/seo-title-overrides';
+import { GUIDES } from '../lib/guides';
+import { ENTRANCE_EXAMS } from '../lib/admission-guides';
+import { TOPICS } from '../lib/topics';
+
+// Government-recruitment pages kept at their old addresses until BharatApply
+// is open to search engines. No destination or menu links to them on purpose.
+const PARKED = new Set([
+  ...GUIDES.filter((g) => g.region === null).map((g) => `/guides/${g.slug}`),
+  ...ENTRANCE_EXAMS.filter((e) => e.region === null).map((e) => `/exams/${e.slug}`),
+  ...TOPICS.filter((t) => !t.region).map((t) => `/topics/${t.slug}`),
+]);
 
 // Run after `npm run build`: `npm run seo:check`.
 // The built sitemap defines the pages expected to be indexable.
@@ -113,7 +124,7 @@ async function main() {
     for (const destination of links.get(page) ?? []) linked.add(destination);
   }
   for (const page of pages) {
-    if (!linked.has(page)) errors.push(`${page}: no path of crawlable sitemap links from the home page`);
+    if (!linked.has(page) && !PARKED.has(page)) errors.push(`${page}: no path of crawlable sitemap links from the home page`);
   }
   for (const page of Object.keys(SEARCH_TITLE_OVERRIDES)) {
     if (!pages.has(page)) errors.push(`${page}: title override has no sitemap URL`);

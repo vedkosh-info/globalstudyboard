@@ -209,7 +209,7 @@ export const WAVE20B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'IHE Delft Institute for Water Education is a specialist school in Delft, Netherlands.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'IHE Delft delivers its graduate Master of Science programmes in Delft, awarding NVAO-accredited, CROHO-registered degrees (the 1-year 68 EC MSc and 2-year 120 EC Research MSc in Water and Sustainable Development) co-signed by the Dutch Ministry of Education alongside joint MSc pathways.',
       sourceUrl: 'https://www.un-ihe.org/education/master-programmes',
       readOn: '2026-12-13',
@@ -415,12 +415,11 @@ export const WAVE20B_CITY_HUBS_BATCH: College[] = [
     applicationPlatform:
       'Campus CIELS Padova admissions and orientation office (Via Sebastiano Venier 200, 35127 Padova; orientamento@ciels.it / info@ciels.it)',
     programLevels: ['bachelors', 'masters'],
-    englishTaught: false,
     websiteUrl: 'https://www.ciels.it/en/about-us/',
     descriptionEn:
       'Campus CIELS Padova is a specialist school in Padua, Italy.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located in Padua’s Crocifisso residential district at Via Sebastiano Venier 200 (35127 Padova) within an 11,000 m² park, the CIELS Padua campus provides classrooms, simultaneous conference interpreting and dubbing laboratories, computer labs, a university library, and a Regione Veneto / ESU-affiliated ground-floor canteen.',
       sourceUrl: 'https://www.ciels.it/en/about-us/locations/',
       readOn: '2026-12-13',
@@ -473,6 +472,7 @@ export const WAVE20B_CITY_HUBS_BATCH: College[] = [
       { label: 'Campus CIELS — Student Services (Inclusion, Alias Career & Psychological Support)', url: 'https://www.ciels.it/en/student-services/', readOn: '2026-12-13' },
     ],
     lastVerified: '2026-12-13',
+    contentUpdated: '2026-12-19',
   },
 
   // ───────────────── CANADA (2 -> unlocks Oshawa, Ontario) ──────────────────────
@@ -1096,148 +1096,6 @@ export const WAVE20B_CITY_HUBS_BATCH: College[] = [
       { label: 'Shujitsu University — Graduate Schools (Humanities, Education & Clinical Pharmacy)', url: 'https://www.shujitsu.ac.jp/english/faculty/graduateschool/', readOn: '2026-12-13' },
       { label: 'Shujitsu University — International Affairs Office (JLPT N2, Exchange & Support)', url: 'https://www.shujitsu.ac.jp/english/international_affairs/', readOn: '2026-12-13' },
       { label: 'Shujitsu University — Access and Campus Map (Okayama City)', url: 'https://www.shujitsu.ac.jp/english/map/', readOn: '2026-12-13' },
-    ],
-    lastVerified: '2026-12-13',
-  },
-
-  // ───────────────── INDIA (2 -> unlocks Dharwad, Karnataka) ────────────────────
-  {
-    id: 'karnatak-university-dharwad',
-    slug: 'karnatak-university-dharwad',
-    nameEn: 'Karnatak University, Dharwad',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Karnataka',
-    city: 'Dharwad',
-    admissionExams: [
-      'Annual Karnatak University postgraduate (PG) and Ph.D. admission notifications published on kud.ac.in/academic.php',
-      'NEP-2020 and CBCS undergraduate admission regulations and Karnataka state reservation norms for constituent and affiliated colleges',
-    ],
-    applicationPlatform:
-      'Karnatak University, Dharwad official portal (kud.ac.in/academic.php; Pavate Nagar, Dharwad 580 003; registrar@kud.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.kud.ac.in/about-kud.php',
-    descriptionEn:
-      'Karnatak University, Dharwad is a public university in Dharwad, Karnataka, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Established by the Karnatak University Act 1949 (statutory university from 1 March 1950) on a 750-acre main campus at Pavate Nagar in Dharwad (580 003), Karnatak University delivers postgraduate, M.Phil., Ph.D., diploma, certificate, and constituent-college UG programmes across 51 PG departments, seven faculties, five constituent colleges, and three district PG campuses (Haveri, Gadag, and Karwar).',
-      sourceUrl: 'https://www.kud.ac.in/about-kud.php',
-      readOn: '2026-12-13',
-    },
-    organisation: [
-      {
-        name: 'Faculty of Science & Technology (Biochemistry, Biotechnology & Microbiology, Botany, Chemistry, Computer Science/MCA, Genetics, Geology & Mathematics)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.kud.ac.in/telephone-directory.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Faculty of Management (MBA CBCS, Evening MBA & International Business) & Faculty of Commerce',
-        specialization: 'business',
-        sourceUrl: 'https://www.kud.ac.in/about-kud.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Faculty of Law (Department of Studies in Law)',
-        specialization: 'law',
-        sourceUrl: 'https://www.kud.ac.in/deans-of-faculty.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Faculty of Education (Department of Studies in Education)',
-        specialization: 'education',
-        sourceUrl: 'https://www.kud.ac.in/deans-of-faculty.php',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'Faculty of Arts & Faculty of Social Science (Anthropology, Criminology, Economics, English, Folklore, Foreign Languages, History & Archaeology, Mass Communication & Journalism & Music)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.kud.ac.in/telephone-directory.php',
-        readOn: '2026-12-13',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Candidates monitor kud.ac.in/academic.php for official annual PG Notification and Application Form announcements (such as the 2026–27 PG cycle) and online full-time Ph.D. application circulars (e.g., Full-Time Ph.D. in Science and Technology 2026–2027), alongside University Research Scholarship lists.',
-        sourceUrl: 'https://www.kud.ac.in/academic.php',
-        readOn: '2026-12-13',
-      },
-      {
-        audience: 'international',
-        text: 'Karnatak University enrols international students across regular campus programmes and designates an International Student Advisor to support foreign applicants; prospective overseas students contact registrar@kud.ac.in (+91-0836-2447750 / 2215201) for current eligibility and equivalency rules.',
-        sourceUrl: 'https://www.kud.ac.in/about-kud.php',
-        readOn: '2026-12-13',
-      },
-    ],
-    sources: [
-      { label: 'Karnatak University, Dharwad — About KUD (1949 Act, Faculties, 51 PG Departments & Hostels)', url: 'https://www.kud.ac.in/about-kud.php', readOn: '2026-12-13' },
-      { label: 'Karnatak University, Dharwad — Academic Notifications (PG & Ph.D. Admission Circulars)', url: 'https://www.kud.ac.in/academic.php', readOn: '2026-12-13' },
-      { label: 'Karnatak University, Dharwad — Deans of Faculties (7 Statutory Faculties)', url: 'https://www.kud.ac.in/deans-of-faculty.php', readOn: '2026-12-13' },
-      { label: 'Karnatak University, Dharwad — Academic Regulations (NEP-2020, CBCS, ABC & Ph.D.)', url: 'https://www.kud.ac.in/regulations.php', readOn: '2026-12-13' },
-      { label: 'Karnatak University, Dharwad — Telephone Directory & Departments', url: 'https://www.kud.ac.in/telephone-directory.php', readOn: '2026-12-13' },
-    ],
-    lastVerified: '2026-12-13',
-  },
-  {
-    id: 'university-of-agricultural-sciences-dharwad',
-    slug: 'university-of-agricultural-sciences-dharwad',
-    nameEn: 'University of Agricultural Sciences, Dharwad',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Karnataka',
-    city: 'Dharwad',
-    admissionExams: [
-      'University of Agricultural Sciences, Dharwad undergraduate, postgraduate, and diploma admission notifications administered under Karnataka state agricultural university regulations (verify current entrance channels on uasd.edu)',
-    ],
-    applicationPlatform:
-      'University of Agricultural Sciences, Dharwad official portal (uasd.edu; Office of the Registrar, Krishi Nagar, Dharwad 580 005; registrar@uasd.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://uasd.edu/en/history-genesis/',
-    descriptionEn:
-      'University of Agricultural Sciences, Dharwad is a public university in Dharwad, Karnataka, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Established on 1 October 1986 with headquarters at Krishi Nagar in Dharwad, the University of Agricultural Sciences, Dharwad integrates agricultural education, research, and extension across 5 colleges, 30 research stations, 6 extension education units, and 5 Krishi Vigyan Kendras serving seven northern Karnataka districts (Bagalkot, Belgaum, Bijapur, Dharwad, Gadag, Haveri, and Uttara Kannada).',
-      sourceUrl: 'https://uasd.edu/en/history-genesis/',
-      readOn: '2026-12-13',
-    },
-    organisation: [
-      {
-        name: 'Director of Education — Agricultural & Allied Sciences Teaching, Research and Extension',
-        specialization: 'agriculture-environment',
-        sourceUrl: 'https://uasd.edu/en/director-of-education/',
-        readOn: '2026-12-13',
-      },
-      {
-        name: 'B.Tech. (Food Technology) Programme (4 Years / 8 Semesters, 160 Credits — Food Processing, Food Engineering, Microbiology, Nutrition & Food Trade Management)',
-        specialization: 'engineering',
-        sourceUrl: 'https://uasd.edu/en/b-tech-degree-program/',
-        readOn: '2026-12-13',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Undergraduate, postgraduate, and diploma programmes are governed by UAS Dharwad’s published academic regulations on uasd.edu/en/academic-regulation/; applicants confirm active admission notices and eligibility rules directly with the Office of the Registrar (Krishi Nagar, Dharwad, +91-836-2214420, registrar@uasd.in).',
-        sourceUrl: 'https://uasd.edu/en/academic-regulation/',
-        readOn: '2026-12-13',
-      },
-    ],
-    sources: [
-      { label: 'UAS Dharwad — History & Genesis (Established 1986, 5 Colleges & 7-District Jurisdiction)', url: 'https://uasd.edu/en/history-genesis/', readOn: '2026-12-13' },
-      { label: 'UAS Dharwad — University Establishment (Karnataka Universities of Agricultural Sciences Act)', url: 'https://uasd.edu/en/university-establishment/', readOn: '2026-12-13' },
-      { label: 'UAS Dharwad — Director of Education (Tripartite Teaching, Research & Extension)', url: 'https://uasd.edu/en/director-of-education/', readOn: '2026-12-13' },
-      { label: 'UAS Dharwad — Academic Regulations (UG, PG & Diploma Programmes)', url: 'https://uasd.edu/en/academic-regulation/', readOn: '2026-12-13' },
-      { label: 'UAS Dharwad — B.Tech. (Food Technology) Degree Programme (160 Credits & RAWE)', url: 'https://uasd.edu/en/b-tech-degree-program/', readOn: '2026-12-13' },
-      { label: 'UAS Dharwad — Contact Us (Registrar, Krishi Nagar, Dharwad 580 005)', url: 'https://uasd.edu/en/contact-us/', readOn: '2026-12-13' },
     ],
     lastVerified: '2026-12-13',
   },

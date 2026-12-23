@@ -50,7 +50,7 @@ export default function OpengraphImage() {
             {'Free, source-verified admission guidance'}
           </div>
         </div>
-        {/* 19px keeps all nine destinations on ONE line inside the 1040px content width. */}
+        {/* 19px keeps all eight destinations on ONE line inside the 1040px content width. */}
         <div style={{ display: 'flex', color: 'rgba(255,248,231,0.72)', fontSize: '19px', whiteSpace: 'nowrap' }}>
           {DESTINATION_LINE}
         </div>

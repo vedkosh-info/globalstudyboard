@@ -57,7 +57,7 @@ export function generateStaticParams() {
  * show is the same misleading-claim pattern that got the Play listing rejected).
  * The cycle tag is truthful because every exam page shows a verified/reviewed date.
  */
-function examTitle(exam: { shortName: string; region: string; costUsd?: string }, proseName?: string): string {
+function examTitle(exam: { shortName: string; region: string | null; costUsd?: string }, proseName?: string): string {
   const scope = exam.region !== 'global' && proseName ? ` in ${proseName}` : '';
   const parts = ['Pattern', 'Eligibility', ...(exam.costUsd ? ['Fees'] : []), 'How to Prepare'];
   const list = `${parts.slice(0, -1).join(', ')} & ${parts[parts.length - 1]}`;
@@ -283,7 +283,7 @@ export default async function ExamDetailPage({ params }: Props) {
 
   // Related — other exams in the same region or domain (continuity, no dead ends).
   const relatedExams = ENTRANCE_EXAMS.filter(
-    (e) => e.slug !== exam.slug && (e.region === exam.region || e.domain === exam.domain),
+    (e) => e.slug !== exam.slug && (e.region !== null || exam.region === null) && (e.region === exam.region || e.domain === exam.domain),
   ).slice(0, 4);
 
   // Guides that cover this exam, ranked by how specifically they are ABOUT it
@@ -330,7 +330,7 @@ export default async function ExamDetailPage({ params }: Props) {
   return (
     <div className="max-w-4xl mx-auto space-y-10">
       <BreadcrumbsView crumbs={breadcrumbsFor(`/exams/${exam.slug}`)} />
-      {exam.region !== 'global' && <PageRegion slug={exam.region} />}
+      {exam.region && exam.region !== 'global' && <PageRegion slug={exam.region} />}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(examLd) }}
@@ -350,7 +350,7 @@ export default async function ExamDetailPage({ params }: Props) {
               <RegionFlag slug={region.slug} className="h-3.5" />{region.displayName}
             </span>
           )}
-          <span className="text-stone-300">·</span>
+          {region && <span className="text-stone-300">·</span>}
           <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-stone-500 capitalize">
             {exam.domain.replace('-', ' ')}
           </span>
@@ -597,17 +597,17 @@ export default async function ExamDetailPage({ params }: Props) {
         </h2>
         <p className="text-cream-50/85 mb-5">Find published guides to preparing for this exam.</p>
         <IntentLink
-          href={askHref({ q: exam.slug.replace(/-/g, " "), region: exam.region === 'global' ? undefined : exam.region })}
+          href={askHref({ q: exam.slug.replace(/-/g, " "), region: !exam.region || exam.region === 'global' ? undefined : exam.region })}
           className="inline-flex items-center justify-center bg-cream-50 hover:bg-cream-100 text-forest-900 font-semibold px-6 py-3 rounded-full no-underline transition-colors"
         >
           Ask GSB →
         </IntentLink>
       </section>
 
-      {exam.region !== 'global' && <RegionExplore region={exam.region} />}
+      {exam.region && exam.region !== 'global' && <RegionExplore region={exam.region} />}
 
       {/* Quick links — popular topics & guides */}
-      <PageQuickLinks currentPath={`/exams/${exam.slug}`} region={exam.region} />
+      <PageQuickLinks currentPath={`/exams/${exam.slug}`} region={exam.region ?? undefined} />
 
     </div>
   );

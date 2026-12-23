@@ -11,7 +11,7 @@ import { firstParagraph } from '@/lib/readable';
 import IntentLink from '@/components/IntentLink';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Study Destinations: USA, UK, Canada, Europe, Australia, Asia, the Gulf, Russia & India',
+  title: 'Study Destinations: USA, UK, Canada, Europe, Australia, Asia, the Gulf & Russia',
   description:
     'Compare university systems across 9 study destinations. Top universities, key entrance exams, scholarships, visa requirements and application platforms for every study destination.',
   path: '/regions',

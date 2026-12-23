@@ -49,6 +49,7 @@ import {
   type ShortlistApplication,
   type TestScore,
   type TestScoreSection,
+  examFallbackName,
 } from '@/lib/test-scores';
 
 /**
@@ -448,7 +449,7 @@ export default function TestScoreApp({ examNames = {} }: { examNames?: Record<st
   // Without the list (it failed to load) a test is still named: from the page's
   // own compact name map, else its slug.
   const nameOf = useCallback(
-    (slug: string) => examsMap.get(slug)?.shortName ?? (Object.hasOwn(examNames, slug) ? examNames[slug] : slug),
+    (slug: string) => examsMap.get(slug)?.shortName ?? (Object.hasOwn(examNames, slug) ? examNames[slug] : examFallbackName(slug)),
     [examsMap, examNames],
   );
   // The CSV names each test too — from the same fallback when the list is unavailable.

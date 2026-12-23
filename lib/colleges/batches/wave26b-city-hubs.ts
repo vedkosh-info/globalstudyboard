@@ -55,7 +55,7 @@ export const WAVE26B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Central New Mexico Community College (CNM) is a community college in Albuquerque, New Mexico, USA, established in 1964.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Authorized by the New Mexico Legislature in 1963 and approved by district voters in 1964, CNM received degree-granting power in 1986, operates five campus locations with over 2,000 faculty and staff, holds Higher Learning Commission accreditation, and enrolls New Mexico’s largest undergraduate student body.',
       sourceUrl: 'https://www.cnm.edu/about-cnm/who-we-are',
       readOn: '2026-12-14',
@@ -132,7 +132,7 @@ export const WAVE26B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Southwestern Indian Polytechnic Institute (SIPI) is a community college in Albuquerque, New Mexico, USA, established in 1971.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Officially opened on July 1, 1971 in Albuquerque under the jurisdiction of the Bureau of Indian Affairs (BIA) and the U.S. Department of the Interior, SIPI is a federally funded tribal college accredited by the Higher Learning Commission offering certificate, associate degree, and transfer programs with a core focus on STEM and vocational-technical education.',
       sourceUrl: 'https://www.sipi.edu/apps/pages/history',
       readOn: '2026-12-14',
@@ -196,7 +196,7 @@ export const WAVE26B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Maine College of Art & Design (MECA&D) is a specialist school in Portland, Maine, USA, established in 1882.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Operating in Portland since 1882, Maine College of Art & Design centers its educational environment on studio practice, artistic excellence, creative entrepreneurship, and civic engagement.',
       sourceUrl: 'https://meca.edu/about/',
       readOn: '2026-12-14',
@@ -276,7 +276,7 @@ export const WAVE26B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'University of Maine School of Law is a specialist school in Portland, Maine, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Located at 300 Fore Street in Portland, the University of Maine School of Law is by design one of the smallest law schools in the nation, pairing legal analysis and writing with clinical client representation, externships, three student-edited law journals, and focus areas in privacy law and digital governance, environmental and oceans law, business and transactional law, and public interest work.',
       sourceUrl: 'https://mainelaw.edu/academics/',
       readOn: '2026-12-14',
@@ -355,7 +355,7 @@ export const WAVE26B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Jefferson Community and Technical College (JCTC) is a community college in Louisville, Kentucky, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Part of the Kentucky Community & Technical College System headquartered at 109 East Broadway in Louisville, JCTC is accredited by the Southern Association of Colleges and Schools Commission on Colleges (SACSCOC) to award associate degrees, certificates, and diplomas.',
       sourceUrl: 'https://jefferson.kctcs.edu/about/accreditation/index.aspx',
       readOn: '2026-12-14',
@@ -419,7 +419,7 @@ export const WAVE26B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Sullivan University is a private university in Louisville, Kentucky, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Licensed by the Kentucky Council on Postsecondary Education, approved to participate in NC-SARA for distance education, and accredited by SACSCOC to award associate, baccalaureate, master’s, and doctorate degrees (alongside certificates and diplomas), Sullivan University organizes its career-focused programs across five colleges.',
       sourceUrl: 'https://www.sullivan.edu/accreditation',
       readOn: '2026-12-14',
@@ -502,7 +502,7 @@ export const WAVE26B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Tulsa Community College (TCC) is a community college in Tulsa, Oklahoma, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Accredited by the Higher Learning Commission, Tulsa Community College operates seven academic schools offering more than 100 degree programs and certificates designed to transfer to partner universities and prepare graduates for workforce careers.',
       sourceUrl: 'https://www.tulsacc.edu/academics/schools',
       readOn: '2026-12-14',
@@ -589,7 +589,7 @@ export const WAVE26B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'University of Oklahoma-Tulsa (OU-Tulsa) is a public university in Tulsa, Oklahoma, USA.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'With the University of Oklahoma’s presence in Tulsa stretching back to 1957, OU-Tulsa is a center for higher education in Tulsa’s geographic center offering more than 30 undergraduate, master’s, and doctorate degrees as well as graduate certificates.',
       sourceUrl: 'https://www.ou.edu/tulsa/about',
       readOn: '2026-12-14',
@@ -665,7 +665,7 @@ export const WAVE26B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Quezon City University (QCU) is a public university in Quezon City, Philippines, established in 1994.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Created on March 1, 1994 under Quezon City Council Ordinance No. SP-171 (formerly Quezon City Polytechnic University, enhanced into a university in 1997 under SP-544, granted semi-autonomy in 2009, and converted to Quezon City University under SP-2812 s. 2019), QCU began offering degree programs in 2005–2006 (initially BS in Entrepreneurial Management, BS in Information Technology, and BS in Industrial Engineering) and now offers degrees in accountancy and entrepreneurship, information technology, and engineering.',
       sourceUrl: 'https://qcu.edu.ph/about/university-profile/',
       readOn: '2026-12-14',
@@ -739,7 +739,7 @@ export const WAVE26B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'FEU Diliman is a private university in Quezon City, Philippines.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Situated on a 10-hectare campus in Mapayapa Village, Barangay Pasong Tamo, Quezon City (constructed in 1983, established as FEU-FERN College in 1994, granted Commission on Higher Education recognition for Information Management, Computer Science, IT, Accountancy, and Business Administration in 2001, and aligned under FEU Institute of Technology on a trimestral calendar in 2018–2019), FEU Diliman delivers undergraduate business, computing, and allied programs.',
       sourceUrl: 'https://feudiliman.edu.ph/about/facts-and-history',
       readOn: '2026-12-14',
@@ -788,462 +788,6 @@ export const WAVE26B_CITY_HUBS_BATCH: College[] = [
       { label: 'FEU Diliman — BS in Psychology', url: 'https://feudiliman.edu.ph/academics/bspsych', readOn: '2026-12-14' },
       { label: 'FEU Diliman — BS in Tourism Management', url: 'https://feudiliman.edu.ph/academics/bstm', readOn: '2026-12-14' },
       { label: 'FEU Diliman — MILES Learning System', url: 'https://feudiliman.edu.ph/academics/miles', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-
-  // ───────────── India (6 -> unlocks Kochi, Tirupati, Cuttack) ─────────────
-  {
-    id: 'kufos-kochi',
-    slug: 'kufos-kochi',
-    nameEn: 'Kerala University of Fisheries and Ocean Studies (KUFOS)',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Kerala',
-    city: 'Kochi',
-    established: 2010,
-    admissionExams: [
-      'KUFOS Ph.D. Entrance Examination and NTA score pathways (verify current annual admission notifications on kufos.ac.in)',
-    ],
-    applicationPlatform: 'KUFOS online admissions portal (kufos.ac.in/admission-2025-26/)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://kufos.ac.in/history/',
-    descriptionEn:
-      'Kerala University of Fisheries and Ocean Studies (KUFOS) is a public university in Kochi, Kerala, India, established in 2010.',
-    courses: [],
-    instructionNote: {
-      text: 'Established on November 20, 2010 under the Kerala University of Fisheries and Ocean Studies Act, 2010 (promulgated as Act 5 of 2011) as India’s first Fisheries University, KUFOS operates from a 75-acre headquarters campus at Panangad (12 km from Kochi along NH-47) with territorial jurisdiction across Kerala.',
-      sourceUrl: 'https://kufos.ac.in/history/',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Faculty of Fisheries Science',
-        specialization: 'agriculture-environment',
-        sourceUrl: 'https://kufos.ac.in/faculty-of-fisheries-science/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Ocean Science and Technology',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://kufos.ac.in/faculty-of-ocean-science-and-technology/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Fisheries Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://kufos.ac.in/faculty-of-fisheries-engineering/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Fisheries Management',
-        specialization: 'business',
-        sourceUrl: 'https://kufos.ac.in/faculty-of-fisheries-management/',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Track annual allotment, entrance-score submission (including NTA scores where notified), Ph.D. entrance test schedules, and spot-admission rounds for B.F.Sc., B.Tech Food Technology, BBA, FYUGP, FYIPG, M.F.Sc., M.Sc., M.Tech, MBA, LL.M., and Ph.D. on kufos.ac.in.',
-        sourceUrl: 'https://kufos.ac.in/admission-2025-26/',
-        readOn: '2026-12-14',
-      },
-      {
-        audience: 'international',
-        text: 'KUFOS publishes dedicated B.F.Sc. admission notifications and application forms for NRI, PIO, OCI, and Foreign National applicants alongside its annual admission notices.',
-        sourceUrl: 'https://kufos.ac.in/admission-2025-26/',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'KUFOS — History', url: 'https://kufos.ac.in/history/', readOn: '2026-12-14' },
-      { label: 'KUFOS — Programs Offered', url: 'https://kufos.ac.in/programes-offered/', readOn: '2026-12-14' },
-      { label: 'KUFOS — Faculty of Fisheries Science', url: 'https://kufos.ac.in/faculty-of-fisheries-science/', readOn: '2026-12-14' },
-      { label: 'KUFOS — Faculty of Ocean Science and Technology', url: 'https://kufos.ac.in/faculty-of-ocean-science-and-technology/', readOn: '2026-12-14' },
-      { label: 'KUFOS — Faculty of Fisheries Engineering', url: 'https://kufos.ac.in/faculty-of-fisheries-engineering/', readOn: '2026-12-14' },
-      { label: 'KUFOS — Faculty of Fisheries Management', url: 'https://kufos.ac.in/faculty-of-fisheries-management/', readOn: '2026-12-14' },
-      { label: 'KUFOS — Admissions & Notifications', url: 'https://kufos.ac.in/admission-2025-26/', readOn: '2026-12-14' },
-      { label: 'KUFOS — Fee Structure', url: 'https://kufos.ac.in/fee-structure/', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'maharajas-college-ernakulam',
-    slug: 'maharajas-college-ernakulam',
-    nameEn: 'Maharaja’s College, Ernakulam',
-    type: 'liberal-arts',
-    category: 'liberal-arts-college',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Kerala',
-    city: 'Kochi',
-    established: 1875,
-    admissionExams: [
-      'Maharaja’s College autonomous merit-based UG and PG admission schedule following MGU and Government of Kerala norms',
-    ],
-    applicationPlatform: 'Maharaja’s College Autonomous independent admission schedule (maharajas.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://maharajas.ac.in/index.php/content/index/about-us',
-    descriptionEn:
-      'Maharaja’s College, Ernakulam is a liberal arts college in Kochi, Kerala, India, established in 1875.',
-    courses: [],
-    instructionNote: {
-      text: 'Spread over a 25-acre campus in central Kochi, Maharaja’s College began as an elementary English school in 1845, became a high school in 1868 and a college in 1875 (rechristened Maharaja’s College in 1925), and holds “Centre of Excellence” status from the Government of Kerala and UGC “College with Potential for Excellence” recognition.',
-      sourceUrl: 'https://maharajas.ac.in/index.php/content/index/about-us',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Arts and Humanities Programmes (Arabic, English, Hindi, Malayalam, Sanskrit, Economics, History, Music, Philosophy, Political Science)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://maharajas.ac.in/index.php/content/index/under-graduate-courses',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Science Postgraduate Programmes (Botany, Analytical/Applied/Pure/Pharmaceutical Chemistry, Geology, Mathematics, Physics, Statistics, Zoology)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://maharajas.ac.in/index.php/content/index/post-graduate-courses',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Commerce Programme (B.Com Finance and Taxation)',
-        specialization: 'business',
-        sourceUrl: 'https://maharajas.ac.in/index.php/content/index/under-graduate-courses',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Integrated Postgraduate Programme in Archaeology and Material Cultural Studies',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://maharajas.ac.in/index.php/content/index/integrated-programme',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'As an autonomous government college since 2014–15, Maharaja’s College conducts its own independent undergraduate and postgraduate admission schedule adhering to Mahatma Gandhi University (MGU) and Government of Kerala norms on constitutionally defined merit, including reserved sports and cultural quota seats.',
-        sourceUrl: 'https://maharajas.ac.in/index.php/content/index/autonomy',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'Maharaja’s College — About Us', url: 'https://maharajas.ac.in/index.php/content/index/about-us', readOn: '2026-12-14' },
-      { label: 'Maharaja’s College — Autonomy', url: 'https://maharajas.ac.in/index.php/content/index/autonomy', readOn: '2026-12-14' },
-      { label: 'Maharaja’s College — Undergraduate Courses', url: 'https://maharajas.ac.in/index.php/content/index/under-graduate-courses', readOn: '2026-12-14' },
-      { label: 'Maharaja’s College — Postgraduate Courses', url: 'https://maharajas.ac.in/index.php/content/index/post-graduate-courses', readOn: '2026-12-14' },
-      { label: 'Maharaja’s College — Integrated Programme', url: 'https://maharajas.ac.in/index.php/content/index/integrated-programme', readOn: '2026-12-14' },
-      { label: 'Maharaja’s College — Diploma & Certificate Courses', url: 'https://maharajas.ac.in/index.php/content/index/diploma-and-certificate-courses', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'spmvv-tirupati',
-    slug: 'spmvv-tirupati',
-    nameEn: 'Sri Padmavati Mahila Visvavidyalayam (SPMVV)',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Andhra Pradesh',
-    city: 'Tirupati',
-    established: 1983,
-    admissionExams: [
-      'AP EAPCET (SOET EAMCET College Code: SPMUSF)',
-      'AP ECET / AP PGECET (SOET College Codes: SPMUSF for ECET and SPMUSF1 for PGECET)',
-    ],
-    applicationPlatform: 'SPMVV Directorate of Admissions & Andhra Pradesh state CET counselling (spmvv.ac.in/admissions/)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.spmvv.ac.in/about/',
-    descriptionEn:
-      'Sri Padmavati Mahila Visvavidyalayam (SPMVV) is a public university in Tirupati, Andhra Pradesh, India, established in 1983.',
-    courses: [],
-    instructionNote: {
-      text: 'Founded in 1983 as a university for women in Padmavati Nagar, Tirupati, SPMVV holds NAAC “A+” Grade accreditation and ISO 21001:2018 certification.',
-      sourceUrl: 'https://www.spmvv.ac.in/about/',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'School of Sciences',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.spmvv.ac.in/school-of-sciences/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'School of Social Sciences, Humanities and Management',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://www.spmvv.ac.in/school-of-social-sciences/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'School of Engineering & Technology (SOET)',
-        specialization: 'engineering',
-        sourceUrl: 'https://www.spmvv.ac.in/school-of-engineering-technology/home/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'School of Nursing',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.spmvv.ac.in/school-of-nursing/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Institute of Pharmaceutical Technology',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://www.spmvv.ac.in/about/',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'For engineering (B.Tech, M.Tech, Ph.D.), SPMVV’s School of Engineering & Technology (SOET) lists EAMCET/ECET College Code SPMUSF and PGECET College Code SPMUSF1.',
-        sourceUrl: 'https://www.spmvv.ac.in/school-of-engineering-technology/home/',
-        readOn: '2026-12-14',
-      },
-      {
-        audience: 'domestic',
-        level: 'undergraduate',
-        text: 'SPMVV’s School of Nursing (approved by the AP Government, State Nursing Council, and Indian Nursing Council) offers a 3-year GNM diploma (age 17–35) and a 4-year B.Sc. Nursing degree (minimum age 17 on or before 31 December of the admission year).',
-        sourceUrl: 'https://www.spmvv.ac.in/school-of-nursing/',
-        readOn: '2026-12-14',
-      },
-      {
-        audience: 'international',
-        text: 'International student inquiries, research collaborations, and partner-university mobility (including the Blekinge Institute of Technology, Sweden B.Tech dual-degree MoU) are coordinated through the Office of the Dean, International Relations.',
-        sourceUrl: 'https://www.spmvv.ac.in/international/',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'SPMVV — About', url: 'https://www.spmvv.ac.in/about/', readOn: '2026-12-14' },
-      { label: 'SPMVV — School of Sciences', url: 'https://www.spmvv.ac.in/school-of-sciences/', readOn: '2026-12-14' },
-      { label: 'SPMVV — School of Social Sciences', url: 'https://www.spmvv.ac.in/school-of-social-sciences/', readOn: '2026-12-14' },
-      { label: 'SPMVV — School of Engineering & Technology (SOET)', url: 'https://www.spmvv.ac.in/school-of-engineering-technology/home/', readOn: '2026-12-14' },
-      { label: 'SPMVV — School of Nursing', url: 'https://www.spmvv.ac.in/school-of-nursing/', readOn: '2026-12-14' },
-      { label: 'SPMVV — Directorate of Admissions', url: 'https://www.spmvv.ac.in/admissions/', readOn: '2026-12-14' },
-      { label: 'SPMVV — International Relations', url: 'https://www.spmvv.ac.in/international/', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'sri-venkateswara-university-tirupati',
-    slug: 'sri-venkateswara-university-tirupati',
-    nameEn: 'Sri Venkateswara University (SVU)',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Andhra Pradesh',
-    city: 'Tirupati',
-    established: 1954,
-    admissionExams: [
-      'Sri Venkateswara University campus and CIR international admissions criteria published on svuniversity.edu.in',
-    ],
-    applicationPlatform: 'Sri Venkateswara University campus admissions & Centre for International Relations (svuniversity.edu.in)',
-    programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: true,
-    websiteUrl: 'https://svuniversity.edu.in/about/',
-    descriptionEn:
-      'Sri Venkateswara University (SVU) is a public university in Tirupati, Andhra Pradesh, India, established in 1954.',
-    courses: [],
-    instructionNote: {
-      text: 'Established in 1954 in Tirupati to serve the Rayalaseema region of Andhra Pradesh and accredited with an “A+” Grade by NAAC in 2023, Sri Venkateswara University is Andhra Pradesh’s second largest university, operating five constituent colleges accommodating 52 departments and 88 programs.',
-      sourceUrl: 'https://svuniversity.edu.in/about/',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'College of Arts',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://svuniversity.edu.in/about/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'College of Sciences',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://svuniversity.edu.in/about/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'College of Commerce, Management & Computer Science',
-        specialization: 'business',
-        sourceUrl: 'https://svuniversity.edu.in/about/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'College of Pharmacy',
-        specialization: 'medicine-health',
-        sourceUrl: 'https://svuniversity.edu.in/about/',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'College of Engineering',
-        specialization: 'engineering',
-        sourceUrl: 'https://svuniversity.edu.in/about/',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Professional campus programmes span B.Tech (CSE, ECE, EEE, Civil, Mechanical, Chemical, plus a Minor in Quantum Technologies), M.Tech, 3-year LL.B., 5-year Integrated B.A./BBA/B.Com LL.B., 2-year LL.M., 5-year Integrated MBA, M.Ed., and M.S. in Quantum Computing; verify current annual admission notifications on svuniversity.edu.in.',
-        sourceUrl: 'https://svuniversity.edu.in/professional-courses/',
-        readOn: '2026-12-14',
-      },
-      {
-        audience: 'international',
-        text: 'The Centre for International Relations (CIR, established 2016) acts as a single-window office for Foreign National, NRI, PIO, and OCI admissions into supernumerary seats across UG, PG, Ph.D., and Diploma programs in SVU Campus Colleges, subject to eligibility.',
-        sourceUrl: 'https://svuniversity.edu.in/dean-international-relations/',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'SVU — About Sri Venkateswara University', url: 'https://svuniversity.edu.in/about/', readOn: '2026-12-14' },
-      { label: 'SVU — Academic Programmes', url: 'https://svuniversity.edu.in/academic-programme/', readOn: '2026-12-14' },
-      { label: 'SVU — Professional Programmes', url: 'https://svuniversity.edu.in/professional-courses/', readOn: '2026-12-14' },
-      { label: 'SVU — Centre for International Relations', url: 'https://svuniversity.edu.in/dean-international-relations/', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'ravenshaw-university-cuttack',
-    slug: 'ravenshaw-university-cuttack',
-    nameEn: 'Ravenshaw University',
-    type: 'public-university',
-    category: 'public-university',
-    region: 'india',
-    country: 'india',
-    state: 'Odisha',
-    city: 'Cuttack',
-    established: 1868,
-    admissionExams: [
-      'Ravenshaw University UG, PG, and Ph.D. Online Admission Form Portal requirements published on ravenshawuniversity.ac.in',
-    ],
-    applicationPlatform: 'Ravenshaw University Online Admission Form Portal & Odisha state admissions (ravenshawuniversity.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://ravenshawuniversity.ac.in/control.php?value=1',
-    descriptionEn:
-      'Ravenshaw University is a public university in Cuttack, Odisha, India, established in 1868.',
-    courses: [],
-    instructionNote: {
-      text: 'Odisha’s oldest institution of higher education, Ravenshaw was founded in 1868 with intermediate (F.A.) classes in Cuttack, elevated to a first-grade college in 1876, and separated from Ravenshaw Collegiate School in 1904 before moving to its current Cuttack campus site selected in 1913.',
-      sourceUrl: 'https://ravenshawuniversity.ac.in/control.php?value=1',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Science, Mathematics, ITM and Data Science Management (B.Sc., M.Sc., B.Sc. B.Ed.)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://ravenshawuniversity.ac.in/control.php?value=19.1',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Arts, Humanities and Journalism & Mass Communication (B.A., M.A., B.A. B.Ed.)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://ravenshawuniversity.ac.in/control.php?value=19.1',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Commerce and Business Administration (B.Com., M.Com., BBA, MBA)',
-        specialization: 'business',
-        sourceUrl: 'https://ravenshawuniversity.ac.in/control.php?value=19.1',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        level: 'postgraduate',
-        text: 'Ph.D. candidates apply through the Ravenshaw University Online Admission Form Portal (publishing department-wise vacancies, Ph.D. prospectus, interview schedules, and provisional counselling/certificate-verification lists); check annual UG and PG admission notices on ravenshawuniversity.ac.in.',
-        sourceUrl: 'https://ravenshawuniversity.ac.in/phd26/index.php',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'Ravenshaw University — History', url: 'https://ravenshawuniversity.ac.in/control.php?value=1', readOn: '2026-12-14' },
-      { label: 'Ravenshaw University — Vision & Mission', url: 'https://ravenshawuniversity.ac.in/control.php?value=2', readOn: '2026-12-14' },
-      { label: 'Ravenshaw University — Courses Offered', url: 'https://ravenshawuniversity.ac.in/control.php?value=19.1', readOn: '2026-12-14' },
-      { label: 'Ravenshaw University — Departments & Seat Matrix', url: 'https://ravenshawuniversity.ac.in/control.php?value=20', readOn: '2026-12-14' },
-      { label: 'Ravenshaw University — Online Ph.D. Admission Portal', url: 'https://ravenshawuniversity.ac.in/phd26/index.php', readOn: '2026-12-14' },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'madhusudan-law-university-cuttack',
-    slug: 'madhusudan-law-university-cuttack',
-    nameEn: 'Madhusudan Law University (MLU)',
-    type: 'law-school',
-    category: 'specialist-school',
-    control: 'public',
-    region: 'india',
-    country: 'india',
-    state: 'Odisha',
-    city: 'Cuttack',
-    established: 2021,
-    admissionExams: [
-      'MLU Entrance Examination (university entrance notices for 3-year LL.B. and 5-year Integrated B.A. LL.B. Hons.)',
-    ],
-    applicationPlatform: 'Madhusudan Law University admission notifications & application forms (mlu.ac.in/admission-notice)',
-    programLevels: ['bachelors', 'masters', 'phd', 'professional'],
-    englishTaught: true,
-    websiteUrl: 'https://mlu.ac.in/about',
-    descriptionEn:
-      'Madhusudan Law University (MLU) is a specialist school in Cuttack, Odisha, India, established in 2021.',
-    courses: [],
-    instructionNote: {
-      text: 'Established on April 28, 2021 in Station Bazar, Cuttack, Madhusudan Law University affiliates all government and private law colleges in Odisha (other than constituent law colleges of universities) and offers Bar Council of India- and UGC-approved Five Years Integrated B.A. LL.B. (Hons.), LL.B., LL.M., and Ph.D. courses.',
-      sourceUrl: 'https://mlu.ac.in/about',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Five Years Integrated B.A. LL.B. (Hons.) Course',
-        specialization: 'law',
-        sourceUrl: 'https://mlu.ac.in/about',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'LL.B. Course',
-        specialization: 'law',
-        sourceUrl: 'https://mlu.ac.in/about',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'LL.M. Course',
-        specialization: 'law',
-        sourceUrl: 'https://mlu.ac.in/about',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Ph.D. Course in Law',
-        specialization: 'law',
-        sourceUrl: 'https://mlu.ac.in/about',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Track annual Entrance Exam Notices and Information/Application Forms for the 3-year LL.B. and 5-year Integrated B.A. LL.B. (Hons.) courses directly on mlu.ac.in/admission-notice.',
-        sourceUrl: 'https://mlu.ac.in/admission-notice',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      { label: 'MLU — About Madhusudan Law University', url: 'https://mlu.ac.in/about', readOn: '2026-12-14' },
-      { label: 'MLU — Bar Council of India Recognition', url: 'https://mlu.ac.in/bar-council-of-indi', readOn: '2026-12-14' },
-      { label: 'MLU — UGC Recognition', url: 'https://mlu.ac.in/ugc-', readOn: '2026-12-14' },
-      { label: 'MLU — University Act', url: 'https://mlu.ac.in/university-act', readOn: '2026-12-14' },
-      { label: 'MLU — Admission Notice', url: 'https://mlu.ac.in/admission-notice', readOn: '2026-12-14' },
     ],
     lastVerified: '2026-12-14',
   },

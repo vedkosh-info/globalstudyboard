@@ -245,7 +245,7 @@ export function placeKind(nodes: Pick<PlaceNode, 'level' | 'region' | 'country'>
 
 /** "Colleges" for India, "Universities" elsewhere — the region nav's own word. */
 export function placeNoun(region: RegionSlug): string {
-  return categoryLabel('universities', region);
+  return categoryLabel('universities');
 }
 
 /** Search title within the 70-character limit; drops the tail rather than the place. */

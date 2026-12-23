@@ -57,7 +57,7 @@ export const TOOLS: ToolDef[] = [
     indexLabel: 'applications',
     tagline: 'Shortlist universities, then track every deadline, document and test date in one place.',
     description:
-      'Build your own shortlist from our university profiles across nine destinations — or add any university — and keep each application moving: status, your deadlines, a document checklist, test dates and private notes, synced to your account on every device.',
+      'Build your own shortlist from our university profiles across eight destinations — or add any university — and keep each application moving: status, your deadlines, a document checklist, test dates and private notes, synced to your account on every device.',
     features: [
       'Shortlist universities from our profiles, or add your own',
       'Track status from researching to accepted',
@@ -104,7 +104,7 @@ export const TOOLS: ToolDef[] = [
     name: 'Test Score Tracker',
     indexLabel: 'test scores',
     // ≤ 121 characters: the tool page's meta description is this line plus
-    // " Free, for all nine study destinations." within 160 (scripts/check-tools.ts).
+    // " Free, for all eight study destinations." within 160 (scripts/check-tools.ts).
     // "Any validity rule", not "how long each stays valid": for most tests the
     // body publishes no period we can count, and the tool says so.
     tagline: 'Record each score as received, see any validity rule its test body publishes, and which listed tests have no score yet.',
@@ -177,7 +177,7 @@ export const TOOLS_INDEX_DESCRIPTION_MAX = 160;
 export const toolsIndexDescription = (): string =>
   `Free tools for ${TOOLS.slice(0, -1)
     .map((t) => t.indexLabel)
-    .join(', ')} and ${TOOLS[TOOLS.length - 1].indexLabel} across nine study destinations.`;
+    .join(', ')} and ${TOOLS[TOOLS.length - 1].indexLabel} across eight study destinations.`;
 
 /**
  * A link that opens the Test Score Tracker on one test. The prefill rides a

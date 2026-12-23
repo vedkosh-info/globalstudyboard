@@ -329,7 +329,7 @@ export const WAVE36C_STANDALONE_EXAMS: EntranceExam[] = [
     shortName: 'UPSC Geo-Scientist',
     fullName:
       'UPSC Combined Geo-Scientist Examination (Preliminary, Main & Personality Test)',
-    region: 'india',
+    region: null,
     domain: 'science',
     conductingBody: 'Union Public Service Commission (UPSC)',
     frequency:

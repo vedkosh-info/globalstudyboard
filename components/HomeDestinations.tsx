@@ -62,7 +62,7 @@ export default function HomeDestinations() {
                       {REGION_CATEGORIES.map((cat) => (
                         <li key={cat}>
                           <IntentLink href={regionCategoryPath(r.slug, cat)} className="inline-flex min-h-10 items-center rounded-full border border-stone-200 bg-white px-3 text-sm font-medium text-stone-700 no-underline transition-colors hover:border-forest-400 hover:text-forest-800">
-                            {categoryLabel(cat, r.slug)}
+                            {categoryLabel(cat)}
                           </IntentLink>
                         </li>
                       ))}

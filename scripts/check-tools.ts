@@ -50,6 +50,7 @@ import * as ts from 'typescript';
 import { DESTINATION_BUDGETS, OTHER_CATEGORY, CATEGORY_KEY_RE, CURRENCIES, isKnownCurrency } from '../lib/cost-planner';
 import { GUIDES } from '../lib/guides';
 import { REGION_SLUGS, getRegionBySlug } from '../lib/regions';
+import moved from '../lib/bharatgrad-moved.json';
 import { TOOLS, TOOLS_INDEX_DESCRIPTION_MAX, toolsIndexDescription } from '../lib/tools';
 import { DEFAULT_CRITERIA, COMPARE_LIMITS } from '../lib/compare';
 import { NON_AFFILIATION_NOTICE, SITE_DISCLAIMER } from '../lib/site-meta';
@@ -359,9 +360,13 @@ function namedListValues(file: string, c: SqlCheck, col: string, name: string): 
   return items.map((x) => x.trim().slice(1, -1));
 }
 
+const RETIRED_VALUES = new Set<string>(['india', ...moved.exams]);
+
 function compareList(file: string, name: string, listed: readonly string[], expected: readonly string[]): void {
   for (const v of expected) if (!listed.includes(v)) problems.push(`${file}: ${name} is missing '${v}'`);
-  for (const v of listed) if (!expected.includes(v)) problems.push(`${file}: ${name} lists unknown '${v}'`);
+  // The database keeps accepting values that moved to bharatgrad.com, so a
+  // student's older rows stay valid; anything else unknown is still refused.
+  for (const v of listed) if (!expected.includes(v) && !RETIRED_VALUES.has(v)) problems.push(`${file}: ${name} lists unknown '${v}'`);
 }
 
 /**
@@ -893,7 +898,7 @@ function finalState(name: string, table: string): void {
       if (m.examSlug && !examSlugSet.has(m.examSlug)) problems.push(`${where}: unknown examSlug "${m.examSlug}"`);
       if (m.guideSlug && !guideSlugs.has(m.guideSlug)) problems.push(`${where}: unknown guideSlug "${m.guideSlug}"`);
     }
-    if (r !== 'india') {
+    {
       const dom = DOMESTIC_REGION_GUIDANCE[r];
       for (const gs of dom.guideSlugs) {
         if (!guideSlugs.has(gs)) problems.push(`domestic-routes.${r}: unknown guideSlug "${gs}"`);

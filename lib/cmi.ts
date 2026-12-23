@@ -18,8 +18,8 @@ import {
   SYSTEM_LABELS,
   deriveSpecializations,
 } from './college-taxonomy';
-import { ENTRANCE_EXAMS } from './admission-guides';
-import { GUIDES } from './guides';
+import { ENTRANCE_EXAMS, LISTED_EXAMS } from './admission-guides';
+import { GUIDES, LISTED_GUIDES } from './guides';
 import { REGIONS, type RegionSlug } from './regions';
 import { TOPICS, TOPIC_SLUGS, getTopicBySlug } from './topics';
 import { guidesForTopic } from './topic-guides';
@@ -91,7 +91,7 @@ export function buildContentIndex(): ContentUnit[] {
       .toLowerCase(),
   }));
 
-  const exams: ContentUnit[] = ENTRANCE_EXAMS.map((e) => ({
+  const exams: ContentUnit[] = LISTED_EXAMS.map((e) => ({
     type: 'exam',
     slug: e.slug,
     title: e.shortName,
@@ -126,7 +126,7 @@ export function buildContentIndex(): ContentUnit[] {
       .join(' ').toLowerCase(),
   }));
 
-  const guides: ContentUnit[] = GUIDES.map((g) => ({
+  const guides: ContentUnit[] = LISTED_GUIDES.map((g) => ({
     type: 'guide',
     slug: g.slug,
     title: g.titleEn,
@@ -139,7 +139,7 @@ export function buildContentIndex(): ContentUnit[] {
     keywords: [
       g.titleEn,
       g.descriptionEn,
-      regionName(g.region),
+      g.region ? regionName(g.region) : '',
       ...g.keywords,
       ...g.faqs.map((f) => f.questionEn),
       ...(g.keyFacts ?? []).flatMap((k) => [k.label, k.value]),
@@ -279,6 +279,9 @@ export function validateContent(): CmiReport {
     if (c.instructionNote && BANNED_COLLEGE_PROSE_RE.test(c.instructionNote.text)) {
       errors.push(`College "${c.slug}" instructionNote.text contains a banned editorial token.`);
     }
+    if (c.overview && BANNED_COLLEGE_PROSE_RE.test(c.overview.text)) {
+      errors.push(`College "${c.slug}" overview.text contains a banned editorial token.`);
+    }
     for (const line of c.applyLines ?? []) {
       if (BANNED_COLLEGE_PROSE_RE.test(line.text)) {
         errors.push(`College "${c.slug}" applyLines[].text contains a banned editorial token.`);
@@ -336,7 +339,7 @@ export function validateContent(): CmiReport {
       else if (!e.lastVerified) errors.push(`Exam "${e.slug}" has contentUpdated but no lastVerified — verify it and stamp lastVerified instead.`);
       else if (e.contentUpdated <= e.lastVerified) errors.push(`Exam "${e.slug}": contentUpdated (${e.contentUpdated}) is not after lastVerified (${e.lastVerified}) — drop it.`);
     }
-    if (e.region !== 'global' && !REGION_SLUGS.has(e.region)) {
+    if (e.region !== null && e.region !== 'global' && !REGION_SLUGS.has(e.region)) {
       errors.push(`Exam "${e.shortName}" has unknown region "${e.region}".`);
     }
     for (const rs of e.regions ?? []) {
@@ -406,7 +409,7 @@ export function validateContent(): CmiReport {
         errors.push(`Guide "${g.titleEn}" has duplicate section id "${id}" — section ids must be unique within a guide.`);
       }
     }
-    if (!REGION_SLUGS.has(g.region)) {
+    if (g.region !== null && !REGION_SLUGS.has(g.region)) {
       errors.push(`Guide "${g.titleEn}" has unknown region "${g.region}".`);
     }
     for (const rs of g.regions ?? []) {
@@ -515,7 +518,8 @@ export function validateContent(): CmiReport {
     }
   }
   for (const t of TOPICS) {
-    if (!topicsInSomeTrack.has(t.slug)) {
+    // A hub with no region belongs to no destination, so it has no track.
+    if (t.region && !topicsInSomeTrack.has(t.slug)) {
       errors.push(
         `Topic hub "${t.slug}" is not in any track — add it to a track in lib/tracks.ts so it is reachable from the region navigation.`,
       );
@@ -540,7 +544,7 @@ export function validateContent(): CmiReport {
         }
       }
     }
-    if (r.slug !== 'india') {
+    {
       const dom = DOMESTIC_REGION_GUIDANCE[r.slug];
       if (!dom) {
         errors.push(`DOMESTIC_REGION_GUIDANCE is missing entry for "${r.slug}".`);
@@ -638,7 +642,7 @@ export function breadcrumbsFor(barePath: string): Crumb[] {
         home,
         regionCrumb(college.region),
         {
-          label: categoryLabel('universities', college.region),
+          label: categoryLabel('universities'),
           href: regionCategoryPath(college.region, 'universities'),
         },
         // Published place pages that contain it: Karnataka › Bengaluru.
@@ -653,10 +657,10 @@ export function breadcrumbsFor(barePath: string): Crumb[] {
     const exam = ENTRANCE_EXAMS.find((e) => e.slug === child);
     if (exam) {
       const trail: Crumb[] = [home];
-      if (exam.region !== 'global') {
+      if (exam.region && exam.region !== 'global') {
         trail.push(regionCrumb(exam.region));
         trail.push({
-          label: categoryLabel('exams', exam.region),
+          label: categoryLabel('exams'),
           href: regionCategoryPath(exam.region, 'exams'),
         });
       } else {
@@ -671,6 +675,7 @@ export function breadcrumbsFor(barePath: string): Crumb[] {
   if (group === 'guides' && child) {
     const guide = GUIDES.find((g) => g.slug === child);
     if (guide) {
+      if (!guide.region) return [home, { label: 'Guides', href: '/guides' }, { label: guide.titleEn }];
       return [
         home,
         regionCrumb(guide.region),
@@ -730,7 +735,7 @@ export function breadcrumbsFor(barePath: string): Crumb[] {
           return [
             home,
             { label: region.displayName, href: `/regions/${region.slug}` },
-            { label: categoryLabel('universities', region.slug), href: regionCategoryPath(region.slug, 'universities') },
+            { label: categoryLabel('universities'), href: regionCategoryPath(region.slug, 'universities') },
             ...trail.slice(0, -1).map((p) => ({ label: p.name, href: placeHref(p) })),
             { label: place.name },
           ];
@@ -752,7 +757,7 @@ export function breadcrumbsFor(barePath: string): Crumb[] {
             home,
             { label: region.displayName, href: `/regions/${region.slug}` },
             {
-              label: categoryLabel('universities', region.slug),
+              label: categoryLabel('universities'),
               href: regionCategoryPath(region.slug, 'universities'),
             },
             { label: fieldLabel },
@@ -763,7 +768,7 @@ export function breadcrumbsFor(barePath: string): Crumb[] {
         return [
           home,
           { label: region.displayName, href: `/regions/${region.slug}` },
-          { label: categoryLabel(sub, region.slug) },
+          { label: categoryLabel(sub) },
         ];
       }
       return [

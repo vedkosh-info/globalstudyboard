@@ -75,7 +75,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into UPenn', 'Penn four schools admissions', 'UPenn SAT ACT policy', 'UPenn international students'],
-    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-cornell',
@@ -150,7 +150,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Cornell', 'Cornell contract colleges', 'Cornell SAT ACT policy', 'Cornell Early Decision'],
-    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-brown',
@@ -223,7 +223,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Brown', 'Brown Open Curriculum admissions', 'Brown SAT ACT superscore', 'Brown international admissions'],
-    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-dartmouth',
@@ -300,7 +300,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Dartmouth', 'Dartmouth testing policy IB A-Levels', 'Dartmouth peer recommendation', 'Dartmouth Guarini admissions'],
-    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-caltech',
@@ -376,7 +376,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Caltech', 'Caltech SAT ACT requirement', 'Caltech teacher recommendations', 'Caltech international financial aid'],
-    tags: ['us-admissions', 'us-private-and-tech-university-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-private-and-tech-university-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-uchicago',
@@ -450,7 +450,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into UChicago', 'UChicago ED1 ED2 EA RD', 'UChicago test optional', 'UChicago international aid'],
-    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-duke',
@@ -525,7 +525,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Duke', 'Duke Trinity vs Pratt', 'Duke Early Decision', 'Duke international financial aid'],
-    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-northwestern',
@@ -599,7 +599,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Northwestern', 'Northwestern 6 undergraduate schools', 'Northwestern ED transfer', 'Northwestern TGS admissions'],
-    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-carnegie-mellon',
@@ -672,7 +672,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Carnegie Mellon', 'CMU School of Computer Science SAT', 'CMU test flexible', 'CMU international students aid'],
-    tags: ['us-admissions', 'us-private-and-tech-university-admissions', 'stem-majors-deep-dive-usa', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-private-and-tech-university-admissions', 'stem-majors-deep-dive-usa',],
   },
   {
     slug: 'how-to-get-into-rice-university',
@@ -741,7 +741,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Rice University', 'Rice ED1 ED2 Regular Decision', 'Rice international student financial statement', 'Rice Architecture portfolio'],
-    tags: ['us-admissions', 'us-private-and-tech-university-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-private-and-tech-university-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-vanderbilt',
@@ -814,7 +814,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Vanderbilt', 'Vanderbilt SAT ACT fall 2029', 'Opportunity Vanderbilt aid', 'Vanderbilt international transfer aid'],
-    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-washu',
@@ -889,7 +889,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     lastVerified: '2026-11-29',
     contentUpdated: '2026-12-01',
     keywords: ['how to get into WashU', 'WashU Early Action vs Early Decision', 'Washington University in St Louis admissions', 'WashU international aid'],
-    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-georgetown',
@@ -960,7 +960,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Georgetown', 'Georgetown Early Action policy', 'Georgetown Common App', 'Walsh School of Foreign Service admissions'],
-    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-emory',
@@ -1034,7 +1034,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Emory', 'Emory College vs Oxford College', 'Emory Scholars deadline', 'Laney Graduate School admissions'],
-    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-tufts',
@@ -1108,7 +1108,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     lastVerified: '2026-11-29',
     contentUpdated: '2026-12-01',
     keywords: ['how to get into Tufts', 'Tufts Tuition Pact 150000', 'Tufts ED1 ED2', 'SMFA at Tufts admissions'],
-    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'university-specific-admissions'],
+    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive',],
   },
   {
     slug: 'how-to-get-into-georgia-tech',
@@ -1190,7 +1190,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Georgia Tech', 'Georgia Tech EA1 vs EA2', 'Georgia Tech SAT requirement', 'Georgia Tech Duolingo policy'],
-    tags: ['us-admissions', 'us-public-university-admissions', 'stem-majors-deep-dive-usa', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-public-university-admissions', 'stem-majors-deep-dive-usa',],
   },
   {
     slug: 'how-to-get-into-uc-san-diego',
@@ -1265,7 +1265,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into UC San Diego', 'UCSD college ranking', 'UCSD selective majors', 'UCSD international admission'],
-    tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa',],
   },
   {
     slug: 'how-to-get-into-uc-davis',
@@ -1337,7 +1337,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     lastVerified: '2026-11-29',
     contentUpdated: '2026-12-01',
     keywords: ['how to get into UC Davis', 'UC Davis TAG transfer', 'UC Davis Veterinary Medicine admissions', 'UC Davis international students'],
-    tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa',],
   },
   {
     slug: 'how-to-get-into-uc-irvine',
@@ -1409,7 +1409,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into UC Irvine', 'UCI Bren School Computer Science', 'UCI TAG transfer', 'UCI Graduate Division admissions'],
-    tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa',],
   },
   {
     slug: 'how-to-get-into-uc-santa-barbara',
@@ -1479,7 +1479,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into UCSB', 'UCSB College of Creative Studies', 'UCSB engineering admission', 'UCSB TOEFL IELTS Duolingo'],
-    tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa',],
   },
   {
     slug: 'how-to-get-into-cal-poly-slo',
@@ -1554,7 +1554,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     lastVerified: '2026-11-29',
     contentUpdated: '2026-12-01',
     keywords: ['how to get into Cal Poly SLO', 'Cal Poly SLO selection criteria', 'Cal State Apply Nov 30', 'Cal Poly English proficiency'],
-    tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa',],
   },
   {
     slug: 'how-to-get-into-virginia-tech',
@@ -1637,7 +1637,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Virginia Tech', 'Virginia Tech test optional 2028', 'Virginia Tech Engineering admissions', 'Virginia Tech DVM VMCAS'],
-    tags: ['us-admissions', 'us-public-university-admissions', 'engineering-disciplines-usa', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-public-university-admissions', 'engineering-disciplines-usa',],
   },
   {
     slug: 'how-to-get-into-nc-state',
@@ -1714,7 +1714,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into NC State', 'NC State 2.8 GPA SAT rule', 'NC State College of Design Nov 1', 'NC State international admissions'],
-    tags: ['us-admissions', 'us-public-university-admissions', 'engineering-disciplines-usa', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-public-university-admissions', 'engineering-disciplines-usa',],
   },
   {
     slug: 'how-to-get-into-cu-boulder',
@@ -1789,7 +1789,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     lastVerified: '2026-11-29',
     contentUpdated: '2026-12-01',
     keywords: ['how to get into CU Boulder', 'CU Boulder Early Action Nov 15', 'CU Boulder Aerospace Engineering', 'CU Promise financial aid'],
-    tags: ['us-admissions', 'us-public-university-admissions', 'engineering-disciplines-usa', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-public-university-admissions', 'engineering-disciplines-usa',],
   },
   {
     slug: 'how-to-get-into-michigan-state',
@@ -1858,7 +1858,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Michigan State', 'MSU priority deadline Feb 1', 'MSU Broad Business admissions', 'MSU DO MD DVM'],
-    tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-public-university-admissions', 'public-universities-and-systems-usa',],
   },
   {
     slug: 'how-to-get-into-university-of-rochester',
@@ -1934,7 +1934,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     lastVerified: '2026-11-29',
     contentUpdated: '2026-12-01',
     keywords: ['how to get into University of Rochester', 'Rochester cluster curriculum', 'Eastman School of Music application', 'REMS Rochester'],
-    tags: ['us-admissions', 'us-private-and-tech-university-admissions', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-private-and-tech-university-admissions',],
   },
   {
     slug: 'how-to-get-into-university-of-miami',
@@ -2008,7 +2008,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into University of Miami', 'UM Premier Scholarships Nov 1', 'University of Miami ED1 EA ED2 RD', 'Rosenstiel Frost admissions'],
-    tags: ['us-admissions', 'us-private-and-tech-university-admissions', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-private-and-tech-university-admissions',],
   },
   {
     slug: 'how-to-get-into-rpi',
@@ -2082,7 +2082,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into RPI', 'RPI BS MD deadline Nov 1', 'Rensselaer Polytechnic Institute admissions', 'RPI international merit scholarship'],
-    tags: ['us-admissions', 'us-private-and-tech-university-admissions', 'engineering-disciplines-usa', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-private-and-tech-university-admissions', 'engineering-disciplines-usa',],
   },
   {
     slug: 'how-to-get-into-pomona-college',
@@ -2155,7 +2155,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Pomona College', 'Claremont Colleges admissions', 'Pomona international financial aid', 'Pomona QuestBridge'],
-    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'choosing-and-comparing-us-colleges', 'university-specific-admissions'],
+    tags: ['us-admissions', 'ivy-and-elite-admissions-deep-dive', 'choosing-and-comparing-us-colleges',],
   },
   {
     slug: 'how-to-get-into-colorado-school-of-mines',
@@ -2225,7 +2225,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     lastVerified: '2026-11-29',
     keywords: ['how to get into Colorado School of Mines', 'Mines Golden Application', 'Colorado School of Mines STEM admissions', 'Mines graduate engineering'],
-    tags: ['us-admissions', 'us-public-university-admissions', 'engineering-disciplines-usa', 'university-specific-admissions'],
+    tags: ['us-admissions', 'us-public-university-admissions', 'engineering-disciplines-usa',],
   },
 ];
 

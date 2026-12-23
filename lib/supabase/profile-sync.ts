@@ -8,7 +8,7 @@
  */
 
 import { getSupabaseBrowserClient } from '@/lib/supabase/client';
-import { fetchOwnProfile, updateOwnProfile, type ProfilePatch, type ProfileRow } from '@/lib/supabase/profile';
+import { fetchOwnProfile, usablePreferences, updateOwnProfile, type ProfilePatch, type ProfileRow } from '@/lib/supabase/profile';
 
 /** The account's remembered preferences (null when there is no profile row yet). */
 export async function fetchRemotePreferences(): Promise<Pick<ProfileRow, 'preferred_region' | 'preferred_audience'> | null> {
@@ -20,7 +20,9 @@ export async function fetchRemotePreferences(): Promise<Pick<ProfileRow, 'prefer
     } = await supabase.auth.getUser();
     if (!user) return null;
     const row = await fetchOwnProfile(supabase, user.id);
-    return row ? { preferred_region: row.preferred_region, preferred_audience: row.preferred_audience } : null;
+    if (!row) return null;
+    const { region, audience } = usablePreferences(row);
+    return { preferred_region: region, preferred_audience: audience };
   } catch {
     return null;
   }

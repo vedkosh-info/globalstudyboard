@@ -518,67 +518,6 @@ export const WAVE17A_SCHOLARSHIP_GUIDES: Guide[] = [
     lastVerified: '2026-12-13',
     keywords: ['SPbU scholarships Order 8670', 'Saint Petersburg State University sveden grants', 'SPbU dormitories 13710 places'],
   },
-
-  // ── 9. India — BIT Sindri Alumni Association (BITSAA) Scholarships ────────
-  {
-    slug: 'bit-sindri-alumni-association-bitsaa-scholarships-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'BIT Sindri Alumni Association (BITSAA) Scholarships Guide',
-    descriptionEn:
-      'Official guide to BIT Sindri’s Alumni Association (BITSAA) merit and financial-need scholarships in Dhanbad, Jharkhand: 31 annual awards totalling INR 2,43,000 across all 10 B.Tech branches plus Prayas 75.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & campus', value: 'BIT Sindri Alumni Association (BITSAA) at BIT Sindri, Dhanbad, Jharkhand, India (plus Prayas 75 initiative)' },
-      { label: 'Annual award pool', value: '31 published annual scholarships totalling INR 2,43,000 across semester branch toppers, female toppers, and financially needy students' },
-      { label: 'All-10-branch Toppers Awards', value: 'INR 4,000 (1st topper) and INR 3,000 (2nd topper) across Semesters 2 & 3 combined (INR 70,000 total) and Semesters 4 & 5 combined (INR 70,000 total)' },
-      { label: 'Need & branch-specific awards', value: 'BITSAA Bermo Chapter (2 × INR 10,000/yr for 1st-year economically weak students), INR 10,000/yr need/merit endowments, and INR 1,000/month (INR 12,000/yr) Electronics need award' },
-    ],
-    sections: [
-      {
-        headingEn: 'BITSAA All-10-Branch Toppers Awards and female-student merit slots',
-        bodyEn:
-          'At **BIT Sindri (Dhanbad)**, the **BIT Sindri Alumni Association (BITSAA)** funds **31 published annual scholarships totalling INR 2,43,000** alongside the alumni **Prayas 75** student-support initiative, recognising semester academic rankers across all ten undergraduate engineering branches (Mechanical, Production & Industrial, Electrical, Metallurgical, Chemical, Civil, Electronics & Communication, Mining, Computer Science & Engineering, and Information Technology):\n\n- **Semesters 2 & 3 Combined (All 10 Branches — INR 70,000 total):** **INR 4,000** for the 1st branch topper and **INR 3,000** for the 2nd branch topper in each of the 10 departments.\n- **Semesters 4 & 5 Combined (All 10 Branches — INR 70,000 total):** **INR 4,000** for the 1st branch topper and **INR 3,000** for the 2nd branch topper across all 10 branches.\n- **Semesters 6 & 7 Combined (Across Branches — INR 7,000 total):** One overall 1st topper (**INR 4,000**) and 2nd topper (**INR 3,000**) across branches.\n- **Female Student Topper Awards (Across Branches — INR 14,000 total):** Dedicated cross-branch 1st (**INR 4,000**) and 2nd (**INR 3,000**) topper slots for female students in **Semesters 2 & 3** combined (INR 7,000) and **Semesters 4 & 5** combined (INR 7,000).',
-        sourceUrls: [
-          'https://www.bitsindri.ac.in/scholarship/',
-          'https://www.bitsindri.ac.in/admission-procedure/',
-        ],
-      },
-      {
-        headingEn: 'Bermo Chapter, economically weak first-year grants, and departmental need awards',
-        bodyEn:
-          'Beyond branch-rank prizes, BIT Sindri’s official scholarship schedule lists targeted annual awards supporting economically weak undergraduates and final-year academic leaders:\n\n- **BITSAA Bermo Chapter Scholarships (INR 20,000 total):** **Two awards of INR 10,000/year** for economically weak first-year B.Tech students.\n- **Dedicated INR 10,000/year endowment awards (five awards — INR 50,000 total):** Covering one overall Production Engineering batch topper, one final-year general topper, one economically weak first-year male student, one female student from any branch/year (preference to financial need), and one financially needy student from any branch/year.\n- **Electronics Branch Monthly Need Award (INR 12,000/year):** **INR 1,000 per month** awarded by the Electronics department to one financially needy undergraduate.\n\nProspective B.Tech entrants (admitted via JCECEB counselling) and M.Tech GATE stipend holders should verify active academic-year BITSAA disbursement notices and Prayas 75 updates directly on bitsindri.ac.in. This guide is general educational information, not financial advice — verify active scholarship circulars on bitsindri.ac.in.',
-        sourceUrls: [
-          'https://www.bitsindri.ac.in/scholarship/',
-          'https://www.bitsindri.ac.in/admission-procedure/',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'How many annual scholarships does the BIT Sindri Alumni Association publish on bitsindri.ac.in?',
-        answerEn:
-          'BIT Sindri’s official scholarship page lists 31 BITSAA awards totalling INR 2,43,000 per year, covering branch toppers across all 10 engineering branches, female cross-branch toppers, economically weak first-year grants, and departmental need awards.',
-        sourceUrls: ['https://www.bitsindri.ac.in/scholarship/'],
-      },
-      {
-        questionEn: 'Are first-year economically weak B.Tech students eligible for BITSAA scholarships at BIT Sindri?',
-        answerEn:
-          'Yes. The published schedule includes two BITSAA Bermo Chapter Scholarships of INR 10,000/year each for economically weak first-year students alongside additional INR 10,000/year need-based endowment awards open to first-year and upper-year students.',
-        sourceUrls: ['https://www.bitsindri.ac.in/scholarship/'],
-      },
-    ],
-    relatedExamSlugs: ['gate'],
-    relatedCollegeSlugs: ['bit-sindri', 'binod-bihari-mahto-koyalanchal-university'],
-    relatedGuideSlugs: ['bit-sindri-dhanbad-admission-guide', 'bbmku-dhanbad-admission-guide'],
-    sources: [
-      { label: 'BIT Sindri — Official Scholarships Schedule (BITSAA 31 Awards & Prayas 75)', url: 'https://www.bitsindri.ac.in/scholarship/' },
-      { label: 'BIT Sindri — B.Tech, M.Tech & Ph.D. Admission Procedure (10 Engineering Branches)', url: 'https://www.bitsindri.ac.in/admission-procedure/' },
-    ],
-    lastVerified: '2026-12-13',
-    keywords: ['BIT Sindri BITSAA scholarship', 'BIT Sindri toppers award Dhanbad', 'BIT Sindri Prayas 75 financial aid'],
-  },
 ];
 
 /**
@@ -595,7 +534,6 @@ const WAVE17A_REVERSE_SCHOLARSHIP_LINKS: Readonly<Record<string, string>> = {
   'how-to-get-admission-in-qatar-university': 'qatar-university-excellence-and-international-scholarships-guide',
   'hokkaido-kyushu-and-tsukuba-admission-guide': 'hokkaido-university-isp-mjsp-and-mext-scholarships-guide',
   'how-to-get-admission-in-saint-petersburg-state-university': 'spbu-state-academic-social-and-named-scholarships-guide',
-  'bit-sindri-dhanbad-admission-guide': 'bit-sindri-alumni-association-bitsaa-scholarships-guide',
 };
 
 export function applyWave17AReverseScholarshipLinks(guide: Guide): Guide {

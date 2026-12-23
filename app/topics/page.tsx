@@ -13,7 +13,7 @@ import { SITE_REVIEWED } from '@/lib/site-meta';
 export const metadata: Metadata = pageMetadata({
   title: 'Topics — Exams, Admissions, Courses & Careers by Destination',
   description:
-    'Browse every GlobalStudyBoard hub by study destination — entrance exams, university admissions, scholarships, visas, courses and careers for the USA, UK, Canada, Europe, Australia, Asia, the Gulf, Russia and India.',
+    'Browse every GlobalStudyBoard hub by study destination — entrance exams, university admissions, scholarships, visas, courses and careers for the USA, UK, Canada, Europe, Australia, Asia, the Gulf and Russia.',
   path: '/topics',
   keywords: [
     'study topics',
@@ -61,7 +61,7 @@ export default function TopicsIndexPage() {
   const itemListJson = JSON.stringify(
     itemListLd({
       name: 'Study topics',
-      items: TOPICS.map((t) => ({
+      items: TOPICS.filter((t) => t.region).map((t) => ({
         name: t.title,
         url: `https://www.globalstudyboard.com/topics/${t.slug}`,
       })),
@@ -81,7 +81,7 @@ export default function TopicsIndexPage() {
         </h1>
         <p className="text-stone-700 text-lg leading-relaxed">
           Curated hubs that gather every guide and exam on a theme — entrance exams, admissions,
-          scholarships, visas, courses and careers — for each of the nine destinations we cover.
+          scholarships, visas, courses and careers — for each of the eight destinations we cover.
           Your destination opens first; every other one is a tap away.
         </p>
         <LastUpdated date={SITE_REVIEWED} className="mt-5" />

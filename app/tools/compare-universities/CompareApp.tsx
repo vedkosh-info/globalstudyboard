@@ -1,5 +1,6 @@
 'use client';
 
+import RetiredRecordsNote from '@/components/tools/RetiredRecordsNote';
 import { useCallback, useEffect, useId, useMemo, useRef, useState, type FormEvent } from 'react';
 import IntentLink from '@/components/IntentLink';
 import { ArrowDownWideNarrow, ChevronDown, ChevronLeft, ChevronRight, Download, ExternalLink, Plus, RotateCw, Search, Trash2, X } from 'lucide-react';
@@ -1025,6 +1026,7 @@ export default function CompareApp() {
             <RegionFlag slug={effectiveRegion} className="h-3.5" /> Comparisons for {region.proseName}
           </p>
           <CountrySelect region={region} />
+            <RetiredRecordsNote regions={sets.map((x) => x.region)} noun={['comparison', 'comparisons']} />
           {otherRegions.length > 0 && (
             <p className="m-0 mt-1 text-sm text-stone-700">
               You also have {otherRegions.map(({ region: r, n }) => `${n} for ${r.proseName}`).join(', ')}.

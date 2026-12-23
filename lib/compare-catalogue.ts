@@ -3,6 +3,7 @@ import { SPECIALIZATION_LABELS } from '@/lib/college-taxonomy';
 import { LEVEL_LABELS, categoryLabel, collegeRankings, type AttributedRanking } from '@/lib/college-labels';
 import type { RegionSlug } from '@/lib/regions';
 import { REGION_COUNTRY_NAME } from '@/lib/study-country';
+import { instructionLine } from '@/lib/college-instruction';
 
 /**
  * The Compare Universities tool's fact sheet per profile — server-only (it
@@ -29,7 +30,7 @@ export interface CompareFacts {
   admissionTests: string[];
   applicationPlatform: string | null;
   levels: string[];
-  /** Ready-worded instruction line (`instructionNote.text`, else "English-taught" / "Local language"). */
+  /** Ready-worded instruction line (`instructionLine()` — the profile page's wording). */
   language: string | null;
   /** Specialization labels derived from `organisation` (`[]` on legacy records). */
   specializations: string[];
@@ -51,9 +52,7 @@ export function compareCatalogue(): CompareFacts[] {
     admissionTests: c.admissionExams,
     applicationPlatform: c.applicationPlatform ?? null,
     levels: c.programLevels.map((l) => LEVEL_LABELS[l] ?? l),
-    language: c.instructionNote?.text ?? (
-      c.englishTaught === undefined ? null : c.englishTaught ? 'English-taught' : 'Local language'
-    ),
+    language: instructionLine(c),
     specializations: (c.specializations ?? []).map((s) => SPECIALIZATION_LABELS[s]),
     url: c.websiteUrl ?? null,
     courses: c.courses,

@@ -327,12 +327,11 @@ export const WAVE22B_CITY_HUBS_BATCH: College[] = [
     applicationPlatform:
       'Plovdiv University “Paisii Hilendarski” Admission & International Students office (Rectorate at 24 Tsar Assen Street, Plovdiv)',
     programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: false,
     websiteUrl: 'https://uni-plovdiv.bg/en/pages/index/2/',
     descriptionEn:
       'Plovdiv University “Paisii Hilendarski” is a public research university in Plovdiv, Bulgaria, established in 1961.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Founded in 1961 as a Higher Institute of Pedagogy for Natural Sciences and Mathematics and awarded university status in 1972, Plovdiv University “Paisii Hilendarski” teaches Bachelor, Master, and PhD programmes across nine faculties and more than 260 disciplines in Plovdiv, operating a dedicated Department of Language and Specialized Training of Foreign Students.',
       sourceUrl: 'https://uni-plovdiv.bg/en/pages/index/2/',
       readOn: '2026-12-14',
@@ -418,6 +417,7 @@ export const WAVE22B_CITY_HUBS_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-12-14',
+    contentUpdated: '2026-12-19',
   },
   {
     id: 'agricultural-university-plovdiv',
@@ -1150,7 +1150,7 @@ export const WAVE22B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'University of Technology and Applied Sciences – Salalah is an institute of technology in Salalah, Oman.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Formed by merging the Salalah College of Technology and the College of Applied Sciences-Salalah, UTAS-Salalah hosts over 4,900 students (AY 2023–2024) and more than 570 staff in Salalah, offering Diploma, Advanced Diploma, and Bachelor’s degrees supported by a Preparatory Studies Center.',
       sourceUrl: 'https://www.utas.edu.om/salalah/About/About-UTAS-Salalah',
       readOn: '2026-12-14',
@@ -1236,7 +1236,7 @@ export const WAVE22B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Oman College of Health Sciences – Dhofar Branch is a specialist school in Salalah, Oman, established in 1991.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Operating in Dhofar since 1991 with 347 students, 43 staff, and 1,020 graduates reported on its branch page, Oman College of Health Sciences – Dhofar Branch specialises in nursing education with hands-on clinical training as part of the national OCHS network.',
       sourceUrl: 'https://www.ochs.edu.om/dhofar',
       readOn: '2026-12-14',
@@ -1305,211 +1305,6 @@ export const WAVE22B_CITY_HUBS_BATCH: College[] = [
     lastVerified: '2026-12-14',
   },
 
-  // ─────────────── INDIA (2 -> unlocks Jabalpur, Madhya Pradesh) ────────────
-  {
-    id: 'dharmashastra-national-law-university-jabalpur',
-    slug: 'dharmashastra-national-law-university-jabalpur',
-    nameEn: 'Dharmashastra National Law University (DNLU), Jabalpur',
-    type: 'nlu',
-    category: 'specialist-school',
-    system: 'nlu',
-    region: 'india',
-    country: 'india',
-    state: 'Madhya Pradesh',
-    city: 'Jabalpur',
-    admissionExams: [
-      'CLAT (Common Law Admission Test conducted under the aegis of the CLAT Consortium for 5-year B.A.LL.B. (Hons.) and One-Year LL.M.)',
-      'DNLU Ph.D. application with 1,500–2,000-word research proposal (and UGC JRF certificate if applicable)',
-    ],
-    applicationPlatform:
-      'CLAT Consortium centralised counselling portal for B.A.LL.B. (Hons.) and One-Year LL.M. (plus DNLU Vacant Seat Rounds and direct online Ph.D. application form on mpdnlu.ac.in)',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.mpdnlu.ac.in/academic-programs.php',
-    descriptionEn:
-      'Dharmashastra National Law University (DNLU), Jabalpur is a specialist school in Jabalpur, Madhya Pradesh, India.',
-    courses: [],
-    instructionNote: {
-      text: 'Operating from the BRBRAITT Campus on Ridge Road in South Civil Lines, Jabalpur, Dharmashastra National Law University delivers an English-taught 5-year integrated B.A.LL.B. (Hons.) degree with Political Science as a major and Law Honors specialisations (Business Law, Constitutional Law, Criminal Law, or General Honors), alongside LL.M. and Ph.D. programmes.',
-      sourceUrl: 'https://www.mpdnlu.ac.in/academic-programs.php',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Five-Year Integrated B.A.LL.B. (Hons.) Programme (Business Law, Constitutional Law, Criminal Law & General Honors)',
-        specialization: 'law',
-        sourceUrl: 'https://www.mpdnlu.ac.in/academic-programs.php',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'LL.M. & Doctoral (Ph.D.) Legal Research Programmes',
-        specialization: 'law',
-        sourceUrl: 'https://www.mpdnlu.ac.in/academic-programs.php',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Political Science Major Studies (Integrated B.A.LL.B. Honours Curriculum)',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://www.mpdnlu.ac.in/academic-programs.php',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'B.A.LL.B. (Hons.) and One-Year LL.M. candidates apply via CLAT Consortium counselling; published 2026–27 total University fee is INR 3,15,000 (Unreserved balance payable INR 2,65,000 after INR 30,000 counselling + INR 20,000 confirmation fees; SC/ST/OBC/PWD balance INR 2,75,000 after INR 20,000 + INR 20,000; Vacant Seat Rounds pay INR 3,15,000 directly).',
-        sourceUrl: 'https://www.mpdnlu.ac.in/feestructure.php',
-        readOn: '2026-12-14',
-      },
-      {
-        audience: 'international',
-        text: 'Overseas or NRI-category applicants should check the annual DNLU Admissions Prospectus and Seat Matrix on mpdnlu.ac.in for current eligibility, seat availability, and foreign-national fee provisions.',
-        sourceUrl: 'https://www.mpdnlu.ac.in/feestructure.php',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.mpdnlu.ac.in/about-dnlu.php',
-        label: 'DNLU Jabalpur — About DNLU, Governance & Vision',
-        readOn: '2026-12-14',
-      },
-      {
-        url: 'https://www.mpdnlu.ac.in/academic-programs.php',
-        label: 'DNLU Jabalpur — Academic Programs & CLAT Admission',
-        readOn: '2026-12-14',
-      },
-      {
-        url: 'https://www.mpdnlu.ac.in/feestructure.php',
-        label: 'DNLU Jabalpur — 2026–27 CLAT Counselling Fee Structure & Balance Payment Rules',
-        readOn: '2026-12-14',
-      },
-      {
-        url: 'https://www.mpdnlu.ac.in/admission-process.php',
-        label: 'DNLU Jabalpur — Ph.D. Application Checklist & Research Proposal Rules',
-        readOn: '2026-12-14',
-      },
-    ],
-    lastVerified: '2026-12-14',
-  },
-  {
-    id: 'rani-durgavati-vishwavidyalaya-jabalpur',
-    slug: 'rani-durgavati-vishwavidyalaya-jabalpur',
-    nameEn: 'Rani Durgavati Vishwavidyalaya (RDVV), Jabalpur',
-    type: 'public-university',
-    category: 'public-research-university',
-    region: 'india',
-    country: 'india',
-    state: 'Madhya Pradesh',
-    city: 'Jabalpur',
-    established: 1956,
-    admissionExams: [
-      'University Teaching Department (UTD) programme-specific admission criteria (e.g., 10+2 with 50% in any stream for MBA Finance Integrated in UIM) and Doctoral Entrance Test (DET) for Ph.D. admissions verified on rdunijbpin.org',
-    ],
-    applicationPlatform:
-      'Rani Durgavati Vishwavidyalaya (RDVV) UTD Admission notifications & application forms via rdunijbpin.org and Madhya Pradesh Higher Education portals',
-    programLevels: ['bachelors', 'masters', 'phd'],
-    englishTaught: true,
-    websiteUrl: 'https://www.rdunijbpin.org/1068/Home',
-    descriptionEn:
-      'Rani Durgavati Vishwavidyalaya (RDVV), Jabalpur is a public research university in Jabalpur, Madhya Pradesh, India, established in 1956.',
-    courses: [],
-    instructionNote: {
-      text: 'Established under the Jabalpur University Act on 12 June 1956 and accredited with NAAC “A” Grade (CGPA 3.22 in 2024), Rani Durgavati Vishwavidyalaya operates 24 University Teaching Departments (UTDs) alongside affiliated colleges across Science, Arts, Social Science, Commerce, Law, Management, Education, Vocational Studies, and Agriculture Sciences under CBCS and NEP frameworks.',
-      sourceUrl: 'https://www.rdunijbpin.org/1068/Home',
-      readOn: '2026-12-14',
-    },
-    organisation: [
-      {
-        name: 'Faculty of Arts (English, Hindi & Linguistics, Philosophy, Music & Library and Information Science)',
-        specialization: 'arts-humanities',
-        sourceUrl: 'https://www.rdunijbpin.org/1068/Home',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Arts — Department of Journalism and Mass Communication',
-        specialization: 'media-communication',
-        sourceUrl: 'https://www.rdunijbpin.org/1068/Home',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Education (School of Education, Physical Education & Lifelong Learning)',
-        specialization: 'education',
-        sourceUrl: 'https://www.rdunijbpin.org/1068/Home',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Law',
-        specialization: 'law',
-        sourceUrl: 'https://www.rdunijbpin.org/1068/Home',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Management — University Institute of Management (UIM)',
-        specialization: 'business',
-        sourceUrl: 'https://www.rdunijbpin.org/1068/Home',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Mathematical Science — Mathematics & Computer Science and University Institute of Computer Science and Applications (UICSA)',
-        specialization: 'computing',
-        sourceUrl: 'https://www.rdunijbpin.org/1068/Home',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Mathematical Science — Mathematics & System Science',
-        specialization: 'mathematics',
-        sourceUrl: 'https://www.rdunijbpin.org/1068/Home',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Life Science & Faculty of Science (Biological Science, Chemistry & Pharmacy, Physics & Electronics)',
-        specialization: 'natural-sciences',
-        sourceUrl: 'https://www.rdunijbpin.org/1068/Home',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Social Science (Economics, Geography, History, Political Science, Sociology & Social Work)',
-        specialization: 'social-sciences',
-        sourceUrl: 'https://www.rdunijbpin.org/1068/Home',
-        readOn: '2026-12-14',
-      },
-      {
-        name: 'Faculty of Vocational Studies — Department of Agriculture Sciences & Skill Development Centre',
-        specialization: 'agriculture-environment',
-        sourceUrl: 'https://www.rdunijbpin.org/1068/Home',
-        readOn: '2026-12-14',
-      },
-    ],
-    applyLines: [
-      {
-        audience: 'domestic',
-        text: 'Applicants apply to University Teaching Department (UTD) undergraduate, postgraduate, and integrated courses through official RDVV UTD Admission notices and forms (with Doctoral Entrance Test [DET] notifications governing Ph.D. entry).',
-        sourceUrl: 'https://www.rdunijbpin.org/1068/Home',
-        readOn: '2026-12-14',
-      },
-      {
-        audience: 'international',
-        text: 'Prospective foreign nationals should verify degree equivalence, medium of instruction by UTD department, and current admission instructions directly through the RDVV Registrar and UTD Admission notices on rdunijbpin.org.',
-        sourceUrl: 'https://www.rdunijbpin.org/1068/Home',
-        readOn: '2026-12-14',
-      },
-    ],
-    sources: [
-      {
-        url: 'https://www.rdunijbpin.org/1068/Home',
-        label: 'Rani Durgavati Vishwavidyalaya — Official Portal, 1956 Establishment, NAAC A (3.22) & 24 UTDs',
-        readOn: '2026-12-14',
-      },
-      {
-        url: 'https://www.rdunijbpin.org/1431/Faculty-and-Dean',
-        label: 'Rani Durgavati Vishwavidyalaya — Academic Faculties Overview',
-        readOn: '2026-12-14',
-      },
-    ],
-    lastVerified: '2026-12-14',
-  },
-
   // ──────────── EAST & SE ASIA (1 -> Nanjing peer anchor) ───────────────────
   {
     id: 'southeast-university',
@@ -1532,7 +1327,7 @@ export const WAVE22B_CITY_HUBS_BATCH: College[] = [
     descriptionEn:
       'Southeast University is a public research university in Nanjing, China, established in 1902.',
     courses: [],
-    instructionNote: {
+    overview: {
       text: 'Administered directly by China’s Ministry of Education and designated under Project 985, Project 211, and China’s Class A Double First-Class initiative (12 selected disciplines), Southeast University operates 38 schools across its Sipailou, Jiulonghu, and Dingjiaqiao campuses in Nanjing (plus Wuxi Branch and Suzhou Campus), enrolling 41,756 full-time students (17,049 undergraduates and 24,707 graduate students, including 2,165 international graduate students).',
       sourceUrl: 'https://www.seu.edu.cn/english/GeneralInformation/list.htm',
       readOn: '2026-12-14',

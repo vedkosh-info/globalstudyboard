@@ -25,7 +25,6 @@ const FLAG_FILE: Record<RegionSlug, string> = {
   'australia-nz': 'AU',
   russia: 'RU',
   'middle-east': 'AE',
-  india: 'IN',
   'east-southeast-asia': 'JP',
 };
 

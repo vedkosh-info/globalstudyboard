@@ -46,116 +46,6 @@ export interface Track {
 // region-less hubs. "Entrance Exams" is the home of every exam hub (JEE, NEET,
 // CUET … — where students look first); the field/career tracks own the
 // course/career hubs and cross-list the relevant exams for discovery.
-export const INDIA_TRACKS: Track[] = [
-  {
-    slug: 'entrance-exams',
-    region: 'india',
-    label: 'Entrance Exams',
-    title: 'Entrance Exams in India',
-    description:
-      'Every major Indian entrance exam in one place — JEE, NEET, CUET, the state engineering CETs, GATE, government-recruitment exams and specialised postgraduate tests — with eligibility, pattern and preparation, each linked to its official source.',
-    topicSlugs: ['jee', 'neet', 'cuet', 'engineering-entrance-exams', 'gate', 'government-exams', 'specialized-exams', 'exam-preparation', 'mba-and-management-entrances', 'design-and-aptitude-entrances', 'counselling-and-seat-allotment', 'staff-selection-and-railway-exams', 'banking-and-insurance-exams', 'defence-and-police-recruitment', 'science-and-research-entrances', 'university-specific-admissions'],
-  },
-  {
-    slug: 'engineering-tech',
-    region: 'india',
-    label: 'Engineering & Technology',
-    title: 'Engineering & Technology in India',
-    description:
-      'Engineering admission and careers — the JEE and state-CET route into the IITs, NITs and IIITs, GATE for higher study, the branches you can choose, and fast-evolving new-age tech careers.',
-    topicSlugs: ['engineering', 'new-age-careers', 'jee', 'engineering-entrance-exams', 'gate', 'emerging-tech-careers', 'more-engineering-branches'],
-  },
-  {
-    slug: 'medical-healthcare',
-    region: 'india',
-    label: 'Medical & Healthcare',
-    title: 'Medical & Healthcare Studies in India',
-    description:
-      'Becoming a doctor and the wider health-science field — NEET UG, MBBS and the courses it opens (BDS, BAMS, nursing and allied health), with official eligibility and counselling facts.',
-    topicSlugs: ['neet', 'medical-pg-and-specialisation', 'ayush-and-alternative-medicine', 'allied-and-paramedical-health'],
-  },
-  {
-    slug: 'management-commerce',
-    region: 'india',
-    label: 'Management & Commerce',
-    title: 'Management & Commerce in India',
-    description:
-      'MBA, CAT and the wider commerce and finance world — business-school admission, professional routes like CA, CS and CFA, and how undergraduate commerce choices fit together.',
-    topicSlugs: ['mba', 'commerce-and-finance', 'finance-professional-qualifications', 'mba-specialisations-and-schools'],
-  },
-  {
-    slug: 'law-legal',
-    region: 'india',
-    label: 'Law',
-    title: 'Law & Legal Studies in India',
-    description:
-      'CLAT, AILET and the path to a legal career — the National Law Universities, the route to practising as an advocate, and where an LLB can lead.',
-    topicSlugs: ['law', 'law-entrance-preparation', 'law-careers-and-specialisations'],
-  },
-  {
-    slug: 'arts-design-media',
-    region: 'india',
-    label: 'Arts, Design & Media',
-    title: 'Arts, Design & Media in India',
-    description:
-      'Creative and humanities pathways — design careers and the NIFT/NID entrances, journalism and mass communication, psychology and hotel management.',
-    topicSlugs: ['design-arts-media', 'design-fields-and-entrances', 'media-and-communication-careers', 'humanities-and-social-sciences'],
-  },
-  {
-    slug: 'teaching-research',
-    region: 'india',
-    label: 'Teaching & Research',
-    title: 'Teaching & Research Careers in India',
-    description:
-      'Routes into school teaching, college lecturing and research — CTET and state TET, UGC NET/JRF, CSIR NET, the B.Ed route, and how to become a teacher or professor.',
-    topicSlugs: ['teaching-and-research', 'research-and-phd-pathways'],
-  },
-  {
-    slug: 'careers-professions',
-    region: 'india',
-    label: 'Careers & Professions',
-    title: 'Careers & Professions in India',
-    description:
-      'Step-by-step, official-source guides to entering specific professions — pilot, merchant navy, IAS and IPS officer, software engineer, scientist, architect, pharmacist, judge and cabin crew.',
-    topicSlugs: ['career-paths', 'civil-services-and-government-careers', 'modern-and-creative-careers', 'staff-selection-and-railway-exams', 'banking-and-insurance-exams', 'defence-and-police-recruitment'],
-  },
-  {
-    slug: 'after-school',
-    region: 'india',
-    label: 'After 10th & 12th',
-    title: 'After 10th & 12th: Streams, Boards & Courses',
-    description:
-      'The school-stage decisions that shape everything after — choosing a stream after Class 10, comparing boards, board-exam preparation, and the courses and careers open after Class 12.',
-    topicSlugs: ['courses-after-12th', 'school-and-boards', 'more-pathways-after-12th', 'college-quality-and-recognition', 'admission-essentials-and-documents'],
-  },
-  {
-    slug: 'study-abroad-india',
-    region: 'india',
-    label: 'Study Abroad (from India)',
-    title: 'Study Abroad from India',
-    description:
-      'How to study abroad from India — destination guides, English tests, the GRE and GMAT, student visas, SOPs and LORs, costs and post-study work — with neutral, official-source facts.',
-    topicSlugs: ['study-abroad'],
-  },
-  {
-    slug: 'scholarships-funding',
-    region: 'india',
-    label: 'Scholarships & Funding',
-    title: 'Scholarships & Education Funding',
-    description:
-      'Scholarships and funding routes for Indian students — the National Scholarship Portal, INSPIRE, Fulbright and DAAD, and how education loans work — with secular eligibility facts only.',
-    topicSlugs: ['scholarships', 'indian-scholarships-in-depth', 'education-loans-and-funding'],
-  },
-  {
-    slug: 'foreign-nri-admission',
-    region: 'india',
-    label: 'Foreign & NRI Admission',
-    title: 'Foreign & NRI Admission to India',
-    description:
-      'For foreign nationals, NRIs and OCI/PIO students applying to Indian colleges — admission routes (DASA, NRI quota), the student visa, fees, scholarships and living in India, each deferred to its official source.',
-    topicSlugs: ['foreign-nri-admission-routes', 'studying-in-india-as-an-international-student'],
-  },
-];
 
 // ───────────────────────────── USA (explicit, Phase 2) ──────────────────────
 // Eight journey tracks, each anchored by an existing USA hub and deepened with
@@ -691,7 +581,6 @@ function deriveRegionTracks(region: RegionSlug): Track[] {
 
 /** The ordered set of tracks for a destination (explicit for India, derived for abroad). */
 export function tracksForRegion(region: RegionSlug): Track[] {
-  if (region === 'india') return INDIA_TRACKS;
   if (region === 'usa') return USA_TRACKS;
   if (region === 'uk-ireland') return UK_IRELAND_TRACKS;
   if (region === 'canada') return CANADA_TRACKS;

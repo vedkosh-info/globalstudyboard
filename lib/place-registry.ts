@@ -74,17 +74,15 @@ export const PLACE_COUNTRIES: Record<CollegeCountry, PlaceCountry> = {
   china: { name: 'China', proseName: 'China' },
   philippines: { name: 'Philippines', proseName: 'the Philippines' },
   thailand: { name: 'Thailand', proseName: 'Thailand' },
-  india: { name: 'India', proseName: 'India' },
 };
 
 /**
  * Destinations that are one country. Their region page already IS the country
- * page, so their place paths start at the state: /regions/india/universities/karnataka.
+ * page, so their place paths start at the state: /regions/usa/universities/california.
  */
 export const SINGLE_COUNTRY_REGIONS: Partial<Record<RegionSlug, CollegeCountry>> = {
   usa: 'usa',
   canada: 'canada',
-  india: 'india',
 };
 
 export interface PlaceSubdivision {
@@ -122,48 +120,6 @@ const s = (name: string, aliases?: string[]): PlaceSubdivision => ({
  * is published, never after.
  */
 export const SUBDIVISIONS: Partial<Record<CollegeCountry, SubdivisionScheme>> = {
-  india: {
-    noun: 'state or union territory',
-    plural: 'states and union territories',
-    entries: [
-      s('Andhra Pradesh'),
-      s('Arunachal Pradesh'),
-      s('Assam'),
-      s('Bihar'),
-      s('Chhattisgarh'),
-      s('Goa'),
-      s('Gujarat'),
-      s('Haryana'),
-      s('Himachal Pradesh'),
-      s('Jharkhand'),
-      s('Karnataka'),
-      s('Kerala'),
-      s('Madhya Pradesh'),
-      s('Maharashtra'),
-      s('Manipur'),
-      s('Meghalaya'),
-      s('Mizoram'),
-      s('Nagaland'),
-      s('Odisha', ['Orissa']),
-      s('Punjab'),
-      s('Rajasthan'),
-      s('Sikkim'),
-      s('Tamil Nadu'),
-      s('Telangana'),
-      s('Tripura'),
-      s('Uttar Pradesh'),
-      s('Uttarakhand'),
-      s('West Bengal'),
-      s('Andaman and Nicobar Islands'),
-      s('Chandigarh'),
-      s('Dadra and Nagar Haveli and Daman and Diu'),
-      s('Delhi', ['NCT of Delhi', 'National Capital Territory of Delhi']),
-      s('Jammu and Kashmir'),
-      s('Ladakh'),
-      s('Lakshadweep'),
-      s('Puducherry', ['Pondicherry']),
-    ],
-  },
   usa: {
     noun: 'state',
     plural: 'states',
@@ -268,14 +224,6 @@ export const SUBDIVISIONS: Partial<Record<CollegeCountry, SubdivisionScheme>> = 
  */
 export const CITY_ALIASES: Record<string, string> = {
   'usa:new york': 'New York City',
-  'india:bangalore': 'Bengaluru',
-  'india:bombay': 'Mumbai',
-  'india:madras': 'Chennai',
-  'india:calcutta': 'Kolkata',
-  'india:gurgaon': 'Gurugram',
-  'india:trivandrum': 'Thiruvananthapuram',
-  'india:benares': 'Varanasi',
-  'india:banaras': 'Varanasi',
   'russia:st petersburg': 'Saint Petersburg',
   'russia:st. petersburg': 'Saint Petersburg',
 };
@@ -311,16 +259,6 @@ export const MIN_PLACE_PROFILES = 3;
  * Nothing is inferred; scripts/check-places.ts verifies every key and exam slug.
  */
 export const PLACE_EXAM_SLUGS: Readonly<Record<string, readonly string[]>> = {
-  // Indian state-level common entrance examinations
-  'india:andhra-pradesh': ['ap-eapcet'],
-  'india:gujarat': ['gujcet'],
-  'india:karnataka': ['kcet', 'comedk-uget'],
-  'india:kerala': ['keam', 'kmat-kerala'],
-  'india:maharashtra': ['mht-cet'],
-  'india:odisha': ['ojee'],
-  'india:tamil-nadu': ['cmi-entrance-exam', 'tancet'],
-  'india:telangana': ['ts-eamcet', 'iiith-ugee'],
-  'india:west-bengal': ['wbjee', 'isi-admission-test'],
 
   // U.S. state-approved admission & state-specific statutory assessments
   // DANB explicitly publishes state-specific dental assisting exams for AZ, MD, MO, NJ, NY, OR & WA (danb.org/exams/state-exams)
@@ -335,23 +273,27 @@ export const PLACE_EXAM_SLUGS: Readonly<Record<string, readonly string[]>> = {
   'usa:washington': ['danb-usa'],
 
   // Canadian provincial admission, language & national regulatory exams
-  // Note: nacor-optician-canada is used in every province EXCEPT Quebec (explicit negative control on canada:quebec)
-  'canada:alberta': ['alberta-diploma-exams', 'cpnre-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'copr-paramedic-canada', 'cmre-canada', 'vtne-usa-canada', 'nca-exams-canada', 'nacor-optician-canada'],
-  'canada:british-columbia': ['bc-provincial-assessments', 'rex-pn-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'copr-paramedic-canada', 'cmre-canada', 'nca-exams-canada', 'nacor-optician-canada'],
-  'canada:manitoba': ['manitoba-provincial-tests', 'cpnre-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'copr-paramedic-canada', 'cmre-canada', 'vtne-usa-canada', 'nca-exams-canada', 'nacor-optician-canada'],
-  'canada:new-brunswick': ['cpnre-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'cmre-canada', 'vtne-usa-canada', 'nca-exams-canada', 'nacor-optician-canada'],
-  'canada:newfoundland-and-labrador': ['cpnre-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'copr-paramedic-canada', 'nca-exams-canada', 'nacor-optician-canada'],
-  'canada:nova-scotia': ['cpnre-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'copr-paramedic-canada', 'cmre-canada', 'vtne-usa-canada', 'sonography-canada-exam', 'nca-exams-canada', 'nacor-optician-canada'],
-  'canada:ontario': ['ossd', 'rex-pn-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'cmre-canada', 'vtne-usa-canada', 'sonography-canada-exam', 'nca-exams-canada', 'nacor-optician-canada'],
-  'canada:quebec': ['tef-canada', 'tcf', 'delf-dalf', 'dat-canada', 'casper', 'cceb-canada'],
-  'canada:saskatchewan': ['cpnre-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'copr-paramedic-canada', 'cmre-canada', 'vtne-usa-canada', 'sonography-canada-exam', 'nca-exams-canada', 'nacor-optician-canada'],
+  // Note: nacor-optician-canada, cbeps-canada & cdre-dietetics-canada apply to all non-Quebec Canadian provinces (explicit negative controls on canada:quebec; OAGQ is not a CBEPS member and ODNQ regulates Quebec dietitians independently)
+  // Note: carb-tcmpa-pce-canada serves the five participating provinces in the August 2026 Handbook: AB (CAA), BC (CCHPBC), NL (NLCHP), ON (CTCMPAO) & QC (OAQ) (explicit negative controls on canada:manitoba, canada:new-brunswick, canada:nova-scotia & canada:saskatchewan; PEI joined mid-2026 and has no published place directory)
+  'canada:alberta': ['alberta-diploma-exams', 'cpnre-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'copr-paramedic-canada', 'cmre-canada', 'vtne-usa-canada', 'nca-exams-canada', 'nacor-optician-canada', 'cfpc-em-canada', 'cbeps-canada', 'carb-tcmpa-pce-canada', 'cdre-dietetics-canada'],
+  'canada:british-columbia': ['bc-provincial-assessments', 'rex-pn-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'copr-paramedic-canada', 'cmre-canada', 'nca-exams-canada', 'nacor-optician-canada', 'cfpc-em-canada', 'cbeps-canada', 'carb-tcmpa-pce-canada', 'cdre-dietetics-canada'],
+  'canada:manitoba': ['manitoba-provincial-tests', 'cpnre-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'copr-paramedic-canada', 'cmre-canada', 'vtne-usa-canada', 'nca-exams-canada', 'nacor-optician-canada', 'cfpc-em-canada', 'cbeps-canada', 'cdre-dietetics-canada'],
+  'canada:new-brunswick': ['cpnre-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'cmre-canada', 'vtne-usa-canada', 'nca-exams-canada', 'nacor-optician-canada', 'cfpc-em-canada', 'cbeps-canada', 'cdre-dietetics-canada'],
+  'canada:newfoundland-and-labrador': ['cpnre-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'copr-paramedic-canada', 'nca-exams-canada', 'nacor-optician-canada', 'cfpc-em-canada', 'cbeps-canada', 'carb-tcmpa-pce-canada', 'cdre-dietetics-canada'],
+  'canada:nova-scotia': ['cpnre-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'copr-paramedic-canada', 'cmre-canada', 'vtne-usa-canada', 'sonography-canada-exam', 'nca-exams-canada', 'nacor-optician-canada', 'cfpc-em-canada', 'cbeps-canada', 'cdre-dietetics-canada'],
+  // Note: fp-canada-cfp-qafp holds explicit Ontario approval under Ontario's Financial Professionals Title Protection Act, 2019, administered by FSRA; cmto-rmt-canada regulates Registered Massage Therapists in Ontario ONLY under Ontario's Massage Therapy Act, 1991 (explicit negative controls on canada:alberta, canada:british-columbia, canada:quebec & all other provinces)
+  'canada:ontario': ['ossd', 'rex-pn-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'cmre-canada', 'vtne-usa-canada', 'sonography-canada-exam', 'nca-exams-canada', 'nacor-optician-canada', 'cfpc-em-canada', 'cbeps-canada', 'fp-canada-cfp-qafp', 'carb-tcmpa-pce-canada', 'cdre-dietetics-canada', 'cmto-rmt-canada'],
+  'canada:quebec': ['tef-canada', 'tcf', 'delf-dalf', 'dat-canada', 'casper', 'cceb-canada', 'cfpc-em-canada', 'carb-tcmpa-pce-canada'],
+  'canada:saskatchewan': ['cpnre-canada', 'nppe-canada', 'cceb-canada', 'camlpr-canada', 'ndaeb-canada', 'copr-paramedic-canada', 'cmre-canada', 'vtne-usa-canada', 'sonography-canada-exam', 'nca-exams-canada', 'nacor-optician-canada', 'cfpc-em-canada', 'cbeps-canada', 'cdre-dietetics-canada'],
 
   // UK nation & country-level admission & proficiency tests in multi-country destinations
-  'uk:england': ['a-levels', 'btec-nationals', 't-levels', 'access-to-he-diploma', 'sra-sqe', 'gphc-registration-assessment', 'bsb-bar-training-assessments', 'rcvs-statutory-membership-exam', 'arb-prescribed-exam-uk', 'mrcp-uk', 'mrcs-uk', 'mrcgp-uk', 'mrcog-uk', 'mrcpsych-uk', 'mrcpch-uk', 'frcr-uk', 'frcpath-uk', 'mrcem-frcem-uk', 'frcophth-uk', 'icaew-aca-uk', 'ifoa-actuary-uk', 'acca-uk', 'optometry-sfr-uk', 'frcs-jcie-uk'],
-  'uk:scotland': ['scottish-highers', 'ucat', 'lnat', 'gphc-registration-assessment', 'rcvs-statutory-membership-exam', 'arb-prescribed-exam-uk', 'mrcp-uk', 'mrcs-uk', 'mrcgp-uk', 'mrcog-uk', 'mrcpsych-uk', 'mrcpch-uk', 'frcr-uk', 'frcpath-uk', 'mrcem-frcem-uk', 'frcophth-uk', 'ifoa-actuary-uk', 'acca-uk', 'optometry-sfr-uk', 'frcs-jcie-uk'],
-  'uk:wales': ['welsh-baccalaureate', 'a-levels', 'btec-nationals', 'access-to-he-diploma', 'sra-sqe', 'gphc-registration-assessment', 'bsb-bar-training-assessments', 'rcvs-statutory-membership-exam', 'arb-prescribed-exam-uk', 'mrcp-uk', 'mrcs-uk', 'mrcgp-uk', 'mrcog-uk', 'mrcpsych-uk', 'mrcpch-uk', 'frcr-uk', 'frcpath-uk', 'mrcem-frcem-uk', 'frcophth-uk', 'icaew-aca-uk', 'ifoa-actuary-uk', 'acca-uk', 'optometry-sfr-uk', 'frcs-jcie-uk'],
-  uk: ['a-levels', 'btec-nationals', 't-levels', 'access-to-he-diploma', 'welsh-baccalaureate', 'scottish-highers', 'ucat', 'lnat', 'esat', 'tmua', 'tara', 'step', 'sra-sqe', 'gphc-registration-assessment', 'bsb-bar-training-assessments', 'rcvs-statutory-membership-exam', 'arb-prescribed-exam-uk', 'mrcp-uk', 'mrcs-uk', 'mrcgp-uk', 'mrcog-uk', 'mrcpsych-uk', 'mrcpch-uk', 'frcr-uk', 'frcpath-uk', 'mrcem-frcem-uk', 'frcophth-uk', 'icaew-aca-uk', 'ifoa-actuary-uk', 'acca-uk', 'optometry-sfr-uk', 'frcs-jcie-uk'],
-  ireland: ['hpat', 'gamsat', 'irish-leaving-certificate', 'qqi-fet', 'kings-inns-entrance-exam', 'mrcs-uk', 'mrcog-uk', 'mrcpsych-uk', 'frcpath-uk', 'mrcpi-ireland', 'ebo-febo-europe', 'acca-uk', 'frcs-jcie-uk'],
+  // Note: fph-dfph-mfph-uk & esegh-ebgh-europe are GMC-approved mandatory UK assessments; icas-ca-uk is UK SCQF Level 11 / FHEQ Level 7 across Scotland, England, Wales & Northern Ireland; ciot-cta-uk & att-tax-uk cover UK taxation (explicit negative controls on ireland)
+  'uk:england': ['a-levels', 'btec-nationals', 't-levels', 'access-to-he-diploma', 'sra-sqe', 'gphc-registration-assessment', 'bsb-bar-training-assessments', 'rcvs-statutory-membership-exam', 'arb-prescribed-exam-uk', 'mrcp-uk', 'mrcs-uk', 'mrcgp-uk', 'mrcog-uk', 'mrcpsych-uk', 'mrcpch-uk', 'frcr-uk', 'frcpath-uk', 'mrcem-frcem-uk', 'frcophth-uk', 'icaew-aca-uk', 'ifoa-actuary-uk', 'acca-uk', 'optometry-sfr-uk', 'frcs-jcie-uk', 'fph-dfph-mfph-uk', 'ciot-cta-uk', 'att-tax-uk', 'icas-ca-uk', 'esegh-ebgh-europe'],
+  'uk:scotland': ['scottish-highers', 'ucat', 'lnat', 'gphc-registration-assessment', 'rcvs-statutory-membership-exam', 'arb-prescribed-exam-uk', 'mrcp-uk', 'mrcs-uk', 'mrcgp-uk', 'mrcog-uk', 'mrcpsych-uk', 'mrcpch-uk', 'frcr-uk', 'frcpath-uk', 'mrcem-frcem-uk', 'frcophth-uk', 'ifoa-actuary-uk', 'acca-uk', 'optometry-sfr-uk', 'frcs-jcie-uk', 'fph-dfph-mfph-uk', 'ciot-cta-uk', 'att-tax-uk', 'icas-ca-uk', 'esegh-ebgh-europe'],
+  'uk:wales': ['welsh-baccalaureate', 'a-levels', 'btec-nationals', 'access-to-he-diploma', 'sra-sqe', 'gphc-registration-assessment', 'bsb-bar-training-assessments', 'rcvs-statutory-membership-exam', 'arb-prescribed-exam-uk', 'mrcp-uk', 'mrcs-uk', 'mrcgp-uk', 'mrcog-uk', 'mrcpsych-uk', 'mrcpch-uk', 'frcr-uk', 'frcpath-uk', 'mrcem-frcem-uk', 'frcophth-uk', 'icaew-aca-uk', 'ifoa-actuary-uk', 'acca-uk', 'optometry-sfr-uk', 'frcs-jcie-uk', 'fph-dfph-mfph-uk', 'ciot-cta-uk', 'att-tax-uk', 'icas-ca-uk', 'esegh-ebgh-europe'],
+  uk: ['a-levels', 'btec-nationals', 't-levels', 'access-to-he-diploma', 'welsh-baccalaureate', 'scottish-highers', 'ucat', 'lnat', 'esat', 'tmua', 'tara', 'step', 'sra-sqe', 'gphc-registration-assessment', 'bsb-bar-training-assessments', 'rcvs-statutory-membership-exam', 'arb-prescribed-exam-uk', 'mrcp-uk', 'mrcs-uk', 'mrcgp-uk', 'mrcog-uk', 'mrcpsych-uk', 'mrcpch-uk', 'frcr-uk', 'frcpath-uk', 'mrcem-frcem-uk', 'frcophth-uk', 'icaew-aca-uk', 'ifoa-actuary-uk', 'acca-uk', 'optometry-sfr-uk', 'frcs-jcie-uk', 'fph-dfph-mfph-uk', 'ciot-cta-uk', 'att-tax-uk', 'icas-ca-uk', 'esegh-ebgh-europe'],
+  // Note: cai-aca-ireland serves Republic of Ireland & Northern Ireland; dental-council-ireland-exam confers registration solely in Ireland's Register of Dentists (explicit negative controls on uk, uk:england, uk:scotland, uk:wales)
+  ireland: ['hpat', 'gamsat', 'irish-leaving-certificate', 'qqi-fet', 'kings-inns-entrance-exam', 'mrcs-uk', 'mrcog-uk', 'mrcpsych-uk', 'frcpath-uk', 'mrcpi-ireland', 'ebo-febo-europe', 'acca-uk', 'frcs-jcie-uk', 'cai-aca-ireland', 'dental-council-ireland-exam'],
   austria: ['austrian-matura-srdp', 'medat-austria', 'edaic-europe', 'febu-urology-europe'],
   // EBEEM Part A is the official theoretical exit exam for EM specialty training in Flanders, Belgium (Malta is not a published place country)
   belgium: ['ebeem-eusem-europe'],
@@ -359,23 +301,27 @@ export const PLACE_EXAM_SLUGS: Readonly<Record<string, readonly string[]>> = {
   finland: ['finnish-matriculation-exam', 'yki-finland', 'edaic-europe', 'edir-europe'],
   france: ['delf-dalf', 'tef-etudes', 'tcf', 'eqe-epo-europe', 'epac-epo-europe', 'ebo-febo-europe'],
   georgia: ['une-georgia'],
-  netherlands: ['ompt', 'staatsexamen-nt2', 'eqe-epo-europe', 'epac-epo-europe', 'edaic-europe', 'edir-europe'],
+  // Note: ebopras-europe & esegh-ebgh-europe are explicitly mandated in the Netherlands & Switzerland (explicit negative controls on germany, france, austria, belgium, poland & ireland for ESEGH)
+  netherlands: ['ompt', 'staatsexamen-nt2', 'eqe-epo-europe', 'epac-epo-europe', 'edaic-europe', 'edir-europe', 'ebopras-europe', 'esegh-ebgh-europe'],
   norway: ['norskproven-norway', 'ebo-febo-europe'],
   germany: ['german-abitur', 'testas', 'testdaf', 'tms-germany', 'telc-deutsch-c1-hochschule', 'eqe-epo-europe', 'epac-epo-europe', 'ebo-febo-europe'],
   italy: ['tolc', 'cent-s', 'cils', 'celi', 'plida-italy'],
   poland: ['polish-matura', 'edaic-europe', 'edir-europe', 'febu-urology-europe', 'ebo-febo-europe'],
   spain: ['dele', 'siele'],
-  switzerland: ['ems-switzerland', 'edaic-europe', 'febu-urology-europe', 'ebo-febo-europe', 'edrm-hermes-europe'],
+  switzerland: ['ems-switzerland', 'edaic-europe', 'febu-urology-europe', 'ebo-febo-europe', 'edrm-hermes-europe', 'ebopras-europe', 'esegh-ebgh-europe'],
   'australia:new-south-wales': ['nsw-hsc'],
   'australia:victoria': ['vce'],
   'australia:south-australia': ['sace'],
   // Note: facrrm-acrrm-australia assesses Australian Rural Generalist practice ONLY (explicit negative control on new-zealand)
-  australia: ['nsw-hsc', 'vce', 'sace', 'tce-tasmania', 'ucat-anz', 'gamsat', 'isat', 'stat', 'lantite', 'amc-mcq', 'adc-dental-exam', 'ocanz-optometry-exam', 'ave-australasia', 'aaca-ape-australia', 'apc-opra-australia', 'apc-physiotherapy-australia', 'otc-occupational-therapy-australia', 'dsr-dietitians-australia', 'aoac-osteopathy-australia', 'aims-mls-australia', 'racp-anz', 'fracgp-australia', 'facem-acem-anz', 'franzcr-anz', 'fracs-racs-anz', 'franzcp-anz', 'ccea-chiropractic-anz', 'cpa-australia-anz', 'facrrm-acrrm-australia'],
-  'new-zealand': ['ucat-anz', 'nz-scholarship', 'ocanz-optometry-exam', 'ave-australasia', 'apc-opra-australia', 'nzrex-clinical-nz', 'dcnz-rex-nz', 'racp-anz', 'ncnz-iqn-nz', 'facem-acem-anz', 'franzcr-anz', 'fracs-racs-anz', 'franzcp-anz', 'ccea-chiropractic-anz', 'cpa-australia-anz'],
-  russia: ['ege-russia', 'torfl'],
+  // Note: franzcog-ranzcog-anz, fcicm-cicm-anz, racds-gdp-anz & actuaries-australia-anz (8 accredited universities across Australia & New Zealand) are binational across BOTH Australia and New Zealand
+  // Note: eborl-hns-europe & efog-ebcog-europe are pan-European UEMS fellowship exams without national licensing authority (explicit negative controls on austria, germany, france, netherlands, switzerland & ireland)
+  australia: ['nsw-hsc', 'vce', 'sace', 'tce-tasmania', 'ucat-anz', 'gamsat', 'isat', 'stat', 'lantite', 'amc-mcq', 'adc-dental-exam', 'ocanz-optometry-exam', 'ave-australasia', 'aaca-ape-australia', 'apc-opra-australia', 'apc-physiotherapy-australia', 'otc-occupational-therapy-australia', 'dsr-dietitians-australia', 'aoac-osteopathy-australia', 'aims-mls-australia', 'racp-anz', 'fracgp-australia', 'facem-acem-anz', 'franzcr-anz', 'fracs-racs-anz', 'franzcp-anz', 'ccea-chiropractic-anz', 'cpa-australia-anz', 'facrrm-acrrm-australia', 'franzcog-ranzcog-anz', 'fcicm-cicm-anz', 'racds-gdp-anz', 'actuaries-australia-anz'],
+  // Note: nzlpe-nzcle-nz & msc-nz-exam (HPCA Act 2003 MLS/AT pathway) govern registration in New Zealand ONLY (explicit negative controls on australia)
+  'new-zealand': ['ucat-anz', 'nz-scholarship', 'ocanz-optometry-exam', 'ave-australasia', 'apc-opra-australia', 'nzrex-clinical-nz', 'dcnz-rex-nz', 'racp-anz', 'ncnz-iqn-nz', 'facem-acem-anz', 'franzcr-anz', 'fracs-racs-anz', 'franzcp-anz', 'ccea-chiropractic-anz', 'cpa-australia-anz', 'franzcog-ranzcog-anz', 'fcicm-cicm-anz', 'nzlpe-nzcle-nz', 'racds-gdp-anz', 'msc-nz-exam', 'actuaries-australia-anz'],
+  russia: ['ege-russia', 'torfl', 'oge-russia', 'vseros-russia'],
   kazakhstan: ['unt-kazakhstan'],
   uae: ['emsat'],
-  israel: ['pet-israel'],
+  israel: ['pet-israel', 'meimad-israel'],
   oman: ['omsb-oman'],
   'hong-kong': ['hkdse', 'lmchk-hong-kong', 'dchk-le-hong-kong'],
   japan: ['eju', 'jlpt', 'bjt-japanese', 'common-test-japan', 'j-test-japanese', 'nat-test-japanese', 'jpt-japanese'],

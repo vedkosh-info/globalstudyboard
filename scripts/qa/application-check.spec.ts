@@ -26,7 +26,7 @@ test('a URL matches the exact programme and destination, including an identity-b
   for (const url of [sourceUrl.replace('science','law'), sourceUrl.replace('edu','edu.evil.invalid'), sourceUrl.replace('//','//user@'), sourceUrl.replace('https:','http:')]) {
     assert.deepEqual(matchingProgrammes([course], 'canada', url), []);
   }
-  assert.deepEqual(matchingProgrammes([course], 'india', sourceUrl), []);
+  assert.deepEqual(matchingProgrammes([course], 'europe', sourceUrl), []);
   assert.deepEqual(matchingProgrammes([course], 'canada', 'science EXAMPLE'), [course]);
 });
 

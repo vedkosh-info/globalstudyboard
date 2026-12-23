@@ -60,7 +60,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return pageMetadata({
     title: `Study in ${r.proseName}: Universities, Exams, Scholarships & Visas`,
     // Built from verified fields, not the degree-structure blurb that used to be
-    // truncated into this snippet on the nine most-linked pages of the site.
+    // truncated into this snippet on the eight most-linked pages of the site.
     description: `Study in ${r.proseName}: ${universities} university profiles, entrance exams, domestic and international admissions, scholarships and student-visa facts — apply via ${r.primaryApplicationPlatform}. ${REGION_TAGLINES[r.slug]}`,
     path: `/regions/${r.slug}`,
     image: regionOgImage(r.slug),
@@ -256,41 +256,6 @@ export default async function RegionHubPage({ params }: Props) {
               route, eligibility and fees differ — always verify on the official source.
             </p>
           </div>
-          {r.slug === 'india' ? (
-            <div className="grid grid-cols-1 gap-4">
-              <AudienceGate audience="domestic" pageDefault={pageDefault}>
-                <div className="rounded-2xl border border-stone-200 bg-white p-5">
-                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-forest-700">
-                    Domestic students · Indian citizens
-                  </p>
-                  <p className="m-0 text-sm leading-relaxed text-stone-700">
-                    Indian citizens apply through the entrance exams each institution accepts — for most
-                    engineering institutes that is JEE Main (and JEE Advanced for the IITs) followed by
-                    centralised counselling such as JoSAA or CSAB; medicine runs through NEET and MCC or
-                    state counselling; many universities now use CUET. Confirm the exact route,
-                    eligibility, category provisions and fees on the official institute or counselling
-                    website each year.
-                  </p>
-                </div>
-              </AudienceGate>
-              <AudienceGate audience="international" pageDefault={pageDefault}>
-                <div className="rounded-2xl border border-stone-200 bg-white p-5">
-                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-forest-700">
-                    International students · foreign nationals, NRI / OCI
-                  </p>
-                  <p className="m-0 text-sm leading-relaxed text-stone-700">
-                    Foreign nationals, PIO/OCI and many NRI applicants apply through a separate channel
-                    with its own eligibility, seats and fees. For many centrally-funded technical
-                    institutes (NITs, IIITs, SPAs and other CFTIs) this is the DASA (Direct Admission of
-                    Students Abroad) scheme; some institutes offer supernumerary or international quotas,
-                    and a student visa is required to study in India. Schemes, seat numbers and fees are
-                    set afresh each year — verify on the official institute, DASA and Government of India
-                    sources before applying.
-                  </p>
-                </div>
-              </AudienceGate>
-            </div>
-          ) : (
             <div className="grid grid-cols-1 gap-4">
               <AudienceGate audience="domestic" pageDefault={pageDefault}>
                 {(() => {
@@ -366,7 +331,6 @@ export default async function RegionHubPage({ params }: Props) {
                 </div>
               </AudienceGate>
             </div>
-          )}
         </section>
 
         {/* Explore sections — region-scoped category pages */}
@@ -380,10 +344,10 @@ export default async function RegionHubPage({ params }: Props) {
               >
                 <span className="min-w-0">
                   <span className="block font-display text-base font-bold text-ink group-hover:text-forest-700">
-                    {categoryLabel(cat, r.slug)}
+                    {categoryLabel(cat)}
                   </span>
                   <span className="text-xs text-stone-500">
-                    {categoryCount[cat]} {categoryNoun(cat, r.slug)}
+                    {categoryCount[cat]} {categoryNoun(cat)}
                   </span>
                 </span>
                 <ArrowUpRight className="h-4 w-4 shrink-0 text-stone-400 transition-colors group-hover:text-forest-700" />
@@ -493,7 +457,7 @@ export default async function RegionHubPage({ params }: Props) {
                   Browse by field of study
                 </h2>
                 <p className="text-stone-600 text-sm">
-                  {r.slug === 'india' ? 'Colleges and institutes' : 'Universities'} in {r.proseName} grouped by official academic faculty or school.
+                  Universities in {r.proseName} grouped by official academic faculty or school.
                 </p>
               </div>
               <IntentLink

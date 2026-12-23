@@ -5,7 +5,7 @@ import { getToolBySlug } from '@/lib/tools';
 import { PUBLISHER_LD, SITE_URL, pageMetadata } from '@/lib/seo';
 import { SITE_REVIEWED } from '@/lib/site-meta';
 import { REGIONS_ALPHABETICAL, type RegionSlug } from '@/lib/regions';
-import { ENTRANCE_EXAMS, type EntranceExam } from '@/lib/admission-guides';
+import { ENTRANCE_EXAMS, LISTED_EXAMS, type EntranceExam } from '@/lib/admission-guides';
 import { EXAM_VALIDITY, validityKindLabel } from '@/lib/test-validity';
 import { SCORE_LIMITS, readinessIntro } from '@/lib/test-scores';
 import BreadcrumbsView from '@/components/BreadcrumbsView';
@@ -37,7 +37,7 @@ const PATH = '/tools/test-score-tracker';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Test Score Tracker — Record Scores, Validity Rules & Readiness',
-  description: tool.tagline + ' Free, for all nine study destinations.',
+  description: tool.tagline + ' Free, for all eight study destinations.',
   descriptionMax: 160,
   path: PATH,
   keywords: [
@@ -96,7 +96,7 @@ export default function TestScoreTrackerPage() {
   const groups = groupExams();
   // Compact slug → short-name projection for the tool (never the catalogue itself).
   const examNames = Object.fromEntries(ENTRANCE_EXAMS.map((e) => [e.slug, e.shortName]));
-  const withRule = ENTRANCE_EXAMS.filter((e) => Boolean(EXAM_VALIDITY[e.slug])).length;
+  const withRule = LISTED_EXAMS.filter((e) => Boolean(EXAM_VALIDITY[e.slug])).length;
 
   return (
     <div className="mx-auto max-w-6xl">

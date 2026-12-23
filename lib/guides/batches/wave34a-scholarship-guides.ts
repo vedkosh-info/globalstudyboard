@@ -685,83 +685,6 @@ export const WAVE34A_SCHOLARSHIP_GUIDES: Guide[] = [
       'SNU GSFS Graduate Scholarship for Excellent Foreign Students',
     ],
   },
-
-  // ── 9. India — IIM Ranchi Merit Scholarship Scheme (MBA & IPM) ────────────
-  {
-    slug: 'iim-ranchi-merit-scholarship-scheme-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'IIM Ranchi Merit Scholarship Scheme (50% Tuition — MBA & IPM)',
-    descriptionEn:
-      'IIM Ranchi Merit Scholarship Scheme: 50% annual tuition fee waiver for 18 Indian students/year across MBA, MBA-BA, MBA-HRM & IPM via CAT/IPMAT & CGPA.',
-    readMinutes: 4,
-    keyFacts: [
-      { label: 'Provider', value: 'Indian Institute of Management Ranchi (IIM Ranchi, Jharkhand, India)' },
-      { label: 'Award value', value: '50% waiver of annual tuition fee for the awarded academic year' },
-      { label: 'Annual recipients', value: '18 Indian students/year (2 students per year across MBA, MBA-BA, MBA-HRM & IPM BBA)' },
-      { label: 'Selection basis', value: 'Year 1: highest CAT percentile or IPMAT score; Years 2–3: highest CGPA (Term 3 / Term 6)' },
-    ],
-    sections: [
-      {
-        headingEn: '50% annual tuition fee waiver across 18 seats in MBA and IPM programmes',
-        bodyEn:
-          'Under the **IIM Ranchi Merit Scholarship Scheme** (published April 2026), the **Indian Institute of Management Ranchi** grants a **50% waiver of the annual tuition fee** for a particular academic year to **18 Indian students every year** across its flagship management programmes.\n\n- **Programme-wise allocation:** **Two (2) students** from each year of **MBA**, **MBA–Business Analytics (MBA-BA)**, **MBA–Human Resource Management (MBA-HRM)**, and the **Integrated Programme in Management (IPM — BBA segment)** receive the scholarship.\n- **Entrance eligibility:** Candidates must be Indian students admitted into MBA, MBA-BA, or MBA-HRM through **CAT**, or admitted into the IPM programme through **IPMAT**.',
-        sourceUrls: [
-          'https://iimranchi.ac.in/media/2026/04/Merit-Scholarship.pdf',
-          'https://iimranchi.ac.in/admissions/',
-        ],
-      },
-      {
-        headingEn: 'Year-1 entrance ranking and upper-year CGPA progression criteria',
-        bodyEn:
-          'IIM Ranchi awards the Merit Scholarship annually on a strictly merit-ranked basis that transitions from entrance exam scores in Year 1 to internal term-end academic performance in Years 2 and 3.\n\n- **First Year selection:** **Two students** in each covered programme are selected based on the **highest CAT percentile** among admitted students of that programme at admission (MBA, MBA-BA, MBA-HRM) or the **highest IPMAT score** among admitted IPM students.\n- **Second Year & Third Year selection:** For **Year 2** across MBA, MBA-BA, MBA-HRM, and IPM, the **two students** holding the **highest CGPA at the end of the Third Term** receive the 50% tuition waiver; for **Year 3 of IPM**, the **two students** holding the **highest CGPA at the end of the Sixth Term** receive the award.\n\nThis guide provides general educational guidance, not financial advice — confirm active academic-year tuition fees, disbursement terms, and scheme circulars directly with the IIM Ranchi Admissions Office (office.admissions@iimranchi.ac.in) on iimranchi.ac.in.',
-        sourceUrls: [
-          'https://iimranchi.ac.in/media/2026/04/Merit-Scholarship.pdf',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'How much tuition does the IIM Ranchi Merit Scholarship cover?',
-        answerEn:
-          'The IIM Ranchi Merit Scholarship Scheme covers 50% of the annual tuition fee for 18 Indian students per year (two students per year across MBA, MBA-BA, MBA-HRM, and the IPM BBA segment).',
-        sourceUrls: [
-          'https://iimranchi.ac.in/media/2026/04/Merit-Scholarship.pdf',
-        ],
-      },
-      {
-        questionEn: 'How are IIM Ranchi Merit Scholarship recipients selected in Year 1 versus Year 2 and Year 3?',
-        answerEn:
-          'In Year 1, two students per programme are selected by highest CAT percentile (MBA, MBA-BA, MBA-HRM) or highest IPMAT score (IPM). In Year 2, two students per programme are selected by highest CGPA at the end of Term 3, and in IPM Year 3 by highest CGPA at the end of Term 6.',
-        sourceUrls: [
-          'https://iimranchi.ac.in/media/2026/04/Merit-Scholarship.pdf',
-        ],
-      },
-    ],
-    relatedExamSlugs: ['cat', 'ipmat'],
-    relatedCollegeSlugs: ['iim-ranchi'],
-    relatedGuideSlugs: [
-      'iim-ranchi-admission-guide',
-      'iim-indore-need-based-financial-assistance-nbfa-guide',
-      'how-to-fund-higher-education-in-india',
-    ],
-    sources: [
-      {
-        label: 'IIM Ranchi — Merit Scholarship Scheme Policy Document (April 2026, PDF)',
-        url: 'https://iimranchi.ac.in/media/2026/04/Merit-Scholarship.pdf',
-      },
-      {
-        label: 'IIM Ranchi — Admissions Hub (MBA, MBA-BA, MBA-HRM & IPM)',
-        url: 'https://iimranchi.ac.in/admissions/',
-      },
-    ],
-    lastVerified: '2026-12-16',
-    keywords: [
-      'IIM Ranchi Merit Scholarship Scheme 50 percent',
-      'IIM Ranchi MBA IPM CAT IPMAT scholarship',
-    ],
-  },
 ];
 
 const WAVE34A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
@@ -788,9 +711,6 @@ const WAVE34A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'seoul-national-university-admission-guide': [
     'snu-president-fellowship-and-gsfs-graduate-scholarships-guide',
-  ],
-  'iim-ranchi-admission-guide': [
-    'iim-ranchi-merit-scholarship-scheme-guide',
   ],
 };
 

@@ -55,7 +55,7 @@ check('closed awards do not contribute upcoming or overdue workload', () => {
   const tasks = entries.map((e, index) => task({ id: `t-${index}`, scholarship_id: e.id, due_on: '2020-01-01' }));
   const visible = activeScholarshipTasks(entries, tasks, 'usa');
   assert.deepEqual(visible.map(t => entries.find(e => e.id === t.scholarship_id)?.status), ['researching','preparing','submitted','shortlisted','offered','accepted']);
-  assert.deepEqual(activeScholarshipTasks(entries, tasks, 'india'), []);
+  assert.deepEqual(activeScholarshipTasks(entries, tasks, 'europe'), []);
   assert.deepEqual(activeScholarshipTasks(entries, tasks.map(t => ({ ...t, done: true })), 'usa'), []);
 });
 
@@ -82,7 +82,7 @@ check('CSV formula escaping, optional notes and no account identifiers', () => {
 });
 
 for (const region of REGION_SLUGS) check(`export and report isolate destination ${region}`, () => {
-  const otherRegion = region === 'usa' ? 'india' : 'usa';
+  const otherRegion = region === 'usa' ? 'europe' : 'usa';
   const own = entry({ region, name: `Award for ${region}` });
   const foreign = entry({ id: 'other-entry', name: 'OTHER DESTINATION AWARD', region: otherRegion, notes: 'OTHER PRIVATE NOTE', official_url: 'https://other.example.edu/awards' });
   const tasks = [task(), task({ scholarship_id: 'other-entry', title: 'OTHER CHECKLIST ITEM' })];
@@ -101,7 +101,7 @@ for (const region of REGION_SLUGS) check(`export and report isolate destination 
 });
 
 check('notes require explicit report opt-in and do not cross destinations', () => {
-  const report = buildScholarshipReport({ region: 'usa', entries: [entry(), entry({ id: 'foreign', region: 'india', notes: 'FOREIGN NOTE' })], tasks: [], includeNotes: true, now: new Date(stamp) });
+  const report = buildScholarshipReport({ region: 'usa', entries: [entry(), entry({ id: 'foreign', region: 'europe', notes: 'FOREIGN NOTE' })], tasks: [], includeNotes: true, now: new Date(stamp) });
   assert.equal(report.includesNotes, true);
   assert.ok(JSON.stringify(report).includes('PRIVATE NOTE'));
   assert.ok(!JSON.stringify(report).includes('FOREIGN NOTE'));

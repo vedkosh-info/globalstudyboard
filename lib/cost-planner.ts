@@ -88,7 +88,7 @@ export interface CurrencyOption {
   label: string;
 }
 
-/** The nine destinations' currencies first (in destination-menu order), then the rest alphabetically. */
+/** The eight destinations' currencies first (in destination-menu order), then the rest alphabetically. */
 export const CURRENCIES: CurrencyOption[] = [
   { code: 'AUD', label: 'Australian dollar' },
   { code: 'CAD', label: 'Canadian dollar' },
@@ -454,33 +454,6 @@ export const DESTINATION_BUDGETS: Record<RegionSlug, DestinationBudget> = {
     },
   },
 
-  india: {
-    costs: withOverrides(BASE_COSTS, {
-      tuition: {
-        label: 'Tuition & college fees',
-        hint: 'Per year, from the college’s official fee notice.',
-        guides: [g('how-to-judge-if-a-college-is-worth-the-fees', 'How to Judge if a College Is Worth the Fees'), g('fees-for-international-students-in-india', 'Fees for International Students in India')],
-      },
-      living: {
-        label: 'Hostel, food & transport',
-        guides: [g('living-in-india-as-an-international-student', 'Living in India as an International Student')],
-      },
-      visa: {
-        label: 'Student visa (international applicants)',
-        hint: 'Not needed by Indian citizens.',
-        source: { label: 'Indian Visa Online — e-Visa, including the e-Student Visa', url: 'https://indianvisaonline.gov.in/evisa/tvoa.html' },
-        guides: [g('student-visa-for-studying-in-india', 'Student Visa for Studying in India')],
-      },
-    }),
-    funding: withOverrides(BASE_FUNDING, {
-      scholarship: { guides: [g('national-scholarship-portal-guide', 'National Scholarship Portal (NSP): A Guide')] },
-      loan: { guides: [g('education-loan-for-studies-in-india', 'Education Loan for Studies in India'), g('how-to-apply-for-an-education-loan', 'How to Apply for an Education Loan in India')] },
-    }),
-    fundsRule: {
-      sources: [{ country: 'India', finding: 'states', label: 'Indian Visa Online — e-Visa: e-Student Visa documents (financial support)', url: 'https://indianvisaonline.gov.in/evisa/tvoa.html' }],
-      guides: [g('student-visa-for-studying-in-india', 'Student Visa for Studying in India')],
-    },
-  },
 
   'middle-east': {
     costs: withOverrides(BASE_COSTS, {

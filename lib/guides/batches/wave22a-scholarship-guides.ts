@@ -625,83 +625,6 @@ export const WAVE22A_SCHOLARSHIP_GUIDES: Guide[] = [
       'English taught STEM scholarship Russia Skoltech',
     ],
   },
-
-  // ── 9. India — Plaksha University Undergraduate Scholarships & Aid ───────
-  {
-    slug: 'plaksha-university-undergraduate-scholarships-and-financial-aid-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'common',
-    titleEn: 'Plaksha University BTech Scholarships & Aid Guide',
-    descriptionEn:
-      'Plaksha University BTech Scholarships & Financial Aid (Mohali): 25%–100% waivers, < INR 50 lakh income bands, and annual CGPA renewal.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & location', value: 'Plaksha University, Mohali, Punjab, India' },
-      { label: 'Award coverage & scale', value: '25%–100% of tuition and living expenses (INR 63.18 Cr disbursed; 66.39% students supported as of Sep 30, 2026)' },
-      { label: 'Indicative salaried income bands', value: '< INR 50 lakh gross annual income eligible (INR 0–12L → INR 0–2.1L tuition; INR 12L–50L → INR 2.1–6.3L)' },
-      { label: 'Annual renewal rules', value: 'First-year award renewed annually; no backlogs + CGPA ~6.5/10 (need-based) or top 5–10% cohort (merit)' },
-    ],
-    sections: [
-      {
-        headingEn: '25%–100% need-based aid, merit scholarships, and published salaried income brackets',
-        bodyEn:
-          '**Plaksha University** in Mohali awards both **Merit Scholarships** and **Need-Based Financial Aid** to admitted BTech undergraduates — reporting **INR 63.18 crore** extended to date, **66.39%** of students supported, and **26.68%** receiving full tuition waivers (figures published as of **30 September 2026**, against published **August 2027** first-year base BTech tuition of **INR 8,82,000**).\n\n- **Need-Based Financial Aid (25%–100%):** Open to all admitted students based on demonstrated financial need alongside holistic review of family savings, assets, and essential non-discretionary expenses. For salaried households, aid is considered where gross annual household income is **below INR 50 lakh**: indicative tuition payable is **INR 0–2.1 lakh** for gross annual income of **INR 0–12 lakh**, and **INR 2.1–6.3 lakh** for **INR 12–50 lakh** (subject to documentation and Scholarship Committee decision).\n- **Merit Scholarships & interest-free loan option:** Merit awards recognize exceptional academic, extracurricular, or co-curricular distinction. Separately, households with gross annual income up to **INR 75 lakh** may avail an **interest-free loan on 25% of the tuition fee** through Plaksha-approved loan partners (subject to lender conditions; Plaksha notes its role is limited to helping students access partner loans without direct obligation).',
-        sourceUrls: [
-          'https://plaksha.edu.in/admissions/undergraduate/scholarships',
-          'https://plaksha.edu.in/admissions/undergraduate/domestic',
-        ],
-      },
-      {
-        headingEn: 'Annual renewal, CGPA benchmarks, and Student Code of Conduct conditions',
-        bodyEn:
-          'Admission-stage scholarships cover the **first year of study only**; recipients must re-apply at the end of each academic year for continuation under Plaksha’s annual Scholarship Guidelines.\n\n- **Academic continuation benchmarks:** Need-based aid holders must submit updated annual financial documentation and maintain good academic standing (**no course backlogs** and a minimum CGPA typically set at **6.5 out of 10.0**). Merit scholarship holders must maintain **no course backlogs** and typically remain within the **top 5–10% of the cohort** by CGPA.\n- **Conduct & community expectations:** All recipients must uphold Plaksha’s **Student Code of Conduct**, maintain consistently high class attendance, and participate in campus outreach and community service; violations of discipline or academic integrity can result in immediate revocation by the Scholarship Committee.\n\nThis guide provides general educational information, not financial or tax advice — verify current round deadlines, documentation lists, and annual tuition updates directly on plaksha.edu.in.',
-        sourceUrls: [
-          'https://plaksha.edu.in/admissions/undergraduate/scholarships',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'What household income limit applies to Plaksha University BTech need-based financial aid?',
-        answerEn:
-          'For salaried families, Plaksha considers need-based financial aid (25%–100% of tuition and living expenses) when gross annual household income is below INR 50 lakh, with indicative payable tuition of INR 0–2.1 lakh (INR 0–12 lakh income) and INR 2.1–6.3 lakh (INR 12–50 lakh income), subject to assets, savings, and committee review.',
-        sourceUrls: [
-          'https://plaksha.edu.in/admissions/undergraduate/scholarships',
-        ],
-      },
-      {
-        questionEn: 'Is a Plaksha University BTech scholarship guaranteed automatically for all four years?',
-        answerEn:
-          'No. Scholarships awarded at admission cover the first year, and students apply at the end of each academic year for renewal by maintaining zero course backlogs, adhering to the Student Code of Conduct, and meeting academic benchmarks (typically CGPA 6.5/10 for need-based aid with updated financial proof, or top 5–10% cohort CGPA for merit awards).',
-        sourceUrls: [
-          'https://plaksha.edu.in/admissions/undergraduate/scholarships',
-        ],
-      },
-    ],
-    relatedExamSlugs: ['jee-main', 'sat', 'act'],
-    relatedCollegeSlugs: ['plaksha-university'],
-    relatedGuideSlugs: [
-      'plaksha-university-mohali-admission-guide',
-      'iisc-bangalore-scholarships-and-fellowships-guide',
-    ],
-    sources: [
-      {
-        label: 'Plaksha University — Undergraduate Scholarships & Financial Aid (Income Brackets & Renewal Rules)',
-        url: 'https://plaksha.edu.in/admissions/undergraduate/scholarships',
-      },
-      {
-        label: 'Plaksha University — August 2027 Domestic BTech Fee Schedule',
-        url: 'https://plaksha.edu.in/admissions/undergraduate/domestic',
-      },
-    ],
-    lastVerified: '2026-12-14',
-    keywords: [
-      'Plaksha University BTech scholarship 2027',
-      'Plaksha financial aid income bracket 50 lakh',
-      'Plaksha University Mohali tuition waiver renewal',
-    ],
-  },
 ];
 
 /**
@@ -733,9 +656,6 @@ const WAVE22A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'how-to-get-admission-in-skoltech': [
     'skoltech-msc-and-phd-scholarship-and-stipend-guide',
-  ],
-  'plaksha-university-mohali-admission-guide': [
-    'plaksha-university-undergraduate-scholarships-and-financial-aid-guide',
   ],
 };
 

@@ -12,7 +12,7 @@ import RegionFlag from '@/components/RegionFlag';
  *
  * There used to be three different-looking ways to change it (a header dropdown
  * of bare names, a "Change destination" button in the context bar, and a
- * full-screen modal with a two-column card grid), so the same nine values
+ * full-screen modal with a two-column card grid), so the same eight values
  * appeared in three shapes and the visitor had to learn each one. Now the header
  * control is the only one, and it renders this list. The rich card grid on the
  * home page (`HomeRegionGrid`) is the browsing surface — a content section, not
@@ -103,7 +103,7 @@ export default function DestinationMenu({
                   (region ? (
                     <Check className="h-4 w-4 shrink-0 text-forest-700" aria-hidden="true" />
                   ) : (
-                    /* Honest about WHY India is highlighted before anyone picks:
+                    /* Honest about WHY the default is highlighted before anyone picks:
                        it is the default, not a choice the visitor made. */
                     <span className="shrink-0 rounded-full bg-white px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-stone-600 ring-1 ring-stone-200">
                       Default

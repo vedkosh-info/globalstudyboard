@@ -610,77 +610,6 @@ export const WAVE20A_SCHOLARSHIP_GUIDES: Guide[] = [
       'Nizhny Novgorod state academic and named scholarships',
     ],
   },
-
-  // ── 9. India — Nitte (Deemed to be University) Merit & Excellence Awards ──
-  {
-    slug: 'nitte-university-merit-and-excellence-scholarships-guide',
-    category: 'scholarships',
-    region: 'india',
-    audience: 'domestic',
-    titleEn: 'Nitte University Merit & Excellence Scholarships Guide',
-    descriptionEn:
-      'Nitte (Deemed to be University) Mangaluru scholarships: B.Arch Merit & INR 90,000/yr Excellence tiers (20 seats), Hospitality aid, and renewal.',
-    readMinutes: 5,
-    keyFacts: [
-      { label: 'Provider & location', value: 'Nitte (Deemed to be University), Deralakatte, Mangaluru, Karnataka, India' },
-      { label: 'B.Arch Excellence Scholarship', value: '20 seats (first-come, first-serve): reduced INR 90,000/annum tuition with >80% PCM (or 60% 10+3 Diploma) + NATA >=90' },
-      { label: 'B.Arch Merit Tuition Tiers', value: 'Class 12 PCM >90% -> INR 1,85,000/yr; >85–90% -> INR 2,10,000/yr; 80–85% -> INR 2,35,000/yr' },
-      { label: 'Hospitality & First-Grade Concessions', value: 'BSc Hospitality: INR 15,000 (80–90%) / INR 20,000 (>90%); Dr. NSAM First Grade College: INR 15,000 (Nitte PUC) / INR 10,000 (others)' },
-    ],
-    sections: [
-      {
-        headingEn: 'B.Arch Merit tiers and 20-seat NATA Excellence Scholarship at Nitte Institute of Architecture',
-        bodyEn:
-          '**Nitte (Deemed to be University)** (Mangaluru, Karnataka) publishes structured merit-based tuition concessions for Indian nationals who have passed Class 12 in India across participating constituent institutes, alongside state **SSP Scholarship** portal guidance.\n\n- **B.Arch Merit Scholarships (Nitte Institute of Architecture):** Indian nationals passing Class 12 in India with **more than 80% marks in Physics, Chemistry, and Mathematics (PCM)** pay reduced annual tuition according to three bands: **>90% PCM → INR 1,85,000/annum**, **>85%–90% PCM → INR 2,10,000/annum**, and **80%–85% PCM → INR 2,35,000/annum**.\n- **B.Arch Excellence Scholarships (20 seats, first-come, first-serve):** Twenty earmarked seats reduce annual tuition to **INR 90,000 per annum**. Candidates must be Indian nationals who passed **Class 12 (2026) in the First Attempt with >80% aggregate in PCM**, OR passed a **10+3 Diploma Examination in the First Attempt with >=60% aggregate**, AND achieved a **NATA 2026 score of 90 or more** (best of 3 attempts). Nitte explicitly specifies that **JEE-qualified candidates must also appear for NATA** and meet the criteria above to qualify for the Excellence Scholarship.',
-        sourceUrls: ['https://nitte.edu.in/scholarships.php'],
-      },
-      {
-        headingEn: 'Hospitality & Dr. NSAM concessions, renewal rules, and official verification',
-        bodyEn:
-          'Beyond Architecture, Nitte publishes Class 12 merit fee concessions for Hospitality and First-Grade programmes:\n\n- **Nitte Institute of Hospitality Services (BSc Hons Hotel Management, Culinary Arts & Management, Airlines, Tourism & Hospitality):** Indian nationals passing Class 12 (2026) in the **First Attempt** with over 80% marks receive an annual tuition concession of **INR 15,000** for **80%–90%** marks or **INR 20,000** for **>90%** marks.\n- **Dr. NSAM First Grade College, Nitte:** Students securing **90% or more** in the 2026 Class 12 examination receive a **first-year fee concession** of **INR 15,000** (for Nitte PUC students) or **INR 10,000** (for other students).\n- **Continuation rule & contacts:** For both Architecture and Hospitality programmes, scholarship/fee-concession benefits extend to subsequent years of study **only if the student clears semester examinations in the first attempt and maintains campus discipline** (Admissions helpline: **+91 95131 88844**; **info@nitte.edu.in**; 6th Floor, University Enclave, Medical Sciences Complex, Deralakatte, Mangaluru 575018).\n\nThis guide provides general educational information, not financial or regulatory advice — verify active academic-year scholarship slabs, full programme fees, and SSP portal dates directly on nitte.edu.in.',
-        sourceUrls: [
-          'https://nitte.edu.in/scholarships.php',
-          'https://nitte.edu.in/fee-structure.php',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        questionEn: 'Can JEE-qualified B.Arch applicants claim the Nitte Excellence Scholarship without NATA?',
-        answerEn:
-          'No. Nitte’s official scholarships page states that JEE-qualified candidates are still required to appear for NATA and achieve a score of 90 or more (best of 3 attempts) alongside >80% PCM in Class 12 (first attempt) or 60% in a 10+3 Diploma (first attempt) to qualify for one of the 20 Excellence Scholarship seats (INR 90,000/annum tuition).',
-        sourceUrls: ['https://nitte.edu.in/scholarships.php'],
-      },
-      {
-        questionEn: 'What is required to keep a Nitte B.Arch or Hospitality scholarship in later years?',
-        answerEn:
-          'Nitte specifies that the scholarship or fee concession extends to subsequent years of study only if the student clears semester examinations in the first attempt and maintains discipline on campus.',
-        sourceUrls: ['https://nitte.edu.in/scholarships.php'],
-      },
-    ],
-    relatedExamSlugs: ['nata', 'jee-main'],
-    relatedCollegeSlugs: ['nitte-university', 'srinivas-university-mangaluru'],
-    relatedGuideSlugs: [
-      'nitte-university-mangaluru-admission-guide',
-      'merit-cum-means-scholarships-guide',
-    ],
-    sources: [
-      {
-        label: 'Nitte (Deemed to be University) — Official Scholarships (B.Arch, Hospitality, Dr. NSAM & SSP)',
-        url: 'https://nitte.edu.in/scholarships.php',
-      },
-      {
-        label: 'Nitte (Deemed to be University) — Program Fee Structure (UG/PG General & NRI)',
-        url: 'https://nitte.edu.in/fee-structure.php',
-      },
-    ],
-    lastVerified: '2026-12-13',
-    keywords: [
-      'Nitte University scholarships Mangaluru',
-      'Nitte B.Arch Excellence Scholarship NATA 90',
-      'Nitte Institute of Hospitality Services fee concession',
-    ],
-  },
 ];
 
 /**
@@ -713,9 +642,6 @@ const WAVE20A_REVERSE_SCHOLARSHIP_LINKS: Record<string, string[]> = {
   ],
   'minin-university-nizhny-novgorod-admission-guide': [
     'minin-university-state-academic-social-and-named-scholarships-guide',
-  ],
-  'nitte-university-mangaluru-admission-guide': [
-    'nitte-university-merit-and-excellence-scholarships-guide',
   ],
 };
 

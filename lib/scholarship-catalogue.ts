@@ -9,7 +9,7 @@ import type { ScholarshipCatalogue, ScholarshipOption } from '@/lib/scholarship-
  * eligibility, money, deadline, application cycle or current availability is
  * inferred. The student's own record supplies those tracking details.
  * Includes both domestic statutory/merit schemes and international awards
- * across all nine destinations.
+ * across all eight destinations.
  */
 const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
   // ── Australia & New Zealand ───────────────────────────────────────────────
@@ -332,33 +332,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     sourceReviewed: '2026-12-02',
   },
 
-  // ── India ─────────────────────────────────────────────────────────────────
-  {
-    slug: 'inspire-scholarship-guide',
-    name: 'INSPIRE Scholarship for Higher Education (SHE)',
-    provider: 'Department of Science and Technology, Government of India',
-    region: 'india',
-    officialUrl: 'https://www.online-inspire.gov.in/Account/FAQ',
-    sourceReviewed: '2026-10-28',
-  },
-  {
-    slug: 'iccr-scholarships-a2a-portal-guide',
-    name: 'ICCR Scholarship Schemes (A2A Portal)',
-    provider: 'Indian Council for Cultural Relations, Government of India',
-    region: 'india',
-    officialUrl: 'https://a2ascholarships.iccr.gov.in/',
-    sourceReviewed: '2026-11-29',
-  },
-  {
-    slug: 'education-loan-without-collateral-guide',
-    name: 'PM-Vidyalaxmi Scheme',
-    provider: 'Department of Higher Education — Ministry of Education, Government of India',
-    region: 'india',
-    // Dedicated Government of India portal for the PM-Vidyalaxmi scheme.
-    officialUrl: 'https://pmvidyalaxmi.co.in/',
-    sourceReviewed: '2026-12-02',
-  },
-
   // ── Middle East ───────────────────────────────────────────────────────────
   {
     slug: 'qatar-university-and-education-city-scholarships',
@@ -578,18 +551,10 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     sourceReviewed: '2026-12-06',
   },
   {
-    slug: 'cept-pre-admission-means-scholarship-guide',
-    name: 'CEPT Pre-Admission Means-Based Scholarship',
-    provider: 'CEPT University',
-    region: 'india',
-    officialUrl: 'https://cept.ac.in/scholarships/pre-admissions-scholarships/pre-admissions-means-based',
-    sourceReviewed: '2026-12-06',
-  },
-  {
     slug: 'fulbright-scholarship-for-indians',
     name: 'Fulbright-Nehru Fellowships for Indian Citizens',
     provider: 'United States-India Educational Foundation (USIEF)',
-    region: 'india',
+    region: 'usa',
     officialUrl: 'https://usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/',
     sourceReviewed: '2026-12-06',
   },
@@ -822,14 +787,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     sourceReviewed: '2026-12-07',
   },
   {
-    slug: 'dr-n-r-madhava-menon-doctoral-scholarship-nlsiu-guide',
-    name: 'Dr. N. R. Madhava Menon Doctoral Scholarship',
-    provider: 'National Law School of India University (NLSIU), Bengaluru',
-    region: 'india',
-    officialUrl: 'https://www.nls.ac.in/news-events/introducing-the-dr-n-r-madhava-menon-doctoral-scholarship-for-phd-students/',
-    sourceReviewed: '2026-12-07',
-  },
-  {
     slug: 'eduhk-entrance-scholarship-non-local-students-guide',
     name: 'EdUHK Entrance Scholarship for Non-local Students',
     provider: 'The Education University of Hong Kong',
@@ -892,14 +849,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     provider: 'Te Wānanga o Aotearoa (Te Kōpuretanga Scholarships)',
     region: 'australia-nz',
     officialUrl: 'https://www.twoa.ac.nz/nga-tauira/te-kopuretanga-scholarships',
-    sourceReviewed: '2026-12-07',
-  },
-  {
-    slug: 'iist-jee-advanced-merit-tuition-waiver-scholarship-guide',
-    name: 'IIST Undergraduate & Dual Degree JEE Advanced Merit Scholarship',
-    provider: 'Indian Institute of Space Science and Technology (IIST), Thiruvananthapuram',
-    region: 'india',
-    officialUrl: 'https://www.iist.ac.in/admission/undergraduate-admissions-financial-assistance',
     sourceReviewed: '2026-12-07',
   },
   {
@@ -983,14 +932,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://admissions.hse.ru/en/graduate-apply/',
     sourceReviewed: '2026-12-13',
   },
-  {
-    slug: 'manipal-university-jaipur-dr-tma-pai-merit-scholarship-guide',
-    name: 'Dr. TMA Pai Merit Scholarship',
-    provider: 'Manipal University Jaipur',
-    region: 'india',
-    officialUrl: 'https://jaipur.manipal.edu/indian-scholarship.php',
-    sourceReviewed: '2026-12-13',
-  },
   // ── Wave 15A single-award scholarships across all 9 peer destinations (2026-12-13) ──
   {
     slug: 'ucc-quercus-talented-students-programme-scholarship-guide',
@@ -1054,14 +995,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     provider: 'Vladivostok State University (VVSU)',
     region: 'russia',
     officialUrl: 'https://www.vvsu.ru/sveden/grants/',
-    sourceReviewed: '2026-12-13',
-  },
-  {
-    slug: 'iit-madras-merit-cum-means-mcm-scholarship-guide',
-    name: 'IIT Madras Institute Merit-cum-Means (MCM) Scholarship',
-    provider: 'Indian Institute of Technology Madras (IIT Madras)',
-    region: 'india',
-    officialUrl: 'https://www.iitm.ac.in/academics/academic-services/scholarships-and-financial-assistance',
     sourceReviewed: '2026-12-13',
   },
   // ── Wave 16A single-award scholarships across all 9 peer destinations (2026-12-13) ──
@@ -1129,14 +1062,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://samgtu.ru/sveden/grants',
     sourceReviewed: '2026-12-13',
   },
-  {
-    slug: 'graphic-era-university-academic-merit-and-kaushal-jyoti-scholarships-guide',
-    name: 'Graphic Era Academic Merit, GECET & Kaushal Jyoti Scholarships',
-    provider: 'Graphic Era (Deemed to be University)',
-    region: 'india',
-    officialUrl: 'https://geu.ac.in/admissions/scholarship',
-    sourceReviewed: '2026-12-13',
-  },
   // ── Wave 17A single-award scholarships across all 9 peer destinations (2026-12-13) ──
   {
     slug: 'norwich-university-of-the-arts-international-scholarships-guide',
@@ -1200,14 +1125,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     provider: 'Saint Petersburg State University (SPbU)',
     region: 'russia',
     officialUrl: 'https://spbu.ru/sveden/grants',
-    sourceReviewed: '2026-12-13',
-  },
-  {
-    slug: 'bit-sindri-alumni-association-bitsaa-scholarships-guide',
-    name: 'BIT Sindri Alumni Association (BITSAA) Scholarships',
-    provider: 'BIT Sindri Alumni Association (BITSAA)',
-    region: 'india',
-    officialUrl: 'https://www.bitsindri.ac.in/scholarship/',
     sourceReviewed: '2026-12-13',
   },
 
@@ -1276,14 +1193,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://english.spbstu.ru/education/admissions/scholarships/',
     sourceReviewed: '2026-12-13',
   },
-  {
-    slug: 'iit-kanpur-merit-cum-means-mcm-scholarship-guide',
-    name: 'IIT Kanpur Merit-cum-Means (MCM) Scholarship',
-    provider: 'Indian Institute of Technology Kanpur',
-    region: 'india',
-    officialUrl: 'https://www.iitk.ac.in/sspc/sspc-mcm-scholarship',
-    sourceReviewed: '2026-12-13',
-  },
 
   // ── Wave 19A (2026-12-13) — 9 Single-Award Scholarships across all 9 destinations ──
   {
@@ -1348,14 +1257,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     provider: 'Far Eastern Federal University (FEFU)',
     region: 'russia',
     officialUrl: 'https://www.dvfu.ru/en/admission/scholarships/',
-    sourceReviewed: '2026-12-13',
-  },
-  {
-    slug: 'iit-kharagpur-merit-cum-means-mcm-scholarship-guide',
-    name: 'IIT Kharagpur Merit-cum-Means (MCM) Scholarship',
-    provider: 'Indian Institute of Technology Kharagpur',
-    region: 'india',
-    officialUrl: 'https://www.iitkgp.ac.in/scholarships',
     sourceReviewed: '2026-12-13',
   },
 
@@ -1424,14 +1325,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://mininuniver.ru/sveden/grants/',
     sourceReviewed: '2026-12-13',
   },
-  {
-    slug: 'nitte-university-merit-and-excellence-scholarships-guide',
-    name: 'Nitte (Deemed to be University) Merit & Excellence Scholarships',
-    provider: 'Nitte (Deemed to be University)',
-    region: 'india',
-    officialUrl: 'https://nitte.edu.in/scholarships.php',
-    sourceReviewed: '2026-12-13',
-  },
   // ── Wave 21A — 9 Single-Award Peer-Destination Scholarships (1 per region) ──
   {
     slug: 'edinburgh-global-undergraduate-mathematics-scholarships-guide',
@@ -1495,14 +1388,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     provider: 'Moscow Polytechnic University',
     region: 'russia',
     officialUrl: 'https://mospolytech.ru/en/mezhdunarodnaja-dejatelnost/scholarships-for-international-students/',
-    sourceReviewed: '2026-12-14',
-  },
-  {
-    slug: 'iisc-bangalore-scholarships-and-fellowships-guide',
-    name: 'IISc Bangalore Scholarships & Fellowships',
-    provider: 'Indian Institute of Science (IISc), Bengaluru',
-    region: 'india',
-    officialUrl: 'https://www.iisc.ac.in/admissions/fees-and-scholarships/',
     sourceReviewed: '2026-12-14',
   },
   // ── Wave 22A — 9 Single-Award Peer-Destination Scholarships (1 per region) ──
@@ -1570,14 +1455,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://www.skoltech.ru/en/admissions/',
     sourceReviewed: '2026-12-14',
   },
-  {
-    slug: 'plaksha-university-undergraduate-scholarships-and-financial-aid-guide',
-    name: 'Plaksha University BTech Scholarships & Financial Aid',
-    provider: 'Plaksha University',
-    region: 'india',
-    officialUrl: 'https://plaksha.edu.in/admissions/undergraduate/scholarships',
-    sourceReviewed: '2026-12-14',
-  },
   // ── Wave 23A — 9 Peer-Destination Single-Award Scholarship Presets (191 -> 200)
   {
     slug: 'university-of-leeds-international-excellence-scholarships-guide',
@@ -1641,14 +1518,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     provider: 'Westminster International University in Tashkent',
     region: 'russia',
     officialUrl: 'https://www.wiut.uz/scholarship',
-    sourceReviewed: '2026-12-14',
-  },
-  {
-    slug: 'ashoka-university-undergraduate-need-based-scholarships-guide',
-    name: 'Ashoka University Undergraduate Scholarships & Financial Aid',
-    provider: 'Ashoka University',
-    region: 'india',
-    officialUrl: 'https://www.ashoka.edu.in/undergraduate-programme-scholarships/',
     sourceReviewed: '2026-12-14',
   },
   // ── Wave 24A — 9 Peer-Destination Single-Award Scholarship Presets (200 -> 209)
@@ -1716,14 +1585,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://finaid.aua.am/international-scholarships/',
     sourceReviewed: '2026-12-14',
   },
-  {
-    slug: 'bml-munjal-university-merit-and-equity-scholarships-guide',
-    name: 'BML Munjal University (BMU) Merit & Equity Scholarships',
-    provider: 'BML Munjal University',
-    region: 'india',
-    officialUrl: 'https://www.bmu.edu.in/admission/scholarships/',
-    sourceReviewed: '2026-12-14',
-  },
   // ── Wave 25A — 9 Peer-Destination Single-Award Scholarship Presets (209 -> 218)
   {
     slug: 'university-of-sheffield-international-undergraduate-scholarship-guide',
@@ -1787,14 +1648,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     provider: 'American University of Central Asia',
     region: 'russia',
     officialUrl: 'https://www.auca.kg/en/financial_aid/',
-    sourceReviewed: '2026-12-14',
-  },
-  {
-    slug: 'iit-bombay-merit-cum-means-mcm-scholarship-guide',
-    name: 'IIT Bombay Merit-cum-Means (MCM) Scholarship & Fee Remission',
-    provider: 'Indian Institute of Technology Bombay',
-    region: 'india',
-    officialUrl: 'https://acad.iitb.ac.in/academics/scholarship',
     sourceReviewed: '2026-12-14',
   },
   // ── Wave 26A — 9 Peer-Destination Single-Award Scholarship Presets (218 -> 227)
@@ -1862,14 +1715,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://abit.itmo.ru/en/page/154',
     sourceReviewed: '2026-12-14',
   },
-  {
-    slug: 'iit-hyderabad-merit-cum-means-and-sc-st-scholarships-guide',
-    name: 'IIT Hyderabad Merit-cum-Means (MCM) & SC/ST Institute Scholarships',
-    provider: 'Indian Institute of Technology Hyderabad',
-    region: 'india',
-    officialUrl: 'https://iith.ac.in/academics/scholarshipFAQ/',
-    sourceReviewed: '2026-12-14',
-  },
   // ── Wave 27A — 9 Peer-Destination Single-Award Scholarship Presets (227 -> 236)
   {
     slug: 'lancaster-university-undergraduate-international-excellence-scholarship-guide',
@@ -1933,14 +1778,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     provider: 'Siberian State Medical University',
     region: 'russia',
     officialUrl: 'https://ssmu.ru/en/life/funding-scholarships/',
-    sourceReviewed: '2026-12-14',
-  },
-  {
-    slug: 'vit-vellore-viteee-gvsdp-and-institutional-scholarships-guide',
-    name: 'VIT Vellore VITEEE-GVSDP & Institutional Scholarships',
-    provider: 'Vellore Institute of Technology',
-    region: 'india',
-    officialUrl: 'https://vit.ac.in/scholarship',
     sourceReviewed: '2026-12-14',
   },
   // ── Wave 28A — 9 Peer-Destination Single-Award Scholarship Presets ────────
@@ -2009,14 +1846,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://tsu.ru/sveden/grants/',
     sourceReviewed: '2026-12-15',
   },
-  {
-    slug: 'iim-kozhikode-nbfa-and-merit-scholarships-guide',
-    name: 'IIM Kozhikode NBFA, Merit & International MBA Scholarships',
-    provider: 'Indian Institute of Management Kozhikode',
-    region: 'india',
-    officialUrl: 'https://www.iimk.ac.in/iimk-scholarships',
-    sourceReviewed: '2026-12-15',
-  },
   // ── Wave 29A — 9 Single-Award Peer-Destination Scholarships (9/9 regions) ──
   {
     slug: 'university-of-strathclyde-sbs-international-masters-scholarship-guide',
@@ -2083,15 +1912,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://szgmu.ru/rus/s/353/',
     sourceReviewed: '2026-12-15',
   },
-  {
-    slug: 'iim-indore-need-based-financial-assistance-nbfa-guide',
-    name: 'IIM Indore Need Based Financial Assistance (NBFA)',
-    provider: 'Indian Institute of Management Indore',
-    region: 'india',
-    officialUrl:
-      'https://iimidr.ac.in/programmes/academic-programmes/post-graduate-programme-in-management-pgp/need-based-financial-assistance-nbfa/',
-    sourceReviewed: '2026-12-15',
-  },
   // ── Wave 30A — 9 Single-Award Peer-Destination Scholarships (9/9 regions) ──
   {
     slug: 'newcastle-university-vc-excellence-scholarship-guide',
@@ -2156,14 +1976,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     provider: 'Keio University International Center',
     region: 'east-southeast-asia',
     officialUrl: 'https://www.ic.keio.ac.jp/en/life/scholarship/dfaward.html',
-    sourceReviewed: '2026-12-15',
-  },
-  {
-    slug: 'nlu-delhi-financial-assistance-and-fee-waiver-scholarships-guide',
-    name: 'NLU Delhi Financial Assistance & Fee Waiver Scholarships',
-    provider: 'National Law University Delhi',
-    region: 'india',
-    officialUrl: 'https://nludelhi.ac.in/students/scholarships/',
     sourceReviewed: '2026-12-15',
   },
   // ── Wave 31A — 9 peer-destination single-award scholarships (263 -> 272) ──
@@ -2236,15 +2048,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://www.kobe-u.ac.jp/en/campus-life/tuition/about-exemption-tuition/',
     sourceReviewed: '2026-12-15',
   },
-  {
-    slug: 'nitk-surathkal-institute-merit-cum-means-scholarship-guide',
-    name: 'NITK Surathkal Institute Merit-cum-Means (MCM) Scholarship',
-    provider: 'National Institute of Technology Karnataka (NITK), Surathkal',
-    region: 'india',
-    officialUrl:
-      'https://www.nitk.ac.in/document/attachments/10448/Eligibility_Criteria_for_Instiutute_Scholarship_for_the_academic_year_2026-27.pdf',
-    sourceReviewed: '2026-12-15',
-  },
   // ── Wave 32A — 9 peer-destination single-award scholarships (272 -> 281) ──
   {
     slug: 'qmul-global-talent-scholarship-undergraduate-guide',
@@ -2313,14 +2116,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://oia.ncku.edu.tw/p/404-1032-229890.php?Lang=en',
     sourceReviewed: '2026-12-15',
   },
-  {
-    slug: 'nit-trichy-scholarships-nsp-and-student-aid-fund-guide',
-    name: 'NIT Tiruchirappalli Institutional, NSP & State Scholarships',
-    provider: 'National Institute of Technology Tiruchirappalli (NIT Trichy)',
-    region: 'india',
-    officialUrl: 'https://www.nitt.edu/home/academics/scholarship_section/',
-    sourceReviewed: '2026-12-15',
-  },
   // ── Wave 33A — 9 peer-destination single-award scholarships (281 -> 290) ──
   {
     slug: 'aberdeen-global-scholarship-undergraduate-guide',
@@ -2385,15 +2180,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     provider: 'Zhejiang University (ZJU)',
     region: 'east-southeast-asia',
     officialUrl: 'https://iczu.zju.edu.cn/admissionsen/2026/1110/c95571a3225398/page.htm',
-    sourceReviewed: '2026-12-15',
-  },
-  {
-    slug: 'iit-indore-mcm-scholarship-and-tuition-remission-guide',
-    name: 'IIT Indore Merit-Cum-Means (MCM) Scholarship & Tuition Fee Remission',
-    provider: 'Indian Institute of Technology Indore (IIT Indore)',
-    region: 'india',
-    officialUrl:
-      'https://academic.iiti.ac.in/Scholarship/2026/Tuition%20Fee%20Remission%20Notice_updated_11.06.2026%20Final.pdf',
     sourceReviewed: '2026-12-15',
   },
   // ── Wave 34A — 9 peer-destination single-award scholarships (290 -> 299) ──
@@ -2462,14 +2248,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://en.snu.ac.kr/admission/graduate/scholarships/before_application',
     sourceReviewed: '2026-12-16',
   },
-  {
-    slug: 'iim-ranchi-merit-scholarship-scheme-guide',
-    name: 'IIM Ranchi Merit Scholarship Scheme',
-    provider: 'Indian Institute of Management Ranchi (IIM Ranchi)',
-    region: 'india',
-    officialUrl: 'https://iimranchi.ac.in/media/2026/04/Merit-Scholarship.pdf',
-    sourceReviewed: '2026-12-16',
-  },
   // ── Wave 35A — 9 Peer-Destination Single-Award Presets (299 -> 308, Crossing 300+!) ──
   {
     slug: 'swansea-university-international-excellence-scholarships-and-bursaries-guide',
@@ -2533,14 +2311,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     provider: 'Yokohama National University (YNU)',
     region: 'east-southeast-asia',
     officialUrl: 'https://global.ynu.ac.jp/en/support/tuition_scholarship/',
-    sourceReviewed: '2026-12-16',
-  },
-  {
-    slug: 'jiit-noida-fee-waiver-scholarship-and-mtech-ta-scheme-guide',
-    name: 'JIIT Noida Fee Waiver Scholarship Scheme & M.Tech Teaching Assistantship',
-    provider: 'Jaypee Institute of Information Technology (JIIT), Noida',
-    region: 'india',
-    officialUrl: 'https://www.jiit.ac.in/prospective-student/admission/scholarships',
     sourceReviewed: '2026-12-16',
   },
   // ── Wave 36A — 9 Peer-Destination Single-Award Presets (308 -> 317) ─────────
@@ -2608,14 +2378,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://students.isct.ac.jp/en/012/tuition-and-scholarship/outstanding',
     sourceReviewed: '2026-12-16',
   },
-  {
-    slug: 'iit-roorkee-mcm-and-tuition-fee-waiver-scholarships-guide',
-    name: 'IIT Roorkee Merit-Cum-Means & Tuition Fee Waiver Scholarships',
-    provider: 'Indian Institute of Technology Roorkee (IIT Roorkee)',
-    region: 'india',
-    officialUrl: 'https://iitr.ac.in/SCSP/Scholarships/Scholarship.html',
-    sourceReviewed: '2026-12-16',
-  },
   // ── Wave 37A — 9 Peer-Destination Single-Award Presets (317 -> 326) ───────
   {
     slug: 'bangor-university-international-scholarships-guide',
@@ -2679,14 +2441,6 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     provider: 'Kumamoto University',
     region: 'east-southeast-asia',
     officialUrl: 'https://ewww.kumamoto-u.ac.jp/en/prospective/fees/',
-    sourceReviewed: '2026-12-16',
-  },
-  {
-    slug: 'iit-delhi-mcm-donor-scholarships-and-phd-assistantships-guide',
-    name: 'IIT Delhi MCM Donor Scholarships & PhD Teaching Assistantships',
-    provider: 'Indian Institute of Technology Delhi (IIT Delhi)',
-    region: 'india',
-    officialUrl: 'https://academics.iitd.ac.in/wp-content/uploads/2024/11/scholarships.pdf',
     sourceReviewed: '2026-12-16',
   },
   // ── Wave 38A — 9 Peer-Destination Single-Award Presets (326 -> 335) ───────
@@ -2754,13 +2508,462 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     officialUrl: 'https://www.ghent.ac.kr/~financial_aids',
     sourceReviewed: '2026-12-16',
   },
+  // ── Wave 39A (9 peer-destination single-award scholarships: 335 -> 344) ───
   {
-    slug: 'iit-guwahati-scholarships-and-financial-assistance-guide',
-    name: 'IIT Guwahati Scholarships & Financial Assistance',
-    provider: 'Indian Institute of Technology Guwahati',
-    region: 'india',
-    officialUrl: 'https://www.iitg.ac.in/iitg_page_details?page=10/financial-assistance',
-    sourceReviewed: '2026-12-16',
+    slug: 'university-of-st-andrews-scholarships-and-bursaries-guide',
+    name: 'University of St Andrews Scholarships & Bursaries',
+    provider: 'University of St Andrews',
+    region: 'uk-ireland',
+    officialUrl: 'https://www.st-andrews.ac.uk/study/scholarships/',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'university-of-waterloo-entrance-scholarships-guide',
+    name: "University of Waterloo Entrance Scholarships (President's & Merit)",
+    provider: 'University of Waterloo',
+    region: 'canada',
+    officialUrl: 'https://uwaterloo.ca/future-students/financing/scholarships',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'eastern-institute-of-technology-eit-scholarships-guide',
+    name: 'Eastern Institute of Technology (EIT) Scholarships & School Leaver Awards',
+    provider: 'Eastern Institute of Technology (EIT)',
+    region: 'australia-nz',
+    officialUrl: 'https://www.eit.ac.nz/students/scholarships/',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'htwk-leipzig-mobility-grants-and-study-financing-guide',
+    name: 'HTWK Leipzig Mobility Grants (Erasmus+ / PROMOS) & Study Financing',
+    provider: 'HTWK Leipzig (Leipzig University of Applied Sciences)',
+    region: 'europe',
+    officialUrl: 'https://www.htwk-leipzig.de/en/international/foerderprogramme',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'sorbonne-university-abu-dhabi-scholarships-guide',
+    name: 'Sorbonne University Abu Dhabi Scholarships & Financial Aid',
+    provider: 'Sorbonne University Abu Dhabi',
+    region: 'middle-east',
+    officialUrl: 'https://www.sorbonne.ae/admissions/scholarships',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'turin-polytechnic-university-in-tashkent-scholarships-guide',
+    name: 'Turin Polytechnic University in Tashkent (TTPU) Grants & Discounts',
+    provider: 'Turin Polytechnic University in Tashkent',
+    region: 'russia',
+    officialUrl: 'https://turin.uz/undergraduate-scholarships/',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'san-diego-state-university-aztec-scholarships-guide',
+    name: 'San Diego State University (SDSU) Aztec Scholarships',
+    provider: 'San Diego State University',
+    region: 'usa',
+    officialUrl: 'https://sacd.sdsu.edu/financial-aid/scholarships/sdsu-aztec-scholarships',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'gist-gwangju-graduate-scholarships-and-stipends-guide',
+    name: 'GIST Graduate Scholarships & Stipends',
+    provider: 'Gwangju Institute of Science and Technology (GIST)',
+    region: 'east-southeast-asia',
+    officialUrl: 'https://www.gist.ac.kr/iadm/html/sub04/0401.html',
+    sourceReviewed: '2026-12-18',
+  },
+  // ── Wave 40A (9 peer-destination single-award scholarships: 344 -> 353) ───
+  {
+    slug: 'university-of-warwick-scholarships-and-bursaries-guide',
+    name: 'University of Warwick Scholarships & Financial Support',
+    provider: 'University of Warwick',
+    region: 'uk-ireland',
+    officialUrl: 'https://warwick.ac.uk/study/scholarships-and-bursaries/',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'seneca-polytechnic-awards-scholarships-and-financial-aid-guide',
+    name: 'Seneca Polytechnic Awards, Scholarships & Bursaries',
+    provider: 'Seneca Polytechnic',
+    region: 'canada',
+    officialUrl: 'https://www.senecapolytechnic.ca/student-services-and-support/financial-supports.html',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'media-design-school-mds-scholarships-guide',
+    name: 'Media Design School (MDS) 2027 Scholarships',
+    provider: 'Media Design School at Strayer (MDS)',
+    region: 'australia-nz',
+    officialUrl: 'https://www.mediadesignschool.com/about/scholarships',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'constructor-university-bremen-scholarships-guide',
+    name: 'Constructor University Bremen Fall 2027 Scholarships',
+    provider: 'Constructor University',
+    region: 'europe',
+    officialUrl: 'https://constructor.university/scholarships',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'abu-dhabi-university-scholarships-and-financial-aid-guide',
+    name: 'Abu Dhabi University (ADU) Scholarships & Financial Aid',
+    provider: 'Abu Dhabi University',
+    region: 'middle-east',
+    officialUrl: 'https://www.adu.ac.ae/admissions/scholarships-and-financial-aid',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'samarkand-state-medical-university-scholarships-guide',
+    name: 'Samarkand State Medical University (SamSMU) Scholarships',
+    provider: 'Samarkand State Medical University',
+    region: 'russia',
+    officialUrl: 'https://www.sammu.uz/en/pages/same_scholarships',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'unc-charlotte-ninerscholars-and-levine-scholarships-guide',
+    name: 'UNC Charlotte NinerScholars & Levine Scholars Program',
+    provider: 'University of North Carolina at Charlotte',
+    region: 'usa',
+    officialUrl: 'https://admissions.charlotte.edu/financing-your-education/scholarships/',
+    sourceReviewed: '2026-12-18',
+  },
+  {
+    slug: 'university-of-reading-malaysia-high-achievers-scholarship-guide',
+    name: 'University of Reading Malaysia (UoRM) High Achiever’s Scholarship',
+    provider: 'University of Reading Malaysia',
+    region: 'east-southeast-asia',
+    officialUrl: 'https://www.reading.edu.my/admissions/scholarship-aid/scholarships-bursaries',
+    sourceReviewed: '2026-12-18',
+  },
+  // ── Wave 41A — 9 peer-destination single-award scholarships (353 -> 362) ──
+  {
+    slug: 'soas-university-of-london-masters-scholarships-guide',
+    name: 'SOAS Master’s Scholarships: International (2027/28)',
+    provider: 'SOAS University of London',
+    region: 'uk-ireland',
+    officialUrl: 'https://www.soas.ac.uk/study/student-life/finance/scholarships/soas-masters-scholarships-international',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'kwantlen-polytechnic-university-major-entrance-scholarships-guide',
+    name: 'KPU Major Entrance & International Merit Scholarships',
+    provider: 'Kwantlen Polytechnic University',
+    region: 'canada',
+    officialUrl: 'https://www.kpu.ca/awards',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'cquniversity-australia-scholarships-and-bursaries-guide',
+    name: 'CQUniversity Australia Scholarships & Donor-Funded Awards',
+    provider: 'CQUniversity Australia',
+    region: 'australia-nz',
+    officialUrl: 'https://www.cqu.edu.au/study/prepare/scholarships',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'vrije-universiteit-amsterdam-vufp-and-nl-scholarship-guide',
+    name: 'VU Amsterdam VUFP & NL Scholarship (September 2027)',
+    provider: 'Vrije Universiteit Amsterdam',
+    region: 'europe',
+    officialUrl: 'https://vu.nl/en/education/more-about/incoming-master-scholarships',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'canadian-university-dubai-academic-excellence-and-sports-scholarships-guide',
+    name: 'Canadian University Dubai Academic Excellence & Sports Scholarships',
+    provider: 'Canadian University Dubai',
+    region: 'middle-east',
+    officialUrl: 'https://www.cud.ac.ae/scholarships',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'kyrgyz-turkish-manas-university-scholarships-and-tuition-free-study-guide',
+    name: 'Kyrgyz-Turkish Manas University 3-Tier Scholarships & Free Tuition',
+    provider: 'Kyrgyz-Turkish Manas University',
+    region: 'russia',
+    officialUrl: 'https://oidb.manas.edu.kg/en/faq/6',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'uah-academic-and-space-camp-scholarships-guide',
+    name: 'UAH Automatic Academic Scholarships & Space Camp Scholarship',
+    provider: 'The University of Alabama in Huntsville',
+    region: 'usa',
+    officialUrl: 'https://www.uah.edu/admissions/undergraduate/financial-aid/scholarships',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'taylors-university-postgraduate-research-scholarships-guide',
+    name: 'Taylor’s University Postgraduate Research Scholarships',
+    provider: 'Taylor’s University',
+    region: 'east-southeast-asia',
+    officialUrl: 'https://university.taylors.edu.my/en/study/scholarships-and-financial-aid/postgraduate-scholarships.html',
+    sourceReviewed: '2026-12-21',
+  },
+
+  // ── Wave 42A — 9 Single-Award Peer-Destination Scholarships (362 -> 371) ──
+  {
+    slug: 'university-of-limerick-international-scholarships-guide',
+    name: 'University of Limerick International Merit & Jim Kemmy India Scholarships',
+    provider: 'University of Limerick',
+    region: 'uk-ireland',
+    officialUrl: 'https://www.ul.ie/study/undergraduate/international-students/scholarships',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'unbc-entrance-leadership-and-graduate-research-scholarships-guide',
+    name: 'UNBC Early Entrance, Leadership & Graduate Research Scholarships',
+    provider: 'University of Northern British Columbia',
+    region: 'canada',
+    officialUrl: 'https://www.unbc.ca/programs-and-admissions/undergraduate/scholarships-bursaries-and-awards',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'unitec-early-bird-international-study-grants-2027-guide',
+    name: 'Unitec Early Bird International Study Grants (2027)',
+    provider: 'Unitec (Manukau Institute of Technology and Unitec)',
+    region: 'australia-nz',
+    officialUrl: 'https://www.unitec.ac.nz/international/study-with-us/international-study-grant/',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'rwth-aachen-education-fund-deutschlandstipendium-guide',
+    name: 'RWTH Aachen Education Fund (Deutschlandstipendium)',
+    provider: 'RWTH Aachen University',
+    region: 'europe',
+    officialUrl: 'https://www.rwth-aachen.de/cms/root/transfer/Spenden-und-Sponsoring/Deutschlandstipendium/~emd/Bewerben/lidx/1/',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'alfaisal-university-merit-need-and-science-scholarships-guide',
+    name: 'Alfaisal University Merit, Need-Based & Distinguished Science Scholarships',
+    provider: 'Alfaisal University',
+    region: 'middle-east',
+    officialUrl: 'https://admissions.alfaisal.edu/en/scholarship',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'samarkand-state-university-erasmus-ka171-mobility-grant-guide',
+    name: 'Samarkand State University Erasmus+ KA171 Mobility Grant (2026/27)',
+    provider: 'Samarkand State University',
+    region: 'russia',
+    officialUrl: 'https://www.samdu.uz/en/grants/67743',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'fresno-state-general-honors-and-big-scholarships-guide',
+    name: 'Fresno State General, Honors & BIG Scholarships (2026–28)',
+    provider: 'California State University, Fresno',
+    region: 'usa',
+    officialUrl: 'https://studentaffairs.fresnostate.edu/financialaid/scholarships/scholarshipapplication/index.html',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'upm-igss-and-pass-international-graduate-scholarships-guide',
+    name: 'UPM IGSS & PASS-International Graduate Scholarships (2026/27)',
+    provider: 'Universiti Putra Malaysia — School of Graduate Studies',
+    region: 'east-southeast-asia',
+    officialUrl: 'https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/international_graduate_student_scholarship_igss-1402',
+    sourceReviewed: '2026-12-21',
+  },
+
+  // ── Wave 43A (9 peer-destination single-award scholarships — all 9 destinations) ──
+  {
+    slug: 'csulb-beachscholarships-and-ored-research-grants-guide',
+    name: 'CSULB BeachScholarships & ORED Funded Research Grants',
+    provider: 'California State University, Long Beach',
+    region: 'usa',
+    officialUrl: 'https://www.csulb.edu/financial-aid-and-scholarships/scholarships',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'mount-royal-university-scholarships-bursaries-and-awards-guide',
+    name: 'Mount Royal University Scholarships, Bursaries and Awards',
+    provider: 'Mount Royal University',
+    region: 'canada',
+    officialUrl: 'https://www.mtroyal.ca/Admission/FinancingYourEducation/ScholarshipsBursaries/index.htm',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'university-of-birmingham-postgraduate-high-fliers-scholarship-guide',
+    name: 'University of Birmingham Postgraduate High Fliers Scholarship',
+    provider: 'University of Birmingham',
+    region: 'uk-ireland',
+    officialUrl: 'https://www.birmingham.ac.uk/study/scholarships-funding/postgraduate-high-fliers-scholarship',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'free-university-of-berlin-deutschlandstipendium-guide',
+    name: 'Freie Universität Berlin Deutschlandstipendium Scholarship',
+    provider: 'Freie Universität Berlin',
+    region: 'europe',
+    officialUrl: 'https://www.fu-berlin.de/en/sites/deutschlandstipendium/index.html',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'toi-ohomai-institute-of-technology-scholarships-guide',
+    name: 'Toi Ohomai Institute of Technology Scholarships & Study Awards',
+    provider: 'Toi Ohomai Institute of Technology',
+    region: 'australia-nz',
+    officialUrl: 'https://www.toiohomai.ac.nz/services/fees-and-finance/scholarships',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'gulf-medical-university-merit-discounts-and-nafis-scholarship-guide',
+    name: 'Gulf Medical University Merit Tuition Discounts & NAFIS Full Scholarship',
+    provider: 'Gulf Medical University',
+    region: 'middle-east',
+    officialUrl: 'https://gmu.ac.ae/scholarships/',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'tuit-tashkent-state-educational-grants-and-named-scholarships-guide',
+    name: 'TUIT State Educational Grants & Named Scholarships',
+    provider: 'Tashkent University of Information Technologies',
+    region: 'russia',
+    officialUrl: 'https://tuit.uz/en/talim-grantlari',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'sophia-university-new-student-tuition-and-doctoral-scholarships-guide',
+    name: 'Sophia University New Student, Tuition Support & Doctoral Scholarships',
+    provider: 'Sophia University',
+    region: 'east-southeast-asia',
+    officialUrl: 'https://www.sophia.ac.jp/eng/admissions-and-aid/tuition/scholarship-before/',
+    sourceReviewed: '2026-12-21',
+  },
+  // ── Wave 44A (9 peer-destination single-award presets: 380 -> 389) ─────────
+  {
+    slug: 'sjsu-spartan-and-department-scholarships-guide',
+    name: 'San José State University (SJSU) Spartan Scholarships',
+    provider: 'San José State University',
+    region: 'usa',
+    officialUrl: 'https://www.sjsu.edu/faso/types-of-aid/scholarships/index.php',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'upei-semester-cycle-and-entrance-scholarships-guide',
+    name: 'UPEI Semester Cycle & Guaranteed Entrance Scholarships',
+    provider: 'University of Prince Edward Island',
+    region: 'canada',
+    officialUrl: 'https://www.upei.ca/scholarships-and-awards',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'rcs-conservatoire-and-international-production-scholarships-guide',
+    name: 'Royal Conservatoire of Scotland Scholarships & International Production Awards',
+    provider: 'Royal Conservatoire of Scotland',
+    region: 'uk-ireland',
+    officialUrl: 'https://www.rcs.ac.uk/study/fees-funding/scholarships/',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'university-of-padua-international-excellence-scholarship-guide',
+    name: 'Padua International Excellence Scholarship Programme',
+    provider: 'University of Padua',
+    region: 'europe',
+    officialUrl: 'https://www.unipd.it/en/padua-international-excellence-scholarship-programme',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'open-polytechnic-nz-hiranga-scholarships-and-assistance-guide',
+    name: 'Open Polytechnic Hiranga Scholarships',
+    provider: 'Open Polytechnic of New Zealand',
+    region: 'australia-nz',
+    officialUrl: 'https://www.openpolytechnic.ac.nz/study-with-us/fees-and-funding/scholarships-awards-and-financial-assistance/',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'mbru-future-doctors-and-jood-md-scholarships-guide',
+    name: 'MBRU Future Doctors & Jood MD Scholarships',
+    provider: 'Mohammed Bin Rashid University of Medicine and Health Sciences',
+    region: 'middle-east',
+    officialUrl: 'https://www.mbru.ac.ae/scholarships/',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'astana-it-university-state-educational-grants-and-discounts-guide',
+    name: 'Astana IT University (AITU) State Educational Grants & Tuition Discounts',
+    provider: 'Astana IT University',
+    region: 'russia',
+    officialUrl: 'https://astanait.edu.kz/en/bachelor',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'mahidol-university-muic-global-talents-scholarship-guide',
+    name: 'MUIC Global Talents Scholarship',
+    provider: 'Mahidol University International College',
+    region: 'east-southeast-asia',
+    officialUrl: 'https://muic.mahidol.ac.th/en/study-at-muic/scholarships-financial-aid/',
+    sourceReviewed: '2026-12-21',
+  },
+  // ── Wave 45A — 9 Single-Award Peer-Destination Scholarships (389 -> 398) ──
+  {
+    slug: 'wmu-institutional-endowed-and-merit-scholarships-guide',
+    name: 'WMU Institutional, Endowed & Merit Scholarships',
+    provider: 'Western Michigan University',
+    region: 'usa',
+    officialUrl: 'https://wmich.edu/finaid/aid-types/institutional-offers',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'ocad-university-scholarships-awards-and-bursaries-guide',
+    name: 'OCAD University Scholarships, Awards & Bursaries',
+    provider: 'OCAD University',
+    region: 'canada',
+    officialUrl: 'https://www.ocadu.ca/student-services/financial-aid/scholarships-awards',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'birmingham-city-university-international-scholarships-guide',
+    name: 'BCU International Undergraduate & Postgraduate Scholarships',
+    provider: 'Birmingham City University',
+    region: 'uk-ireland',
+    officialUrl: 'https://www.bcu.ac.uk/international/fees-costs-and-scholarships/ug-scholarships',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'stockholm-university-scholarship-scheme-and-master-awards-guide',
+    name: 'Stockholm University Scholarship Scheme & Stockholm Trio',
+    provider: 'Stockholm University',
+    region: 'europe',
+    officialUrl: 'https://www.su.se/scholarships',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'tafe-queensland-access-merit-and-equity-scholarships-guide',
+    name: 'TAFE Queensland Scholarship Program',
+    provider: 'TAFE Queensland',
+    region: 'australia-nz',
+    officialUrl: 'https://tafeqld.edu.au/courses/apply-and-enrol/scholarships',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'northwestern-university-in-qatar-financial-aid-and-merit-guide',
+    name: 'Northwestern Qatar Financial Aid & Merit Scholarships',
+    provider: 'Northwestern University in Qatar',
+    region: 'middle-east',
+    officialUrl: 'https://www.qatar.northwestern.edu/admissions/undergraduate/tuition-aid.html',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'yerevan-state-university-foreign-student-scholarships-guide',
+    name: 'Yerevan State University Foreign Student Scholarships',
+    provider: 'Yerevan State University',
+    region: 'russia',
+    officialUrl: 'https://www.ysu.am/en/announcement/27133',
+    sourceReviewed: '2026-12-21',
+  },
+  {
+    slug: 'kyushu-university-fee-exemption-and-international-scholarships-guide',
+    name: 'Kyushu University Fee Exemption & Friendship Scholarship',
+    provider: 'Kyushu University',
+    region: 'east-southeast-asia',
+    officialUrl: 'https://www.kyushu-u.ac.jp/en/admission/fees/support',
+    sourceReviewed: '2026-12-21',
   },
 ];
 

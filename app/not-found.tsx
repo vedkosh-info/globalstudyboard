@@ -8,7 +8,7 @@ import { SITE_NAME } from '@/lib/seo';
  * Custom 404. Without it, Next's default not-found body inherited the root
  * layout metadata verbatim — the HOME page's <title>, canonical and og:url plus
  * two contradicting robots tags — on every missing URL. This page is explicitly
- * noindex, carries its own title, and hands the visitor the nine destination
+ * noindex, carries its own title, and hands the visitor the eight destination
  * hubs and the main sections so a dead link still ends somewhere useful.
  */
 const NOT_FOUND_TITLE = 'Page not found';

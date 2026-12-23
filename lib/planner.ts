@@ -235,7 +235,7 @@ export interface ExamOption {
   fullName: string;
   region: RegionSlug | 'global';
   /** Further destinations whose universities accept it (the exam record's own `regions`). */
-  regions?: RegionSlug[];
+  regions?: readonly RegionSlug[];
   /** The test body's official site, from the exam record — linked beside every date added for it. */
   url: string | null;
 }
