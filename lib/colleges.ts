@@ -9404,7 +9404,7 @@ const LEGACY_COLLEGES: College[] = [
         audience: 'domestic',
         level: 'postgraduate',
         text: 'Identify a research field and faculty advisor, then submit your master’s or doctoral registration online through the Irwin & Joan Jacobs Graduate School.',
-        sourceUrl: 'https://graduate.technion.ac.il/en/',
+        sourceUrl: 'https://int.technion.ac.il/programs/graduate-school/',
       },
       {
         audience: 'international',
@@ -9420,6 +9420,7 @@ const LEGACY_COLLEGES: College[] = [
       { url: 'https://int.technion.ac.il/programs/graduate-school/', label: 'English-taught graduate programmes and advisor steps', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
+    contentUpdated: '2026-12-24',
   },
   {
     id: 'aus',

@@ -862,19 +862,19 @@ export const WAVE19B_HUB_GUIDES: Guide[] = [
     readMinutes: 4,
     keyFacts: [
       { label: 'Main Campus & heritage', value: 'Established 1987; Main Campus at 340 Macalister Road, 10450 George Town, Penang, Malaysia' },
-      { label: 'Five academic schools', value: 'Pre-University; Business & Hospitality; Computing & Engineering; Communication, Arts & Multimedia; Psychology' },
+      { label: 'Programme areas', value: 'Pre-University, Accounting, Business, Computing, Creative Multimedia and Psychology' },
       { label: 'Pre-University tracks', value: 'Cambridge A-Level, South Australian Certificate of Education (SACE International), Foundation in Science, Foundation in Arts & Intensive English' },
       { label: 'Degree pathways & contact', value: 'Certificate, Diploma & Bachelor degrees (incl. collaboration with HELP University); tel +60 4-202 3327, enquiries@disted.edu.my' },
     ],
     sections: [
       {
-        headingEn: 'George Town campus (1987): five academic schools and Pre-University programmes',
+        headingEn: 'George Town campus (1987): Pre-University, diploma and degree programmes',
         bodyEn:
-          'Established in **1987** in Penang, **DISTED College** operates its Main Campus at **340 Macalister Road, 10450 George Town, Penang**. Instruction is delivered across **five academic schools**: **School of Pre-University**, **School of Business & Hospitality**, **School of Computing & Engineering**, **School of Communication, Arts & Multimedia**, and **School of Psychology**.\n\n- **Pre-University pathways:** DISTED offers **Cambridge A-Level** and the **South Australian Certificate of Education (SACE International / SACEi)** alongside its **Foundation in Science**, **Foundation in Arts**, and **Certificate in Intensive English**.\n- **Diploma & Bachelor tracks:** Beyond pre-university study, DISTED offers **Certificate**, **Diploma**, and **Bachelor Degree** programmes — including bundled tracks and degrees offered **in collaboration with HELP University** across Accounting, Business, Computing, Creative Multimedia, and Psychology.',
+          'Established in **1987** in Penang, **DISTED College** operates its Main Campus at **340 Macalister Road, 10450 George Town, Penang**.\n\n- **Pre-University pathways:** DISTED offers **Cambridge A-Level** and the **South Australian Certificate of Education (SACE International / SACEi)** alongside its **Foundation in Science**, **Foundation in Arts**, and **Certificate in Intensive English**.\n- **Diploma & Bachelor tracks:** Beyond pre-university study, DISTED offers **Certificate**, **Diploma**, and **Bachelor Degree** programmes — including bundled tracks and degrees offered **in collaboration with HELP University** across Accounting, Business, Computing, Creative Multimedia, and Psychology.',
         sourceUrls: [
           'https://www.disted.edu.my/about-us/',
-          'https://www.disted.edu.my/programmes/',
-          'https://www.disted.edu.my/programme-category-pre-university/',
+          'https://www.disted.edu.my/entry-requirements/',
+          'https://www.disted.edu.my/cambridge-a-level/',
         ],
       },
       {
@@ -882,7 +882,7 @@ export const WAVE19B_HUB_GUIDES: Guide[] = [
         bodyEn:
           'Both Malaysian and international students apply directly through DISTED College’s admissions and counselling team at the **340 Macalister Road, George Town** campus:\n\n- **Enquiries & operating hours:** General line **+60 4-202 3327**, email **enquiries@disted.edu.my**, and counsellor WhatsApp hotlines **+6011-3390 4971** / **+6011-3607 4971** (open Monday–Thursday 8:30am–5:30pm, Friday 8:30am–4:30pm, and Saturday–Sunday 10:00am–4:00pm).\n- **Scholarships & international review:** Prospective students review programme-specific academic entry bars, **Scholarships & Financial Aids**, and English placement (including Intensive English and PTE resources) before enrolling.\n\nThis guide provides general educational information, not financial or Malaysian immigration advice — verify active intake schedules, MQA programme codes, and EMGS student-pass requirements directly on disted.edu.my and educationmalaysia.gov.my.',
         sourceUrls: [
-          'https://www.disted.edu.my/programmes/',
+          'https://www.disted.edu.my/entry-requirements/',
         ],
       },
     ],
@@ -891,7 +891,7 @@ export const WAVE19B_HUB_GUIDES: Guide[] = [
         questionEn: 'Which pre-university qualifications can students study at DISTED College in George Town?',
         answerEn:
           'DISTED College’s Pre-University programmes offer Cambridge A-Level, the South Australian Certificate of Education (SACE International), Foundation in Science, Foundation in Arts, and a Certificate in Intensive English.',
-        sourceUrls: ['https://www.disted.edu.my/programme-category-pre-university/'],
+        sourceUrls: ['https://www.disted.edu.my/cambridge-a-level/'],
       },
       {
         questionEn: 'Does DISTED College offer bachelor’s degrees in Penang?',
@@ -899,7 +899,7 @@ export const WAVE19B_HUB_GUIDES: Guide[] = [
           'Yes. DISTED College offers Certificate, Foundation, Diploma, and Bachelor Degree programmes across Accounting, Business, Computing, Creative Multimedia, and Psychology, including degree pathways delivered in collaboration with HELP University.',
         sourceUrls: [
           'https://www.disted.edu.my/about-us/',
-          'https://www.disted.edu.my/programmes/',
+          'https://www.disted.edu.my/entry-requirements/',
         ],
       },
     ],
@@ -908,10 +908,11 @@ export const WAVE19B_HUB_GUIDES: Guide[] = [
     relatedGuideSlugs: ['wawasan-open-university-admission-guide', 'upm-ukm-usm-utm-public-university-admission-guide'],
     sources: [
       { label: 'DISTED College — About Us', url: 'https://www.disted.edu.my/about-us/' },
-      { label: 'DISTED College — Programmes & Main Campus Contact', url: 'https://www.disted.edu.my/programmes/' },
-      { label: 'DISTED College — Pre-University Programmes', url: 'https://www.disted.edu.my/programme-category-pre-university/' },
+      { label: 'DISTED College — Entry Requirements', url: 'https://www.disted.edu.my/entry-requirements/' },
+      { label: 'DISTED College — Pre-University Programmes', url: 'https://www.disted.edu.my/cambridge-a-level/' },
     ],
     lastVerified: '2026-12-13',
+    contentUpdated: '2026-12-24',
     keywords: ['DISTED College Penang admission', 'DISTED George Town A-Level SACE', 'DISTED HELP University degree Penang'],
   },
 ];

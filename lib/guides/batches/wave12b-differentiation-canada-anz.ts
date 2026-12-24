@@ -2425,7 +2425,7 @@ export const WAVE12B_CANADA_ANZ_PATCHES: Record<string, GuideDifferentiationPatc
 
   'new-zealand-post-study-work': {
     descriptionEn:
-      'Immigration New Zealand’s Post Study Work Visa (PSWV, immigration.govt.nz/visas/post-study-work-visa/) — single-lifetime grant rule, NZQF Level 7+ degree open work rights vs Qualifications Eligible list restrictions on Level 4–7 diplomas, 30-week onshore rule, and filing windows.',
+      'Immigration New Zealand’s Post Study Work Visa (PSWV, immigration.govt.nz/visas/post-study-work-visa/) — single-lifetime grant rule, NZQCF Level 7+ degree open work rights vs Qualifications Eligible list restrictions on Level 4–7 diplomas, 30-week onshore rule, and filing windows.',
     sections: [
       {
         headingEn: 'Statutory architecture of the Post Study Work Visa and the one-grant-per-lifetime cap',
@@ -2439,10 +2439,10 @@ export const WAVE12B_CANADA_ANZ_PATCHES: Record<string, GuideDifferentiationPatc
       {
         headingEn: 'Degree duration mirroring vs sub-degree occupation locks on the Eligible Qualifications list',
         bodyEn:
-          'Current INZ policy splits work conditions and visa duration sharply between **NZQF Level 7 Bachelor’s, Level 8 Honours/PGDip, Level 9 Master’s, and Level 10 Doctoral degrees** on one side, and **Level 7 Graduate Diplomas plus Level 4–6 certificates/diplomas** on the other (immigration.govt.nz/visas/post-study-work-visa/):\n\nGraduates of eligible Level 9 Master’s and Level 10 Doctoral degrees (studied full-time onshore in New Zealand for at least 30 weeks) generally access the longest open-employer PSWV tier (up to three years), while Level 7 Bachelor’s and Level 8 Honours/PGDip durations mirror the time spent studying full-time onshore in New Zealand (or bridge across consecutive Bachelor-to-Honours/Master’s study). By contrast, non-degree Level 4–7 Graduate Diploma/Diploma completers qualify ONLY if their exact qualification sits on INZ’s **Qualifications Eligible for a Post Study Work Visa** list (such as specific initial-teacher-education or engineering-technician tracks) — AND their resulting PSWV restricts employment strictly to occupations directly tied to that qualification!',
+          'Current INZ policy splits work conditions and visa duration sharply between **NZQCF Level 7 Bachelor’s, Level 8 Honours/PGDip, Level 9 Master’s, and Level 10 Doctoral degrees** on one side, and **Level 7 Graduate Diplomas plus Level 4–6 certificates/diplomas** on the other (immigration.govt.nz/visas/post-study-work-visa/):\n\nGraduates of eligible Level 9 Master’s and Level 10 Doctoral degrees (studied full-time onshore in New Zealand for at least 30 weeks) generally access the longest open-employer PSWV tier (up to three years), while Level 7 Bachelor’s and Level 8 Honours/PGDip durations mirror the time spent studying full-time onshore in New Zealand (or bridge across consecutive Bachelor-to-Honours/Master’s study). By contrast, non-degree Level 4–7 Graduate Diploma/Diploma completers qualify ONLY if their exact qualification sits on INZ’s **Qualifications Eligible for a Post Study Work Visa** list (such as specific initial-teacher-education or engineering-technician tracks) — AND their resulting PSWV restricts employment strictly to occupations directly tied to that qualification!',
         bullets: [
-          'NZQF Level 7 Bachelor’s, Level 8 PGDip/Honours, Level 9 Master’s & Level 10 PhD — grant open employer conditions (duration tied to NZ onshore study rules)',
-          'NZQF Level 7 Graduate Diplomas & Level 4–6 diplomas — qualify ONLY if listed on INZ’s Eligible Qualifications list, with occupation-restricted work conditions',
+          'NZQCF Level 7 Bachelor’s, Level 8 PGDip/Honours, Level 9 Master’s & Level 10 PhD — grant open employer conditions (duration tied to NZ onshore study rules)',
+          'NZQCF Level 7 Graduate Diplomas & Level 4–6 diplomas — qualify ONLY if listed on INZ’s Eligible Qualifications list, with occupation-restricted work conditions',
           'Single-lifetime rule — because you receive only one PSWV ever, weigh carefully whether to claim it after a Bachelor’s/PGDip or after a consecutive Master’s',
         ],
         sourceUrls: ['https://www.immigration.govt.nz/visas/post-study-work-visa/'],
@@ -2450,10 +2450,10 @@ export const WAVE12B_CANADA_ANZ_PATCHES: Record<string, GuideDifferentiationPatc
       {
         headingEn: 'Minimum full-time onshore weeks, NZD $5,000 bank funds, and the 3-month lodgement deadline',
         bodyEn:
-          'Beyond holding an acceptable NZQF qualification from an accredited New Zealand provider, PSWV applicants must clear strict operational checkpoints on immigration.govt.nz/visas/post-study-work-visa/: first, complete the mandatory minimum weeks of **full-time, in-person onshore study in New Zealand** (normally at least 30 weeks for Master’s/Bachelor’s/non-PhD tracks — offshore distance semesters outside approved thresholds reduce or void eligibility); second, lodge your online RealMe PSWV application **no later than 3 months after your Student Visa expires** (extended to 6 months for Doctoral candidates); and third, submit recent bank statements evidencing at least **NZD $5,000** in available personal maintenance funds alongside final academic completion confirmation plus health and character clearances.',
+          'Beyond holding an acceptable NZQCF qualification from an accredited New Zealand provider, PSWV applicants must clear strict operational checkpoints on immigration.govt.nz/visas/post-study-work-visa/: first, complete the mandatory minimum weeks of **full-time, in-person onshore study in New Zealand** (normally at least 30 weeks for Master’s/Bachelor’s/non-PhD tracks — offshore distance semesters outside approved thresholds reduce or void eligibility); second, lodge your online RealMe PSWV application **no later than 3 months after your Student Visa expires** (6 months for Doctoral candidates, or 12 months from the end of your earlier visa if you went straight on to a higher qualification that does not itself qualify); and third, submit recent bank statements evidencing at least **NZD $5,000** in available personal maintenance funds alongside final academic completion confirmation plus health and character clearances.',
         bullets: [
           'Satisfy minimum full-time onshore New Zealand teaching weeks (offshore online semesters can disqualify non-doctoral courses)',
-          'Apply via RealMe within 3 months of your Student Visa expiry date (6 months if completing a PhD)',
+          'Apply via RealMe within 3 months of your Student Visa expiry date (6 months if completing a PhD; 12 months in some cases of continued higher study)',
           'Document official qualification completion letter/transcript, NZD $5,000 available funds, and INZ health/police checks',
         ],
         sourceUrls: ['https://www.immigration.govt.nz/visas/post-study-work-visa/'],
@@ -2461,7 +2461,7 @@ export const WAVE12B_CANADA_ANZ_PATCHES: Record<string, GuideDifferentiationPatc
       {
         headingEn: 'Employer flexibility, Partner of a Worker rules, and distinction from Accredited Employer / Residence visas',
         bodyEn:
-          'For NZQF Level 7 Bachelor’s and Level 8–10 postgraduate degree holders, an open PSWV allows working for almost any New Zealand employer in any occupation without requiring the employer to run an Accredited Employer Work Visa (AEWV) Job Check first — giving graduates time to build New Zealand skilled employment history or satisfy professional registration board supervised-practice months (studywithnewzealand.govt.nz).\n\nNote that holding a temporary PSWV confers zero automatic transition to residence: subsequent long-term stays require qualifying independently under an employer-sponsored AEWV, Green List Straight-to-Residence / Work-to-Residence tier, or the 6-point Skilled Migrant Category Resident Visa.',
+          'For NZQCF Level 7 Bachelor’s and Level 8–10 postgraduate degree holders, an open PSWV allows working for almost any New Zealand employer in any occupation without requiring the employer to run an Accredited Employer Work Visa (AEWV) Job Check first — giving graduates time to build New Zealand skilled employment history or satisfy professional registration board supervised-practice months (studywithnewzealand.govt.nz).\n\nNote that holding a temporary PSWV confers zero automatic transition to residence: subsequent long-term stays require qualifying independently under an employer-sponsored AEWV, Green List Straight-to-Residence / Work-to-Residence tier, or the 6-point Skilled Migrant Category Resident Visa.',
         sourceUrls: [
           'https://www.immigration.govt.nz/visas/post-study-work-visa/',
           'https://www.studywithnewzealand.govt.nz',
@@ -2470,7 +2470,7 @@ export const WAVE12B_CANADA_ANZ_PATCHES: Record<string, GuideDifferentiationPatc
       {
         headingEn: 'Auditing your exact course code on immigration.govt.nz BEFORE accepting an Offer of Place',
         bodyEn:
-          'Because Graduate Diplomas (NZQF Level 7) and 1-year non-Master’s diplomas frequently confuse prospective applicants — sharing "Level 7" with a 3-year Bachelor’s degree yet falling under occupation-locked Eligible List rules rather than open Bachelor rules — always check your exact NZQF qualification type, total credits, and onshore teaching weeks against Immigration New Zealand’s live **Acceptable Qualifications** specification on immigration.govt.nz/visas/post-study-work-visa/ prior to paying tuition.\n\nThis page is general educational information, not legal or immigration advice; verify fees, processing times, partner work-visa eligibility, and current policy criteria directly on immigration.govt.nz.',
+          'Because Graduate Diplomas (NZQCF Level 7) and 1-year non-Master’s diplomas frequently confuse prospective applicants — sharing "Level 7" with a 3-year Bachelor’s degree yet falling under occupation-locked Eligible List rules rather than open Bachelor rules — always check your exact NZQCF qualification type, total credits, and onshore teaching weeks against Immigration New Zealand’s live **Acceptable Qualifications** specification on immigration.govt.nz/visas/post-study-work-visa/ prior to paying tuition.\n\nThis page is general educational information, not legal or immigration advice; verify fees, processing times, partner work-visa eligibility, and current policy criteria directly on immigration.govt.nz.',
         sourceUrls: ['https://www.immigration.govt.nz/visas/post-study-work-visa/'],
       },
     ],
@@ -2484,7 +2484,7 @@ export const WAVE12B_CANADA_ANZ_PATCHES: Record<string, GuideDifferentiationPatc
       {
         questionEn: 'Can every Post Study Work Visa holder work for any employer in any job across New Zealand?',
         answerEn:
-          'Only graduates whose PSWV was granted on the basis of an NZQF Level 7 Bachelor’s degree or Level 8–10 Honours/PGDip/Master’s/Doctoral degree receive open occupation conditions; graduates qualifying via a Level 7 Graduate Diploma or Level 4–6 qualification on the Eligible List may work only in an occupation linked to that qualification.',
+          'Only graduates whose PSWV was granted on the basis of an NZQCF Level 7 Bachelor’s degree or Level 8–10 Honours/PGDip/Master’s/Doctoral degree receive open occupation conditions; graduates qualifying via a Level 7 Graduate Diploma or Level 4–6 qualification on the Eligible List may work only in an occupation linked to that qualification.',
         sourceUrls: ['https://www.immigration.govt.nz/visas/post-study-work-visa/'],
       },
       {
@@ -2496,7 +2496,7 @@ export const WAVE12B_CANADA_ANZ_PATCHES: Record<string, GuideDifferentiationPatc
       {
         questionEn: 'How soon after finishing my New Zealand course must I lodge my Post Study Work Visa application?',
         answerEn:
-          'You must normally apply online via RealMe no later than 3 months after your Student Visa end date (or within 6 months for Doctoral degrees), attaching official course-completion confirmation and at least NZD $5,000 in available funds — verify active checklists at immigration.govt.nz/visas/post-study-work-visa/.',
+          'You must normally apply online via RealMe no later than 3 months after your Student Visa end date (or within 6 months for Doctoral degrees, or 12 months from the end of your earlier visa if you went straight on to a higher qualification that does not itself qualify), attaching official course-completion confirmation and at least NZD $5,000 in available funds — verify active checklists at immigration.govt.nz/visas/post-study-work-visa/.',
         sourceUrls: ['https://www.immigration.govt.nz/visas/post-study-work-visa/'],
       },
     ],

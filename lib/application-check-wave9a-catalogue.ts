@@ -26,7 +26,7 @@ const nbccApply = 'https://nbcc.ca/admissions/how-to-apply';
 const nbccIntl = 'https://nbcc.ca/international';
 const nbccLang = 'https://nbcc.ca/admissions/language-requirements';
 const cuaBba = 'https://cu.ac.ae/admissions/undergraduate/bachelor-of-business-administration/';
-const cuaBds = 'https://cu.ac.ae/bachelor-of-dental-surgery-bds/';
+const cuaBds = 'https://cu.ac.ae/program/bachelor-of-dental-surgery/';
 const iimShillongPgp = 'https://www.iimshillong.ac.in/admission-process/';
 const iimShillongIpm = 'https://www.iimshillong.ac.in/ipm/admission-process';
 const nfsuNational = 'https://nfsu.ac.in/admission_national';
@@ -473,21 +473,21 @@ export const WAVE9A_PROGRAMMES: CheckProgramme[] = [
     region: 'middle-east',
     officialUrl: cuaBds,
     scope: 'Undergraduate Bachelor of Dental Surgery (BDS) admission at City University Ajman, including science/mathematics proficiency, clinical fitness and seat-reservation rules.',
-    intake: 'Annual Dentistry Intake',
-    reviewed: reviewedWave9a,
+    intake: 'Fall / Spring / Summer',
+    reviewed: '2026-12-24',
     rules: from(cuaBds, [
       {
         id: 'advanced-elite-stream-and-90-percent-sciences',
         kind: 'confirm',
-        title: 'Advanced/Elite high-school stream (or MOE equivalency) plus >=90% in two sciences (Physics/Chemistry/Biology) & Maths',
-        detail: 'BDS requires completion of the UAE Advanced or Elite Track (or international equivalent with UAE MOE equivalency), Basic Life Support and Health Fitness certificates, a non-refundable AED 1,500 admission fee and a deductible AED 20,000 seat reservation deposit, plus >=90% in two of the three sciences (Physics, Chemistry, Biology) and in Mathematics.',
-        action: 'Check your Advanced/Elite stream equivalency and >=90% marks in two sciences plus Mathematics (and prepare BLS & Health Fitness certificates)',
+        title: 'Advanced high-school stream (or MOE equivalency) plus >=90% in two sciences (Physics/Chemistry/Biology) & Maths',
+        detail: 'BDS requires the UAE Advanced stream (or an equivalent with UAE MOE equivalency), Basic Life Support certification, a medical check-up, a personal interview and a non-refundable AED 20,000 seat deposit that is deducted from fees, plus >=90% in two of the three sciences (Physics, Chemistry, Biology) and in Mathematics.',
+        action: 'Check your Advanced stream equivalency and >=90% marks in two sciences plus Mathematics (and arrange BLS and the medical check-up)',
         ways: [{
           id: 'cua-science-math-exam-or-remedial-70',
           title: 'Below 90% in sciences/Maths: >=70% on CUA subject test or >=70% in non-credit remedial courses',
           detail: 'Applicants below 90% in two of Physics/Chemistry/Biology or in Mathematics may still qualify by passing a university-administered test at >=70% in the relevant subjects or achieving >=70% in non-credit remedial courses at CUA.',
           sourceUrl: cuaBds,
-          checked: reviewedWave9a,
+          checked: '2026-12-24',
           action: 'Arrange CUA’s 70%-threshold science/mathematics test or remedial coursework if your school science/math average is below 90%',
         }],
       },
@@ -495,8 +495,8 @@ export const WAVE9A_PROGRAMMES: CheckProgramme[] = [
         id: 'cua-bds-english',
         kind: 'ielts',
         title: 'English proficiency: IELTS Academic 5.0, TOEFL iBT 61 or TOEFL PBT 500 (or >=80% MOE English)',
-        detail: 'Non-MOE, non-English-curriculum BDS applicants present IELTS Academic 5.0, TOEFL iBT 61 or TOEFL PBT 500 (valid <=2 years); UAE MOE students may present >=80% high-school English or >=70% on CUA’s test, and conditional IEP entry (up to 2 semesters to pass at >=70%) is available.',
-        action: 'Submit IELTS Academic 5.0 / TOEFL iBT 61 (<=2 years) or confirm your MOE >=80% / English-curriculum eligibility',
+        detail: 'Non-MOE, non-English-curriculum BDS applicants present IELTS Academic 5.0, TOEFL iBT 61 or TOEFL PBT 500 (or equivalent); UAE MOE students may present >=80% high-school English or >=70% on CUA’s test, and conditional IEP entry (up to 2 semesters to pass at >=70%) is available.',
+        action: 'Submit IELTS Academic 5.0 / TOEFL iBT 61 or confirm your MOE >=80% / English-curriculum eligibility',
         ielts: { overall: 5 },
       },
     ]),

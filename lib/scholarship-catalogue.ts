@@ -256,7 +256,7 @@ const REVIEWED_AWARDS: ReadonlyArray<Omit<ScholarshipOption, 'guideTitle'>> = [
     name: 'Stipendium Hungaricum Scholarship Programme',
     provider: 'Tempus Public Foundation — Government of Hungary',
     region: 'europe',
-    officialUrl: 'https://stipendiumhungaricum.hu/about/',
+    officialUrl: 'https://stipendiumhungaricum.hu/',
     sourceReviewed: '2026-11-29',
   },
   {

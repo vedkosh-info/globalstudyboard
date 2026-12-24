@@ -191,7 +191,7 @@ export const WAVE16C_STANDALONE_EXAMS: EntranceExam[] = [
     duration:
       'Computer-based three-part test delivered at Pearson VUE booths using screen and headphones (Part I Listening Comprehension, Part II Listening and Reading Comprehension, Part III Reading Comprehension)',
     totalMarks:
-      'Item Response Theory (IRT) scaled score from 0 to 800 (not pass/fail), mapped across six levels: J1+ (600–800), J1 (530–599), J2 (420–529), J3 (320–419), J4 (200–319), and J5 (0–199)',
+      'Item Response Theory (IRT) scaled score from 0 to 800 (not pass/fail), mapped across six levels: J1+ (600–800), J1 (530–599), J2 (420–529), J3 (320–419), J4 (200–319), and J5 (0–199). From 1 April 2027 the scale becomes 100–1,000 with new level thresholds; results earned through March 2027 stay valid',
     eligibility:
       'Open to non-native Japanese learners, university applicants, and working professionals worldwide; testing requires booking through Pearson VUE and observing the 3-month retake interval (confirm current ID and test-centre policies directly on Pearson VUE and kanken.or.jp).',
     websiteUrl: 'https://www.kanken.or.jp/bjt/english/',
@@ -210,19 +210,24 @@ export const WAVE16C_STANDALONE_EXAMS: EntranceExam[] = [
         url: 'https://www.kanken.or.jp/bjt/english/about/',
       },
       {
-        label: 'Japan Kanji Aptitude Testing Foundation — About BJT Computer-Based Testing (Booking & Immediate Results)',
-        url: 'https://www.kanken.or.jp/bjt/english/about/cbt.html',
+        label: 'Japan Kanji Aptitude Testing Foundation — Taking the BJT in Japan (Fee & Booking)',
+        url: 'https://www.kanken.or.jp/bjt/english/apply/jp.html',
       },
       {
         label: 'Japan Kanji Aptitude Testing Foundation — BJT Level Guideline (J5 through J1+ Score Bands)',
-        url: 'https://www.kanken.or.jp/bjt/english/about/levelguide.html',
+        url: 'https://www.kanken.or.jp/bjt/english/about/level_sample.html',
       },
       {
-        label: 'Japan Kanji Aptitude Testing Foundation — BJT Score Certificate Reissuance & Online Printing',
-        url: 'https://www.kanken.or.jp/bjt/english/pastdata/certificate.html',
+        label: 'Japan Kanji Aptitude Testing Foundation — New BJT Score Range from April 2027',
+        url: 'https://www.kanken.or.jp/bjt/english/topics/2026/121515969.html',
+      },
+      {
+        label: 'Japan Kanji Aptitude Testing Foundation — BJT Results & Score Certificate',
+        url: 'https://www.kanken.or.jp/bjt/english/apply/jp/result.html',
       },
     ],
     lastVerified: '2026-12-13',
+    contentUpdated: '2026-12-24',
   },
   {
     id: 'ncees-pe',

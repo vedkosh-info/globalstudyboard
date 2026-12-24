@@ -241,11 +241,11 @@ export const WAVE38A_SCHOLARSHIP_GUIDES: Guide[] = [
     audience: 'international',
     titleEn: 'ELTE Stipendium Hungaricum & State Scholarships Guide',
     descriptionEn:
-      'ELTE Budapest Stipendium Hungaricum (2027/28 deadline Jan 15, 2027), HUF 43,700–180,000 stipends, Excellence Awards & bilateral state scholarships.',
+      'ELTE Budapest Stipendium Hungaricum (2027/28 deadline 1 Feb 2027), HUF 43,700–180,000 stipends, Excellence Awards & bilateral state scholarships.',
     readMinutes: 5,
     keyFacts: [
       { label: 'Host & office', value: 'Eötvös Loránd University (ELTE, Budapest) — Dept. of Erasmus+ & Intl Programmes' },
-      { label: '2027/28 SH deadline', value: '15 January 2027, 14:00 CET (no separate ELTE application required)' },
+      { label: '2027/28 SH deadline', value: '1 February 2027, 14:00 CET (no separate ELTE application required)' },
       { label: 'SH benefits (2026)', value: 'Tuition waiver + dorm/HUF 40,000 housing + HUF 43,700 (UG/M) or 140k–180k (PhD)' },
       { label: 'Excellence & bilateral', value: 'Invitation-only SH Excellence (HUF 140,000/mo boost) & Tempus bilateral awards' },
     ],
@@ -274,7 +274,7 @@ export const WAVE38A_SCHOLARSHIP_GUIDES: Guide[] = [
       {
         questionEn: 'Do Stipendium Hungaricum applicants need to submit a separate admission form to ELTE?',
         answerEn:
-          'No. ELTE confirms that Stipendium Hungaricum candidates select ELTE degree programmes directly inside the official Stipendium Hungaricum online application portal (deadline 15 January 2027, 14:00 CET for 2027/2028) and do not need to submit a separate ELTE application.',
+          'No. ELTE confirms that Stipendium Hungaricum candidates select ELTE degree programmes directly inside the official Stipendium Hungaricum online application portal (deadline 1 February 2027, 14:00 CET for 2027/2028) and do not need to submit a separate ELTE application.',
       },
       {
         questionEn: 'Can any ELTE Stipendium Hungaricum student apply for the SH Excellence Award?',
@@ -308,6 +308,7 @@ export const WAVE38A_SCHOLARSHIP_GUIDES: Guide[] = [
       },
     ],
     lastVerified: '2026-12-16',
+    contentUpdated: '2026-12-24',
     keywords: [
       'ELTE Stipendium Hungaricum 2027 2028 deadline HUF 43700 HUF 180000',
       'ELTE Budapest Hungarian State Scholarships SH Excellence Award',

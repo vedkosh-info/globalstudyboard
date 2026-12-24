@@ -1438,14 +1438,14 @@ export const WAVE12B_USA_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'William D. Ford Federal Direct Loans (Subsidized, Unsubsidized, PLUS) versus private lenders',
         bodyEn:
-          'Educational loans represent legally binding credit obligations executed under a Master Promissory Note (MPN) and repaid with interest (studentaid.gov/understand-aid/types). Through the William D. Ford Federal Direct Loan Program, Congress sets fixed annual interest rates, origination fees, and income-driven repayment protections distinct from credit-underwritten commercial bank or credit-union loans.\n\nDirect Subsidized Loans serve undergraduates demonstrating financial need, with the Department of Education covering interest while the borrower remains enrolled at least half-time and during authorized grace/deferment windows. Direct Unsubsidized Loans extend to undergraduates and graduate students without a financial-need test, accruing interest immediately upon disbursement. Direct PLUS Loans (Grad PLUS for graduate/professional students and Parent PLUS for parents of dependent undergraduates) involve a separate application and adverse-credit history check.',
+          'Educational loans represent legally binding credit obligations executed under a Master Promissory Note (MPN) and repaid with interest (studentaid.gov/understand-aid/types). Through the William D. Ford Federal Direct Loan Program, Congress sets fixed annual interest rates, origination fees, and income-driven repayment protections distinct from credit-underwritten commercial bank or credit-union loans.\n\nDirect Subsidized Loans serve undergraduates demonstrating financial need, with the Department of Education covering interest while the borrower remains enrolled at least half-time and during authorized grace/deferment windows. Direct Unsubsidized Loans extend to undergraduates and graduate students without a financial-need test, accruing interest immediately upon disbursement. Direct PLUS Loans are for parents of dependent undergraduates and involve a separate application and a credit check. Since July 1, 2026, graduate and professional students can borrow one only under a limited exception for programs they had already started and borrowed for.',
         bullets: [
           'Direct Subsidized Loan: undergraduate need-based Title IV loan with in-school half-time federal interest coverage',
           'Direct Unsubsidized Loan: non-need-tested undergraduate/graduate loan accruing interest from disbursement date',
-          'Direct PLUS Loan: credit-screened Grad PLUS or Parent PLUS borrowing subject to statutory fees and MPN terms',
+          'Direct PLUS Loan: credit-checked borrowing for parents; closed to new graduate borrowers since July 1, 2026',
           'Private commercial loans: bank/fintech credit lacking automatic Title IV income-driven repayment or subsidy terms',
         ],
-        sourceUrls: ['https://studentaid.gov/understand-aid/types'],
+        sourceUrls: ['https://studentaid.gov/understand-aid/types', 'https://studentaid.gov/understand-aid/types/loans/plus/grad'],
       },
       {
         headingEn: 'Federal Work-Study (FWS) timesheet mechanics and official studentaid.gov verification',

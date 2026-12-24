@@ -3018,9 +3018,9 @@ export const WAVE8C_UNBACKED_AND_HUBS_BATCH: College[] = [
     descriptionEn: 'City University Ajman is a private university in Ajman, UAE.',
     courses: [],
     instructionNote: {
-      text: 'Licensed by the UAE Ministry of Higher Education and Scientific Research (MOHESR), City University Ajman delivers 23 undergraduate, postgraduate, and teaching-diploma programmes across English-medium and Arabic-medium tracks, supported by an Intensive English Program.',
-      sourceUrl: 'https://cu.ac.ae/about-us/',
-      readOn: '2026-12-06',
+      text: 'Licensed by the UAE Ministry of Higher Education and Scientific Research (MOHESR), City University Ajman delivers more than 25 accredited undergraduate and postgraduate programmes across English-medium and Arabic-medium tracks, supported by an Intensive English Program.',
+      sourceUrl: 'https://cu.ac.ae/about/facts/',
+      readOn: '2026-12-24',
     },
     organisation: [
       {
@@ -3077,9 +3077,14 @@ export const WAVE8C_UNBACKED_AND_HUBS_BATCH: College[] = [
     ],
     sources: [
       {
-        url: 'https://cu.ac.ae/about-us/',
-        label: 'About Us & UAE MOHESR Licensure — City University Ajman',
-        readOn: '2026-12-06',
+        url: 'https://cu.ac.ae/about/facts/',
+        label: 'Facts and Figures — City University Ajman',
+        readOn: '2026-12-24',
+      },
+      {
+        url: 'https://cu.ac.ae/about/licensure-accreditation/',
+        label: 'Licensure & Accreditation (MOHESR) — City University Ajman',
+        readOn: '2026-12-24',
       },
       {
         url: 'https://cu.ac.ae/colleges-programs/',
@@ -3100,5 +3105,6 @@ export const WAVE8C_UNBACKED_AND_HUBS_BATCH: College[] = [
       },
     ],
     lastVerified: '2026-12-06',
+    contentUpdated: '2026-12-24',
   },
 ];

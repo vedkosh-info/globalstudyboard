@@ -238,10 +238,11 @@ export const WAVE33C_STANDALONE_EXAMS: EntranceExam[] = [
       },
       {
         label: 'RANZCR — Radiation Oncology Training Program Examinations',
-        url: 'https://www.ranzcr.com/education-training/radiation-oncology-training-program/examinations/',
+        url: 'https://www.ranzcr.com/education-training/radiation-oncology-examinations/',
       },
     ],
     lastVerified: '2026-12-15',
+    contentUpdated: '2026-12-24',
   },
 
   {

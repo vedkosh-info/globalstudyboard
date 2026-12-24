@@ -47473,7 +47473,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P3: Guide[] = [
       },
       {
         "label": "BLCU — official Application Guide for the International Chinese Language Teachers Scholarship (.edu.cn)",
-        "url": "https://admission.blcu.edu.cn/en/2025/0219/c1148a2926/page.htm"
+        "url": "https://admission.blcu.edu.cn/english/schoolship/zwyyjlhzzx/gjzwjsjxj.htm"
       },
       {
         "label": "Shanghai Municipal Government — English portal (Shanghai Government Scholarship)",
@@ -47485,6 +47485,7 @@ const GUIDES_EAST_SOUTHEAST_ASIA_P3: Guide[] = [
       }
     ],
     "lastVerified": "2026-07-12",
+    "contentUpdated": "2026-12-24",
     "keywords": [
       "scholarships in China",
       "provincial scholarships China",
@@ -121128,7 +121129,7 @@ const GUIDES_CANADA_P2: Guide[] = [
   "category": "scholarships",
   "region": "canada",
   "titleEn": "Managing Money in Canada: Banking, Credit and Student Taxes",
-  "descriptionEn": "Everyday money management for students in Canada — building credit, avoiding bank fees, GST/HST credit basics and student tax-filing — without personalized advice.",
+  "descriptionEn": "Everyday money management for students in Canada — building credit, avoiding bank fees, Canada Groceries and Essentials Benefit basics and student tax-filing — without personalized advice.",
   "readMinutes": 8,
   "sections": [
     {
@@ -121159,10 +121160,10 @@ const GUIDES_CANADA_P2: Guide[] = [
       ]
     },
     {
-      "headingEn": "GST/HST credit and benefits basics",
-      "bodyEn": "Canada offers a GST/HST credit — a tax-free quarterly payment to help individuals with lower incomes offset sales tax. Eligibility and amounts are determined by the Canada Revenue Agency (CRA) based on factors like income and residency for tax purposes, and they can change.\n\nWhether you qualify, and how to be considered, depends on your circumstances and on filing requirements. This is general information, not tax or financial advice — check eligibility and how to apply directly on the CRA website, and don't assume you do or don't qualify based on second-hand information.",
+      "headingEn": "Groceries and Essentials Benefit (formerly GST/HST credit)",
+      "bodyEn": "Canada offers the Canada Groceries and Essentials Benefit (CGEB) — a tax-free quarterly payment that replaced the GST/HST credit in July 2026. It helps individuals with lower incomes offset sales tax. Eligibility and amounts are determined by the Canada Revenue Agency (CRA) based on factors like income and residency for tax purposes, and they can change.\n\nWhether you qualify, and how to be considered, depends on your circumstances and on filing requirements. This is general information, not tax or financial advice — check eligibility and how to apply directly on the CRA website, and don't assume you do or don't qualify based on second-hand information.",
       "bullets": [
-        "GST/HST credit: a tax-free quarterly payment for lower-income individuals",
+        "Canada Groceries and Essentials Benefit: a tax-free quarterly payment for lower-income individuals",
         "Eligibility/amount set by the CRA and can change",
         "Verify whether you qualify and how to apply on the CRA website"
       ]
@@ -121191,8 +121192,8 @@ const GUIDES_CANADA_P2: Guide[] = [
       "answerEn": "Many do, even with little income, because filing can give access to certain credits and is sometimes required. Your residency status for tax purposes (a CRA concept) affects this. This is general information, not tax advice — check the CRA website for the current rules."
     },
     {
-      "questionEn": "What is the GST/HST credit?",
-      "answerEn": "It's a tax-free quarterly payment to help lower-income individuals offset sales tax. Eligibility and amounts are set by the Canada Revenue Agency and can change. Verify whether you qualify and how to be considered directly on the CRA website."
+      "questionEn": "What is the GST/HST credit called now?",
+      "answerEn": "It is now the Canada Groceries and Essentials Benefit (CGEB), the new name since July 2026. It's a tax-free quarterly payment to help lower-income individuals offset sales tax. Eligibility and amounts are set by the Canada Revenue Agency and can change. Verify whether you qualify and how to be considered directly on the CRA website."
     },
     {
       "questionEn": "How do I avoid bank fees as a student?",
@@ -121213,8 +121214,8 @@ const GUIDES_CANADA_P2: Guide[] = [
   ],
   "sources": [
     {
-      "label": "Canada Revenue Agency — GST/HST credit",
-      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/gst-hst-credit.html"
+      "label": "Canada Revenue Agency — Canada Groceries and Essentials Benefit (CGEB)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit.html"
     },
     {
       "label": "Canada Revenue Agency — Newcomers to Canada and the CRA",
@@ -121226,6 +121227,7 @@ const GUIDES_CANADA_P2: Guide[] = [
     }
   ],
   "lastVerified": "2026-06-24",
+  "contentUpdated": "2026-12-24",
   "keywords": [
     "managing money in Canada students",
     "building credit Canada newcomer",
@@ -121249,7 +121251,7 @@ const GUIDES_CANADA_P2: Guide[] = [
       "value": "Build history with a student/secured card — pay on time and in full"
     },
     {
-      "label": "GST/HST credit",
+      "label": "Canada Groceries and Essentials Benefit",
       "value": "Tax-free quarterly payment; eligibility set by the CRA — verify on canada.ca"
     },
     {
@@ -122865,7 +122867,7 @@ const GUIDES_CANADA_P2: Guide[] = [
   "category": "admissions",
   "region": "canada",
   "titleEn": "SIN and Basic Taxes for International Students in Canada",
-  "descriptionEn": "How the Social Insurance Number, tax residency, the annual return, tuition credits and GST/HST credit work for international students in Canada.",
+  "descriptionEn": "How the Social Insurance Number, tax residency, the annual return, tuition credits and Canada Groceries and Essentials Benefit work for international students in Canada.",
   "readMinutes": 8,
   "sections": [
     {
@@ -122897,8 +122899,8 @@ const GUIDES_CANADA_P2: Guide[] = [
       "bodyEn": "Eligible tuition fees paid to a qualifying institution can generate a tuition tax credit, reported on the T2202 certificate your institution issues. This credit can reduce tax you owe, and unused amounts can generally be carried forward to future years when you may have more income to apply them against.\n\nThe exact eligibility and how much applies depend on the rules and your situation, so do not assume figures — get your T2202 from your school and follow the CRA's official guidance on claiming tuition. Keeping these records each year preserves your ability to use the credit later."
     },
     {
-      "headingEn": "The GST/HST credit and other benefits",
-      "bodyEn": "Canada has a GST/HST credit — a tax-free payment that helps offset the sales tax that lower- and modest-income individuals pay. Eligible residents, which can include some students, may receive it, but you generally have to file a tax return to be considered. This is one practical reason filing matters even with little income.\n\nEligibility, amounts and payment timing are set by the CRA and depend on your residency and income, so check the official CRA page rather than relying on figures you read elsewhere. This is general information, not tax advice — verify everything on the Canada Revenue Agency website."
+      "headingEn": "The Groceries and Essentials Benefit (formerly GST/HST credit)",
+      "bodyEn": "Canada has the Canada Groceries and Essentials Benefit (CGEB), which replaced the GST/HST credit in July 2026. It is a tax-free payment that helps offset the sales tax that lower- and modest-income individuals pay. Eligible residents, which can include some students, may receive it, but you generally have to file a tax return to be considered. This is one practical reason filing matters even with little income.\n\nEligibility, amounts and payment timing are set by the CRA and depend on your residency and income, so check the official CRA page rather than relying on figures you read elsewhere. This is general information, not tax advice — verify everything on the Canada Revenue Agency website."
     }
   ],
   "faqs": [
@@ -122912,15 +122914,15 @@ const GUIDES_CANADA_P2: Guide[] = [
     },
     {
       "questionEn": "Should I file a tax return even if I earned little or nothing?",
-      "answerEn": "Often yes. Filing is how you claim refundable credits like the GST/HST credit, carry forward tuition amounts, and access certain benefits. Many campuses offer free tax clinics to help students file."
+      "answerEn": "Often yes. Filing is how you claim refundable credits like the Canada Groceries and Essentials Benefit, carry forward tuition amounts, and access certain benefits. Many campuses offer free tax clinics to help students file."
     },
     {
       "questionEn": "What is a T2202 and why do I need it?",
       "answerEn": "A T2202 is the tuition certificate your institution issues, showing eligible tuition you paid. You use it to claim the tuition tax credit, and unused amounts can generally be carried forward. Get yours from your school each year."
     },
     {
-      "questionEn": "Can I get the GST/HST credit?",
-      "answerEn": "Some students may be eligible for the tax-free GST/HST credit, but you generally have to file a tax return to be considered. Eligibility and amounts are set by the CRA — verify on the official Canada Revenue Agency website."
+      "questionEn": "Can I get the Canada Groceries and Essentials Benefit (CGEB)?",
+      "answerEn": "Some students may be eligible for the tax-free CGEB (the GST/HST credit until July 2026), but you generally have to file a tax return to be considered. Eligibility and amounts are set by the CRA — verify on the official Canada Revenue Agency website."
     }
   ],
   "relatedExamSlugs": [],
@@ -122946,7 +122948,7 @@ const GUIDES_CANADA_P2: Guide[] = [
     }
   ],
   "lastVerified": "2026-06-24",
-  "contentUpdated": "2026-11-26",
+  "contentUpdated": "2026-12-24",
   "keywords": [
     "SIN international students Canada",
     "Social Insurance Number students",
@@ -144575,7 +144577,7 @@ const GUIDES_USA_P2: Guide[] = [
   "category": "scholarships",
   "region": "usa",
   "titleEn": "Student Loan Repayment Plans Explained",
-  "descriptionEn": "How federal and private student-loan repayment works after graduation — standard and income-driven plans, refinancing, and forgiveness basics.",
+  "descriptionEn": "US student-loan repayment after the July 2026 changes: the Tiered Standard Plan, the income-driven RAP, older plans, refinancing and forgiveness basics.",
   "readMinutes": 8,
   "sections": [
     {
@@ -144584,17 +144586,19 @@ const GUIDES_USA_P2: Guide[] = [
     },
     {
       "headingEn": "Federal repayment plan options",
-      "bodyEn": "Federal borrowers can generally choose among several plan structures. The right one depends on your balance, income, and goals — lower monthly payments often mean more interest paid over time, while faster payoff plans cost more each month. Federal plan names, terms, and availability are set by the government and updated periodically, so confirm the current menu and eligibility on studentaid.gov rather than relying on older descriptions.",
+      "bodyEn": "The plans open to you depend on when your loans were disbursed. A loan disbursed on or after July 1, 2026 goes onto the Tiered Standard Plan unless you choose another plan you qualify for. Its payments are fixed, and the length of the plan depends on how much you owe.\n\nThe older plans listed below apply to loans disbursed before that date. Taking a new federal loan on or after July 1, 2026 can end your access to older income-driven plans, so check before you borrow again.\n\nThe right plan depends on your balance, income, and goals — lower monthly payments often mean more interest paid over time, while faster payoff plans cost more each month. Federal plan names, terms, and availability are set by the government and updated periodically, so confirm the current menu and eligibility on studentaid.gov rather than relying on older descriptions.",
       "bullets": [
-        "Standard plan — fixed payments over a set period, often the fastest payoff",
-        "Graduated plan — payments start lower and rise over time",
-        "Extended plan — longer term with lower monthly payments for eligible borrowers",
-        "Income-driven repayment (IDR) — payments based on income and family size"
+        "Tiered Standard Plan — fixed payments; the assigned plan for loans disbursed on or after July 1, 2026",
+        "Repayment Assistance Plan (RAP) — the newer income-driven plan; not open to parent PLUS loans",
+        "Standard plan — fixed payments over a set period, for earlier loans",
+        "Graduated plan — payments start lower and rise over time, for earlier loans",
+        "Extended plan — longer term with lower monthly payments, for eligible earlier loans",
+        "Income-Based Repayment (IBR), PAYE and ICR — older income-driven plans, for loans disbursed before July 1, 2026"
       ]
     },
     {
       "headingEn": "How income-driven repayment works",
-      "bodyEn": "Income-driven repayment ties your monthly payment to a portion of your discretionary income and household size, recalculated periodically. These plans can make payments more manageable when income is low and may lead to forgiveness of a remaining balance after a qualifying repayment period. Details — including how payments are calculated, which plans are available, and any forgiveness timelines — are set by the federal government and can change. Always verify the current IDR options and rules on the official federal student aid site before enrolling."
+      "bodyEn": "Income-driven repayment ties your monthly payment to your income, recalculated periodically. For loans disbursed on or after July 1, 2026, the income-driven option is the Repayment Assistance Plan (RAP). Parent PLUS loans, and consolidation loans that include them, cannot use RAP.\n\nThe older plans (IBR, PAYE and ICR) are only for loans disbursed before July 1, 2026. Federal Student Aid says PAYE and ICR will end in the future.\n\nThese plans can make payments more manageable when income is low and may lead to forgiveness of a remaining balance after a qualifying repayment period. Details — including how payments are calculated, which plans are available, and any forgiveness timelines — are set by the federal government and can change. Always verify the current IDR options and rules on the official federal student aid site before enrolling."
     },
     {
       "headingEn": "Refinancing and consolidation",
@@ -144643,6 +144647,10 @@ const GUIDES_USA_P2: Guide[] = [
   ],
   "sources": [
     {
+      "label": "Federal Student Aid — Big Updates (July 2026 changes)",
+      "url": "https://studentaid.gov/announcements-events/big-updates"
+    },
+    {
       "label": "Federal Student Aid — Loan Repayment Plans",
       "url": "https://studentaid.gov/manage-loans/repayment/plans"
     },
@@ -144656,6 +144664,7 @@ const GUIDES_USA_P2: Guide[] = [
     }
   ],
   "lastVerified": "2026-06-24",
+  "contentUpdated": "2026-12-24",
   "keywords": [
     "student loan repayment",
     "income-driven repayment",
@@ -144672,11 +144681,11 @@ const GUIDES_USA_P2: Guide[] = [
   "keyFacts": [
     {
       "label": "Federal plans",
-      "value": "Standard, graduated, extended, and income-driven options"
+      "value": "Tiered Standard and RAP for loans disbursed from July 1, 2026; older plans for earlier loans"
     },
     {
       "label": "IDR",
-      "value": "Payments based on income and family size"
+      "value": "RAP for newer loans; IBR, PAYE and ICR only for loans disbursed before July 1, 2026"
     },
     {
       "label": "Refinancing",
@@ -144693,7 +144702,7 @@ const GUIDES_USA_P2: Guide[] = [
   "category": "scholarships",
   "region": "usa",
   "titleEn": "PLUS Loans and Private Student Loans Explained",
-  "descriptionEn": "How Parent and Grad PLUS loans and private lender loans fill the funding gap after federal aid — and how to weigh them as a borrowing tier.",
+  "descriptionEn": "How Parent PLUS and private loans fill a funding gap after other aid, who can still borrow Grad PLUS since July 2026, and how to compare them.",
   "readMinutes": 8,
   "sections": [
     {
@@ -144707,11 +144716,12 @@ const GUIDES_USA_P2: Guide[] = [
     },
     {
       "headingEn": "Federal PLUS loans",
-      "bodyEn": "PLUS loans are federal loans from the US Department of Education. A Direct PLUS Loan for parents (Parent PLUS) lets an eligible parent borrow for a dependent undergraduate's education, while a Grad PLUS Loan lets eligible graduate or professional students borrow for their own education. Both generally involve a credit check and can usually cover up to the school's cost of attendance minus other aid. Eligibility, terms, and any limits are set by the government, so confirm the current rules on studentaid.gov.",
+      "bodyEn": "PLUS loans are federal loans from the US Department of Education. A Direct PLUS Loan for parents (Parent PLUS) lets an eligible parent borrow for a dependent undergraduate's education, while a Grad PLUS Loan was the version for graduate and professional students. Both involve a credit check.\n\nThe rules changed on July 1, 2026. Parent PLUS loans now have limits: up to USD 20,000 per year and USD 65,000 in total for each dependent student, counting all parents together. Grad PLUS loans are closed to new borrowers. A graduate or professional student can borrow one only under a limited exception: they were enrolled in the program as of June 30, 2026, had already borrowed a Direct Loan for it before July 1, 2026, and have stayed in the same program at the same school. The exception lasts for a limited time.\n\nA similar exception can keep the earlier Parent PLUS limit, which is the cost of attendance minus other aid. The school decides who qualifies, so ask its financial aid office and confirm the rules on studentaid.gov.",
       "bullets": [
-        "Parent PLUS — borrowed by a parent for a dependent undergraduate",
-        "Grad PLUS — borrowed by a graduate or professional student",
-        "Federal loans, so they carry federal protections and repayment options",
+        "Parent PLUS — borrowed by a parent for a dependent undergraduate, with annual and total limits since July 1, 2026",
+        "Grad PLUS — closed to new borrowers since July 1, 2026, apart from a limited exception for some continuing students",
+        "Graduate students can still apply for Direct Unsubsidized Loans, which have their own limits",
+        "Federal loans, so they carry federal protections, though parent borrowers have fewer repayment plans to choose from",
         "Approval considers credit history; terms are set by the government"
       ]
     },
@@ -144737,7 +144747,7 @@ const GUIDES_USA_P2: Guide[] = [
   "faqs": [
     {
       "questionEn": "What's the difference between a PLUS loan and a private student loan?",
-      "answerEn": "PLUS loans are federal loans from the U.S. Department of Education (Parent PLUS for parents, Grad PLUS for graduate students) with government-set terms and federal protections. Private student loans come from private lenders with their own rates and terms and no federal benefits. Verify PLUS details on studentaid.gov and private terms with each lender."
+      "answerEn": "PLUS loans are federal loans from the U.S. Department of Education (Parent PLUS for parents; Grad PLUS only for some continuing graduate students since July 1, 2026) with government-set terms and federal protections. Private student loans come from private lenders with their own rates and terms and no federal benefits. Verify PLUS details on studentaid.gov and private terms with each lender."
     },
     {
       "questionEn": "Do PLUS loans require a credit check?",
@@ -144749,7 +144759,11 @@ const GUIDES_USA_P2: Guide[] = [
     },
     {
       "questionEn": "How much can I borrow with a PLUS loan?",
-      "answerEn": "PLUS loans can generally cover up to the school's cost of attendance minus other financial aid received, with eligibility and terms set by the government. The exact amount depends on your school's cost figures and your other aid — verify current limits on studentaid.gov and with your financial aid office."
+      "answerEn": "Since July 1, 2026, parents can borrow up to USD 20,000 per year and USD 65,000 in total for each dependent student. Borrowers who qualify for the limited exception can still borrow up to the cost of attendance minus other aid. Verify the current limits on studentaid.gov and with your financial aid office."
+    },
+    {
+      "questionEn": "Can new graduate students still get a Grad PLUS loan?",
+      "answerEn": "No. Since July 1, 2026, Grad PLUS loans are open only to students who meet a limited exception for programs they had already started and borrowed for. New graduate and professional students can apply for Direct Unsubsidized Loans, which have annual and total limits. Check studentaid.gov and ask your school."
     },
     {
       "questionEn": "Should I choose a fixed or variable rate on a private loan?",
@@ -144766,6 +144780,18 @@ const GUIDES_USA_P2: Guide[] = [
   ],
   "sources": [
     {
+      "label": "Federal Student Aid — PLUS Loans for Graduate and Professional Students",
+      "url": "https://studentaid.gov/understand-aid/types/loans/plus/grad"
+    },
+    {
+      "label": "Federal Student Aid — PLUS Loans for Parents",
+      "url": "https://studentaid.gov/understand-aid/types/loans/plus/parent"
+    },
+    {
+      "label": "Federal Student Aid — Big Updates (July 2026 changes)",
+      "url": "https://studentaid.gov/announcements-events/big-updates"
+    },
+    {
       "label": "Federal Student Aid — Direct PLUS Loans",
       "url": "https://studentaid.gov/understand-aid/types/loans/plus"
     },
@@ -144779,6 +144805,7 @@ const GUIDES_USA_P2: Guide[] = [
     }
   ],
   "lastVerified": "2026-06-24",
+  "contentUpdated": "2026-12-24",
   "keywords": [
     "plus loans",
     "parent plus loan",
@@ -144795,11 +144822,11 @@ const GUIDES_USA_P2: Guide[] = [
   "keyFacts": [
     {
       "label": "Parent PLUS",
-      "value": "Federal loan a parent borrows for a dependent undergrad"
+      "value": "Up to USD 20,000 a year and USD 65,000 in total per student since July 1, 2026, with a limited exception"
     },
     {
       "label": "Grad PLUS",
-      "value": "Federal loan a graduate/professional student borrows"
+      "value": "Closed to new borrowers since July 1, 2026; limited exception for some continuing students"
     },
     {
       "label": "Private loans",
@@ -153531,11 +153558,11 @@ const GUIDES_BASE: Guide[] = [
       {
         headingEn: 'Loans: borrowed money that must be repaid',
         bodyEn:
-          'Loans are a fundamentally different type of financial aid from grants and scholarships: they are borrowed money that must be repaid after you leave school, typically with interest. Including loans in your aid package increases the total cost of attending college.\n\nFederal student loans (administered through the Department of Education) generally offer lower interest rates and more flexible repayment options than private loans, which are offered by banks and other private lenders. Federal loan types include Direct Subsidized Loans, for eligible undergraduates with financial need. Interest does not accrue while the student is enrolled at least half-time. Direct Unsubsidized Loans are available regardless of financial need, and interest accrues from disbursement. PLUS Loans are for parents of undergraduates or graduate/professional students.\n\nInterest rates, borrowing limits, and repayment terms change periodically and are set by federal law. Always verify current rates and terms on studentaid.gov before borrowing.',
+          'Loans are a fundamentally different type of financial aid from grants and scholarships: they are borrowed money that must be repaid after you leave school, typically with interest. Including loans in your aid package increases the total cost of attending college.\n\nFederal student loans (administered through the Department of Education) generally offer lower interest rates and more flexible repayment options than private loans, which are offered by banks and other private lenders. Federal loan types include Direct Subsidized Loans, for eligible undergraduates with financial need. Interest does not accrue while the student is enrolled at least half-time. Direct Unsubsidized Loans are available regardless of financial need, and interest accrues from disbursement. PLUS Loans are for parents of dependent undergraduates. Since July 1, 2026, graduate and professional students can use them only under a limited exception for programs they had already started and borrowed for.\n\nInterest rates, borrowing limits, and repayment terms change periodically and are set by federal law. Always verify current rates and terms on studentaid.gov before borrowing.',
         bullets: [
           'Direct Subsidized Loan: for eligible undergraduates with financial need; government pays interest while in school',
           'Direct Unsubsidized Loan: available without financial need; interest accrues from the day it is disbursed',
-          'Direct PLUS Loan: for parents (Parent PLUS) or graduate students (Grad PLUS); requires a separate application; credit check applies',
+          'Direct PLUS Loan: for parents of dependent undergraduates; closed to new graduate borrowers since July 1, 2026; requires a separate application; credit check applies',
           'Private loans: from banks/lenders; not federal; terms, rates, and protections vary widely — compare carefully and consider federal options first',
         ],
       },
@@ -153586,10 +153613,11 @@ const GUIDES_BASE: Guide[] = [
       'cost-of-studying-in-usa-for-indians',
     ],
     sources: [
+      { label: 'Federal Student Aid — PLUS Loans for Graduate and Professional Students', url: 'https://studentaid.gov/understand-aid/types/loans/plus/grad' },
       { label: 'Federal Student Aid — Types of Aid (studentaid.gov)', url: 'https://studentaid.gov/understand-aid/types' },
     ],
     lastVerified: '2026-06-09',
-    contentUpdated: '2026-11-26',
+    contentUpdated: '2026-12-24',
     keywords: [
       'types of financial aid usa',
       'grants vs loans vs work-study',
@@ -154005,7 +154033,7 @@ const GUIDES_BASE: Guide[] = [
       { label: 'Administered by', value: 'US Department of Education via studentaid.gov' },
       { label: 'Application required', value: 'FAFSA (Free Application for Federal Student Aid)' },
       { label: 'Eligibility', value: 'US citizens and eligible non-citizens enrolled at least half-time at an eligible school' },
-      { label: 'Main loan types', value: 'Direct Subsidized, Direct Unsubsidized, Direct PLUS (Parent & Grad)' },
+      { label: 'Main loan types', value: 'Direct Subsidized, Direct Unsubsidized, Direct PLUS (mainly for parents since July 1, 2026)' },
       { label: 'Official source', value: 'studentaid.gov/understand-aid/types/loans' },
     ],
     sections: [
@@ -154022,17 +154050,17 @@ const GUIDES_BASE: Guide[] = [
       {
         headingEn: 'Direct Unsubsidized Loans',
         bodyEn:
-          'Direct Unsubsidized Loans are available to both undergraduate and graduate students and do not require demonstrated financial need. However, unlike subsidized loans, interest begins accruing from the day the loan is disbursed — including while you are in school. If you choose not to pay the interest while enrolled, it capitalizes (is added to your principal balance) at the end of your grace or deferment period, increasing the total amount you owe.\n\nUnsubsidized loans carry higher annual and lifetime limits than subsidized loans, and graduate students generally have access to higher limits than undergraduates. Current limits are listed on studentaid.gov.',
+          'Direct Unsubsidized Loans are available to both undergraduate and graduate students and do not require demonstrated financial need. However, unlike subsidized loans, interest begins accruing from the day the loan is disbursed — including while you are in school. If you choose not to pay the interest while enrolled, it capitalizes (is added to your principal balance) at the end of your grace or deferment period, increasing the total amount you owe.\n\nUnsubsidized loans carry higher annual and lifetime limits than subsidized loans, and graduate students generally have access to higher limits than undergraduates. New annual, total and lifetime limits took effect on July 1, 2026. Current limits are listed on studentaid.gov.',
       },
       {
         headingEn: 'Direct PLUS Loans (Parent and Grad)',
         bodyEn:
-          'There are two versions of PLUS Loans:\n\n**Parent PLUS Loans** are for the parents of dependent undergraduate students. The parent (not the student) is the borrower and is responsible for repayment. A credit check is required.\n\n**Grad PLUS Loans** are for graduate and professional students. Again, a credit check is required. Grad PLUS Loans can cover up to the full COA minus other aid received.\n\nBoth PLUS Loan types carry a higher interest rate than Direct Subsidized and Unsubsidized Loans. Verify current rates on studentaid.gov before borrowing.\n\nImportant: PLUS Loans and all federal student loans are available only to US citizens and eligible non-citizens. International students on an F-1 visa are not eligible.',
+          'There are two versions of PLUS Loans:\n\n**Parent PLUS Loans** are for the parents of dependent undergraduate students. The parent (not the student) is the borrower and is responsible for repayment. A credit check is required.\n\nSince July 1, 2026, parents can borrow up to USD 20,000 per year and USD 65,000 in total for each dependent student. A limited exception applies to some continuing students.\n\n**Grad PLUS Loans** were the version for graduate and professional students. They closed to new borrowers on July 1, 2026. Students can borrow one only if they were enrolled in the program as of June 30, 2026, had already borrowed a Direct Loan for it before July 1, 2026, and have stayed in the same program at the same school. This exception lasts for a limited time, and the school decides who qualifies.\n\nBoth PLUS Loan types carry a higher interest rate than Direct Subsidized and Unsubsidized Loans. Verify current rates on studentaid.gov before borrowing.\n\nImportant: PLUS Loans and all federal student loans are available only to US citizens and eligible non-citizens. International students on an F-1 visa are not eligible.',
       },
       {
         headingEn: 'Repayment plans and borrower protections',
         bodyEn:
-          'Federal loans generally offer a six-month grace period after graduation (or dropping below half-time enrollment) before repayment begins. After that, borrowers can choose from several repayment plans:\n\n- Standard Repayment: fixed payments over a set term (the default)\n- Income-Driven Repayment (IDR): monthly payments tied to income and family size, with potential loan forgiveness after a defined repayment period\n- Graduated Repayment: lower initial payments that increase over time\n\nFederal loans can also be consolidated into a Direct Consolidation Loan. Various forgiveness and discharge programs exist (such as Public Service Loan Forgiveness), with specific eligibility requirements.\n\nVerify current plans, eligibility criteria, and forgiveness program rules on studentaid.gov, as these programs are subject to regulatory change. This is factual guidance, not financial advice — consult a qualified financial aid counselor for your specific situation.',
+          'Federal loans generally offer a six-month grace period after graduation (or dropping below half-time enrollment) before repayment begins. After that, the plans open to a borrower depend on when the loan was disbursed:\n\n- Tiered Standard Plan: fixed payments; the assigned plan for loans disbursed on or after July 1, 2026, unless the borrower chooses another\n- Repayment Assistance Plan (RAP): the income-driven option for newer loans; not open to parent PLUS loans\n- Standard, Graduated and older income-driven plans: for loans disbursed before July 1, 2026\n\nFederal loans can also be consolidated into a Direct Consolidation Loan. Various forgiveness and discharge programs exist (such as Public Service Loan Forgiveness), with specific eligibility requirements.\n\nVerify current plans, eligibility criteria, and forgiveness program rules on studentaid.gov, as these programs are subject to regulatory change. This is factual guidance, not financial advice — consult a qualified financial aid counselor for your specific situation.',
       },
     ],
     faqs: [
@@ -154068,10 +154096,15 @@ const GUIDES_BASE: Guide[] = [
       'how-to-study-in-usa-from-india',
     ],
     sources: [
+      { label: 'Federal Student Aid — Big Updates (July 2026 changes)', url: 'https://studentaid.gov/announcements-events/big-updates' },
+      { label: 'Federal Student Aid — PLUS Loans for Graduate and Professional Students', url: 'https://studentaid.gov/understand-aid/types/loans/plus/grad' },
+      { label: 'Federal Student Aid — PLUS Loans for Parents', url: 'https://studentaid.gov/understand-aid/types/loans/plus/parent' },
+      { label: 'Federal Student Aid — Loan Repayment Plans', url: 'https://studentaid.gov/manage-loans/repayment/plans' },
       { label: 'Federal Student Aid — Loans Overview', url: 'https://studentaid.gov/understand-aid/types/loans' },
       { label: 'Federal Student Aid — Subsidized vs Unsubsidized Loans', url: 'https://studentaid.gov/understand-aid/types/loans/subsidized-unsubsidized' },
     ],
     lastVerified: '2026-06-09',
+    contentUpdated: '2026-12-24',
     keywords: [
       'federal student loans usa',
       'direct subsidized unsubsidized loans',
@@ -160922,7 +160955,7 @@ const GUIDES_BASE: Guide[] = [
           'Need-based aid — financial assistance awarded based on demonstrated financial need.',
           'Merit-based aid / scholarships — financial assistance awarded based on academic, athletic, artistic, or other achievements, regardless of financial need.',
           'Work-study — a federally funded programme allowing eligible students to work part-time jobs (often on campus) to help cover educational costs.',
-          'PLUS Loan — a federal loan available to parents of undergraduate students (Parent PLUS) or to graduate students (Grad PLUS) to help cover education costs beyond other aid.',
+          'PLUS Loan — a federal loan available to parents of dependent undergraduate students (Parent PLUS). The graduate version (Grad PLUS) closed to new borrowers on July 1, 2026, apart from a limited exception.',
         ],
       },
       {
@@ -160994,12 +161027,13 @@ const GUIDES_BASE: Guide[] = [
       'us-f1-student-visa-guide',
     ],
     sources: [
+      { label: 'Federal Student Aid — PLUS Loans for Graduate and Professional Students', url: 'https://studentaid.gov/understand-aid/types/loans/plus/grad' },
       { label: 'US Department of State — Student Visas', url: 'https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html' },
       { label: 'Federal Student Aid glossary — studentaid.gov', url: 'https://studentaid.gov/resources/glossary' },
       { label: 'ACT — the ACT test overview (Science and Writing are optional add-ons)', url: 'https://www.act.org/content/act/en/products-and-services/the-act.html' },
     ],
     lastVerified: '2026-06-09',
-    contentUpdated: '2026-09-29',
+    contentUpdated: '2026-12-24',
     keywords: [
       'us college admissions glossary',
       'ED EA meaning college',
@@ -176537,6 +176571,7 @@ const GUIDES_BASE: Guide[] = [
       { label: 'Study with New Zealand — official government site', url: 'https://www.studywithnewzealand.govt.nz' },
     ],
     lastVerified: '2026-06-12',
+    contentUpdated: '2026-12-24',
     keywords: [
       'new zealand post study work visa',
       'post study work visa nz',
@@ -216790,7 +216825,7 @@ const GUIDES_INDIA_P3: Guide[] = [
     },
     {
       "headingEn": "Who conducts recruitment",
-      "bodyEn": "There is no single combined 'Agnipath exam'. Instead, each service runs its own Agniveer recruitment through its own official recruiting organisation and portal. The Indian Army recruits Agniveers (soldiers) through joinindianarmy.nic.in; the Indian Navy through joinindiannavy.gov.in; and the Indian Air Force recruits Agniveervayu through its official CASB portal at agnipathvayu.cdac.in.\n\nBecause the entries, eligibility and selection stages differ by service — and even by category within a service — always start from the correct official portal for the service and entry you are targeting, and read that service's own notification in full."
+      "bodyEn": "There is no single combined 'Agnipath exam'. Instead, each service runs its own Agniveer recruitment through its own official recruiting organisation and portal. The Indian Army recruits Agniveers (soldiers) through joinindianarmy.nic.in; the Indian Navy through joinindiannavy.gov.in; and the Indian Air Force recruits Agniveervayu through its official CASB portal at iafrecruitment.edcil.co.in.\n\nBecause the entries, eligibility and selection stages differ by service — and even by category within a service — always start from the correct official portal for the service and entry you are targeting, and read that service's own notification in full."
     },
     {
       "headingEn": "Eligibility basics (verify specifics officially)",
@@ -216838,7 +216873,7 @@ const GUIDES_INDIA_P3: Guide[] = [
     },
     {
       "questionEn": "Where do I apply?",
-      "answerEn": "Apply only through the official portal of the relevant service — joinindianarmy.nic.in for the Army, joinindiannavy.gov.in for the Navy, and agnipathvayu.cdac.in for the Air Force. Avoid third-party sites for applications and read the official notification directly."
+      "answerEn": "Apply only through the official portal of the relevant service — joinindianarmy.nic.in for the Army, joinindiannavy.gov.in for the Navy, and iafrecruitment.edcil.co.in for the Air Force. Avoid third-party sites for applications and read the official notification directly."
     },
     {
       "questionEn": "Can any academy guarantee my selection?",
@@ -216864,11 +216899,11 @@ const GUIDES_INDIA_P3: Guide[] = [
     },
     {
       "label": "Indian Air Force Agniveervayu — CASB (official)",
-      "url": "https://agnipathvayu.cdac.in/"
+      "url": "https://iafrecruitment.edcil.co.in/agniveervayu/"
     }
   ],
   "lastVerified": "2026-07-01",
-  "contentUpdated": "2026-11-26",
+  "contentUpdated": "2026-12-24",
   "keywords": [
     "agnipath scheme",
     "agniveer recruitment",
@@ -217126,7 +217161,7 @@ const GUIDES_INDIA_P3: Guide[] = [
     },
     {
       "headingEn": "Who conducts it",
-      "bodyEn": "Agniveervayu recruitment is conducted by the Indian Air Force through its official recruitment portal (CASB) at agnipathvayu.cdac.in. The online test and related processes are administered under the Air Force's recruitment framework.\n\nApply and check details only through the official portal. Each intake publishes an official notification listing the streams, eligibility, selection stages and important dates."
+      "bodyEn": "Agniveervayu recruitment is conducted by the Indian Air Force through its official recruitment portal (CASB) at iafrecruitment.edcil.co.in. The online test and related processes are administered under the Air Force's recruitment framework.\n\nApply and check details only through the official portal. Each intake publishes an official notification listing the streams, eligibility, selection stages and important dates."
     },
     {
       "headingEn": "Streams and eligibility (defer specifics officially)",
@@ -217147,7 +217182,7 @@ const GUIDES_INDIA_P3: Guide[] = [
     },
     {
       "headingEn": "What to verify officially",
-      "bodyEn": "Stream eligibility, subjects, marks, age band, the online test pattern, physical/adaptability/medical standards, fees and the application window change across intakes. Confirm each before applying.\n\nRules and eligibility can change — verify on the official Indian Air Force Agniveervayu recruitment website (agnipathvayu.cdac.in) before relying on any detail.",
+      "bodyEn": "Stream eligibility, subjects, marks, age band, the online test pattern, physical/adaptability/medical standards, fees and the application window change across intakes. Confirm each before applying.\n\nRules and eligibility can change — verify on the official Indian Air Force Agniveervayu recruitment website (iafrecruitment.edcil.co.in) before relying on any detail.",
       "bullets": [
         "Which stream you qualify for and its exact subject/marks requirement.",
         "The online test pattern and marking scheme.",
@@ -217178,7 +217213,7 @@ const GUIDES_INDIA_P3: Guide[] = [
     },
     {
       "questionEn": "Where do I apply?",
-      "answerEn": "Apply only on the official Indian Air Force Agniveervayu portal, agnipathvayu.cdac.in. Avoid third-party application sites and read the official notification directly for streams, eligibility, pattern and dates."
+      "answerEn": "Apply only on the official Indian Air Force Agniveervayu portal, iafrecruitment.edcil.co.in. Avoid third-party application sites and read the official notification directly for streams, eligibility, pattern and dates."
     }
   ],
   "relatedExamSlugs": [
@@ -217194,17 +217229,18 @@ const GUIDES_INDIA_P3: Guide[] = [
   "sources": [
     {
       "label": "Indian Air Force Agniveervayu — CASB (official)",
-      "url": "https://agnipathvayu.cdac.in/"
+      "url": "https://iafrecruitment.edcil.co.in/agniveervayu/"
     }
   ],
   "lastVerified": "2026-07-01",
+  "contentUpdated": "2026-12-24",
   "keywords": [
     "agniveervayu",
     "indian air force agniveer",
     "agniveer vayu science other than science",
     "iaf agniveer online test",
     "air force agniveer selection",
-    "agnipathvayu cdac"
+    "iafrecruitment edcil"
   ],
   "tags": [
     "defence-and-police-recruitment"
@@ -225223,7 +225259,7 @@ const GUIDES_ANZ_P3: Guide[] = [
     },
     {
       "headingEn": "Step 2 — The Post Study Work Visa (PSWV)",
-      "bodyEn": "The PSWV gives you open work rights — you can do any job for any employer anywhere in New Zealand — which is the breathing room you need to find skilled, relevant work.\n\nThe duration depends on your qualification. If you completed a master's or doctoral qualification (and studied at least 30 weeks in New Zealand) you can be granted up to 3 years. For a bachelor's or other Level 7–8 qualification, the visa length is generally matched to the time you spent studying in New Zealand, as confirmed by your education provider.\n\nUse this period deliberately: target roles that are skilled and, ideally, on the Green List or that pay at the level the residence rules reward. Immigration New Zealand has also introduced newer options (such as a Short-term Graduate Work Visa for some lower-level qualifications) — check which option fits your qualification."
+      "bodyEn": "The PSWV gives you open work rights — you can do any job for any employer anywhere in New Zealand — which is the breathing room you need to find skilled, relevant work.\n\nThe duration depends on your qualification. If you completed a master's or doctoral qualification (and studied at least 30 weeks in New Zealand) you can be granted up to 3 years. Immigration New Zealand allows citizens of India who complete a PhD there up to 4 years. For a bachelor's or other Level 7–8 qualification, the visa length is generally matched to the time you spent studying in New Zealand, as confirmed by your education provider.\n\nUse this period deliberately: target roles that are skilled and, ideally, on the Green List or that pay at the level the residence rules reward. Immigration New Zealand has also introduced newer options (such as a Short-term Graduate Work Visa for some lower-level qualifications) — check which option fits your qualification."
     },
     {
       "headingEn": "Step 3 — Moving to an Accredited Employer Work Visa (AEWV)",
@@ -225249,7 +225285,7 @@ const GUIDES_ANZ_P3: Guide[] = [
     },
     {
       "questionEn": "What qualification do I need for a Post Study Work Visa?",
-      "answerEn": "Generally a qualification at NZQCF Level 7 (a bachelor's degree) or higher, studied full-time in New Zealand for at least 30 weeks. Master's and doctoral graduates can be granted up to 3 years; a bachelor's-level visa is typically matched to the time you studied in New Zealand. Check the current rules on Immigration New Zealand's qualifications page."
+      "answerEn": "Generally a qualification at NZQCF Level 7 (a bachelor's degree) or higher, studied full-time in New Zealand for at least 30 weeks. Master's and doctoral graduates can be granted up to 3 years, or up to 4 years for citizens of India with a PhD; a bachelor's-level visa is typically matched to the time you studied in New Zealand. Check the current rules on Immigration New Zealand's qualifications page."
     },
     {
       "questionEn": "Why do I need an Accredited Employer Work Visa in the sequence?",
@@ -225294,10 +225330,14 @@ const GUIDES_ANZ_P3: Guide[] = [
     {
       "label": "Immigration New Zealand — Qualifications needed for a Post Study Work Visa",
       "url": "https://www.immigration.govt.nz/study/after-you-finish-your-study/qualifications-needed-for-a-post-study-work-visa/"
+    },
+    {
+      "label": "Immigration New Zealand — Post-Study Work Visa",
+      "url": "https://www.immigration.govt.nz/visas/post-study-work-visa/"
     }
   ],
   "lastVerified": "2026-07-03",
-  "contentUpdated": "2026-11-26",
+  "contentUpdated": "2026-12-24",
   "keywords": [
     "study to residence New Zealand",
     "New Zealand graduate pathway",
@@ -225327,7 +225367,7 @@ const GUIDES_ANZ_P3: Guide[] = [
     },
     {
       "label": "PSWV eligibility",
-      "value": "Degree at NZQCF Level 7 or higher, studied full-time in NZ (at least 30 weeks); duration up to 3 years for master's/doctoral"
+      "value": "Degree at NZQCF Level 7 or higher, studied full-time in NZ (at least 30 weeks); up to 3 years for master's/doctoral (up to 4 for Indian citizens with a PhD)"
     },
     {
       "label": "Nature",
@@ -233006,7 +233046,7 @@ const GUIDES_CANADA_P3: Guide[] = [
   "category": "study-abroad",
   "region": "canada",
   "titleEn": "Filing Your Tax Return in Canada as a Student: T2202, the Tuition Credit and Refunds",
-  "descriptionEn": "International students on filing a Canadian tax return: tax residency, the T2202 tuition certificate, the tuition credit, GST/HST credit and NETFILE.",
+  "descriptionEn": "International students on filing a Canadian tax return: tax residency, the T2202 tuition certificate, the tuition credit, Canada Groceries and Essentials Benefit and NETFILE.",
   "readMinutes": 10,
   "sections": [
     {
@@ -233018,12 +233058,12 @@ const GUIDES_CANADA_P3: Guide[] = [
       "headingEn": "Why file even if you earned nothing",
       "audience": "common",
       "bullets": [
-        "Filing can start your GST/HST credit — a tax-free quarterly payment for lower-income residents.",
+        "Filing can start your Canada Groceries and Essentials Benefit — a tax-free quarterly payment for lower-income residents.",
         "It records and carries forward your unused tuition credits for years when you do owe tax.",
         "It can unlock provincial credits and, if tax was withheld from a job, a refund.",
         "It keeps you in good standing and simplifies future filings and applications."
       ],
-      "bodyEn": "A common misconception is that students with little or no income don't need to bother filing. In practice, filing is often to your advantage even at zero income. Residents can receive benefits like the GST/HST credit, and filing is how the CRA assesses you for it. As a newcomer, you can even apply for the GST/HST credit before your first return using Form RC151, so you don't have to wait until you've filed once to start receiving it.\n\nJust as important, filing is how you \"bank\" your tuition credits. Your tuition generates a non-refundable credit; if you don't need all of it now, the unused portion carries forward and can lower your tax in future higher-earning years — but only if you keep filing to track it.\n\nThink of your first return as opening your file with the CRA: it turns your student status into real, future tax savings."
+      "bodyEn": "A common misconception is that students with little or no income don't need to bother filing. In practice, filing is often to your advantage even at zero income. Residents can receive benefits like the Canada Groceries and Essentials Benefit (CGEB), which replaced the GST/HST credit in July 2026, and filing is how the CRA assesses you for it. As a newcomer, you can even apply for the CGEB before your first return using Form RC151, so you don't have to wait until you've filed once to start receiving it.\n\nJust as important, filing is how you \"bank\" your tuition credits. Your tuition generates a non-refundable credit; if you don't need all of it now, the unused portion carries forward and can lower your tax in future higher-earning years — but only if you keep filing to track it.\n\nThink of your first return as opening your file with the CRA: it turns your student status into real, future tax savings."
     },
     {
       "headingEn": "The T2202 and the tuition tax credit",
@@ -233062,7 +233102,7 @@ const GUIDES_CANADA_P3: Guide[] = [
     {
       "audience": "common",
       "questionEn": "Do international students in Canada have to file a tax return?",
-      "answerEn": "If you're a resident or deemed resident for tax purposes, you generally file a standard T1 return like other residents. Even with little or no income, filing is usually worthwhile because it can start your GST/HST credit and record tuition credits to use later. Your obligation depends on your tax residency, which is individual — confirm it with the CRA."
+      "answerEn": "If you're a resident or deemed resident for tax purposes, you generally file a standard T1 return like other residents. Even with little or no income, filing is usually worthwhile because it can start your Canada Groceries and Essentials Benefit and record tuition credits to use later. Your obligation depends on your tax residency, which is individual — confirm it with the CRA."
     },
     {
       "audience": "common",
@@ -233072,7 +233112,7 @@ const GUIDES_CANADA_P3: Guide[] = [
     {
       "audience": "common",
       "questionEn": "I had no income — is filing pointless?",
-      "answerEn": "No. Filing with zero income can trigger the tax-free GST/HST credit and records your unused tuition credits so they carry forward to future, higher-earning years. It also unlocks certain provincial credits and any refund if tax was withheld from a job. Skipping it means leaving those benefits on the table."
+      "answerEn": "No. Filing with zero income can trigger the tax-free Canada Groceries and Essentials Benefit and records your unused tuition credits so they carry forward to future, higher-earning years. It also unlocks certain provincial credits and any refund if tax was withheld from a job. Skipping it means leaving those benefits on the table."
     },
     {
       "audience": "common",
@@ -233113,7 +233153,7 @@ const GUIDES_CANADA_P3: Guide[] = [
     }
   ],
   "lastVerified": "2026-07-03",
-  "contentUpdated": "2026-11-26",
+  "contentUpdated": "2026-12-24",
   "keywords": [
     "file tax return Canada international student",
     "T2202 tuition certificate",
@@ -233143,7 +233183,7 @@ const GUIDES_CANADA_P3: Guide[] = [
     },
     {
       "label": "Why file with no income",
-      "value": "Filing can trigger the GST/HST credit and build/carry forward unused tuition credits for future years.",
+      "value": "Filing can trigger the Canada Groceries and Essentials Benefit and build/carry forward unused tuition credits for future years.",
       "audience": "common"
     },
     {
@@ -238222,7 +238262,7 @@ const GUIDES_UKIE_P3: Guide[] = [
     {
       "id": "what-it-is",
       "headingEn": "What the Reach Oxford Scholarship is",
-      "bodyEn": "The Reach Oxford Scholarship is a University of Oxford award for undergraduate students from low-income countries who, for political or financial reasons or a lack of suitable local facilities, cannot study for a degree in their own country. It is one of the rare fully-supported undergraduate scholarships at a top UK university — most UK funding for international students is weighted towards postgraduate study.\n\nOxford describes the award as covering course and college fees, a grant for living expenses, and one return air fare per year, for the 3 or 4 years of the course. Only a small number are offered each year, so it is highly competitive.\n\nThis guide explains the concept and the broad eligibility so you can judge fit. It is general information — the eligible-country list, the coverage and the deadlines are all set by Oxford, so confirm everything on the official ox.ac.uk page.",
+      "bodyEn": "The Reach Oxford Scholarship is a University of Oxford award for undergraduate students from low-income countries who, for political or financial reasons or a lack of suitable local facilities, cannot study for a degree in their own country. It is one of the rare fully-supported undergraduate scholarships at a top UK university — most UK funding for international students is weighted towards postgraduate study.\n\nOxford describes the award as covering course fees, a grant for living expenses, and one return air fare per year, for the 3 or 4 years of the course. Only a small number are offered each year, so it is highly competitive.\n\nThis guide explains the concept and the broad eligibility so you can judge fit. It is general information — the eligible-country list, the coverage and the deadlines are all set by Oxford, so confirm everything on the official ox.ac.uk page.",
       "audience": "common"
     },
     {
@@ -238241,7 +238281,7 @@ const GUIDES_UKIE_P3: Guide[] = [
     {
       "id": "what-it-covers",
       "headingEn": "What the scholarship covers",
-      "bodyEn": "Oxford states the Reach Oxford Scholarship covers course fees and college fees, provides a grant for living expenses, and pays for one return air fare per year, across the full 3 or 4 years of the degree. In effect it is designed to make an Oxford undergraduate degree affordable for a student who otherwise could not fund it.\n\nBecause the precise value of the living-cost grant and the number of awards are set by Oxford and can change, this guide does not quote figures. Confirm the current coverage and the number of scholarships on the official page.",
+      "bodyEn": "Oxford states the Reach Oxford Scholarship covers course fees, provides a grant for living expenses, and pays for one return air fare per year, across the full 3 or 4 years of the degree. In effect it is designed to make an Oxford undergraduate degree affordable for a student who otherwise could not fund it.\n\nBecause the precise value of the living-cost grant and the number of awards are set by Oxford and can change, this guide does not quote figures. Confirm the current coverage and the number of scholarships on the official page.",
       "bullets": [
         "Course fees and college fees",
         "A grant for living expenses",
@@ -238294,7 +238334,7 @@ const GUIDES_UKIE_P3: Guide[] = [
     },
     {
       "questionEn": "What does the scholarship cover?",
-      "answerEn": "Oxford states it covers course and college fees, a grant for living expenses, and one return air fare per year, for the full length of the course. The exact grant value is set by Oxford — defer to the official page.",
+      "answerEn": "Oxford states it covers course fees, a grant for living expenses, and one return air fare per year, for the full length of the course. The exact grant value is set by Oxford — defer to the official page.",
       "audience": "common"
     },
     {
@@ -238329,7 +238369,7 @@ const GUIDES_UKIE_P3: Guide[] = [
     }
   ],
   "lastVerified": "2026-07-03",
-  "contentUpdated": "2026-11-26",
+  "contentUpdated": "2026-12-24",
   "keywords": [
     "reach oxford scholarship",
     "oxford undergraduate scholarship developing countries",
@@ -238359,7 +238399,7 @@ const GUIDES_UKIE_P3: Guide[] = [
     },
     {
       "label": "What it covers",
-      "value": "Course and college fees, a living-costs grant, and one return flight per year",
+      "value": "Course fees, a living-costs grant, and one return flight per year",
       "audience": "common"
     },
     {
@@ -241510,15 +241550,15 @@ const GUIDES_EUROPE_P3: Guide[] = [
   "sources": [
     {
       "label": "Stipendium Hungaricum — official programme & application portal",
-      "url": "https://stipendiumhungaricum.hu/apply/"
+      "url": "https://apply.stipendiumhungaricum.hu/"
     },
     {
       "label": "University of Szeged, Faculty of Medicine — Entrance / Evaluation Examination (written + oral)",
       "url": "https://www.med.u-szeged.hu/entrance-examination"
     },
     {
-      "label": "Stipendium Hungaricum — how to prepare for entrance examinations",
-      "url": "https://stipendiumhungaricum.hu/news/how-to-prepare-for-your-entrance-examinations-2/"
+      "label": "Stipendium Hungaricum — Application Guide (PDF, including entrance examinations)",
+      "url": "https://apply.stipendiumhungaricum.hu/contents/content/14-application-guide-stipendium-hungaricum"
     },
     {
       "label": "NMC — For Students to Study Abroad (NEET + screening test)",
@@ -241526,7 +241566,7 @@ const GUIDES_EUROPE_P3: Guide[] = [
     }
   ],
   "lastVerified": "2026-07-03",
-  "contentUpdated": "2026-11-26",
+  "contentUpdated": "2026-12-24",
   "keywords": [
     "mbbs in hungary for indian students",
     "hungary medical entrance exam",
@@ -245924,8 +245964,8 @@ const GUIDES_EUROPE_P3: Guide[] = [
       "url": "https://stipendiumhungaricum.hu/"
     },
     {
-      "label": "Stipendium Hungaricum — India page",
-      "url": "https://stipendiumhungaricum.hu/partners/"
+      "label": "Stipendium Hungaricum — Sending Partners list (PDF)",
+      "url": "https://apply.stipendiumhungaricum.hu/contents/content/33-sending-partners"
     },
     {
       "label": "University Grants Commission (India) — Stipendium public notice",
@@ -245937,7 +245977,7 @@ const GUIDES_EUROPE_P3: Guide[] = [
     }
   ],
   "lastVerified": "2026-07-03",
-  "contentUpdated": "2026-11-28",
+  "contentUpdated": "2026-12-24",
   "keywords": [
     "stipendium hungaricum",
     "hungary scholarship for indian students",

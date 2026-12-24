@@ -105,7 +105,7 @@ export const WAVE7B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
 
   'indian-air-force-agniveervayu-guide': {
     descriptionEn:
-      'Indian Air Force Agniveervayu (Agnipath airmen-level intake) via CASB (agnipathvayu.cdac.in): Science Subjects vs Other Than Science Subjects STAR CBT, PFT-I/II, Adaptability Tests I & II, and Air Force Medicals.',
+      'Indian Air Force Agniveervayu (Agnipath airmen-level intake) via CASB (iafrecruitment.edcil.co.in): Science Subjects vs Other Than Science Subjects STAR CBT, PFT-I/II, Adaptability Tests I & II, and Air Force Medicals.',
     sections: [
       {
         headingEn: 'Airmen-Cadre Scope of IAF Agniveervayu Under the Agnipath Scheme',
@@ -118,9 +118,9 @@ export const WAVE7B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
         ],
       },
       {
-        headingEn: 'Central Airmen Selection Board (CASB) & C-DAC Online Portal',
+        headingEn: 'Central Airmen Selection Board (CASB) & Online Portal',
         bodyEn:
-          'Recruitment is administered centrally by the Central Airmen Selection Board (CASB) of the Indian Air Force in technical partnership with C-DAC on agnipathvayu.cdac.in.\n\nIntake advertisements (typically two cycles per year), city-intimation slips, Phase-I/Phase-II admit cards, Provisional Select Lists (PSL), and final Enrolment Lists are released solely on agnipathvayu.cdac.in.',
+          'Recruitment is administered centrally by the Central Airmen Selection Board (CASB) of the Indian Air Force on iafrecruitment.edcil.co.in.\n\nIntake advertisements (typically two cycles per year), city-intimation slips, Phase-I/Phase-II admit cards, Provisional Select Lists (PSL), and final Enrolment Lists are released solely on iafrecruitment.edcil.co.in.',
       },
       {
         headingEn: 'Science vs Other-Than-Science 10+2 / Diploma & Marital-Age Rules',
@@ -129,7 +129,7 @@ export const WAVE7B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
         bullets: [
           'Science Subjects: 10+2 with Maths, Physics & English, or listed 3-year engineering diploma / 2-year physics-maths vocational course',
           'Other Than Science Subjects: 10+2 in any discipline with required aggregate and English minimum marks',
-          'Exact date-of-birth window, unmarried criteria, and gender-specific physical norms set in each agnipathvayu.cdac.in notice',
+          'Exact date-of-birth window, unmarried criteria, and gender-specific physical norms set in each iafrecruitment.edcil.co.in notice',
         ],
       },
       {
@@ -140,16 +140,16 @@ export const WAVE7B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Balancing CBSE 10+2 / RAGA Accuracy With ASC Running & Group Readiness',
         bodyEn:
-          'Because CASB enforces individual subject pass marks in Phase I (passing English, Physics, Maths, and/or RAGA separately, not just the total), avoid leaving any single section weak and practise against negative marking on C-DAC sample mock interfaces.\n\nTrain simultaneously for the Phase-II timed run and bodyweight exercises, and practise calm, clear English communication for Adaptability Test-II group discussions. Reject any tout claiming influence over CASB medicals or PSL merit.',
+          'Because CASB enforces individual subject pass marks in Phase I (passing English, Physics, Maths, and/or RAGA separately, not just the total), avoid leaving any single section weak and practise against negative marking on official sample mock tests.\n\nTrain simultaneously for the Phase-II timed run and bodyweight exercises, and practise calm, clear English communication for Adaptability Test-II group discussions. Reject any tout claiming influence over CASB medicals or PSL merit.',
       },
       {
-        headingEn: 'Mandatory Pre-Application Checks on agnipathvayu.cdac.in',
+        headingEn: 'Mandatory Pre-Application Checks on iafrecruitment.edcil.co.in',
         bodyEn:
-          'Exact birth-date brackets, minimum Class 12 / English percentages, PFT timings for male and female candidates, NCC bonus marks, and engagement terms are notified fresh for every intake.\n\nRules change frequently — verify the active Agniveervayu intake advertisement in full on agnipathvayu.cdac.in before submitting your online registration.',
+          'Exact birth-date brackets, minimum Class 12 / English percentages, PFT timings for male and female candidates, NCC bonus marks, and engagement terms are notified fresh for every intake.\n\nRules change frequently — verify the active Agniveervayu intake advertisement in full on iafrecruitment.edcil.co.in before submitting your online registration.',
         bullets: [
           'Verify exact birth-date eligibility window and minimum English/aggregate percentages',
           'Check individual subject pass-mark rules and multi-shift score normalisation',
-          'Confirm male/female PFT standards, visual/medical norms, and registration dates on agnipathvayu.cdac.in',
+          'Confirm male/female PFT standards, visual/medical norms, and registration dates on iafrecruitment.edcil.co.in',
         ],
       },
     ],
@@ -172,7 +172,7 @@ export const WAVE7B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         questionEn: 'Are three-year engineering diploma holders eligible for Agniveervayu?',
         answerEn:
-          'Holders of three-year engineering diplomas in branches listed by CASB (meeting the notified aggregate and English marks) are eligible under the Science Subjects group; check the exact branch list on agnipathvayu.cdac.in.',
+          'Holders of three-year engineering diplomas in branches listed by CASB (meeting the notified aggregate and English marks) are eligible under the Science Subjects group; check the exact branch list on iafrecruitment.edcil.co.in.',
       },
       {
         questionEn: 'Does Agniveervayu confer commissioned officer rank in the Indian Air Force?',
@@ -182,7 +182,7 @@ export const WAVE7B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         questionEn: 'Which website is the sole official portal for Agniveervayu registration?',
         answerEn:
-          'All Indian Air Force Agniveervayu notifications, mock tests, registrations, and PSL results are hosted exclusively by CASB on agnipathvayu.cdac.in.',
+          'All Indian Air Force Agniveervayu notifications, mock tests, registrations, and PSL results are hosted exclusively by CASB on iafrecruitment.edcil.co.in.',
       },
     ],
   },

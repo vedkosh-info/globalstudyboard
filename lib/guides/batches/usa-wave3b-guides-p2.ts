@@ -437,7 +437,7 @@ export const USA_WAVE3B_GUIDES_P2: Guide[] = [
         headingEn: 'AMCAS M.D. selection with MCAT & CASPer plus domestic aid',
         audience: 'domestic',
         bodyEn:
-          'Doctor of Medicine candidates initiate their primary file through the American Medical College Application Service (AMCAS), pairing pre-medical lab sciences (biology, general and organic chemistry, physics, and mathematics/English), official MCAT scores, situational judgment assessment via CASPer where specified, letters of evaluation, and MSM’s invited secondary application.\n\nEligible U.S. citizens and permanent residents complete the FAFSA alongside MSM’s financial-aid forms to arrange federal Direct Unsubsidized/Grad PLUS loans and institutional medical scholarships.',
+          'Doctor of Medicine candidates initiate their primary file through the American Medical College Application Service (AMCAS), pairing pre-medical lab sciences (biology, general and organic chemistry, physics, and mathematics/English), official MCAT scores, situational judgment assessment via CASPer where specified, letters of evaluation, and MSM’s invited secondary application.\n\nEligible U.S. citizens and permanent residents complete the FAFSA alongside MSM’s financial-aid forms to arrange federal Direct Unsubsidized Loans and institutional medical scholarships.',
         sourceUrls: [
           'https://www.msm.edu/Admissions/entrancerequirements.php',
         ],
@@ -502,6 +502,7 @@ export const USA_WAVE3B_GUIDES_P2: Guide[] = [
       { label: 'DHS Study in the States — F-1 Student Guidance', url: 'https://studyinthestates.dhs.gov/students' },
     ],
     lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-24',
     keywords: [
       'Morehouse School of Medicine admission guide',
       'MSM AMCAS MCAT CASPer requirements',

@@ -27,7 +27,7 @@ const miramarIntl = 'https://sdmiramar.edu/services/international-students/requi
 const nccuIntl = 'https://www.nccu.edu/admissions/international-students';
 const durhamTechAdm = 'https://www.durhamtech.edu/admissions-and-enrollment';
 const wouAdm = 'https://www.wou.edu.my/admissions-overview/';
-const distedPreU = 'https://www.disted.edu.my/programme-category-pre-university/';
+const distedPreU = 'https://www.disted.edu.my/cambridge-a-level/';
 const nitteAdm = 'https://nitte.edu.in/admissions.php';
 const nitteFees = 'https://nitte.edu.in/fee-structure.php';
 const srinivasAdm = 'https://srinivasuniversity.edu.in/pages/admissions.php';
@@ -431,7 +431,7 @@ export const WAVE20A_PROGRAMMES: CheckProgramme[] = [
           kind: 'prepare',
           title: 'Select Cambridge A-Level, SACE International, or Foundation track',
           detail: 'DISTED College offers Pre-University programmes including Cambridge A-Level, SACE International, Foundation in Arts, and Foundation in Science at its George Town, Penang campus.',
-          action: 'Verify subject combinations, entry grades, and intake dates on disted.edu.my/programme-category-pre-university/',
+          action: 'Verify subject combinations, entry grades, and intake dates on disted.edu.my/cambridge-a-level/',
         },
       ]),
     ],

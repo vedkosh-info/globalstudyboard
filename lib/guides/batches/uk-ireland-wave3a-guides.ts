@@ -738,8 +738,8 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Headington Hill campuses & 12 specialist schools in Oxford',
         bodyEn:
-          'Centred on its Headington campus in Oxford (incorporating Gipsy Lane, Headington Hill Hall, and Marston Road health facilities, plus Harcourt Hill), Oxford Brookes University teaches across 12 schools — including Oxford School of Architecture, Engineering/Computing & Mathematics (known for Motorsport Engineering), Oxford Brookes Business School (including Hospitality Management), Law, Built Environment, Arts, Biological & Medical Sciences, and Oxford School of Nursing & Midwifery.',
-        sourceUrls: ['https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools'],
+          'Centred on its Headington campus in Oxford (incorporating Gipsy Lane, Headington Hill Hall, and Marston Road health facilities, plus Harcourt Hill), Oxford Brookes University teaches across 12 schools — including the School of Architecture, Engineering/Computing & Mathematics (known for Motorsport Engineering), Oxford Brookes Business School (including Hospitality Management), Law, Built Environment, Arts, Biological & Medical Sciences, and Oxford School of Nursing & Midwifery.',
+        sourceUrls: ['https://www.brookes.ac.uk/about/structure-and-governance'],
       },
       {
         headingEn: 'UK undergraduate UCAS entry, Architecture portfolios & Foundation Years',
@@ -763,7 +763,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
         questionEn: 'Is Oxford Brookes University part of the collegiate University of Oxford?',
         answerEn:
           'No. Oxford Brookes University is a separate, independent public university in Oxford with its own UCAS code, 12 academic schools, and Headington campus.',
-        sourceUrls: ['https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools'],
+        sourceUrls: ['https://www.brookes.ac.uk/about/structure-and-governance'],
       },
       {
         questionEn: 'Does Oxford Brookes offer Pre-Master’s and International Foundation pathways?',
@@ -782,13 +782,14 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       'uwe-bristol-admission-guide',
     ],
     sources: [
-      { label: 'Faculties & 12 Schools — Oxford Brookes University', url: 'https://www.brookes.ac.uk/about-brookes/structure-and-governance/faculties-and-schools' },
+      { label: 'Faculties & 12 Schools — Oxford Brookes University', url: 'https://www.brookes.ac.uk/about/structure-and-governance' },
       { label: 'Undergraduate Courses & Application Stages — Oxford Brookes', url: 'https://www.brookes.ac.uk/study/courses/undergraduate' },
       { label: 'Postgraduate Study — Oxford Brookes University', url: 'https://www.brookes.ac.uk/study/courses/postgraduate' },
       { label: 'International Students — Oxford Brookes University', url: 'https://www.brookes.ac.uk/study/international-students' },
     ],
     lastVerified: '2026-12-02',
-    keywords: ['Oxford Brookes University admission', 'Oxford School of Architecture Brookes', 'Oxford Brookes Motorsport Engineering', 'Oxford Brookes international'],
+    contentUpdated: '2026-12-24',
+    keywords: ['Oxford Brookes University admission', 'Oxford Brookes School of Architecture', 'Oxford Brookes Motorsport Engineering', 'Oxford Brookes international'],
     tags: ['uk-ireland-admissions', 'uk-ireland-universities'],
   },
   {

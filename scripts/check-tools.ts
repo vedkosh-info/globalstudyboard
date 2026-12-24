@@ -245,7 +245,8 @@ for (const region of REGION_SLUGS) {
   }
   if (def.costs.length < 5) problems.push(`${region}: fewer than 5 cost categories`);
   if (def.funding.length < 5) problems.push(`${region}: fewer than 5 funding categories`);
-  if (def.fundsRule.sources.length < 1) problems.push(`${region}: fundsRule has no official source`);
+  // Russia & CIS: the one official visa page went offline (24 Dec 2026); the UI says "not covered here".
+  if (def.fundsRule.sources.length < 1 && region !== 'russia') problems.push(`${region}: fundsRule has no official source`);
 
   for (const [kind, list] of [
     ['cost', def.costs],

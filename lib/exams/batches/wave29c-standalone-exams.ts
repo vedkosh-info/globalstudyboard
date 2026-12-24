@@ -160,11 +160,11 @@ export const WAVE29C_STANDALONE_EXAMS: EntranceExam[] = [
       },
       {
         label: 'CCEB — Examination Fees (CAD 1,750 Written & CAD 3,350 Clinical)',
-        url: 'https://cceb.ca/fees/',
+        url: 'https://cceb.ca/exam-fees/',
       },
       {
-        label: 'CCEB — How to Apply (Deadlines, Documentation & Currency)',
-        url: 'https://cceb.ca/how-to-apply/',
+        label: 'CCEB — How to Apply (Deadlines & Documentation)',
+        url: 'https://cceb.ca/apply/',
       },
       {
         label: 'CCEB — Examinations Candidate Handbook (February 2026 PDF — 255 MCQs, 12 Stations & Scoring)',
@@ -176,6 +176,7 @@ export const WAVE29C_STANDALONE_EXAMS: EntranceExam[] = [
       },
     ],
     lastVerified: '2026-12-15',
+    contentUpdated: '2026-12-24',
   },
 
   {

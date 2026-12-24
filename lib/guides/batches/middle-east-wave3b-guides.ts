@@ -2034,43 +2034,43 @@ export const MIDDLE_EAST_WAVE3B_GUIDES: Guide[] = [
     slug: 'middle-east-university-jordan-admission-guide',
     category: 'admissions',
     region: 'middle-east',
-    titleEn: 'Middle East University (MEU Amman) Guide: 9 Faculties & Master’s',
+    titleEn: 'Middle East University (MEU Amman) Admission Guide',
     descriptionEn:
-      'Middle East University in Amman, Jordan (est. 2005): 9 faculties across Pharmacy, Law, Engineering/Design, IT, Media & Nursing, Tawjihi cutoffs, and Thesis/Comp Master’s.',
+      'Middle East University in Amman, Jordan (est. 2005): nine faculties, minimum Tawjihi averages by major, and master’s entry requirements.',
     readMinutes: 5,
     keyFacts: [
       { label: 'Location & founding', value: 'Amman, Jordan (established 2005)' },
-      { label: 'Nine faculties', value: 'Engineering & Design; IT; Business; Pharmacy; Allied Medical Sciences; Nursing; Law; Media; Arts & Educational Sciences' },
-      { label: 'Master’s formats', value: 'Comprehensive-Track and Thesis-Track master’s degrees' },
+      { label: 'Faculties', value: 'Nine faculties and a Technical College: Engineering & Design; IT; Business; Pharmacy; Allied Medical Sciences; Nursing; Law; Media; Arts & Educational Sciences' },
+      { label: 'Master’s entry', value: 'Recognised bachelor’s degree with a grade of at least “Good” and a foreign-language test' },
     ],
     sections: [
       {
-        headingEn: 'Airport-road Amman campus across nine Arabic & English faculties',
+        headingEn: 'Airport-road Amman campus with nine faculties and a Technical College',
         bodyEn:
-          'Founded in 2005 in Amman, Jordan, Middle East University (MEU) delivers Arabic- and English-medium bachelor’s and master’s programmes across nine faculties: Engineering and Design, Information Technology, Business, Pharmacy, Allied Medical Sciences, Nursing, Law, Media, and Arts and Educational Sciences.\n\nUndergraduate and master’s candidates apply directly to Middle East University.',
+          'Founded in 2005 in Amman, Jordan, Middle East University (MEU) delivers Arabic- and English-medium bachelor’s and master’s programmes across nine faculties: Engineering and Design, Information Technology, Business, Pharmacy, Allied Medical Sciences, Nursing, Law, Media, and Arts and Educational Sciences. It also has a Technical College.\n\nUndergraduate and master’s candidates apply directly to Middle East University.',
         sourceUrls: [
-          'https://www.meu.edu.jo/about-2019/meu-in-words/',
-          'https://www.meu.edu.jo/admission/bachelor-programmes/university-faculties-and-majors-for-undergraduate-studies/',
+          'https://meu.edu.jo/about/meu-in-words',
+          'https://meu.edu.jo/academics/ug-majors',
         ],
       },
       {
-        headingEn: 'Jordanian Tawjihi faculty thresholds & Comprehensive vs Thesis Master’s',
+        headingEn: 'Tawjihi minimum averages and master’s entry',
         audience: 'domestic',
         bodyEn:
-          'Jordanian school-leavers apply directly with a General Secondary Education Certificate (Tawjihi) meeting their major’s statutory minimum average — elevated cutoffs govern Law, Pharmacy, and Engineering — and sit MEU Placement Tests.\n\nGraduate applicants choose between Comprehensive-Track and Thesis-Track master’s programmes using a recognized full-time bachelor’s degree meeting MEU standing rules.',
+          'Jordanian school-leavers apply directly with a General Secondary Education Certificate (Tawjihi) meeting their major’s minimum average. MEU’s admission page lists 80% for Engineering and Pharmacy, 75% for Information Technology, 70% for Nursing and Allied Medical Sciences, 65% for Law, and 60% for other majors.\n\nMaster’s applicants need a recognised bachelor’s degree, taken in regular full-time study, with a grade of at least “Good”. They also need a foreign-language test such as IELTS or TOEFL, or MEU’s six-credit English qualifying programme. Confirm the current figures with MEU before you apply.',
         sourceUrls: [
-          'https://www.meu.edu.jo/admission/bachelor-programmes/admission-requirements-undergraduate-programme/',
-          'https://www.meu.edu.jo/admission/masters-programmes/admission-requirements-graduate-programme/',
+          'https://meu.edu.jo/admission/admission',
+          'https://meu.edu.jo/admission/admission?level=pg',
         ],
       },
       {
         headingEn: 'Non-Jordanian document certification & Jordan residency steps',
         audience: 'international',
         bodyEn:
-          'Non-Jordanian undergraduate and master’s candidates submit secondary diplomas equivalent to Tawjihi or recognized full-time bachelor’s degrees and follow MEU’s document-certification and Jordanian Ministry equivalency rules.\n\nRules change frequently — verify current faculty minimum averages, document attestation steps, and Jordanian student residency regulations on meu.edu.jo and jordan.gov.jo before acting.',
+          'Undergraduate applicants with a foreign school certificate need it equated by Jordan’s Ministry of Education. MEU’s admission page allows international students an average up to 15 marks below the major’s minimum, but not below 50%.\n\nMaster’s applicants bring a recognition or equivalence certificate for their bachelor’s degree from their own country.\n\nRules change frequently — verify current faculty minimum averages, document attestation steps, and Jordanian student residency regulations on meu.edu.jo and jordan.gov.jo before acting.',
         sourceUrls: [
-          'https://www.meu.edu.jo/admission/bachelor-programmes/admission-requirements-undergraduate-programme/',
-          'https://www.meu.edu.jo/admission/masters-programmes/admission-requirements-graduate-programme/',
+          'https://meu.edu.jo/admission/admission',
+          'https://meu.edu.jo/admission/admission?level=pg',
           JORDAN_GOV_URL,
         ],
       },
@@ -2079,17 +2079,17 @@ export const MIDDLE_EAST_WAVE3B_GUIDES: Guide[] = [
       {
         questionEn: 'Which undergraduate faculties carry higher Tawjihi minimum averages at MEU Jordan?',
         answerEn:
-          'Higher statutory Tawjihi minimum percentages apply to majors such as Law, Pharmacy, and Engineering compared with general faculties.',
+          'Engineering and Pharmacy have the highest minimum (80%), followed by Information Technology (75%), Nursing and Allied Medical Sciences (70%), and Law (65%). Other majors list 60%. Confirm the current figures with MEU.',
         sourceUrls: [
-          'https://www.meu.edu.jo/admission/bachelor-programmes/admission-requirements-undergraduate-programme/',
+          'https://meu.edu.jo/admission/admission',
         ],
       },
       {
-        questionEn: 'What two master’s degree tracks does Middle East University offer?',
+        questionEn: 'What do I need for a master’s degree at Middle East University?',
         answerEn:
-          'MEU offers both Comprehensive-Track and Thesis-Track master’s programmes requiring a recognized full-time bachelor’s degree.',
+          'You need a recognised bachelor’s degree from regular full-time study with a grade of at least “Good”, and a foreign-language test or MEU’s six-credit English qualifying programme.',
         sourceUrls: [
-          'https://www.meu.edu.jo/admission/masters-programmes/admission-requirements-graduate-programme/',
+          'https://meu.edu.jo/admission/admission?level=pg',
         ],
       },
     ],
@@ -2101,13 +2101,14 @@ export const MIDDLE_EAST_WAVE3B_GUIDES: Guide[] = [
       'hashemite-university-zarqa-admission-guide',
     ],
     sources: [
-      { label: 'MEU in Words (Established 2005 in Amman) — Middle East University', url: 'https://www.meu.edu.jo/about-2019/meu-in-words/' },
-      { label: 'Undergraduate Faculties & Majors — Middle East University Jordan', url: 'https://www.meu.edu.jo/admission/bachelor-programmes/university-faculties-and-majors-for-undergraduate-studies/' },
-      { label: 'Undergraduate Admission Requirements & Placement Tests — MEU', url: 'https://www.meu.edu.jo/admission/bachelor-programmes/admission-requirements-undergraduate-programme/' },
-      { label: 'Master’s Admission Requirements (Comprehensive & Thesis Tracks) — MEU', url: 'https://www.meu.edu.jo/admission/masters-programmes/admission-requirements-graduate-programme/' },
+      { label: 'MEU in Words (Established 2005 in Amman) — Middle East University', url: 'https://meu.edu.jo/about/meu-in-words' },
+      { label: 'Undergraduate Faculties & Majors — Middle East University Jordan', url: 'https://meu.edu.jo/academics/ug-majors' },
+      { label: 'Undergraduate Admission Requirements — MEU', url: 'https://meu.edu.jo/admission/admission' },
+      { label: 'Master’s Admission Requirements — MEU', url: 'https://meu.edu.jo/admission/admission?level=pg' },
       { label: 'Jordan Gate Official e-Government Portal', url: JORDAN_GOV_URL },
     ],
     lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-24',
     keywords: ['Middle East University Jordan admission', 'MEU Amman Pharmacy Law Media', 'MEU Jordan masters'],
     tags: ['middle-east-admissions', 'middle-east-universities'],
   },

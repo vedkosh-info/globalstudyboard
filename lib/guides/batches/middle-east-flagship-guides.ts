@@ -6,7 +6,7 @@ const QATAR_STUDENT_VISA_URL =
   'https://hukoomi.gov.qa/en/service/apply-for-educational-residence-visa';
 const BAHRAIN_MOE_URL = 'https://www.moe.gov.bh/en/';
 const SAUDI_MOE_URL = 'https://www.moe.gov.sa/en';
-const ISRAEL_CONSULAR_VISA_URL = 'https://embassies.gov.il/unitedstates/en/services/visas';
+const ISRAEL_CONSULAR_VISA_URL = 'https://embassies.gov.il/usa/en/services';
 
 export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
   {
@@ -357,10 +357,10 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic Hebrew undergraduate (Sekhem) and Jacobs Graduate registration',
         audience: 'domestic',
         bodyEn:
-          'Domestic undergraduate applicants apply directly through Technion Admissions (`technion.ac.il/en/admission/`), where composite admission scores combine secondary matriculation (Bagrut, heavily weighting 5-unit mathematics and physics) with the National Institute for Testing and Evaluation (NITE) Psychometric Entrance Test.\n\nDomestic MSc and PhD researchers identify a faculty supervisor in their field and register through the Irwin & Joan Jacobs Graduate School (`graduate.technion.ac.il`).',
+          'Domestic undergraduate applicants apply directly through Technion Admissions (`technion.ac.il/en/admission/`), where composite admission scores combine secondary matriculation (Bagrut, heavily weighting 5-unit mathematics and physics) with the National Institute for Testing and Evaluation (NITE) Psychometric Entrance Test.\n\nDomestic MSc and PhD researchers identify a faculty supervisor in their field and register through the Irwin & Joan Jacobs Graduate School (`int.technion.ac.il/programs/graduate-school/`).',
         sourceUrls: [
           'https://www.technion.ac.il/en/admission/',
-          'https://graduate.technion.ac.il/en/',
+          'https://int.technion.ac.il/programs/graduate-school/',
         ],
       },
       {
@@ -386,7 +386,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         questionEn: 'Should international MSc and PhD applicants contact a Technion professor before applying?',
         answerEn:
           'Yes. Thesis-track MSc and PhD admission through the Jacobs Graduate School and Technion International centres on securing research supervision from a Technion faculty member in your target laboratory.',
-        sourceUrls: ['https://int.technion.ac.il/programs/graduate-school/', 'https://graduate.technion.ac.il/en/'],
+        sourceUrls: ['https://int.technion.ac.il/programs/graduate-school/'],
       },
     ],
     relatedExamSlugs: ['pet-israel', 'sat', 'act', 'gre', 'toefl', 'ielts'],
@@ -401,11 +401,11 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Technion — Institutional Overview & Faculties', url: 'https://www.technion.ac.il/en/about/' },
       { label: 'Technion — Domestic Undergraduate Admissions', url: 'https://www.technion.ac.il/en/admission/' },
       { label: 'Technion International — BSc Engineering First-Year-in-English Admission', url: 'https://int.technion.ac.il/programs/bsc-in-engineering-1st-year-in-english/admission-and-costs/' },
-      { label: 'Irwin & Joan Jacobs Graduate School — Technion', url: 'https://graduate.technion.ac.il/en/' },
       { label: 'Technion International — English-Taught Graduate School Tracks', url: 'https://int.technion.ac.il/programs/graduate-school/' },
-      { label: 'Israel Consular Services — Student Visas (embassies.gov.il)', url: ISRAEL_CONSULAR_VISA_URL },
+      { label: 'Embassy of Israel (USA) — Consular Services (embassies.gov.il)', url: ISRAEL_CONSULAR_VISA_URL },
     ],
     lastVerified: '2026-12-01',
+    contentUpdated: '2026-12-24',
     keywords: ['Technion admission', 'Technion International BSc SAT ACT', 'Jacobs Graduate School Technion'],
     tags: ['middle-east-admissions', 'middle-east-universities'],
   },
@@ -481,9 +481,10 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Tel Aviv University — Faculty Administration Overview', url: 'https://english.tau.ac.il/faculty-administration_2022' },
       { label: 'TAU International — English-Taught Undergraduate Degrees Overview', url: 'https://international.tau.ac.il/Undergraduate_Degrees_Overview' },
       { label: 'TAU International — Official Proof of English Proficiency Rules', url: 'https://international.tau.ac.il/english_proficiency' },
-      { label: 'Israel Consular Services — Student Visas (embassies.gov.il)', url: ISRAEL_CONSULAR_VISA_URL },
+      { label: 'Embassy of Israel (USA) — Consular Services (embassies.gov.il)', url: ISRAEL_CONSULAR_VISA_URL },
     ],
     lastVerified: '2026-12-01',
+    contentUpdated: '2026-12-24',
     keywords: ['Tel Aviv University admission', 'TAU International English degrees', 'TAU IELTS Academic TOEFL rules'],
     tags: ['middle-east-admissions', 'middle-east-universities'],
   },
@@ -559,9 +560,10 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Weizmann School of Science (WISsE) — General Information', url: 'https://www.weizmann.ac.il/wsos/about/general-information' },
       { label: 'Weizmann School of Science — How to Apply (MSc & PhD)', url: 'https://www.weizmann.ac.il/wsos/admissions/how-apply' },
       { label: 'Weizmann School of Science — About MSc Tracks & English Instruction', url: 'https://www.weizmann.ac.il/wsos/admissions/about-msc-tracks' },
-      { label: 'Israel Consular Services — Student Visas (embassies.gov.il)', url: ISRAEL_CONSULAR_VISA_URL },
+      { label: 'Embassy of Israel (USA) — Consular Services (embassies.gov.il)', url: ISRAEL_CONSULAR_VISA_URL },
     ],
     lastVerified: '2026-12-01',
+    contentUpdated: '2026-12-24',
     keywords: ['Weizmann Institute of Science admission', 'Feinberg WISsE MSc PhD fellowship', 'study science in Rehovot Weizmann'],
     tags: ['middle-east-admissions', 'middle-east-universities', 'middle-east-scholarships'],
   },

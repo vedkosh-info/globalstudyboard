@@ -835,7 +835,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         sourceUrls: [
           'https://www.manas.edu.kg/en/about_manas/history',
           'https://www.manas.edu.kg/en/about_manas/ktmu_at_a_glance',
-          'https://iro.manas.edu.kg/en/students',
+          'https://iro.manas.edu.kg/faq',
         ],
       },
       {
@@ -852,7 +852,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
           'Citizens of Türkiye place via Türkiye’s ÖSYM YKS central system, while applicants from other countries apply under KTMU Senate international quotas (manas.edu.kg/en/students/admission) and complete Turkish/Kyrgyz preparatory training before starting major courses.\n\nMaster’s (MS/MA) and PhD candidates apply directly through KTMU’s **Institute of Graduate Studies** (lee.manas.edu.kg/en/apply). Rules change frequently — verify annual application windows, fee/scholarship terms, and Kyrgyz visa registration rules with the International Relations Office before acting.',
         sourceUrls: [
           'https://www.manas.edu.kg/en/students/admission',
-          'https://iro.manas.edu.kg/en/students',
+          'https://iro.manas.edu.kg/faq',
           'https://lee.manas.edu.kg/en/apply',
         ],
       },
@@ -862,7 +862,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         questionEn: 'What are the main languages of instruction at Kyrgyz-Turkish Manas University?',
         answerEn:
           'Instruction is primarily in Turkish and Kyrgyz (with English-supported courses in selected departments), and incoming students without proficiency complete KTMU’s Preparatory language year.',
-        sourceUrls: ['https://iro.manas.edu.kg/en/students'],
+        sourceUrls: ['https://iro.manas.edu.kg/faq'],
       },
       {
         questionEn: 'How do Master’s and PhD applicants apply to Manas University?',
@@ -881,10 +881,11 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
       { label: 'History (1995 Interstate Charter) — Manas University', url: 'https://www.manas.edu.kg/en/about_manas/history' },
       { label: 'Manas at a Glance (12 Faculties) — KTMU', url: 'https://www.manas.edu.kg/en/about_manas/ktmu_at_a_glance' },
       { label: 'How to Apply (Manas-ÖSYM, ORT & International) — KTMU', url: 'https://www.manas.edu.kg/en/students/admission' },
-      { label: 'International Students & Languages — KTMU IRO', url: 'https://iro.manas.edu.kg/en/students' },
+      { label: 'International Students & Languages — KTMU IRO (in Turkish)', url: 'https://iro.manas.edu.kg/faq' },
       { label: 'Institute of Graduate Studies Admissions — KTMU', url: 'https://lee.manas.edu.kg/en/apply' },
     ],
     lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-24',
     keywords: ['Kyrgyz Turkish Manas University admission', 'KTMU Bishkek Manas OSYM ORT', 'Manas University Graduate Institute', 'study in Bishkek'],
     tags: ['russia-cis-admissions', 'russia-cis-universities', 'cis-universities-by-country-in-depth'],
   },

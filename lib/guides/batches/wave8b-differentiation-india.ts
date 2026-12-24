@@ -12,7 +12,7 @@ export const WAVE8B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
 
   'agnipath-agniveer-scheme-recruitment-guide': {
     descriptionEn:
-      'Tri-service Agnipath recruitment architecture in India: separate Army (joinindianarmy.nic.in), Navy (joinindiannavy.gov.in) and IAF CASB (agnipathvayu.cdac.in) Agniveer rallies, CBT, PFT and medical stages.',
+      'Tri-service Agnipath recruitment architecture in India: separate Army (joinindianarmy.nic.in), Navy (joinindiannavy.gov.in) and IAF CASB (iafrecruitment.edcil.co.in) Agniveer rallies, CBT, PFT and medical stages.',
     sections: [
       {
         headingEn: 'Structure of the Tri-Service Agnipath Enrolment Framework',
@@ -27,7 +27,7 @@ export const WAVE8B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Three Separate Recruiting Authorities & Official Portals (No Combined Exam)',
         bodyEn:
-          'Despite sharing the Agnipath policy umbrella, the Armed Forces do not conduct a single combined entrance test. Each service administers independent recruitment cycles, trade notifications, and online application portals:\n\nArmy Recruiting Offices publish rally and online Common Entrance Exam notifications on joinindianarmy.nic.in; the Directorate of Manpower Planning and Recruitment runs Indian Navy SSR and MR batches on joinindiannavy.gov.in; and the Central Airmen Selection Board (CASB) conducts Agniveervayu intakes on agnipathvayu.cdac.in.',
+          'Despite sharing the Agnipath policy umbrella, the Armed Forces do not conduct a single combined entrance test. Each service administers independent recruitment cycles, trade notifications, and online application portals:\n\nArmy Recruiting Offices publish rally and online Common Entrance Exam notifications on joinindianarmy.nic.in; the Directorate of Manpower Planning and Recruitment runs Indian Navy SSR and MR batches on joinindiannavy.gov.in; and the Central Airmen Selection Board (CASB) conducts Agniveervayu intakes on iafrecruitment.edcil.co.in.',
       },
       {
         headingEn: 'Core Eligibility Dimensions Across Trades (Verify Per Cycle)',
@@ -47,12 +47,12 @@ export const WAVE8B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Balanced Academic CBT & Physical Conditioning Preparation',
         bodyEn:
-          'Effective preparation pairs syllabus-aligned computer-based test practice (Class 10 or Class 12 mathematics, physics, English, reasoning, and general awareness matched to your chosen trade) with progressive outdoor running and callisthenic conditioning built well ahead of rally dates.\n\nNo private coaching centre, defence academy, or intermediary can influence military merit lists or guarantee enrolment. Disregard any paid “assured selection” claim and rely exclusively on sample papers and syllabi hosted on joinindianarmy.nic.in, joinindiannavy.gov.in, and agnipathvayu.cdac.in.',
+          'Effective preparation pairs syllabus-aligned computer-based test practice (Class 10 or Class 12 mathematics, physics, English, reasoning, and general awareness matched to your chosen trade) with progressive outdoor running and callisthenic conditioning built well ahead of rally dates.\n\nNo private coaching centre, defence academy, or intermediary can influence military merit lists or guarantee enrolment. Disregard any paid “assured selection” claim and rely exclusively on sample papers and syllabi hosted on joinindianarmy.nic.in, joinindiannavy.gov.in, and iafrecruitment.edcil.co.in.',
       },
       {
         headingEn: 'Pre-Application Verification Checklist on Official Defence Portals',
         bodyEn:
-          'Intake windows, birth-date ranges, trade vacancies, women’s entry availability per branch, examination fees, and physical-test timings are revised between batches. Rules change frequently — verify every eligibility norm, domicile/rally zone rule, and deadline directly on joinindianarmy.nic.in, joinindiannavy.gov.in, or agnipathvayu.cdac.in before submitting an application.',
+          'Intake windows, birth-date ranges, trade vacancies, women’s entry availability per branch, examination fees, and physical-test timings are revised between batches. Rules change frequently — verify every eligibility norm, domicile/rally zone rule, and deadline directly on joinindianarmy.nic.in, joinindiannavy.gov.in, or iafrecruitment.edcil.co.in before submitting an application.',
         bullets: [
           'Exact date-of-birth window, schooling stream, and aggregate/subject marks for your chosen trade',
           'Service-specific running times, strength drills, and military medical standards',
@@ -64,7 +64,7 @@ export const WAVE8B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         questionEn: 'Does one single application cover Army, Navy, and Air Force Agniveer recruitment?',
         answerEn:
-          'No. There is no combined Agnipath exam; candidates apply separately on joinindianarmy.nic.in (Army), joinindiannavy.gov.in (Navy), or agnipathvayu.cdac.in (Air Force CASB) under each force’s independent notification.',
+          'No. There is no combined Agnipath exam; candidates apply separately on joinindianarmy.nic.in (Army), joinindiannavy.gov.in (Navy), or iafrecruitment.edcil.co.in (Air Force CASB) under each force’s independent notification.',
       },
       {
         questionEn: 'What citizenship and age rules govern Agniveer recruitment?',
@@ -84,7 +84,7 @@ export const WAVE8B_INDIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         questionEn: 'Which websites are the only legitimate portals for Agniveer registration?',
         answerEn:
-          'Register solely on joinindianarmy.nic.in for the Indian Army, joinindiannavy.gov.in for the Indian Navy, and agnipathvayu.cdac.in for Indian Air Force Agniveervayu; never submit fees or documents on unofficial portals.',
+          'Register solely on joinindianarmy.nic.in for the Indian Army, joinindiannavy.gov.in for the Indian Navy, and iafrecruitment.edcil.co.in for Indian Air Force Agniveervayu; never submit fees or documents on unofficial portals.',
       },
       {
         questionEn: 'Can a private defence coaching academy guarantee Agniveer selection?',

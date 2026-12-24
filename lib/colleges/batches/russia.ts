@@ -1652,8 +1652,8 @@ export const RUSSIA_BATCH: College[] = [
     courses: [],
     instructionNote: {
       text: 'Kyrgyz-Turkish Manas University delivers instruction primarily in Turkish and Kyrgyz with English-supported courses in selected programmes and preparatory language training for incoming students.',
-      sourceUrl: 'https://iro.manas.edu.kg/en/students',
-      readOn: '2026-11-25',
+      sourceUrl: 'https://iro.manas.edu.kg/faq',
+      readOn: '2026-12-24',
     },
     organisation: [
       { name: 'Computer Engineering', specialization: 'computing', sourceUrl: 'https://www.manas.edu.kg/en/about_manas/history' },
@@ -1690,10 +1690,11 @@ export const RUSSIA_BATCH: College[] = [
       { url: 'https://www.manas.edu.kg/en/about_manas/history', label: 'History of Kyrgyz-Turkish Manas University (charter signed 1995; Bologna-aligned UG/Master’s/PhD)', readOn: '2026-11-25' },
       { url: 'https://www.manas.edu.kg/en/about_manas/ktmu_at_a_glance', label: 'Manas University by the Numbers (12 faculties; undergraduate, graduate, and PhD programmes)', readOn: '2026-11-25' },
       { url: 'https://www.manas.edu.kg/en/students/admission', label: 'How to Apply (Manas-ÖSYM, ORT, Turkish placement exams, Special Talent Exams)', readOn: '2026-11-25' },
-      { url: 'https://iro.manas.edu.kg/en/students', label: 'International Students overview (Turkish/Kyrgyz instruction, English-supported courses, preparatory year)', readOn: '2026-11-25' },
+      { url: 'https://iro.manas.edu.kg/faq', label: 'International Students overview (Turkish/Kyrgyz instruction, English-supported courses, preparatory year) (in Turkish)', readOn: '2026-12-24' },
       { url: 'https://lee.manas.edu.kg/en/apply', label: 'Institute of Graduate Studies Master’s and PhD admissions', readOn: '2026-11-25' },
     ],
     lastVerified: '2026-11-25',
+    contentUpdated: '2026-12-24',
   },
 
   // ─────────────────────────── Armenia (3) ───────────────────────────

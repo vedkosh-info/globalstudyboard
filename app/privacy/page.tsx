@@ -15,7 +15,7 @@ export const metadata: Metadata = pageMetadata({
   path: '/privacy',
 });
 
-const LAST_UPDATED = SHARED_IDENTITY_ENABLED ? '18 December 2026' : '6 December 2026';
+const LAST_UPDATED = '24 December 2026';
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -155,8 +155,7 @@ export default function PrivacyPage() {
               Vercel
             </a>
             , whose servers handle your sign-in, data-download and deletion requests on the way
-            to Supabase. Sign-in e-mails are currently sent by Supabase&rsquo;s own e-mail service;
-            we are moving them to{' '}
+            to Supabase. Sign-in e-mails are delivered by{' '}
             <a
               href="https://resend.com/legal/privacy-policy"
               target="_blank"
@@ -165,9 +164,8 @@ export default function PrivacyPage() {
             >
               Resend
             </a>
-            , a transactional e-mail provider, and will update this sentence when that happens.
-            Whichever sends the e-mail sees only the address it delivers to and the code or link
-            in the message. Each of your records is only ever readable by you (row-level security)
+            , a transactional e-mail provider. It sees only the address it delivers to and the code or
+            link in the message. Each of your records is only ever readable by you (row-level security)
             and, for support, by us.
           </li>
           <li>
@@ -201,8 +199,9 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong>International transfers</strong> — your account data is stored in India
-            (Supabase, Mumbai) and passes through Vercel&rsquo;s systems — and, once we move
-            sign-in e-mail to Resend, Resend&rsquo;s — which may process it in the United States. If you use the site from the EEA, the UK or
+            (Supabase, Mumbai) and passes through Vercel&rsquo;s systems, which may process it
+            in the United States. Your e-mail address and the sign-in message pass through
+            Resend&rsquo;s systems, which may process them in Japan and the United States. If you use the site from the EEA, the UK or
             another jurisdiction with transfer rules, those transfers take place under each
             provider&rsquo;s data-processing agreement and standard contractual clauses.
           </li>

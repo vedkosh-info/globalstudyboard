@@ -2062,7 +2062,7 @@ export const WAVE11B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPat
       {
         headingEn: 'Government-to-government Hungarian scholarship managed by Tempus Public Foundation',
         bodyEn:
-          'Established by the Government of Hungary and administered in Budapest by the **Tempus Public Foundation** (**stipendiumhungaricum.hu**), **Stipendium Hungaricum** funds international degree students across nearly thirty Hungarian host universities under bilateral educational work programmes signed with partner ministries worldwide (**stipendiumhungaricum.hu/partners/**).\n\nBecause **India** participates as an active bilateral Partner Country, Indian citizens compete inside a **ring-fenced bilateral country quota** rather than an open worldwide pool — evaluated strictly on published academic, research, and institutional admission criteria. Confirm exact quota numbers, HUF stipend tiers, and annual mid-January deadlines on **stipendiumhungaricum.hu**.',
+          'Established by the Government of Hungary and administered in Budapest by the **Tempus Public Foundation** (**stipendiumhungaricum.hu**), **Stipendium Hungaricum** funds international degree students across nearly thirty Hungarian host universities under bilateral educational work programmes signed with partner ministries worldwide (**Sending Partners list on apply.stipendiumhungaricum.hu**).\n\nBecause **India** participates as an active bilateral Partner Country, Indian citizens compete inside a **ring-fenced bilateral country quota** rather than an open worldwide pool — evaluated strictly on published academic, research, and institutional admission criteria. Confirm exact quota numbers, HUF stipend tiers, and annual deadlines (1 February 2027 for the 2027/2028 call) on **stipendiumhungaricum.hu**.',
         bullets: [
           'Funded by the Government of Hungary and administered via Tempus Public Foundation (stipendiumhungaricum.hu)',
           'Bilateral India–Hungary educational exchange quota rather than an open global lottery',
@@ -2076,15 +2076,15 @@ export const WAVE11B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPat
           'Across Hungarian research and applied universities (in Budapest, Debrecen, Szeged, Pécs, Győr, Miskolc, Gödöllő, and peers), Stipendium Hungaricum supports **full-time English-taught** (plus Hungarian-preparatory) study across **Bachelor’s (BA/BSc)**, **Master’s (MA/MSc)**, **One-Tier Master’s (OTM — 5-to-6-year undivided professional degrees such as General Medicine, Dentistry, Pharmacy, Veterinary, Architecture)**, and **Doctoral (PhD/DLA)** programmes — subject to which **eligible fields of study** India’s bilateral agreement opens in that year’s Call.\n\nDoctoral (PhD) applicants check an extra mandatory gate in the Call: many Hungarian Doctoral Schools require uploading a written **Statement of Supervisor** from an accredited Hungarian doctoral supervisor inside DreamApply before the January deadline.',
         bullets: [
           'Covers BA/BSc, MA/MSc, 5–6 yr One-Tier Master’s (OTM), and 2+2 yr Doctoral (PhD/DLA) degrees',
-          'Check the India Partner Country annex on stipendiumhungaricum.hu/partners/ — bilateral agreements often restrict eligible study fields',
+          'Check the India Partner Country annex in the Sending Partners list on apply.stipendiumhungaricum.hu — bilateral agreements often restrict eligible study fields',
           'Applicants must be at least 18 years old by 31 August of the intake year (except Dance tracks) per Tempus rules',
-          'PhD candidates commonly need a signed Hungarian Statement of Supervisor prior to the mid-January cut-off',
+          'PhD candidates commonly need a signed Hungarian Statement of Supervisor before the application deadline',
         ],
       },
       {
         headingEn: 'Mandatory Sending Partner gate for India: Ministry of Education / UGC (ugc.gov.in)',
         bodyEn:
-          'Here is the single biggest trap that disqualifies uninformed applicants: **Tempus Public Foundation cannot consider your Hungarian portal file unless you are formally nominated by your home country’s Sending Partner** (**stipendiumhungaricum.hu/partners/**).\n\nFor **Indian nationals**, the designated Sending Partner is the **Ministry of Education, Government of India / University Grants Commission (ugc.gov.in)** (cross-referenced via Embassy of India Budapest notices at **eoibudapest.gov.in/page/stipendium-hungaricum/**). Every winter (commonly December–January), MoE/UGC issues its own **Public Notice** specifying domestic eligibility rules, domestic portal/form submission (where required), and how India compiles its nominated & reserve shortlist for Tempus.',
+          'Here is the single biggest trap that disqualifies uninformed applicants: **Tempus Public Foundation cannot consider your Hungarian portal file unless you are formally nominated by your home country’s Sending Partner** (**Sending Partners list on apply.stipendiumhungaricum.hu**).\n\nFor **Indian nationals**, the designated Sending Partner is the **Ministry of Education, Government of India / University Grants Commission (ugc.gov.in)** (cross-referenced via Embassy of India Budapest notices at **eoibudapest.gov.in/page/stipendium-hungaricum/**). Every winter (commonly December–January), MoE/UGC issues its own **Public Notice** specifying domestic eligibility rules, domestic portal/form submission (where required), and how India compiles its nominated & reserve shortlist for Tempus.',
         bullets: [
           'India’s official Sending Partner = Ministry of Education / University Grants Commission (ugc.gov.in)',
           'Submitting only on Hungary’s DreamApply portal WITHOUT satisfying MoE/UGC’s India Public Notice results in automatic rejection',
@@ -2095,9 +2095,9 @@ export const WAVE11B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPat
       {
         headingEn: 'Two-choice DreamApply submission + Hungarian university oral/written entrance exams',
         bodyEn:
-          'On the Hungarian side, candidates register on the **DreamApply online system (apply.stipendiumhungaricum.hu)** before the strict **mid-January CET deadline**, ranking **up to two study programmes** in order of preference and uploading transcripts, diplomas, motivation letters, English proficiency proof, passport scans, and PhD research plans (note that mandatory medical certificates are uploaded at the spring stage per current Calls).\n\nAfter Sending Partner nomination closes in February, **shortlisted nominees sit independent entrance exams/interviews conducted by both chosen Hungarian universities between March and May** before Tempus announces final awards in summer.',
+          'On the Hungarian side, candidates register on the **DreamApply online system (apply.stipendiumhungaricum.hu)** before the strict **Central European Time deadline** (1 February 2027, 14:00 for the 2027/2028 call), ranking **up to two study programmes** in order of preference and uploading transcripts, diplomas, motivation letters, English proficiency proof, passport scans, and PhD research plans (note that mandatory medical certificates are uploaded at the spring stage per current Calls).\n\nAfter Sending Partner nomination closes, **shortlisted nominees sit independent entrance exams/interviews conducted by both chosen Hungarian universities between March and May** before Tempus announces final awards in summer.',
         bullets: [
-          'Rank up to 2 Hungarian degree choices inside DreamApply (apply.stipendiumhungaricum.hu) by the mid-January CET cut-off',
+          'Rank up to 2 Hungarian degree choices inside DreamApply (apply.stipendiumhungaricum.hu) by the deadline (1 February 2027, 14:00 CET for 2027/2028)',
           'Complete MoE/UGC’s separate India Sending Partner application/requirements by the Indian deadline',
           'Prepare for Hungarian university subject tests & Skype/Teams interviews (March–May) if nominated by India',
           'Late uploads are blocked automatically when DreamApply locks at 14:00 CET on deadline day',
@@ -2129,7 +2129,7 @@ export const WAVE11B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPat
       {
         questionEn: 'Can Indian citizens apply for Stipendium Hungaricum directly without going through UGC / Ministry of Education?',
         answerEn:
-          'No — under bilateral rules (stipendiumhungaricum.hu/partners/), Tempus Public Foundation evaluates only Indian applications formally nominated on the Sending Partner list submitted by India’s Ministry of Education / UGC (ugc.gov.in).',
+          'No — under bilateral rules (the Sending Partners list on apply.stipendiumhungaricum.hu), Tempus Public Foundation evaluates only Indian applications formally nominated on the Sending Partner list submitted by India’s Ministry of Education / UGC (ugc.gov.in).',
       },
       {
         questionEn: 'How many Hungarian universities and courses can I select in one Stipendium Hungaricum cycle?',
@@ -2149,7 +2149,7 @@ export const WAVE11B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPat
       {
         questionEn: 'When does the annual Stipendium Hungaricum application window open and close?',
         answerEn:
-          'Tempus typically opens DreamApply in November and closes submissions in mid-January (around 15 January at 14:00 CET), with India’s MoE/UGC public notice running in parallel — confirm exact annual dates on stipendiumhungaricum.hu and ugc.gov.in.',
+          'For 2027/2028, Tempus opened the application system in December 2026 and extended the deadline to 1 February 2027 at 14:00 CET. In earlier years it usually opened in November and closed in mid-January, with India’s MoE/UGC public notice running in parallel — confirm exact annual dates on stipendiumhungaricum.hu and ugc.gov.in.',
       },
       {
         questionEn: 'Do Hungarian universities charge Stipendium Hungaricum applicants an entrance-exam fee?',

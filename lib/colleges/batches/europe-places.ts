@@ -813,7 +813,7 @@ export const EUROPE_PLACES_BATCH: College[] = [
         audience: 'domestic',
         level: 'all',
         text: 'Apply to UAM’s undergraduate, official Master’s, or Escuela de Doctorado (EDUAM) programmes across its Cantoblanco and Medicine faculties in Madrid.',
-        sourceUrl: 'https://www.uam.es/uam/en/posgrado/escuela-doctorado-uam',
+        sourceUrl: 'https://www.uam.es/uam/posgrado/escuela-doctorado',
       },
       {
         audience: 'international',
@@ -824,10 +824,11 @@ export const EUROPE_PLACES_BATCH: College[] = [
     ],
     sources: [
       { url: 'https://www.uam.es/uam/en/vida-universitaria/facultades', label: 'Faculties and Escuela Politécnica Superior at UAM', readOn: '2026-11-26' },
-      { url: 'https://www.uam.es/uam/en/posgrado/escuela-doctorado-uam', label: 'Escuela de Doctorado UAM (EDUAM)', readOn: '2026-11-26' },
+      { url: 'https://www.uam.es/uam/posgrado/escuela-doctorado', label: 'Escuela de Doctorado UAM (EDUAM) (in Spanish)', readOn: '2026-12-24' },
       { url: 'https://www.uam.es/uam/en/studyabroad', label: 'Study Abroad and international courses at UAM', readOn: '2026-11-26' },
     ],
     lastVerified: '2026-11-26',
+    contentUpdated: '2026-12-24',
   },
   {
     id: 'universidad-carlos-iii-de-madrid',

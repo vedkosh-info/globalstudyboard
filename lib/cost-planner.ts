@@ -442,7 +442,7 @@ export const DESTINATION_BUDGETS: Record<RegionSlug, DestinationBudget> = {
         { country: 'Belgium', finding: 'states', label: 'Belgian Immigration Office — sufficient means of subsistence (studies)', url: 'https://dofi.ibz.be/en/themes/ressortissants-dun-pays-tiers/etudes/favoris/sufficient-means-subsistence' },
         { country: 'Austria', finding: 'states', label: 'OeAD (Austria’s agency for education) — residence permit for students', url: 'https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme' },
         { country: 'Czechia', finding: 'states', label: 'Czech Ministry of the Interior — long-term visa for studies', url: 'https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/long-term-visa/long-term-visa-for-the-purpose-of-studies/' },
-        { country: 'Hungary', finding: 'states', label: 'Hungarian Immigration Office — residence of students (in Hungarian)', url: 'https://oif.gov.hu/tajekoztatok/a-hallgato-tanulo-tartozkodasa' },
+        { country: 'Hungary', finding: 'states', label: 'Hungarian Immigration Office — residence of students (in Hungarian)', url: 'https://oif.gov.hu/tanulmanyi-cel' },
         { country: 'Portugal', finding: 'states', label: 'Portuguese Ministry of Foreign Affairs — residency visa documents (higher education students)', url: 'https://vistos.mne.gov.pt/en/national-visas/necessary-documentation/residency' },
         { country: 'Norway', finding: 'states', readOn: '2026-10-04', label: 'UDI — study permit for a university: money to live on, and money for tuition where a fee is charged', url: 'https://www.udi.no/en/want-to-apply/studies/studietillatelse/university-college-or-university/' },
         { country: 'Finland', finding: 'states', readOn: '2026-10-04', label: 'Finnish Immigration Service — income requirement for students', url: 'https://migri.fi/en/income-requirement-for-students' },
@@ -492,7 +492,6 @@ export const DESTINATION_BUDGETS: Record<RegionSlug, DestinationBudget> = {
       },
       visa: {
         label: 'Student visa & invitation fees',
-        source: { label: 'Official Russian Government admission portal — study visa and registration (in Russian)', url: 'https://education-in-russia.com/life-in-russia/visa' },
         guides: [g('russia-student-visa-guide', 'Russia Student Visa Guide'), g('student-visa-overview-for-cis-countries', 'Student Visa Overview for CIS Countries')],
       },
       travel: { guides: [g('what-to-budget-for-before-arriving-russia-cis', 'One-Time Costs to Budget Before You Arrive in Russia or the CIS')] },
@@ -501,12 +500,10 @@ export const DESTINATION_BUDGETS: Record<RegionSlug, DestinationBudget> = {
       scholarship: { guides: [g('university-scholarships-and-fee-waivers-russia-cis', 'University Scholarships and Fee Waivers in Russia and CIS')] },
     }),
     fundsRule: {
-      // The portal's study-visa page lists the documents (passport, form,
-      // university invitation, photo, insurance, HIV certificate) and no
-      // financial one — shown as "no financial requirement listed", not as
-      // where a rule is published. Kazakhstan, Uzbekistan, Armenia and
-      // Kyrgyzstan: not covered.
-      sources: [{ country: 'Russia', finding: 'none', label: 'Official Russian Government admission portal — study visa and registration (in Russian)', url: 'https://education-in-russia.com/life-in-russia/visa' }],
+      // The Russian portal's study-visa page no longer loads (24 Dec 2026) and
+      // no replacement was found, so no country here has a page to cite.
+      // Russia, Kazakhstan, Uzbekistan, Armenia, Kyrgyzstan: not covered.
+      sources: [],
       guides: [g('student-visa-requirements-for-russia', 'Student Visa Requirements for Russia'), g('how-to-estimate-total-cost-of-a-degree-russia-cis', 'How to Estimate the Total Cost of a Full Degree in Russia or the CIS')],
     },
   },

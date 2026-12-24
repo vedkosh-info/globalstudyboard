@@ -1092,21 +1092,21 @@ export const WAVE8C_HUB_GUIDES: Guide[] = [
     region: 'middle-east',
     titleEn: 'City University Ajman Admission: MOHESR Colleges & Intakes',
     descriptionEn:
-      'Step-by-step admission guide to City University Ajman (CUA) in the UAE: UAE MOHESR licensure, 23 programmes across Dentistry, Business, Law, Technology & Media, and UAE student visas.',
+      'Step-by-step admission guide to City University Ajman (CUA) in the UAE: UAE MOHESR licensure, more than 25 programmes across Dentistry, Business, Law, Technology & Media, and UAE student visas.',
     readMinutes: 6,
     keyFacts: [
-      { label: 'Location & licensure', value: 'Ajman, United Arab Emirates; licensed by the UAE Ministry of Higher Education and Scientific Research (MOHESR, licensure renewed 2025)' },
-      { label: 'Academic scope', value: '23 academic programmes across Dentistry, Business, Media, Law, Humanities, Technology, and Postgraduate Diploma in Teaching' },
+      { label: 'Location & licensure', value: 'Ajman, United Arab Emirates; licensed by the UAE Ministry of Higher Education and Scientific Research (MOHESR)' },
+      { label: 'Academic scope', value: 'More than 25 accredited programmes across Dentistry, Business, Media, Law, Humanities, Technology, and Postgraduate Diploma in Teaching' },
       { label: 'Intakes', value: 'Year-round rolling admissions for Fall, Spring, and Summer semesters' },
       { label: 'Language support', value: 'English-medium and Arabic-medium degree tracks plus CUA’s Intensive English Program (IEP)' },
     ],
     sections: [
       {
-        headingEn: 'MOHESR-licensed colleges & 23 programmes in Ajman',
+        headingEn: 'MOHESR-licensed colleges and programmes in Ajman',
         bodyEn:
-          'Licensed by the UAE Ministry of Higher Education and Scientific Research (MOHESR, with institutional licensure renewed in 2025), City University Ajman (CUA) enrolls students from more than 50 nationalities at its campus in the Emirate of Ajman. Its 23 undergraduate, master’s, and professional teaching programmes are delivered across the College of Dentistry, College of Business, College of Media, College of Law, College of Humanities, College of Technology, and the Postgraduate Professional Diploma in Teaching.\n\nDepending on the college and track, CUA teaches in English (such as Bachelor of Dental Surgery, Technology, and English-track Business/Media degrees) or Arabic (such as Arabic-track Law, Public Relations/Media, and Teaching Diploma cohorts).',
+          'Licensed by the UAE Ministry of Higher Education and Scientific Research (MOHESR), City University Ajman (CUA) enrolls students from more than 50 nationalities at its campus in the Emirate of Ajman. Its undergraduate, master’s, and professional teaching programmes are delivered across the College of Dentistry, College of Business, College of Media, College of Law, College of Humanities, College of Technology, and the Postgraduate Professional Diploma in Teaching.\n\nDepending on the college and track, CUA teaches in English (such as Bachelor of Dental Surgery, Technology, and English-track Business/Media degrees) or Arabic (such as Arabic-track Law, Public Relations/Media, and Teaching Diploma cohorts).',
         sourceUrls: [
-          'https://cu.ac.ae/about-us/',
+          'https://cu.ac.ae/about/licensure-accreditation/',
           'https://cu.ac.ae/colleges-programs/',
         ],
       },
@@ -1143,9 +1143,8 @@ export const WAVE8C_HUB_GUIDES: Guide[] = [
       {
         questionEn: 'Which academic colleges operate at City University Ajman?',
         answerEn:
-          'City University Ajman’s official Colleges and Programs directory lists the College of Dentistry, College of Business, College of Media, College of Law, College of Humanities, College of Technology, and the Postgraduate Professional Diploma in Teaching across 23 programmes.',
+          'City University Ajman’s official Colleges and Programs directory lists the College of Dentistry, College of Business, College of Media, College of Law, College of Humanities, College of Technology, and the Postgraduate Professional Diploma in Teaching.',
         sourceUrls: [
-          'https://cu.ac.ae/about-us/',
           'https://cu.ac.ae/colleges-programs/',
         ],
       },
@@ -1173,12 +1172,14 @@ export const WAVE8C_HUB_GUIDES: Guide[] = [
       'university-of-the-arts-sharjah-admission-guide',
     ],
     sources: [
-      { label: 'City University Ajman — About Us & UAE MOHESR Licensure', url: 'https://cu.ac.ae/about-us/' },
+      { label: 'City University Ajman — Facts and Figures', url: 'https://cu.ac.ae/about/facts/' },
+      { label: 'City University Ajman — Licensure & Accreditation (MOHESR)', url: 'https://cu.ac.ae/about/licensure-accreditation/' },
       { label: 'City University Ajman — Colleges and Academic Programs', url: 'https://cu.ac.ae/colleges-programs/' },
       { label: 'City University Ajman — Admissions Details (Fall, Spring & Summer)', url: 'https://cu.ac.ae/admissions/' },
       { label: 'City University Ajman — International Student Office & Visa Sponsorship', url: 'https://cu.ac.ae/admissions/international-students/' },
     ],
     lastVerified: '2026-12-06',
+    contentUpdated: '2026-12-24',
     keywords: ['City University Ajman admission guide', 'CUA Ajman College of Dentistry Business Law', 'study in Ajman UAE MOHESR accredited', 'City University Ajman international student visa'],
     tags: ['uae-national-and-private-universities-in-depth', 'middle-east-admissions'],
   },

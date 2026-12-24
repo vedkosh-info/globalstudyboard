@@ -833,7 +833,7 @@ export const EUROPE_WAVE3B_GUIDES_P1: Guide[] = [
           'Universidad Autónoma de Madrid (UAM) is a public research university in Madrid structured across Facultad de Ciencias, Escuela Politécnica Superior (engineering and computer science), Facultad de Medicina, Facultad de Ciencias Económicas y Empresariales, Facultad de Derecho, Facultad de Filosofía y Letras, Facultad de Psicología, and Facultad de Formación de Profesorado y Educación.\n\nMost undergraduate Grado and official Master’s degrees at UAM are taught in Spanish, complemented by selected English-medium courses, international study options, and doctoral research supervised within the Escuela de Doctorado UAM (EDUAM).',
         sourceUrls: [
           'https://www.uam.es/uam/en/vida-universitaria/facultades',
-          'https://www.uam.es/uam/en/posgrado/escuela-doctorado-uam',
+          'https://www.uam.es/uam/posgrado/escuela-doctorado',
           'https://www.uam.es/uam/en/studyabroad',
         ],
       },
@@ -843,7 +843,7 @@ export const EUROPE_WAVE3B_GUIDES_P1: Guide[] = [
           'Undergraduate entry to UAM follows Spain’s public-university access rules (including UNEDasiss accreditation for foreign secondary diplomas), whereas official Master’s and Escuela de Doctorado UAM (EDUAM) doctoral candidates apply directly through UAM’s postgraduate admission routes with prior university transcripts and language documentation.',
         sourceUrls: [
           'https://www.uam.es/uam/en/vida-universitaria/facultades',
-          'https://www.uam.es/uam/en/posgrado/escuela-doctorado-uam',
+          'https://www.uam.es/uam/posgrado/escuela-doctorado',
           'https://www.uam.es/uam/en/studyabroad',
           'https://unedasiss.uned.es/home&idioma=en',
         ],
@@ -855,7 +855,7 @@ export const EUROPE_WAVE3B_GUIDES_P1: Guide[] = [
           'Students holding a Spanish secondary qualification or an accredited EU/IB secondary diploma (verified via UNEDasiss where required) apply across UAM’s Cantoblanco and Medicine faculties, while domestic and EU university graduates apply directly to UAM’s official Master’s and EDUAM doctoral programmes.',
         sourceUrls: [
           'https://www.uam.es/uam/en/vida-universitaria/facultades',
-          'https://www.uam.es/uam/en/posgrado/escuela-doctorado-uam',
+          'https://www.uam.es/uam/posgrado/escuela-doctorado',
           'https://unedasiss.uned.es/home&idioma=en',
         ],
       },
@@ -866,7 +866,7 @@ export const EUROPE_WAVE3B_GUIDES_P1: Guide[] = [
           'International applicants verify secondary homologation / UNEDasiss requirements for Grado study or UAM’s foreign-degree access check for Master’s and EDUAM doctoral programmes, alongside Spanish proficiency (or English documentation on English-taught courses).\n\nConfirm Community of Madrid non-EU resident vs non-resident public tuition rules and Spanish long-stay study visa / TIE foreigner card procedures on uam.es and Spain’s diplomatic missions — visa and fee rules change regularly.',
         sourceUrls: [
           'https://www.uam.es/uam/en/studyabroad',
-          'https://www.uam.es/uam/en/posgrado/escuela-doctorado-uam',
+          'https://www.uam.es/uam/posgrado/escuela-doctorado',
           'https://unedasiss.uned.es/home&idioma=en',
           'https://www.exteriores.gob.es/en/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx',
         ],
@@ -886,7 +886,7 @@ export const EUROPE_WAVE3B_GUIDES_P1: Guide[] = [
         answerEn:
           'Doctoral admissions and thesis supervision at UAM are coordinated through the Escuela de Doctorado UAM (EDUAM).',
         sourceUrls: [
-          'https://www.uam.es/uam/en/posgrado/escuela-doctorado-uam',
+          'https://www.uam.es/uam/posgrado/escuela-doctorado',
         ],
       },
     ],
@@ -904,12 +904,13 @@ export const EUROPE_WAVE3B_GUIDES_P1: Guide[] = [
     ],
     sources: [
       { label: 'Faculties & Escuela Politécnica Superior — Universidad Autónoma de Madrid', url: 'https://www.uam.es/uam/en/vida-universitaria/facultades' },
-      { label: 'Escuela de Doctorado UAM (EDUAM) — Postgraduate Studies', url: 'https://www.uam.es/uam/en/posgrado/escuela-doctorado-uam' },
+      { label: 'Escuela de Doctorado UAM (EDUAM) — Postgraduate Studies (in Spanish)', url: 'https://www.uam.es/uam/posgrado/escuela-doctorado' },
       { label: 'Study Abroad & International Options — Universidad Autónoma de Madrid', url: 'https://www.uam.es/uam/en/studyabroad' },
       { label: 'UNEDasiss International University Admission Accreditation — Spain', url: 'https://unedasiss.uned.es/home&idioma=en' },
       { label: 'Consular & Study Visa Services — Spanish Ministry of Foreign Affairs', url: 'https://www.exteriores.gob.es/en/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx' },
     ],
     lastVerified: '2026-12-02',
+    contentUpdated: '2026-12-24',
     keywords: [
       'Universidad Autonoma de Madrid admission guide',
       'UAM Cantoblanco faculties EDUAM',
