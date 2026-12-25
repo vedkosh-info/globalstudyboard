@@ -212,7 +212,7 @@ export const WAVE5B_RUSSIA_ME_PATCHES: Record<string, GuideDifferentiationPatch>
       {
         headingEn: 'Russian Federation — Study in Russia, Rossotrudnichestvo, and Sveden disclosures',
         bodyEn:
-          'For Russian universities, cross-reference the Ministry of Science and Higher Education’s Study in Russia portal (studyinrussia.ru) and the Rossotrudnichestvo quota portal (education-in-russia.com) against the university’s own official .ru website. Under Russian education law, accredited universities publish a standardised statutory disclosure section (`/sveden/education` and `/sveden/document`) containing scanned licence and state-accreditation extracts by specialty code.\n\nConfirm that your exact specialty code and level (bachelor’s, specialist, or master’s) appear as accredited on official channels rather than relying on recruiter PDFs.',
+          'For Russian universities, cross-reference the Ministry of Science and Higher Education’s Study in Russia portal (studyinrussia.ru) and the Rossotrudnichestvo quota portal (education-in-russia.com) against the university’s own official .ru website. Under Russian education law, accredited universities publish a standardised statutory disclosure section (/sveden/education and /sveden/document) containing scanned licence and state-accreditation extracts by specialty code.\n\nConfirm that your exact specialty code and level (bachelor’s, specialist, or master’s) appear as accredited on official channels rather than relying on recruiter PDFs.',
       },
       {
         headingEn: 'Kazakhstan, Kyrgyzstan, Uzbekistan, and Armenia — separate national authorities',

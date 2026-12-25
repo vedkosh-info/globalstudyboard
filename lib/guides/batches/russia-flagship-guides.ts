@@ -112,7 +112,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'Campus & founding', value: 'Politekhnicheskaya campus, Saint Petersburg (founded 1899; national research polytechnic)' },
       { label: 'Ten+ institutes', value: 'Cybersecurity & CS, Civil, Machinery/Materials, Electronics, Energy, Physics & Math, Biomedical Systems, Industrial Management, Humanities' },
-      { label: 'English degrees', value: 'International Bachelor’s & Master’s programmes in English (`english.spbstu.ru`)' },
+      { label: 'English degrees', value: 'International Bachelor’s & Master’s programmes in English (english.spbstu.ru)' },
       { label: 'Funding channels', value: 'Russian Government Quota & Open Doors: Russian Scholarship Project (tuition-free Master’s/PhD)' },
     ],
     sections: [
@@ -129,7 +129,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic Russian Bachelor’s, Specialist & Master’s admissions',
         audience: 'domestic',
         bodyEn:
-          'Domestic Russian applicants enter Bachelor’s and 5–5.5-year Specialist engineering tracks using EGE scores (or internal SPbPU exams for vocational graduates) via SPbPU’s electronic admissions commission (`enroll.spbstu.ru`) and Gosuslugi VuzOnline, and compete for Master’s and Aspirantura places through institute-level examinations and portfolios.',
+          'Domestic Russian applicants enter Bachelor’s and 5–5.5-year Specialist engineering tracks using EGE scores (or internal SPbPU exams for vocational graduates) via SPbPU’s electronic admissions commission (enroll.spbstu.ru) and Gosuslugi VuzOnline, and compete for Master’s and Aspirantura places through institute-level examinations and portfolios.',
         sourceUrls: [
           'https://enroll.spbstu.ru/',
           ROSOBRNADZOR_GIA11_URL,
@@ -140,7 +140,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International English degrees, Foundation year, Open Doors & visas',
         audience: 'international',
         bodyEn:
-          'International students can apply directly online to SPbPU (`english.spbstu.ru/education/admissions/`) for University Foundation (pre-university Russian + STEM), Russian-medium degrees, or English-taught Bachelor’s and Master’s programmes in business, civil/energy/mechanical engineering, intelligent systems, and physics. Applicants seeking full tuition waivers compete through the Russian Government Quota or the online Open Doors: Russian Scholarship Project Olympiad (for Master’s and doctoral tracks).\n\nAdmitted foreign nationals receive an official Ministry-issued electronic visa invitation from SPbPU to obtain a Russian Student Visa (`kdmid.ru`); rules change frequently, so verify current legalisation, translation, and migration rules on official portals before acting.',
+          'International students can apply directly online to SPbPU (english.spbstu.ru/education/admissions/) for University Foundation (pre-university Russian + STEM), Russian-medium degrees, or English-taught Bachelor’s and Master’s programmes in business, civil/energy/mechanical engineering, intelligent systems, and physics. Applicants seeking full tuition waivers compete through the Russian Government Quota or the online Open Doors: Russian Scholarship Project Olympiad (for Master’s and doctoral tracks).\n\nAdmitted foreign nationals receive an official Ministry-issued electronic visa invitation from SPbPU to obtain a Russian Student Visa (kdmid.ru); rules change frequently, so verify current legalisation, translation, and migration rules on official portals before acting.',
         sourceUrls: [
           'https://english.spbstu.ru/education/admissions/',
           'https://english.spbstu.ru/education/programs/programs-in-english/',
@@ -175,7 +175,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'SPbPU — Academic Institutes & Higher Schools', url: 'https://english.spbstu.ru/structure/institutes/' },
       { label: 'SPbPU — International Admissions & Open Doors Scholarship', url: 'https://english.spbstu.ru/education/admissions/' },
       { label: 'SPbPU — Degree Programmes Taught in English', url: 'https://english.spbstu.ru/education/programs/programs-in-english/' },
-      { label: 'SPbPU Electronic Admissions Commission (`enroll.spbstu.ru`)', url: 'https://enroll.spbstu.ru/' },
+      { label: 'SPbPU Electronic Admissions Commission (enroll.spbstu.ru)', url: 'https://enroll.spbstu.ru/' },
       { label: 'Rosobrnadzor — State Final Attestation (GIA-11 / EGE)', url: ROSOBRNADZOR_GIA11_URL },
       { label: 'Gosuslugi VuzOnline — Russian Federal University Admission Portal', url: GOSUSLUGI_VUZ_URL },
       { label: 'Study in Russia — Official Government Portal', url: STUDY_IN_RUSSIA_URL },
@@ -214,7 +214,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic Russian EGE, Master’s & doctoral admissions',
         audience: 'domestic',
         bodyEn:
-          'Domestic applicants apply across TSU’s 22 faculties for state-budget and contract Bachelor’s and Specialist seats via EGE scores or Olympiad privileges (`abiturient.tsu.ru` and Gosuslugi VuzOnline), and enter Master’s and Candidate of Science doctoral tracks via faculty entrance assessments.',
+          'Domestic applicants apply across TSU’s 22 faculties for state-budget and contract Bachelor’s and Specialist seats via EGE scores or Olympiad privileges (abiturient.tsu.ru and Gosuslugi VuzOnline), and enter Master’s and Candidate of Science doctoral tracks via faculty entrance assessments.',
         sourceUrls: [
           'https://abiturient.tsu.ru/',
           ROSOBRNADZOR_GIA11_URL,
@@ -225,7 +225,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International English Master’s, Russian Prep Year & student visas',
         audience: 'international',
         bodyEn:
-          'International applicants choose between TSU’s English-medium Master’s programmes (plus selected English-taught IT/software tracks) and Russian-medium Bachelor’s, Specialist, and postgraduate degrees preceded by TSU’s Pre-University Russian Language programme. Candidates submit educational diplomas with required legalisation or apostille and notarized Russian translations, then sit TSU’s online or on-campus entrance assessments (or apply via the Russian Government Quota / Open Doors).\n\nOnce admitted, TSU prepares your official student visa invitation for submission at a Russian embassy or consulate (`kdmid.ru`); rules change frequently, so verify current intake dates and migration steps on `en.tsu.ru` and official Russian government portals before acting.',
+          'International applicants choose between TSU’s English-medium Master’s programmes (plus selected English-taught IT/software tracks) and Russian-medium Bachelor’s, Specialist, and postgraduate degrees preceded by TSU’s Pre-University Russian Language programme. Candidates submit educational diplomas with required legalisation or apostille and notarized Russian translations, then sit TSU’s online or on-campus entrance assessments (or apply via the Russian Government Quota / Open Doors).\n\nOnce admitted, TSU prepares your official student visa invitation for submission at a Russian embassy or consulate (kdmid.ru); rules change frequently, so verify current intake dates and migration steps on en.tsu.ru and official Russian government portals before acting.',
         sourceUrls: [
           'https://en.tsu.ru/about/tsu_facts.php',
           'https://en.tsu.ru/faculties/',
@@ -259,7 +259,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Tomsk State University — History (Established 1878)', url: 'https://en.tsu.ru/about/history.php' },
       { label: 'Tomsk State University — Faculties & Institutes', url: 'https://en.tsu.ru/faculties/' },
       { label: 'Tomsk State University — Facts, English Master’s & Doctoral Overview', url: 'https://en.tsu.ru/about/tsu_facts.php' },
-      { label: 'Tomsk State University — Domestic Admissions Portal (`abiturient.tsu.ru`)', url: 'https://abiturient.tsu.ru/' },
+      { label: 'Tomsk State University — Domestic Admissions Portal (abiturient.tsu.ru)', url: 'https://abiturient.tsu.ru/' },
       { label: 'Rosobrnadzor — State Final Attestation (GIA-11 / EGE)', url: ROSOBRNADZOR_GIA11_URL },
       { label: 'Gosuslugi VuzOnline — Russian Federal University Admission Portal', url: GOSUSLUGI_VUZ_URL },
       { label: 'Study in Russia — Official Government Portal', url: STUDY_IN_RUSSIA_URL },
@@ -447,7 +447,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Campus & status', value: 'Kazgugrad campus, Almaty, Kazakhstan (founded 1934; national research university)' },
       { label: 'Major faculties', value: 'IT & AI, Mechanics & Math, Physics & Tech, Chemistry, Biology, Medicine & Healthcare, Economics & Business, Law, International Relations, Philology' },
       { label: 'Domestic route', value: 'Unified National Testing (UNT / ЕНТ) for Bachelor’s & CT for Master’s state grants' },
-      { label: 'International route', value: 'KazNU online portal (`farabi.university/foreign-applicants/`) + subject/language interview (no UNT required)' },
+      { label: 'International route', value: 'KazNU online portal (farabi.university/foreign-applicants/) + subject/language interview (no UNT required)' },
     ],
     sections: [
       {
@@ -472,7 +472,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Foreign-applicant online portal, admissions interview & Kazakhstan C9 visas',
         audience: 'international',
         bodyEn:
-          'Foreign citizens are exempt from sitting the domestic Kazakh/Russian UNT for contract admission: instead, international applicants register on KazNU’s foreign-applicant portal (`farabi.university/foreign-applicants/`), upload scanned transcripts and passports (with notarized Kazakh or Russian translations and apostille/nostrification upon enrolment), and complete an online admissions interview assessing subject readiness and proficiency in English, Russian, or Kazakh (a Foundation faculty year is available for Russian/Kazakh preparation). Indian medical applicants must verify NEET-UG and NMC FMGL rules prior to applying.\n\nFollowing contract signing, KazNU issues a visa invitation for a Kazakhstan C9 Study Visa and handles local migration registration upon arrival in Almaty; rules change frequently, so verify current procedures on `farabi.university` and `gov.kz` before acting.',
+          'Foreign citizens are exempt from sitting the domestic Kazakh/Russian UNT for contract admission: instead, international applicants register on KazNU’s foreign-applicant portal (farabi.university/foreign-applicants/), upload scanned transcripts and passports (with notarized Kazakh or Russian translations and apostille/nostrification upon enrolment), and complete an online admissions interview assessing subject readiness and proficiency in English, Russian, or Kazakh (a Foundation faculty year is available for Russian/Kazakh preparation). Indian medical applicants must verify NEET-UG and NMC FMGL rules prior to applying.\n\nFollowing contract signing, KazNU issues a visa invitation for a Kazakhstan C9 Study Visa and handles local migration registration upon arrival in Almaty; rules change frequently, so verify current procedures on farabi.university and gov.kz before acting.',
         sourceUrls: [
           'https://farabi.university/foreign-applicants/',
           KAZAKHSTAN_GOV_URL,
@@ -526,8 +526,8 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'Tashkent campus', value: 'University Town (Talabalar Shaharchasi), Tashkent (founded 1918)' },
       { label: 'Core faculties', value: 'Mathematics, Applied Math & Intelligent Tech, Physics, Chemistry, Biology, Geology, Geoinformation, Economics, History, Social Studies, Foreign Philology' },
-      { label: 'Foreign undergrad/master’s', value: 'Interview-based foreign citizen admission coordinated via NUU & Study in Uzbekistan (`nuu.uz`)' },
-      { label: 'Doctoral PhD / DSc', value: 'Unified electronic registration via `daraja.ilmiy.uz` (`nuu.uz/en/study-in-uzbekistan/`)' },
+      { label: 'Foreign undergrad/master’s', value: 'Interview-based foreign citizen admission coordinated via NUU & Study in Uzbekistan (nuu.uz)' },
+      { label: 'Doctoral PhD / DSc', value: 'Unified electronic registration via daraja.ilmiy.uz (nuu.uz/en/study-in-uzbekistan/)' },
     ],
     sections: [
       {
@@ -543,7 +543,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic Uzbekistani national state test admissions',
         audience: 'domestic',
         bodyEn:
-          'Citizens of Uzbekistan apply for Bachelor’s state-grant and contract seats through Uzbekistan’s national Agency for Assessment of Knowledge and Qualifications (UZBMB) summer testing cycle, for Master’s seats with recognized foreign-language certificates, and for PhD/DSc research via `daraja.ilmiy.uz`.',
+          'Citizens of Uzbekistan apply for Bachelor’s state-grant and contract seats through Uzbekistan’s national Agency for Assessment of Knowledge and Qualifications (UZBMB) summer testing cycle, for Master’s seats with recognized foreign-language certificates, and for PhD/DSc research via daraja.ilmiy.uz.',
         sourceUrls: [
           'https://nuu.uz/en/fakultet-va-kafedralar/',
           'https://nuu.uz/en/study-in-uzbekistan/',
@@ -553,7 +553,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International interview admission, daraja.ilmiy.uz doctoral portal & visas',
         audience: 'international',
         bodyEn:
-          'Foreign nationals applying for Bachelor’s or Master’s contract study at NUU are admitted via interview rather than Uzbekistan’s domestic written state test, reviewing degree tracks, tuition, and dormitory availability through NUU’s international office and Study in Uzbekistan guidance (`nuu.uz/en/study-in-uzbekistan/`). International PhD and DSc doctoral candidates register electronically during the national autumn window on `daraja.ilmiy.uz`.\n\nMost NUU courses are delivered in Uzbek or Russian (with growing joint and English-medium groups — confirm language per faculty before applying). Admitted international students receive NUU support for an Uzbekistan A-2 Student Visa and local temporary registration (`gov.uz`); rules change frequently, so verify current procedures on official Uzbekistani portals before acting.',
+          'Foreign nationals applying for Bachelor’s or Master’s contract study at NUU are admitted via interview rather than Uzbekistan’s domestic written state test, reviewing degree tracks, tuition, and dormitory availability through NUU’s international office and Study in Uzbekistan guidance (nuu.uz/en/study-in-uzbekistan/). International PhD and DSc doctoral candidates register electronically during the national autumn window on daraja.ilmiy.uz.\n\nMost NUU courses are delivered in Uzbek or Russian (with growing joint and English-medium groups — confirm language per faculty before applying). Admitted international students receive NUU support for an Uzbekistan A-2 Student Visa and local temporary registration (gov.uz); rules change frequently, so verify current procedures on official Uzbekistani portals before acting.',
         sourceUrls: [
           'https://nuu.uz/en/study-in-uzbekistan/',
           UZBEKISTAN_GOV_URL,
@@ -589,7 +589,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
     sources: [
       { label: 'National University of Uzbekistan — History (Founded 1918)', url: 'https://nuu.uz/en/universitet/universitet-tarixi/' },
       { label: 'National University of Uzbekistan — Faculties & Departments', url: 'https://nuu.uz/en/fakultet-va-kafedralar/' },
-      { label: 'NUU — Study in Uzbekistan & Foreign Doctoral (`daraja.ilmiy.uz`) Guide', url: 'https://nuu.uz/en/study-in-uzbekistan/' },
+      { label: 'NUU — Study in Uzbekistan & Foreign Doctoral (daraja.ilmiy.uz) Guide', url: 'https://nuu.uz/en/study-in-uzbekistan/' },
       { label: 'Government of the Republic of Uzbekistan — Official Portal', url: UZBEKISTAN_GOV_URL },
     ],
     lastVerified: '2026-12-01',
@@ -607,7 +607,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'Partnership model', value: 'Tashkent, Uzbekistan (founded 2002; degrees validated by University of Westminster, London)' },
       { label: 'English degree areas', value: 'Computer Science, Business Information Systems, Finance, Economics, Business Management, Commercial Law, Public Health' },
-      { label: 'Application portal', value: '`admission.wiut.uz` — CIFS Foundation (Level 3), Direct Year 1 (Level 4), Postgraduate & PhD' },
+      { label: 'Application portal', value: 'admission.wiut.uz — CIFS Foundation (Level 3), Direct Year 1 (Level 4), Postgraduate & PhD' },
       { label: 'Entry benchmarks', value: 'WIUT Mathematics Entrance Exam (or qualifying SAT) + IELTS Academic' },
     ],
     sections: [
@@ -625,7 +625,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Uzbekistani domestic CIFS Foundation, Direct Entry & Master’s routes',
         audience: 'domestic',
         bodyEn:
-          'Domestic 11-year school or academic-lyceum graduates create an account on `admission.wiut.uz` for the Certificate in International Foundation Studies (CIFS, Level 3), sitting WIUT’s computer-based Mathematics Entrance Examination (or submitting an accepted SAT Math alternative) plus IELTS Academic; applicants holding A-Levels, IB, or an approved foundation certificate can apply for Direct Entry into Level 4.',
+          'Domestic 11-year school or academic-lyceum graduates create an account on admission.wiut.uz for the Certificate in International Foundation Studies (CIFS, Level 3), sitting WIUT’s computer-based Mathematics Entrance Examination (or submitting an accepted SAT Math alternative) plus IELTS Academic; applicants holding A-Levels, IB, or an approved foundation certificate can apply for Direct Entry into Level 4.',
         sourceUrls: [
           'https://www.wiut.uz/apply',
           'https://www.wiut.uz/foundation-apply',
@@ -635,7 +635,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International admissions, 2:2 honours postgraduate rule & Tashkent visas',
         audience: 'international',
         bodyEn:
-          'International applicants apply online on `admission.wiut.uz` across Foundation, Undergraduate Direct/Transfer, and Postgraduate (MSc, MA, MBA, LLM) tracks; postgraduate entry requires a recognised bachelor’s degree equivalent to at least a UK Second-Class Lower (2:2) honours classification, an English proficiency certificate (IELTS Academic or equivalent), and a personal statement.\n\nWIUT’s International Office coordinates Uzbekistan Student Visa invitations, dormitory booking, and mandatory address registration after arrival in Tashkent; rules change frequently, so verify current dates, fees, and visa steps on `wiut.uz` and `gov.uz` before acting.',
+          'International applicants apply online on admission.wiut.uz across Foundation, Undergraduate Direct/Transfer, and Postgraduate (MSc, MA, MBA, LLM) tracks; postgraduate entry requires a recognised bachelor’s degree equivalent to at least a UK Second-Class Lower (2:2) honours classification, an English proficiency certificate (IELTS Academic or equivalent), and a personal statement.\n\nWIUT’s International Office coordinates Uzbekistan Student Visa invitations, dormitory booking, and mandatory address registration after arrival in Tashkent; rules change frequently, so verify current dates, fees, and visa steps on wiut.uz and gov.uz before acting.',
         sourceUrls: [
           'https://www.wiut.uz/postgraduate-apply',
           'https://www.wiut.uz/international',
@@ -673,7 +673,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'WIUT — About Westminster International University in Tashkent (2002)', url: 'https://www.wiut.uz/about-us' },
       { label: 'WIUT — Undergraduate Degree Programmes', url: 'https://www.wiut.uz/undergraduate' },
       { label: 'WIUT — Postgraduate & Doctoral Programmes', url: 'https://www.wiut.uz/postgraduate' },
-      { label: 'WIUT — Admissions Overview (`admission.wiut.uz`)', url: 'https://www.wiut.uz/apply' },
+      { label: 'WIUT — Admissions Overview (admission.wiut.uz)', url: 'https://www.wiut.uz/apply' },
       { label: 'WIUT — CIFS Foundation Admission, Math Exam & SAT/IELTS Rules', url: 'https://www.wiut.uz/foundation-apply' },
       { label: 'WIUT — Postgraduate Admission Requirements (2:2 Honours)', url: 'https://www.wiut.uz/postgraduate-apply' },
       { label: 'WIUT — International Student Visa & Accommodation Guide', url: 'https://www.wiut.uz/international' },
@@ -694,7 +694,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'Campus & accreditation', value: 'Baghramyan Avenue, Yerevan (opened 1991 in affiliation with University of California; US WSCUC-accredited)' },
       { label: 'Undergraduate & grad', value: 'CS, Data Science, Engineering Sciences, Business, Economics, Politics & Governance, Communications, Nursing, Environmental Sciences, LLM, MPH, MBA' },
-      { label: 'Application portal', value: '`apply.aua.am` — Early, Regular & Rolling admissions windows' },
+      { label: 'Application portal', value: 'apply.aua.am — Early, Regular & Rolling admissions windows' },
       { label: 'Testing requirements', value: 'Undergrad: IELTS Academic / TOEFL / SAT or ACT English + Math; Grad: TOEFL iBT / IELTS or AUA English Assessment' },
     ],
     sections: [
@@ -711,7 +711,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic Armenian holistic undergraduate & graduate review',
         audience: 'domestic',
         bodyEn:
-          'Unlike Armenia’s state ATC exam placement (`dimord.am`), Armenian citizens apply directly and holistically to AUA at `apply.aua.am`, submitting secondary transcripts, essays, IELTS Academic / TOEFL iBT / SAT or ACT English scores, and SAT/ACT Mathematics scores (math test optional for BS in Nursing); Armenian citizens qualify for subsidised tuition rates and need-based financial aid.',
+          'Unlike Armenia’s state ATC exam placement (dimord.am), Armenian citizens apply directly and holistically to AUA at apply.aua.am, submitting secondary transcripts, essays, IELTS Academic / TOEFL iBT / SAT or ACT English scores, and SAT/ACT Mathematics scores (math test optional for BS in Nursing); Armenian citizens qualify for subsidised tuition rates and need-based financial aid.',
         sourceUrls: [
           'https://admissions.aua.am/ugrad/application-requirements/',
           'https://admissions.aua.am/graduate/application-requirements/',
@@ -721,7 +721,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International holistic admission, scholarships & Armenian residency',
         audience: 'international',
         bodyEn:
-          'International undergraduate and graduate candidates apply online at `apply.aua.am` across Early, Regular, and Rolling deadlines. Undergraduate applicants submit transcripts, essays, official English proficiency (IELTS Academic, TOEFL iBT, SAT English, or ACT English unless waived), and math proficiency scores; graduate applicants submit bachelor’s diplomas/transcripts, statements, recommendations, and TOEFL iBT, IELTS Academic, a qualifying English-degree waiver, or the AUA Standardized English Assessment.\n\nAUA offers international merit and Aurora/diaspora scholarships, and admitted foreign nationals obtain an Armenian entry/e-visa (`mfa.am/en/visa/`) before applying for a Temporary Student Residence Card after matriculation in Yerevan; rules change frequently, so verify current visa and residency rules on official Armenian portals before acting.',
+          'International undergraduate and graduate candidates apply online at apply.aua.am across Early, Regular, and Rolling deadlines. Undergraduate applicants submit transcripts, essays, official English proficiency (IELTS Academic, TOEFL iBT, SAT English, or ACT English unless waived), and math proficiency scores; graduate applicants submit bachelor’s diplomas/transcripts, statements, recommendations, and TOEFL iBT, IELTS Academic, a qualifying English-degree waiver, or the AUA Standardized English Assessment.\n\nAUA offers international merit and Aurora/diaspora scholarships, and admitted foreign nationals obtain an Armenian entry/e-visa (mfa.am/en/visa/) before applying for a Temporary Student Residence Card after matriculation in Yerevan; rules change frequently, so verify current visa and residency rules on official Armenian portals before acting.',
         sourceUrls: [
           'https://admissions.aua.am/ugrad/application-requirements/',
           'https://admissions.aua.am/graduate/application-requirements/',
@@ -758,7 +758,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
     sources: [
       { label: 'American University of Armenia — History & UC Affiliation (1991)', url: 'https://aua.am/history-of-the-university/' },
       { label: 'AUA — Undergraduate Degree Programmes', url: 'https://aua.am/academics/undergraduate-programs/' },
-      { label: 'AUA Admissions — Undergraduate Application Requirements (`apply.aua.am`)', url: 'https://admissions.aua.am/ugrad/application-requirements/' },
+      { label: 'AUA Admissions — Undergraduate Application Requirements (apply.aua.am)', url: 'https://admissions.aua.am/ugrad/application-requirements/' },
       { label: 'AUA Admissions — Graduate Application Requirements', url: 'https://admissions.aua.am/graduate/application-requirements/' },
       { label: 'Ministry of Foreign Affairs of Armenia — Official Visa Information', url: ARMENIA_MFA_VISA_URL },
     ],
@@ -777,8 +777,8 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'Campus & founding', value: 'Central Yerevan, Republic of Armenia (founded 16 May 1919)' },
       { label: 'Faculties & institutes', value: 'Informatics & Applied Math, Physics, Math & Mechanics, Chemistry, Biology, Pharmacy, Economics, Law, International Relations, Journalism, Languages' },
-      { label: 'Domestic portals', value: '`dimord.am` (ATC undergraduate exams) & `admission.ysu.am` (Master’s entrance exams)' },
-      { label: 'International channel', value: 'Republic of Armenia foreign-citizen admission via YSU Office of International Cooperation (`ysu.am/en/international-ysu`)' },
+      { label: 'Domestic portals', value: 'dimord.am (ATC undergraduate exams) & admission.ysu.am (Master’s entrance exams)' },
+      { label: 'International channel', value: 'Republic of Armenia foreign-citizen admission via YSU Office of International Cooperation (ysu.am/en/international-ysu)' },
     ],
     sections: [
       {
@@ -791,10 +791,10 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         ],
       },
       {
-        headingEn: 'Domestic Armenian `dimord.am` (ATC) & `admission.ysu.am` graduate routes',
+        headingEn: 'Domestic Armenian dimord.am (ATC) & admission.ysu.am graduate routes',
         audience: 'domestic',
         bodyEn:
-          'Domestic Armenian undergraduate applicants register their unified entrance examinations and specialty preferences online at `dimord.am` through the Assessment and Testing Center (ATC) across the main and supplementary competition stages.\n\nDomestic Master’s candidates apply online via `admission.ysu.am` (sitting faculty Master’s entrance exams where required), while PhD applicants apply through YSU’s Center for Doctoral Education.',
+          'Domestic Armenian undergraduate applicants register their unified entrance examinations and specialty preferences online at dimord.am through the Assessment and Testing Center (ATC) across the main and supplementary competition stages.\n\nDomestic Master’s candidates apply online via admission.ysu.am (sitting faculty Master’s entrance exams where required), while PhD applicants apply through YSU’s Center for Doctoral Education.',
         sourceUrls: [
           'https://www.ysu.am/en/undergraduate-admission',
           'https://www.ysu.am/en/group/23',
@@ -805,7 +805,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Foreign-citizen admission procedure, preparatory courses & Armenian visas',
         audience: 'international',
         bodyEn:
-          'Foreign citizens (and diaspora applicants opting for the foreign-national track) apply under the Republic of Armenia Government procedure for foreign citizens coordinated by Armenia’s Ministry of Education, Science, Culture and Sport and YSU’s Department of Organization of Education of Foreign Students (`ysu.am/en/international-ysu`). Primary instruction is in Armenian, supplemented by preparatory Armenian/Russian/English foundation training and designated foreign-language Master’s and PhD tracks.\n\nAdmitted foreign students enter Armenia on an entry/e-visa (`mfa.am/en/visa/`) and obtain a one-year renewable Student Temporary Residence Card after enrolment; rules change frequently, so verify current Ministry deadlines, translation/apostille rules, and visa steps on official Armenian portals before acting.',
+          'Foreign citizens (and diaspora applicants opting for the foreign-national track) apply under the Republic of Armenia Government procedure for foreign citizens coordinated by Armenia’s Ministry of Education, Science, Culture and Sport and YSU’s Department of Organization of Education of Foreign Students (ysu.am/en/international-ysu). Primary instruction is in Armenian, supplemented by preparatory Armenian/Russian/English foundation training and designated foreign-language Master’s and PhD tracks.\n\nAdmitted foreign students enter Armenia on an entry/e-visa (mfa.am/en/visa/) and obtain a one-year renewable Student Temporary Residence Card after enrolment; rules change frequently, so verify current Ministry deadlines, translation/apostille rules, and visa steps on official Armenian portals before acting.',
         sourceUrls: [
           'https://www.ysu.am/en/international-ysu',
           'https://www.ysu.am/en/phd-studies',
@@ -815,7 +815,7 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
     ],
     faqs: [
       {
-        questionEn: 'Do foreign citizens use `dimord.am` or the Ministry/YSU foreign-student channel for Yerevan State University?',
+        questionEn: 'Do foreign citizens use dimord.am or the Ministry/YSU foreign-student channel for Yerevan State University?',
         answerEn:
           'dimord.am serves domestic ATC unified-exam candidates, whereas foreign citizens apply through the Republic of Armenia’s foreign-national admission procedure coordinated with YSU’s Office of International Cooperation (ysu.am/en/international-ysu).',
         sourceUrls: ['https://www.ysu.am/en/undergraduate-admission', 'https://www.ysu.am/en/international-ysu'],
@@ -842,8 +842,8 @@ export const RUSSIA_FLAGSHIP_GUIDES: Guide[] = [
     sources: [
       { label: 'Yerevan State University — Foundation History (1919)', url: 'https://www.ysu.am/en/museum/8342' },
       { label: 'Yerevan State University — Faculties & Institutes', url: 'https://www.ysu.am/en/education' },
-      { label: 'YSU — Undergraduate Admissions via `dimord.am` & ATC', url: 'https://www.ysu.am/en/undergraduate-admission' },
-      { label: 'YSU — Master’s Degree Admission (`admission.ysu.am`)', url: 'https://www.ysu.am/en/group/23' },
+      { label: 'YSU — Undergraduate Admissions via dimord.am & ATC', url: 'https://www.ysu.am/en/undergraduate-admission' },
+      { label: 'YSU — Master’s Degree Admission (admission.ysu.am)', url: 'https://www.ysu.am/en/group/23' },
       { label: 'YSU — Center for Doctoral Education (PhD Rules)', url: 'https://www.ysu.am/en/phd-studies' },
       { label: 'YSU — International Cooperation & Foreign Student Admission', url: 'https://www.ysu.am/en/international-ysu' },
       { label: 'Ministry of Foreign Affairs of Armenia — Official Visa Information', url: ARMENIA_MFA_VISA_URL },

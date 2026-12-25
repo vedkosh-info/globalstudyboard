@@ -1325,7 +1325,7 @@ export const EAST_SOUTHEAST_ASIA_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International applicants apply online through POSTECH’s International Undergraduate Admissions portal (`adm-iu.postech.ac.kr`) or Undergraduate and Graduate Admissions portals.',
+        text: 'International applicants apply online through POSTECH’s International Undergraduate Admissions portal (adm-iu.postech.ac.kr) or Undergraduate and Graduate Admissions portals.',
         sourceUrl: 'https://adm-iu.postech.ac.kr/user/admission/guide/international.do',
         readOn: '2026-11-28',
       },
@@ -1405,7 +1405,7 @@ export const EAST_SOUTHEAST_ASIA_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International applicants apply online for Korean-track and English-track undergraduate and graduate degree programmes through the SKKU Global Admissions portal (`admission-global.skku.edu`).',
+        text: 'International applicants apply online for Korean-track and English-track undergraduate and graduate degree programmes through the SKKU Global Admissions portal (admission-global.skku.edu).',
         sourceUrl: 'https://admission-global.skku.edu/eng/',
         readOn: '2026-11-23',
       },
@@ -1489,7 +1489,7 @@ export const EAST_SOUTHEAST_ASIA_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International applicants apply online for bachelor’s, master’s and doctoral degrees through the International College of Zhejiang University (ICZU) admissions portal (`iczu.zju.edu.cn`).',
+        text: 'International applicants apply online for bachelor’s, master’s and doctoral degrees through the International College of Zhejiang University (ICZU) admissions portal (iczu.zju.edu.cn).',
         sourceUrl: 'https://iczu.zju.edu.cn/admissionsen/',
         readOn: '2026-11-23',
       },
@@ -1574,7 +1574,7 @@ export const EAST_SOUTHEAST_ASIA_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International applicants apply online for bachelor’s, master’s and doctoral programmes through the USTC International College admissions portal (`ic.ustc.edu.cn`).',
+        text: 'International applicants apply online for bachelor’s, master’s and doctoral programmes through the USTC International College admissions portal (ic.ustc.edu.cn).',
         sourceUrl: 'https://ic.ustc.edu.cn/en/admission.php',
         readOn: '2026-11-23',
       },
@@ -1638,7 +1638,7 @@ export const EAST_SOUTHEAST_ASIA_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International applicants apply online for bachelor’s, master’s and PhD programmes through Nanjing University’s China International Student Service System (`istudy.nju.edu.cn`).',
+        text: 'International applicants apply online for bachelor’s, master’s and PhD programmes through Nanjing University’s China International Student Service System (istudy.nju.edu.cn).',
         sourceUrl: 'https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/BachelorsPrograms/index.html',
         readOn: '2026-11-23',
       },
@@ -1727,7 +1727,7 @@ export const EAST_SOUTHEAST_ASIA_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International degree-seeking applicants apply online through the NTHU International Student Online Application System (`apply.nthu.edu.tw`) administered by the Office of Global Affairs.',
+        text: 'International degree-seeking applicants apply online through the NTHU International Student Online Application System (apply.nthu.edu.tw) administered by the Office of Global Affairs.',
         sourceUrl: 'https://apply.nthu.edu.tw/en',
         readOn: '2026-11-23',
       },
@@ -1860,7 +1860,7 @@ export const EAST_SOUTHEAST_ASIA_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International degree-seeking students apply online for spring and fall intakes through the NCKU Office of International Affairs (`oia.ncku.edu.tw`).',
+        text: 'International degree-seeking students apply online for spring and fall intakes through the NCKU Office of International Affairs (oia.ncku.edu.tw).',
         sourceUrl: 'https://oia.ncku.edu.tw/p/412-1032-27660.php?Lang=en',
         readOn: '2026-11-23',
       },
@@ -1993,7 +1993,7 @@ export const EAST_SOUTHEAST_ASIA_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International students apply directly online through UKM’s international undergraduate and postgraduate admissions portals on `ukm.my/portal/admissions/`.',
+        text: 'International students apply directly online through UKM’s international undergraduate and postgraduate admissions portals on ukm.my/portal/admissions/.',
         sourceUrl: 'https://www.ukm.my/portal/admissions/',
         readOn: '2026-11-23',
       },
@@ -2055,7 +2055,7 @@ export const EAST_SOUTHEAST_ASIA_BATCH: College[] = [
       {
         audience: 'domestic',
         level: 'all',
-        text: 'Malaysian applicants apply for Foundation, Diploma, Undergraduate and Postgraduate programmes through USM’s Admission Portal (`pohon.usm.my`) and UPUOnline.',
+        text: 'Malaysian applicants apply for Foundation, Diploma, Undergraduate and Postgraduate programmes through USM’s Admission Portal (pohon.usm.my) and UPUOnline.',
         sourceUrl: 'https://www.usm.my/admission',
         readOn: '2026-11-23',
       },
@@ -2292,7 +2292,7 @@ export const EAST_SOUTHEAST_ASIA_BATCH: College[] = [
       {
         audience: 'domestic',
         level: 'all',
-        text: 'Filipino college freshman and graduate studies applicants apply online through the Mapúa University Admissions Portal (`admissions.mapua.edu.ph`).',
+        text: 'Filipino college freshman and graduate studies applicants apply online through the Mapúa University Admissions Portal (admissions.mapua.edu.ph).',
         sourceUrl: 'https://www.mapua.edu.ph/undergraduate/',
         readOn: '2026-11-23',
       },

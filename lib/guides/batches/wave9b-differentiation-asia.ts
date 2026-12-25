@@ -498,7 +498,7 @@ export const WAVE9B_ASIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Flight Proximity, Time Zones & Target Labour Markets',
         bodyEn:
-          'Flight duration, time-zone overlap with family, climate, and regional industry clusters (for example East Asian semiconductors/manufacturing or Singapore/Hong Kong finance versus North American, British, European, or Australasian ecosystems) weigh differently for each applicant.\n\nPost-study work permits — whether Western graduate routes or Asian arrangements such as Hong Kong’s IANG, Japan’s designated-activities job-search status, or Singapore’s passes — are governed by sovereign immigration authorities and change frequently; verify current rules on official `.gov` immigration sites (general information, not immigration advice).',
+          'Flight duration, time-zone overlap with family, climate, and regional industry clusters (for example East Asian semiconductors/manufacturing or Singapore/Hong Kong finance versus North American, British, European, or Australasian ecosystems) weigh differently for each applicant.\n\nPost-study work permits — whether Western graduate routes or Asian arrangements such as Hong Kong’s IANG, Japan’s designated-activities job-search status, or Singapore’s passes — are governed by sovereign immigration authorities and change frequently; verify current rules on official .gov immigration sites (general information, not immigration advice).',
         bullets: [
           'Weigh flight distance and time-zone overlap alongside academic lab or industry ecosystems',
           'Match your degree location to the country or region where you hold or can lawfully seek work authorization',
@@ -666,7 +666,7 @@ export const WAVE9B_ASIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Using National Study Gateways & Avoiding Admission-Guarantee Scams',
         bodyEn:
-          'Start your search on official government study gateways — studyinjapan.go.jp, studyinkorea.go.kr, studyinhongkong.edu.hk, studyintaiwan.org, campuschina.org, educationmalaysia.gov.my — and cross-check every module list, tuition table, and deadline directly on the university’s `.edu` / `.ac` portal.\n\nSubmit applications directly through university portals and disregard any commercial agent claiming "guaranteed CS/AI admission" or "assured scholarships"; student-visa procedures mentioned on national portals are general information, not immigration advice, and must be verified officially.',
+          'Start your search on official government study gateways — studyinjapan.go.jp, studyinkorea.go.kr, studyinhongkong.edu.hk, studyintaiwan.org, campuschina.org, educationmalaysia.gov.my — and cross-check every module list, tuition table, and deadline directly on the university’s .edu / .ac portal.\n\nSubmit applications directly through university portals and disregard any commercial agent claiming "guaranteed CS/AI admission" or "assured scholarships"; student-visa procedures mentioned on national portals are general information, not immigration advice, and must be verified officially.',
       },
     ],
     faqs: [
@@ -826,7 +826,7 @@ export const WAVE9B_ASIA_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Matching Your Decision to Bond Appetite, Major & Career Base',
         bodyEn:
-          'When holding offers in both cities, test them against concrete personal constraints rather than headline rankings — verifying every current figure on official `.edu.sg`, `.edu.hk`, `moe.gov.sg`, `ica.gov.sg`, and `immd.gov.hk` pages:',
+          'When holding offers in both cities, test them against concrete personal constraints rather than headline rankings — verifying every current figure on official .edu.sg, .edu.hk, moe.gov.sg, ica.gov.sg, and immd.gov.hk pages:',
         bullets: [
           'Net 4-year cost in SGD vs HKD after confirmed Tuition Grant or entrance scholarship letters',
           'Appetite for a contractual three-year Singapore work bond vs bond-free Hong Kong graduation mobility',

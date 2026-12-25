@@ -48,11 +48,14 @@ export const DESTINATION_LINE =
  */
 export const CONTACT_EMAIL = 'contact@globalstudyboard.com';
 
-/** Month the catalogue was last broadly reviewed (ISO 'YYYY-MM'). */
+/** Date the site was last broadly reviewed (ISO 'YYYY-MM' or 'YYYY-MM-DD'). */
+// 2026-12-25: whole-site check of every built page (links, structure, dates,
+// accessibility). It is not a re-check of each guide's facts: guides, exams and
+// colleges keep their own dates.
 // 2026-12: 9-region catalogue & Wave 2 / Wave 3A–3C / Wave 4A–4C / Wave 5–45C
 // expansion and independent QA review across 1,152 colleges, 299 exams, 406 place
 // directories, 3,597 guides, 8 regions and 6 tools (see the audit log).
-export const SITE_REVIEWED = '2026-12';
+export const SITE_REVIEWED = '2026-12-25';
 
 /**
  * Sitemap <lastmod> for every URL that has no per-unit date (home, listings,
@@ -65,7 +68,7 @@ export const SITE_REVIEWED = '2026-12';
  * `contentUpdated` when their content changed without a full re-check
  * (`guideModified()` / `examModified()`).
  */
-export const SITE_LASTMOD = '2026-12-24';
+export const SITE_LASTMOD = '2026-12-25';
 
 /**
  * The publisher logo for Organization / Article structured data. Google's

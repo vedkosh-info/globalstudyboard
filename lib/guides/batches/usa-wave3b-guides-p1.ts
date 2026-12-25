@@ -564,7 +564,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Postgraduate & certificate filing on gradapply.ku.edu',
         bodyEn:
-          'Research master’s, professional master’s, and doctoral applicants build their file inside `gradapply.ku.edu`, uploading prior university transcripts, statements of academic purpose, and referee contacts ahead of departmental funding cutoffs.',
+          'Research master’s, professional master’s, and doctoral applicants build their file inside gradapply.ku.edu, uploading prior university transcripts, statements of academic purpose, and referee contacts ahead of departmental funding cutoffs.',
         sourceUrls: [
           'https://gradapply.ku.edu/apply',
         ],
@@ -665,7 +665,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Assembling a complete UMaine Graduate School packet',
         bodyEn:
-          'M.S., M.A., and PhD applicants work down the UMaine Graduate School checklist (`umaine.edu/graduate/apply/application-checklist/`), coordinating university transcripts, three referee letters, research essays, and optional/required departmental exam scores before assistantship review.',
+          'M.S., M.A., and PhD applicants work down the UMaine Graduate School checklist (umaine.edu/graduate/apply/application-checklist/), coordinating university transcripts, three referee letters, research essays, and optional/required departmental exam scores before assistantship review.',
         sourceUrls: [
           'https://umaine.edu/graduate/apply/application-checklist/',
         ],
@@ -674,7 +674,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Black Bear overseas checklist: language waivers, IELTS & SEVIS',
         audience: 'international',
         bodyEn:
-          'Before paying to sit a language exam, non-U.S. undergraduate applicants check `umaine.edu` to see whether prior English-medium instruction or citizenship qualifies for an English-test waiver; candidates needing test evidence may submit IELTS alongside secondary credentials.\n\nFinancial bank documentation is verified by UMaine’s Office of International Programs prior to issuing Form I-20 for F-1 visa interviews. Consular rules change — check current guidance on umaine.edu and studyinthestates.dhs.gov before acting.',
+          'Before paying to sit a language exam, non-U.S. undergraduate applicants check umaine.edu to see whether prior English-medium instruction or citizenship qualifies for an English-test waiver; candidates needing test evidence may submit IELTS alongside secondary credentials.\n\nFinancial bank documentation is verified by UMaine’s Office of International Programs prior to issuing Form I-20 for F-1 visa interviews. Consular rules change — check current guidance on umaine.edu and studyinthestates.dhs.gov before acting.',
         sourceUrls: [
           'https://umaine.edu/admissions/apply/international-undergraduate-admissions/',
           'https://umaine.edu/graduate/apply/application-checklist/',
@@ -749,7 +749,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: '1844 Oxford-area Grove campus & Computer & Information Science',
         bodyEn:
-          'Chartered by the Mississippi Legislature in 1844, the University of Mississippi (widely known as Ole Miss) occupies its dedicated municipality of University, Mississippi right beside Oxford, educating students from bachelor’s through PhD and professional levels — including the Department of Computer & Information Science.\n\nBefore starting the freshman form on `olemiss.edu`, prospective undergraduates verify two items: completion of Mississippi’s college-preparatory high-school core subjects and whether standardized test scores apply to their GPA bracket or non-resident scholarship tier.',
+          'Chartered by the Mississippi Legislature in 1844, the University of Mississippi (widely known as Ole Miss) occupies its dedicated municipality of University, Mississippi right beside Oxford, educating students from bachelor’s through PhD and professional levels — including the Department of Computer & Information Science.\n\nBefore starting the freshman form on olemiss.edu, prospective undergraduates verify two items: completion of Mississippi’s college-preparatory high-school core subjects and whether standardized test scores apply to their GPA bracket or non-resident scholarship tier.',
         sourceUrls: [
           'https://olemiss.edu/admissions/why-the-university-of-mississippi/index.php',
           'https://olemiss.edu/admissions/undergraduate-admissions/',
@@ -767,7 +767,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Research master’s & doctoral selection via gradschool.olemiss.edu',
         bodyEn:
-          'Postgraduate candidates apply online through the Ole Miss Graduate School (`gradschool.olemiss.edu`), supplying accredited bachelor’s transcripts, statements of research interest, referee evaluations, and any department-mandated exam scores.',
+          'Postgraduate candidates apply online through the Ole Miss Graduate School (gradschool.olemiss.edu), supplying accredited bachelor’s transcripts, statements of research interest, referee evaluations, and any department-mandated exam scores.',
         sourceUrls: [
           'https://gradschool.olemiss.edu/academics-and-admissions/admissions/',
         ],
@@ -776,7 +776,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Overseas Rebel entrants: grading scales, IELTS & Form I-20',
         audience: 'international',
         bodyEn:
-          'Non-U.S. undergraduate applicants follow `olemiss.edu`’s international steps to submit secondary-school graduation certificates, grading-scale keys, and English-language evidence such as IELTS.\n\nOnce offered a seat, incoming F-1 students document liquid financial sponsorship so International Student and Scholar Services can issue SEVIS Form I-20. Visa rules shift over time — confirm current guidance on olemiss.edu and studyinthestates.dhs.gov prior to acting.',
+          'Non-U.S. undergraduate applicants follow olemiss.edu’s international steps to submit secondary-school graduation certificates, grading-scale keys, and English-language evidence such as IELTS.\n\nOnce offered a seat, incoming F-1 students document liquid financial sponsorship so International Student and Scholar Services can issue SEVIS Form I-20. Visa rules shift over time — confirm current guidance on olemiss.edu and studyinthestates.dhs.gov prior to acting.',
         sourceUrls: [
           'https://olemiss.edu/admissions/undergraduate-admissions/application-process/international-students/',
           'https://gradschool.olemiss.edu/academics-and-admissions/admissions/',
@@ -866,7 +866,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Graduate Studies in Lincoln: thesis, doctoral & assistantship files',
         bodyEn:
-          'Graduate applicants apply via `graduate.unl.edu`, uploading college transcripts, résumés, statements of research goals, and referee names ahead of individual departmental deadlines.',
+          'Graduate applicants apply via graduate.unl.edu, uploading college transcripts, résumés, statements of research goals, and referee names ahead of individual departmental deadlines.',
         sourceUrls: [
           'https://graduate.unl.edu/graduate-admissions-and-application/',
         ],
@@ -946,7 +946,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: '1874 Silver State origins, Reno campus & CSE computing',
         bodyEn:
-          'Tracing its founding to 1874 before moving to its overlook north of downtown Reno at the eastern edge of the Sierra Nevada, the University of Nevada, Reno (UNR) delivers bachelor’s, master’s, PhD, and medical/professional programmes — including hardware, software, and robotics tracks in the Department of Computer Science and Engineering.\n\nProspective undergraduates track term-specific application and transcript cutoffs on `unr.edu`, verifying weighted core GPA benchmarks across secondary English, math, social studies, and natural sciences.',
+          'Tracing its founding to 1874 before moving to its overlook north of downtown Reno at the eastern edge of the Sierra Nevada, the University of Nevada, Reno (UNR) delivers bachelor’s, master’s, PhD, and medical/professional programmes — including hardware, software, and robotics tracks in the Department of Computer Science and Engineering.\n\nProspective undergraduates track term-specific application and transcript cutoffs on unr.edu, verifying weighted core GPA benchmarks across secondary English, math, social studies, and natural sciences.',
         sourceUrls: [
           'https://www.unr.edu/about/history',
           'https://www.unr.edu/admissions/international/undergraduate',
@@ -967,7 +967,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Submitting a master’s or PhD file to UNR Graduate School',
         bodyEn:
-          'Researchers applying for master’s or doctoral degrees use `unr.edu/grad/admissions/how-to-apply`, checking faculty lab openings, prior degree accreditation, GPA minimums, and departmental reference counts.',
+          'Researchers applying for master’s or doctoral degrees use unr.edu/grad/admissions/how-to-apply, checking faculty lab openings, prior degree accreditation, GPA minimums, and departmental reference counts.',
         sourceUrls: [
           'https://www.unr.edu/grad/admissions/how-to-apply',
         ],
@@ -976,7 +976,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Wolf Pack overseas entrants: IELTS Academic & OISS Form I-20',
         audience: 'international',
         bodyEn:
-          'Non-U.S. undergraduate candidates work from Reno’s international checklist (`unr.edu/admissions/international/undergraduate`), supplying secondary mark sheets, certified English translations, and IELTS Academic (or another approved language score).\n\nFinancial bank statements are cleared with UNR’s Office of International Students and Scholars before SEVIS Form I-20 is issued for F-1 visa interviews. Consular rules evolve — check current details on unr.edu and studyinthestates.dhs.gov before acting.',
+          'Non-U.S. undergraduate candidates work from Reno’s international checklist (unr.edu/admissions/international/undergraduate), supplying secondary mark sheets, certified English translations, and IELTS Academic (or another approved language score).\n\nFinancial bank statements are cleared with UNR’s Office of International Students and Scholars before SEVIS Form I-20 is issued for F-1 visa interviews. Consular rules evolve — check current details on unr.edu and studyinthestates.dhs.gov before acting.',
         sourceUrls: [
           'https://www.unr.edu/admissions/international/undergraduate',
           'https://www.unr.edu/grad/admissions/how-to-apply',
@@ -1070,7 +1070,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Pre-application checks for the Norman OU Graduate College',
         bodyEn:
-          'Before starting a master’s or PhD application, postgraduate candidates inspect `ou.edu/gradcollege/apply/before-you-apply` to verify regionally accredited degree standing, cumulative grade calculations, and departmental GRE or portfolio policies.',
+          'Before starting a master’s or PhD application, postgraduate candidates inspect ou.edu/gradcollege/apply/before-you-apply to verify regionally accredited degree standing, cumulative grade calculations, and departmental GRE or portfolio policies.',
         sourceUrls: [
           'https://www.ou.edu/gradcollege/apply/before-you-apply',
         ],
@@ -1079,7 +1079,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Global Sooners: study-history tracks, TOEFL iBT & Form I-20',
         audience: 'international',
         bodyEn:
-          'OU divides international undergraduate applicants by schooling history (secondary school abroad, U.S. high school on a temporary visa, or university transfer) on `ou.edu/admissions/apply/international/undergraduate-admission`, accepting TOEFL iBT where English testing is required.\n\nFinancial sponsorship records are verified after admission so OU International Student Services can generate SEVIS Form I-20 for F-1 visa interviews. Consular rules shift — check current policies on ou.edu and studyinthestates.dhs.gov prior to acting.',
+          'OU divides international undergraduate applicants by schooling history (secondary school abroad, U.S. high school on a temporary visa, or university transfer) on ou.edu/admissions/apply/international/undergraduate-admission, accepting TOEFL iBT where English testing is required.\n\nFinancial sponsorship records are verified after admission so OU International Student Services can generate SEVIS Form I-20 for F-1 visa interviews. Consular rules shift — check current policies on ou.edu and studyinthestates.dhs.gov prior to acting.',
         sourceUrls: [
           'https://www.ou.edu/admissions/apply/international/undergraduate-admission',
           'https://www.ou.edu/gradcollege/apply/before-you-apply',
@@ -1174,7 +1174,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Applying to UVM Graduate College in Burlington',
         bodyEn:
-          'Master’s and doctoral researchers apply directly at `uvm.edu/graduate/how-apply`, assembling prior university transcripts, three academic references, statements of purpose, and lab-specific writing samples.',
+          'Master’s and doctoral researchers apply directly at uvm.edu/graduate/how-apply, assembling prior university transcripts, three academic references, statements of purpose, and lab-specific writing samples.',
         sourceUrls: [
           'https://www.uvm.edu/graduate/how-apply',
         ],
@@ -1183,7 +1183,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Catamount global entrants: secondary records, IELTS & OIE I-20',
         audience: 'international',
         bodyEn:
-          'Overseas freshmen and transfers submit Common App or Coalition alongside official secondary mark sheets, certified translations, and English-fluency scores such as IELTS per `uvm.edu`’s international checklist.\n\nOnce admitted, incoming students upload financial bank verification to UVM’s Office of International Education for SEVIS Form I-20 issuance ahead of F-1 visa scheduling. Immigration rules change — check current guidance on uvm.edu and studyinthestates.dhs.gov before acting.',
+          'Overseas freshmen and transfers submit Common App or Coalition alongside official secondary mark sheets, certified translations, and English-fluency scores such as IELTS per uvm.edu’s international checklist.\n\nOnce admitted, incoming students upload financial bank verification to UVM’s Office of International Education for SEVIS Form I-20 issuance ahead of F-1 visa scheduling. Immigration rules change — check current guidance on uvm.edu and studyinthestates.dhs.gov before acting.',
         sourceUrls: [
           'https://www.uvm.edu/admissions/undergraduate/how-apply-international-students',
           'https://www.uvm.edu/graduate/how-apply',
@@ -1268,7 +1268,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'When optional SAT/ACT scores still help for UW merit awards',
         audience: 'domestic',
         bodyEn:
-          'Although SAT and ACT results are optional for general freshman entry at Laramie, `uwyo.edu/admissions/freshman/index.html` highlights how test scores can still unlock higher tiers on out-of-state merit award grids or state scholarship tracks for Wyoming graduates.\n\nWyoming domicile governs resident tuition rates, paired with federal Pell Grants and campus aid via the FAFSA.',
+          'Although SAT and ACT results are optional for general freshman entry at Laramie, uwyo.edu/admissions/freshman/index.html highlights how test scores can still unlock higher tiers on out-of-state merit award grids or state scholarship tracks for Wyoming graduates.\n\nWyoming domicile governs resident tuition rates, paired with federal Pell Grants and campus aid via the FAFSA.',
         sourceUrls: [
           'https://www.uwyo.edu/admissions/freshman/index.html',
         ],
@@ -1276,7 +1276,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Master’s & doctoral research applications at uwyo.edu',
         bodyEn:
-          'Postgraduate scholars apply through `uwyo.edu/admissions/graduate.html`, confirming departmental mentor availability, GPA thresholds, transcripts, and whether individual labs request GRE scores.',
+          'Postgraduate scholars apply through uwyo.edu/admissions/graduate.html, confirming departmental mentor availability, GPA thresholds, transcripts, and whether individual labs request GRE scores.',
         sourceUrls: [
           'https://www.uwyo.edu/admissions/graduate.html',
         ],
@@ -1375,7 +1375,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Doctoral, specialist & master’s selection at gradschool.fsu.edu',
         bodyEn:
-          'Graduate applicants file via `gradschool.fsu.edu`, satisfying both university-wide upper-division GPA expectations and departmental statements, faculty advisor alignment, and entrance exam policies.',
+          'Graduate applicants file via gradschool.fsu.edu, satisfying both university-wide upper-division GPA expectations and departmental statements, faculty advisor alignment, and entrance exam policies.',
         sourceUrls: [
           'https://gradschool.fsu.edu/prospective-students/graduate-admissions',
         ],
@@ -1384,7 +1384,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Seminole global checklist: SAT/ACT/CLT, TOEFL/IELTS & CGE I-20',
         audience: 'international',
         bodyEn:
-          'Non-U.S. freshmen follow `admissions.fsu.edu/international/first-year`, pairing overseas secondary records with required SAT, ACT, or CLT results plus TOEFL iBT or IELTS Academic scores when English has not been their primary medium of instruction.\n\nAdmitted students document financial sponsorship through FSU’s Center for Global Engagement to obtain SEVIS Form I-20 ahead of F-1 visa interviews. Consular rules shift — double-check current policies on admissions.fsu.edu and studyinthestates.dhs.gov before acting.',
+          'Non-U.S. freshmen follow admissions.fsu.edu/international/first-year, pairing overseas secondary records with required SAT, ACT, or CLT results plus TOEFL iBT or IELTS Academic scores when English has not been their primary medium of instruction.\n\nAdmitted students document financial sponsorship through FSU’s Center for Global Engagement to obtain SEVIS Form I-20 ahead of F-1 visa interviews. Consular rules shift — double-check current policies on admissions.fsu.edu and studyinthestates.dhs.gov before acting.',
         sourceUrls: [
           'https://admissions.fsu.edu/international/first-year',
           'https://www.admissions.fsu.edu/international/english-proficiency',
@@ -1478,7 +1478,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Postgraduate & doctoral admission at graduate.ucf.edu',
         bodyEn:
-          'Candidates for master’s, specialist, and PhD degrees apply through the UCF College of Graduate Studies (`graduate.ucf.edu/admissions/`), confirming program-specific GRE policies, referee counts, and research lab fit.',
+          'Candidates for master’s, specialist, and PhD degrees apply through the UCF College of Graduate Studies (graduate.ucf.edu/admissions/), confirming program-specific GRE policies, referee counts, and research lab fit.',
         sourceUrls: [
           'https://graduate.ucf.edu/admissions/',
         ],
@@ -1487,7 +1487,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Knight overseas checklist: transcript evaluations, IELTS & UCF Global',
         audience: 'international',
         bodyEn:
-          'International undergraduates apply via Common App (freshmen) or UCF’s portal (`ucf.edu/admissions/undergraduate/international/`), arranging required credential evaluations for non-U.S. schooling, official SAT/ACT/CLT scores, and IELTS (or another published option) where English proficiency proof applies.\n\nUCF Global reviews financial bank guarantees before issuing Form I-20 for F-1 student visa appointments. Federal SEVIS policies evolve — reconfirm details on ucf.edu and studyinthestates.dhs.gov prior to applying.',
+          'International undergraduates apply via Common App (freshmen) or UCF’s portal (ucf.edu/admissions/undergraduate/international/), arranging required credential evaluations for non-U.S. schooling, official SAT/ACT/CLT scores, and IELTS (or another published option) where English proficiency proof applies.\n\nUCF Global reviews financial bank guarantees before issuing Form I-20 for F-1 student visa appointments. Federal SEVIS policies evolve — reconfirm details on ucf.edu and studyinthestates.dhs.gov prior to applying.',
         sourceUrls: [
           'https://www.ucf.edu/admissions/undergraduate/international/',
           'https://graduate.ucf.edu/admissions/',
@@ -1581,7 +1581,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Master’s & doctoral review through grad.uga.edu',
         bodyEn:
-          'Postgraduate scholars apply through the UGA Graduate School (`grad.uga.edu/admissions/`), matching transcripts, referee letters, research statements, and departmental test requirements.',
+          'Postgraduate scholars apply through the UGA Graduate School (grad.uga.edu/admissions/), matching transcripts, referee letters, research statements, and departmental test requirements.',
         sourceUrls: [
           'https://grad.uga.edu/admissions/',
         ],
@@ -1590,7 +1590,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Bulldog overseas entrants: SAT/ACT, IELTS & Athens Form I-20',
         audience: 'international',
         bodyEn:
-          'Non-U.S. first-year and transfer candidates follow `admissions.uga.edu/apply/other-applicants/international-students/`, sending official foreign transcripts, mandatory SAT or ACT scores (for freshmen), and English-fluency results such as IELTS when required.\n\nUGA Immigration Services verifies financial support prior to issuing SEVIS Form I-20 for F-1 visa interviews. Consular rules change — reconfirm details on admissions.uga.edu and studyinthestates.dhs.gov before acting.',
+          'Non-U.S. first-year and transfer candidates follow admissions.uga.edu/apply/other-applicants/international-students/, sending official foreign transcripts, mandatory SAT or ACT scores (for freshmen), and English-fluency results such as IELTS when required.\n\nUGA Immigration Services verifies financial support prior to issuing SEVIS Form I-20 for F-1 visa interviews. Consular rules change — reconfirm details on admissions.uga.edu and studyinthestates.dhs.gov before acting.',
         sourceUrls: [
           'https://admissions.uga.edu/apply/other-applicants/international-students/',
           'https://admissions.uga.edu/apply/first-year-applicants/first-year-criteria/',
@@ -1684,7 +1684,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Doctoral & master’s tracks at graduateschool.nd.edu',
         bodyEn:
-          'Research master’s and PhD applicants file through `graduateschool.nd.edu/admissions/`, whereas professional business, global affairs, architecture, and Juris Doctor degrees run distinct divisional portals.',
+          'Research master’s and PhD applicants file through graduateschool.nd.edu/admissions/, whereas professional business, global affairs, architecture, and Juris Doctor degrees run distinct divisional portals.',
         sourceUrls: [
           'https://graduateschool.nd.edu/admissions/',
           'https://www.nd.edu/academics/programs/',
@@ -1694,7 +1694,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Global applicants: cycle testing, IELTS waivers & SEVIS I-20',
         audience: 'international',
         bodyEn:
-          'Overseas undergraduate candidates submit Common App or Coalition on Scoir, reviewing `admissions.nd.edu` for entry-cycle SAT/ACT rules alongside English-fluency tests (including IELTS) and English-medium waiver criteria.\n\nEnrolling international students coordinate financial documentation with International Student and Scholar Affairs to obtain Form I-20 for F-1 visa interviews. Consular rules shift — check current details on admissions.nd.edu and studyinthestates.dhs.gov prior to applying.',
+          'Overseas undergraduate candidates submit Common App or Coalition on Scoir, reviewing admissions.nd.edu for entry-cycle SAT/ACT rules alongside English-fluency tests (including IELTS) and English-medium waiver criteria.\n\nEnrolling international students coordinate financial documentation with International Student and Scholar Affairs to obtain Form I-20 for F-1 visa interviews. Consular rules shift — check current details on admissions.nd.edu and studyinthestates.dhs.gov prior to applying.',
         sourceUrls: [
           'https://admissions.nd.edu/information-for/international-applicants/application-information/',
           'https://graduateschool.nd.edu/admissions/',
@@ -1789,7 +1789,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'UMBC Graduate School master’s & doctoral applications',
         bodyEn:
-          'Prospective master’s, PhD, and post-baccalaureate certificate students apply online through UMBC’s Graduate School (`umbc.edu/admissions/graduate/apply-now/`), checking programme-specific GRE waivers, letters of reference, and research assistantship deadlines.',
+          'Prospective master’s, PhD, and post-baccalaureate certificate students apply online through UMBC’s Graduate School (umbc.edu/admissions/graduate/apply-now/), checking programme-specific GRE waivers, letters of reference, and research assistantship deadlines.',
         sourceUrls: [
           'https://umbc.edu/admissions/graduate/apply-now/',
         ],
@@ -1893,7 +1893,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Autobiographical & research files at Howard Graduate School',
         bodyEn:
-          'M.S., M.A., and PhD candidates assemble transcripts, both an autobiographical sketch and a statement of research interest, three referee letters, and departmental test scores on `gs.howard.edu`, while medicine, dentistry, pharmacy, and law use national CAS portals.',
+          'M.S., M.A., and PhD candidates assemble transcripts, both an autobiographical sketch and a statement of research interest, three referee letters, and departmental test scores on gs.howard.edu, while medicine, dentistry, pharmacy, and law use national CAS portals.',
         sourceUrls: [
           'https://gs.howard.edu/admissions/application-steps-and-required-materials',
         ],
@@ -1902,7 +1902,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Global Bison: secondary evaluations, TOEFL/IELTS & SEVIS I-20',
         audience: 'international',
         bodyEn:
-          'Non-U.S. freshmen file Common App under `admission.howard.edu/undergraduate/intl-first-year`, providing evaluated secondary-school transcripts alongside TOEFL or IELTS scores unless exempted by prior English-medium schooling.\n\nFinancial sponsorship statements are cleared prior to SEVIS Form I-20 issuance for F-1 consular interviews. Visa regulations evolve — reconfirm details on admission.howard.edu and studyinthestates.dhs.gov before acting.',
+          'Non-U.S. freshmen file Common App under admission.howard.edu/undergraduate/intl-first-year, providing evaluated secondary-school transcripts alongside TOEFL or IELTS scores unless exempted by prior English-medium schooling.\n\nFinancial sponsorship statements are cleared prior to SEVIS Form I-20 issuance for F-1 consular interviews. Visa regulations evolve — reconfirm details on admission.howard.edu and studyinthestates.dhs.gov before acting.',
         sourceUrls: [
           'https://admission.howard.edu/undergraduate/intl-first-year',
           'https://gs.howard.edu/admissions/application-steps-and-required-materials',
@@ -1994,7 +1994,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Clinical, law & research degrees at temple.edu/admissions/graduate-professional',
         bodyEn:
-          'Postgraduate and professional applicants apply through `temple.edu/admissions/graduate-professional` or national clinical/law CAS hubs, checking audition/portfolio rules in the arts and departmental deadlines across master’s and PhD programmes.',
+          'Postgraduate and professional applicants apply through temple.edu/admissions/graduate-professional or national clinical/law CAS hubs, checking audition/portfolio rules in the arts and departmental deadlines across master’s and PhD programmes.',
         sourceUrls: [
           'https://www.temple.edu/admissions/graduate-professional',
         ],
@@ -2003,7 +2003,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Owl global applicants: overseas transcripts, TOEFL iBT/IELTS & ISSS',
         audience: 'international',
         bodyEn:
-          'Unlike U.S.-schooled seniors using self-reported grades, international freshmen educated abroad submit official secondary mark sheets alongside Common App plus TOEFL iBT or IELTS scores per `admissions.temple.edu`.\n\nTemple’s International Student and Scholar Services reviews financial bank support prior to issuing Form I-20 for F-1 consular interviews. Visa policies shift — check current details on admissions.temple.edu and studyinthestates.dhs.gov before acting.',
+          'Unlike U.S.-schooled seniors using self-reported grades, international freshmen educated abroad submit official secondary mark sheets alongside Common App plus TOEFL iBT or IELTS scores per admissions.temple.edu.\n\nTemple’s International Student and Scholar Services reviews financial bank support prior to issuing Form I-20 for F-1 consular interviews. Visa policies shift — check current details on admissions.temple.edu and studyinthestates.dhs.gov before acting.',
         sourceUrls: [
           'https://admissions.temple.edu/apply/international-students/first-year-international-students',
           'https://www.temple.edu/admissions/graduate-professional',
@@ -2076,7 +2076,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: '1891 University City campus, SCIS & major-level prerequisites',
         bodyEn:
-          'Founded in 1891 in West Philadelphia’s University City district, Drexel University awards bachelor’s, master’s, PhD, and clinical/law degrees across engineering, business, design, biomedical/health fields, and its School of Computing and Information Sciences.\n\nIncoming freshmen submit either Common App or Coalition with Scoir. Because Drexel admits undergraduates directly into specific academic majors, applicants verify required secondary-school calculus, physics, chemistry, or portfolio prerequisites listed for their chosen curriculum on `drexel.edu`.',
+          'Founded in 1891 in West Philadelphia’s University City district, Drexel University awards bachelor’s, master’s, PhD, and clinical/law degrees across engineering, business, design, biomedical/health fields, and its School of Computing and Information Sciences.\n\nIncoming freshmen submit either Common App or Coalition with Scoir. Because Drexel admits undergraduates directly into specific academic majors, applicants verify required secondary-school calculus, physics, chemistry, or portfolio prerequisites listed for their chosen curriculum on drexel.edu.',
         sourceUrls: [
           'https://drexel.edu/about/history',
           'https://drexel.edu/cci/about/about-the-college/',
@@ -2087,7 +2087,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Test-optional scope, CSS Profile institutional grants & FAFSA',
         audience: 'domestic',
         bodyEn:
-          'Most Drexel freshman tracks operate test-optional for SAT and ACT scores, with narrow exceptions noted on `drexel.edu` for specialized accelerated cohorts.\n\nTo be evaluated for Drexel need-based grant funding alongside automatic merit review, domestic families file the CSS Profile, adding the FAFSA for federal Pell Grants, federal loans, and state grants.',
+          'Most Drexel freshman tracks operate test-optional for SAT and ACT scores, with narrow exceptions noted on drexel.edu for specialized accelerated cohorts.\n\nTo be evaluated for Drexel need-based grant funding alongside automatic merit review, domestic families file the CSS Profile, adding the FAFSA for federal Pell Grants, federal loans, and state grants.',
         sourceUrls: [
           'https://drexel.edu/admissions/apply/undergrad-instructions/first-year-instructions/',
         ],
@@ -2095,7 +2095,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Quarter/semester graduate programmes via catalog.drexel.edu',
         bodyEn:
-          'Master’s, doctoral, and professional candidates browse `catalog.drexel.edu/graduateprograms/` and file through `drexel.edu/admissions/apply/grad-instructions` (or designated medical/law CAS hubs), matching departmental statement, CV, and referee rules.',
+          'Master’s, doctoral, and professional candidates browse catalog.drexel.edu/graduateprograms/ and file through drexel.edu/admissions/apply/grad-instructions (or designated medical/law CAS hubs), matching departmental statement, CV, and referee rules.',
         sourceUrls: [
           'https://drexel.edu/admissions/apply/grad-instructions',
           'https://catalog.drexel.edu/graduateprograms/',
@@ -2303,7 +2303,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Graduate health-science, Falk sustainability & CAS applications',
         bodyEn:
-          'Master’s and clinical/doctoral candidates in Health Sciences, Falk ELM sustainability or business, and Arts & Sciences apply either through Chatham’s graduate portal (`chatham.edu/admission-and-aid/graduate/`) or via the designated Centralized Application Service (CAS) for clinical health professions.',
+          'Master’s and clinical/doctoral candidates in Health Sciences, Falk ELM sustainability or business, and Arts & Sciences apply either through Chatham’s graduate portal (chatham.edu/admission-and-aid/graduate/) or via the designated Centralized Application Service (CAS) for clinical health professions.',
         sourceUrls: [
           'https://www.chatham.edu/admission-and-aid/graduate/',
         ],
@@ -2403,7 +2403,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Graduate, clinical health & UIC Law admissions',
         bodyEn:
-          'Master’s and PhD applicants apply by department deadline through UIC’s graduate portal (`admissions.uic.edu/graduate-professional`), while professional candidates in Medicine, Dentistry, Pharmacy, Public Health, and Law submit through their respective national centralized application services alongside UIC supplemental steps.',
+          'Master’s and PhD applicants apply by department deadline through UIC’s graduate portal (admissions.uic.edu/graduate-professional), while professional candidates in Medicine, Dentistry, Pharmacy, Public Health, and Law submit through their respective national centralized application services alongside UIC supplemental steps.',
         sourceUrls: [
           'https://admissions.uic.edu/graduate-professional',
         ],
@@ -2502,7 +2502,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: '100+ STEM-aligned graduate tracks & Chicago-Kent J.D. via LSAC',
         bodyEn:
-          'Master’s and doctoral candidates across engineering, computing, design, science, and Stuart Business apply through Illinois Tech’s Graduate Admission portal (`iit.edu/admissions-aid/graduate-admission`), checking programme-specific GRE requirements or waivers. Juris Doctor (J.D.) applicants to Chicago-Kent College of Law apply through LSAC.',
+          'Master’s and doctoral candidates across engineering, computing, design, science, and Stuart Business apply through Illinois Tech’s Graduate Admission portal (iit.edu/admissions-aid/graduate-admission), checking programme-specific GRE requirements or waivers. Juris Doctor (J.D.) applicants to Chicago-Kent College of Law apply through LSAC.',
         sourceUrls: [
           'https://www.iit.edu/academics',
           'https://www.iit.edu/admissions-aid/graduate-admission',
@@ -2603,7 +2603,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'UH Graduate School portals, GRE/GMAT waivers & Fast Track',
         bodyEn:
-          'Master’s and PhD applicants file through the UH Graduate School portal (`uh.edu/graduate-school/admissions/`), verifying programme-specific GRE or GMAT requirements, waiver policies, and Fast Track options, while J.D. and clinical candidates apply via their professional school portals.',
+          'Master’s and PhD applicants file through the UH Graduate School portal (uh.edu/graduate-school/admissions/), verifying programme-specific GRE or GMAT requirements, waiver policies, and Fast Track options, while J.D. and clinical candidates apply via their professional school portals.',
         sourceUrls: [
           'https://www.uh.edu/graduate-school/admissions/',
         ],
@@ -2702,7 +2702,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
       {
         headingEn: 'Evening, hybrid & full-time master’s cohorts across UHD',
         bodyEn:
-          'Applicants to UHD master’s degrees — such as the Marilyn Davies MBA or specialized M.S./M.A. cohorts in Sciences & Technology, Humanities, and Public Service — apply via `uhd.edu/admissions/index.html`, supplying accredited baccalaureate transcripts, résumés, and programme essays.',
+          'Applicants to UHD master’s degrees — such as the Marilyn Davies MBA or specialized M.S./M.A. cohorts in Sciences & Technology, Humanities, and Public Service — apply via uhd.edu/admissions/index.html, supplying accredited baccalaureate transcripts, résumés, and programme essays.',
         sourceUrls: [
           'https://www.uhd.edu/about/index.html',
           'https://www.uhd.edu/admissions/index.html',
@@ -2712,7 +2712,7 @@ export const USA_WAVE3B_GUIDES_P1: Guide[] = [
         headingEn: 'Gator F-1 checklist: credential evaluations, TOEFL/IELTS & I-20',
         audience: 'international',
         bodyEn:
-          'Foreign-educated F-1 bachelor’s and master’s entrants follow `uhd.edu/admissions/international/index.html`, arranging course-by-course foreign credential evaluations, official TOEFL iBT or IELTS Academic scores, and liquid financial sponsor statements.\n\nAfter admission and financial clearance, UHD International Admissions issues SEVIS Form I-20 for U.S. embassy F-1 visa interviews. Immigration regulations shift — reconfirm details on uhd.edu and studyinthestates.dhs.gov prior to applying.',
+          'Foreign-educated F-1 bachelor’s and master’s entrants follow uhd.edu/admissions/international/index.html, arranging course-by-course foreign credential evaluations, official TOEFL iBT or IELTS Academic scores, and liquid financial sponsor statements.\n\nAfter admission and financial clearance, UHD International Admissions issues SEVIS Form I-20 for U.S. embassy F-1 visa interviews. Immigration regulations shift — reconfirm details on uhd.edu and studyinthestates.dhs.gov prior to applying.',
         sourceUrls: [
           'https://www.uhd.edu/admissions/international/index.html',
           'https://studyinthestates.dhs.gov/students',

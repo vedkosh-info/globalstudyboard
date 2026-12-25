@@ -1259,7 +1259,7 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
     region: null,
     domain: 'general',
     conductingBody: 'Central Board of Secondary Education (CBSE)',
-    frequency: 'Held in numbered editions announced by CBSE — the 21st edition in February 2026; the 22nd is scheduled for 12–13 December 2026 (confirm on ctet.nic.in)',
+    frequency: 'Held in numbered editions announced by CBSE — the 21st edition in February 2026; the 22nd was scheduled for 12–13 December 2026 (see ctet.nic.in for the next edition)',
     mode: 'offline',
     duration: '2 hours 30 minutes per paper (Paper II in the morning shift, Paper I in the afternoon shift)',
     totalMarks: '150 marks per paper — 150 multiple-choice questions of one mark each, no negative marking; under NCTE\'s notification a score of 60% or more is a TET pass (school managements may give concessions to reserved categories)',
@@ -1280,7 +1280,7 @@ const RAW_ENTRANCE_EXAMS: EntranceExam[] = [
       { label: 'CBSE — CTET frequently asked questions (certificate validity)', url: 'https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2025/08/2025080565.pdf' },
     ],
     lastVerified: '2026-09-30',
-    contentUpdated: '2026-11-26',
+    contentUpdated: '2026-12-25',
   },
 
   // Abroad tests the guides already name. Each record is the test body's own page,

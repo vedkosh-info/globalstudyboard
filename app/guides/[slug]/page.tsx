@@ -7,7 +7,7 @@ import { GUIDES, getGuideBySlug, GUIDE_CATEGORY_LABELS, guideModified, type Guid
 import { getExamBySlug } from '@/lib/admission-guides';
 import { getCollegeBySlug } from '@/lib/colleges';
 import { REGIONS } from '@/lib/regions';
-import { topicsForGuide, guidesForTopic } from '@/lib/topic-guides';
+import { topicsForGuide, guidesForTopic, unhubbedPeers } from '@/lib/topic-guides';
 import { trackForTopic, trackHref } from '@/lib/tracks';
 import { pageHasParts } from '@/lib/structured-data';
 import { sectionAnchors, faqAnchor, RESERVED_GUIDE_ANCHORS } from '@/lib/section-anchors';
@@ -106,11 +106,13 @@ export default async function GuideDetailPage({ params }: Props) {
   // siblings, so every guide has inbound links from its peers (286 guides had
   // none from any other guide) and readers can move through a hub in sequence.
   const primaryHub = topics[0];
-  const hubGuides = primaryHub ? guidesForTopic(primaryHub.slug) : [];
+  const hubGuides = primaryHub ? guidesForTopic(primaryHub.slug) : unhubbedPeers(guide);
   const hubIndex = hubGuides.findIndex((g) => g.slug === guide.slug);
   const prevInHub = hubIndex > 0 ? hubGuides[hubIndex - 1] : null;
   const nextInHub = hubIndex >= 0 && hubIndex < hubGuides.length - 1 ? hubGuides[hubIndex + 1] : null;
-  const hubSiblings = hubGuides
+  // The guides that follow this one in the hub, wrapping round. The first six of
+  // the hub on every page left the later guides with two or three links in all.
+  const hubSiblings = [...hubGuides.slice(hubIndex + 1), ...hubGuides.slice(0, Math.max(hubIndex, 0))]
     .filter((g) => g.slug !== guide.slug && g.slug !== prevInHub?.slug && g.slug !== nextInHub?.slug)
     .slice(0, 6);
   const hubTrack = primaryHub ? trackForTopic(primaryHub.slug) : undefined;
@@ -475,19 +477,32 @@ export default async function GuideDetailPage({ params }: Props) {
       )}
 
       {/* More in this hub — previous / next + siblings */}
-      {primaryHub && hubGuides.length > 1 && (
+      {hubGuides.length > 1 && (
         <section aria-labelledby="more-in-hub-heading">
           <div className="mb-4 flex flex-wrap items-end justify-between gap-2">
             <h2
               id="more-in-hub-heading"
               className="m-0 font-display text-2xl md:text-3xl font-bold tracking-editorial text-ink"
             >
-              More in {primaryHub.label}
+              {primaryHub
+                ? `More in ${primaryHub.label}`
+                : `More ${GUIDE_CATEGORY_LABELS[guide.category].toLowerCase()} guides`}
             </h2>
             <span className="text-sm text-stone-500">
-              <IntentLink href={`/topics/${primaryHub.slug}`} className="text-forest-700 underline underline-offset-2">
-                All {hubGuides.length} guides
-              </IntentLink>
+              {primaryHub ? (
+                <IntentLink href={`/topics/${primaryHub.slug}`} className="text-forest-700 underline underline-offset-2">
+                  All {hubGuides.length} guides
+                </IntentLink>
+              ) : (
+                region && (
+                  <IntentLink
+                    href={`/regions/${region.slug}/${guide.category === 'scholarships' ? 'scholarships' : 'guides'}`}
+                    className="text-forest-700 underline underline-offset-2"
+                  >
+                    {region.displayName}: all {guide.category === 'scholarships' ? 'scholarships' : 'guides'}
+                  </IntentLink>
+                )
+              )}
               {hubTrack && (
                 <>
                   {' '}

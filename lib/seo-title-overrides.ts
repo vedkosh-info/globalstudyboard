@@ -910,4 +910,12 @@ export const SEARCH_TITLE_OVERRIDES: Readonly<Record<string, string>> = {
   "/exams/finra-sie-usa": "FINRA SIE Exam (USA) 2027: 75 MCQs, USD 100 & Retake Rule",
   "/exams/cfa-global": "CFA Program Exams (Global) 2026–27: Levels I–III & Rules",
   "/exams/garp-frm-global": "GARP FRM Exam 2027: May/Aug/Nov Dates, Parts I–II & Fees",
+  "/guides/olsas-ontario-law-school-application-explained": "OLSAS Guide: GPA Scale, Deadline & Ontario Law Schools",
+  "/guides/studielink-application-process-netherlands-explained": "Studielink: Account Setup Without DigiD, Deadlines & Steps",
+  "/guides/orpas-ontario-rehabilitation-sciences-application-explained": "ORPAS Guide: Sub-GPA, References, Fees & Deadlines (Ontario)",
+  "/guides/cuny-system-and-application-explained": "CUNY Application: How Many Colleges, Residency & Transfer Paths",
+  "/guides/apply-to-eth-zurich-international": "ETH Zurich Admission: Entrance Exam, German C1 & How to Apply",
+  "/guides/ontario-university-program-choice-strategy": "How Many Ontario Universities Should You Apply To? (OUAC)",
+  "/guides/waterloo-co-op-model-explained": "Waterloo Co-op: 4-Stream vs 8-Stream, WaterlooWorks & Permits",
+  "/guides/university-of-kansas-admission-guide": "University of Kansas (KU) Admission: GPA, Scholarships & Apply",
 };

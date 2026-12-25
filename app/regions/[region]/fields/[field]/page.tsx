@@ -22,6 +22,7 @@ import { defaultAudienceFor } from '@/lib/audience';
 import { itemListLd } from '@/lib/structured-data';
 import AudienceGate from '@/components/AudienceGate';
 import BreadcrumbsView from '@/components/BreadcrumbsView';
+import FieldCollegeCards from '@/components/FieldCollegeCards';
 import IntentLink from '@/components/IntentLink';
 import LastUpdated from '@/components/LastUpdated';
 import PageRegion from '@/components/PageRegion';
@@ -189,7 +190,7 @@ export default async function RegionFieldHubPage({ params }: Props) {
                 }
               >
                 <span>{entry.label}</span>
-                <span className={active ? 'text-cream-100/90' : 'text-stone-400'}>
+                <span className={active ? 'text-cream-100/90' : 'text-stone-600'}>
                   ({entry.count})
                 </span>
               </IntentLink>
@@ -256,79 +257,18 @@ export default async function RegionFieldHubPage({ params }: Props) {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-            {colleges.map((c) => {
-              const units = (c.organisation ?? []).filter((u) => u.specialization === field);
-              return (
-                <article
-                  key={c.slug}
-                  className="flex flex-col rounded-2xl border border-stone-200 bg-white p-5"
-                >
-                  <div className="mb-1 flex items-start justify-between gap-3">
-                    <h3 className="m-0 font-display text-lg font-bold leading-snug text-ink">
-                      <IntentLink
-                        href={`/colleges/${c.slug}`}
-                        className="text-ink no-underline hover:text-forest-700"
-                      >
-                        {c.nameEn}
-                      </IntentLink>
-                    </h3>
-                    {qsChip(c.ranking) && (
-                      <span className="shrink-0 text-[11px] font-semibold text-stone-500">
-                        {qsChip(c.ranking)}
-                      </span>
-                    )}
-                  </div>
-                  <p className="m-0 mb-3 text-xs text-stone-500">
-                    {identityPlace(c)} · {collegeCategoryLabel(c)}
-                  </p>
-
-                  {units.length > 0 && (
-                    <div className="mb-3 rounded-xl bg-cream-50/70 px-3.5 py-2.5">
-                      <p className="m-0 mb-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-stone-500">
-                        Official {units.length === 1 ? 'unit' : 'units'}
-                      </p>
-                      <ul className="m-0 list-none space-y-1 p-0 text-xs leading-relaxed text-stone-800">
-                        {units.map((u) => (
-                          <li key={u.name}>
-                            <a
-                              href={u.sourceUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="font-medium text-forest-700 underline decoration-stone-300 underline-offset-2 hover:text-forest-800"
-                            >
-                              {u.name}
-                            </a>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-
-                  {c.admissionExams.length > 0 && (
-                    <div className="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-stone-100 pt-3">
-                      <div className="flex flex-wrap gap-1.5">
-                        {c.admissionExams.slice(0, 3).map((ex) => (
-                          <span
-                            key={ex}
-                            className="rounded-full bg-stone-100 px-2.5 py-0.5 text-[11px] font-medium text-stone-700"
-                          >
-                            {ex}
-                          </span>
-                        ))}
-                      </div>
-                      <IntentLink
-                        href={`/colleges/${c.slug}`}
-                        className="shrink-0 text-xs font-semibold text-forest-700 no-underline hover:text-forest-800"
-                      >
-                        Profile →
-                      </IntentLink>
-                    </div>
-                  )}
-                </article>
-              );
-            })}
-          </div>
+          <FieldCollegeCards
+            cards={colleges.map((c) => ({
+              slug: c.slug,
+              name: c.nameEn,
+              qs: qsChip(c.ranking) || undefined,
+              meta: `${identityPlace(c)} · ${collegeCategoryLabel(c)}`,
+              units: (c.organisation ?? [])
+                .filter((u) => u.specialization === field)
+                .map((u): [string, string] => [u.name, u.sourceUrl]),
+              exams: c.admissionExams.slice(0, 3),
+            }))}
+          />
         </section>
 
         {/* Entrance exams in this destination */}

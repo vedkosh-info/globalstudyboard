@@ -713,7 +713,7 @@ export const ADMISSIONS_CALENDARS: Record<RegionSlug, RegionCalendar> = {
         month: 'October',
         title: 'Russian Government Quota portal opens for foreign nationals',
         detail:
-          'International applicants register on the official state admission portal (`education-in-russia.com`) for Russian Government state-funded quota seats (including preparatory Russian year where needed).',
+          'International applicants register on the official state admission portal (education-in-russia.com) for Russian Government state-funded quota seats (including preparatory Russian year where needed).',
         audience: 'international',
         kind: 'scholarship',
         sourceLabel: 'Official Russian Government admission portal',

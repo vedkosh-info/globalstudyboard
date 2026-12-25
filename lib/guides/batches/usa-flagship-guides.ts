@@ -565,7 +565,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International students: English rules, aid intent at application & F-1',
         audience: 'international',
         bodyEn:
-          'International undergraduate applicants whose primary language or secondary instruction was not English submit TOEFL iBT, IELTS, or Duolingo English Test scores, and MUST indicate whether they are applying for institutional financial aid at the time of admission (filing the CSS Profile by the round’s aid deadline). At TGS, graduate applicants without a degree taught in English submit TOEFL or IELTS.\n\nAdmitted students needing F-1 or J-1 sponsorship coordinate Form I-20 / DS-2019 issuance after accepting an offer — always verify current U.S. student visa rules on official `.gov` websites.',
+          'International undergraduate applicants whose primary language or secondary instruction was not English submit TOEFL iBT, IELTS, or Duolingo English Test scores, and MUST indicate whether they are applying for institutional financial aid at the time of admission (filing the CSS Profile by the round’s aid deadline). At TGS, graduate applicants without a degree taught in English submit TOEFL or IELTS.\n\nAdmitted students needing F-1 or J-1 sponsorship coordinate Form I-20 / DS-2019 issuance after accepting an offer — always verify current U.S. student visa rules on official .gov websites.',
         sourceUrls: [
           'https://undergradaid.northwestern.edu/apply-for-aid/',
           'https://www.tgs.northwestern.edu/admission/international/',
@@ -926,7 +926,7 @@ export const USA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International students: school-context review, limited aid & F-1',
         audience: 'international',
         bodyEn:
-          'International undergraduates follow the same November 1 Early Action and January 1 Regular Decision deadlines and are evaluated within the context of their secondary school curriculum; Georgetown notes that citizenship itself does not alter academic review, though institutional need-based scholarships for international students are limited (via CSS Profile). Check Georgetown’s international testing exception rules if SAT/ACT centres are unavailable in your country.\n\nAdmitted students requiring F-1 or J-1 status coordinate Form I-20 / DS-2019 sponsorship after enrollment — always verify current U.S. visa rules on official `.gov` websites.',
+          'International undergraduates follow the same November 1 Early Action and January 1 Regular Decision deadlines and are evaluated within the context of their secondary school curriculum; Georgetown notes that citizenship itself does not alter academic review, though institutional need-based scholarships for international students are limited (via CSS Profile). Check Georgetown’s international testing exception rules if SAT/ACT centres are unavailable in your country.\n\nAdmitted students requiring F-1 or J-1 status coordinate Form I-20 / DS-2019 sponsorship after enrollment — always verify current U.S. visa rules on official .gov websites.',
         sourceUrls: [
           'https://uadmissions.georgetown.edu/apply/international-applicants/',
           'https://finaid.georgetown.edu/how-to-apply/',

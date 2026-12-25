@@ -1,5 +1,5 @@
 import { GUIDES, type Guide } from '@/lib/guides';
-import type { EntranceExam } from '@/lib/admission-guides';
+import { ENTRANCE_EXAMS, type EntranceExam } from '@/lib/admission-guides';
 import type { College } from '@/lib/colleges';
 import { REGIONS, matchesRegion } from '@/lib/regions';
 import { DEDICATED_COLLEGE_GUIDE } from '@/lib/college-guides';
@@ -190,4 +190,26 @@ export function rankGuidesForCollege(college: College): RankedGuide[] {
     return { guide: g, score, dedicated };
   });
   return ranked.sort((a, b) => b.score - a.score || b.guide.readMinutes - a.guide.readMinutes);
+}
+
+/**
+ * Exams to offer next: the neighbours on both sides in the exam's own list
+ * (same destination and field, then the rest of the destination). Taking the
+ * FIRST four instead linked every page to the same four exams and left 49 exam
+ * pages with three inbound links or fewer. An exam with no destination
+ * (government recruitment) is offered only beside others like it.
+ */
+export function relatedExamsFor(exam: EntranceExam, count = 6): EntranceExam[] {
+  const picked = new Map<string, EntranceExam>();
+  const home = ENTRANCE_EXAMS.filter((e) => e.region === exam.region);
+  for (const ring of [home.filter((e) => e.domain === exam.domain), home]) {
+    const at = ring.findIndex((e) => e.slug === exam.slug);
+    for (let step = 1; step < ring.length && picked.size < count; step += 1) {
+      for (const i of [at + step, at - step]) {
+        const e = ring[(i + ring.length) % ring.length];
+        if (e.slug !== exam.slug && picked.size < count) picked.set(e.slug, e);
+      }
+    }
+  }
+  return [...picked.values()];
 }

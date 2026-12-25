@@ -21,7 +21,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Main campus', value: 'Al Ain, Emirate of Abu Dhabi, UAE (founded 1976 — federal public research university)' },
       { label: 'Academic colleges', value: 'Engineering, Computing & AI, Science, Medicine & Health Sciences, Business & Economics, Law, Education, Humanities & Social Sciences' },
       { label: 'Undergraduate channel', value: 'Direct online application via UAEU Admissions (NAPO for UAE nationals)' },
-      { label: 'Postgraduate channel', value: 'College of Graduate Studies (`uaeu.ac.ae/en/cgs`) + IELTS Academic / TOEFL iBT' },
+      { label: 'Postgraduate channel', value: 'College of Graduate Studies (uaeu.ac.ae/en/cgs) + IELTS Academic / TOEFL iBT' },
     ],
     sections: [
       {
@@ -47,7 +47,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International online portal, graduate fellowships & UAE student visas',
         audience: 'international',
         bodyEn:
-          'International undergraduate and postgraduate applicants apply online via UAEU Admissions and the College of Graduate Studies, uploading attested academic transcripts, UAE Ministry Equivalency documentation (for non-UAE secondary certificates), and IELTS Academic or TOEFL iBT scores unless exempt under UAEU’s English-speaking degree rules.\n\nProspective master’s and PhD researchers can check CGS graduate assistantships and tuition fellowships during application. Admitted international students complete UAE Student Residence Visa sponsorship and Emirates ID medical screening; rules change frequently, so verify current requirements on `uaeu.ac.ae` and the official UAE Government portal (`u.ae`) before acting.',
+          'International undergraduate and postgraduate applicants apply online via UAEU Admissions and the College of Graduate Studies, uploading attested academic transcripts, UAE Ministry Equivalency documentation (for non-UAE secondary certificates), and IELTS Academic or TOEFL iBT scores unless exempt under UAEU’s English-speaking degree rules.\n\nProspective master’s and PhD researchers can check CGS graduate assistantships and tuition fellowships during application. Admitted international students complete UAE Student Residence Visa sponsorship and Emirates ID medical screening; rules change frequently, so verify current requirements on uaeu.ac.ae and the official UAE Government portal (u.ae) before acting.',
         sourceUrls: [
           'https://www.uaeu.ac.ae/en/admission/',
           'https://www.uaeu.ac.ae/en/cgs/admission.shtml',
@@ -99,7 +99,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Dual UAE campuses', value: 'Abu Dhabi & Dubai campuses (founded 1998; federal public university)' },
       { label: 'Six academic colleges', value: 'Technological Innovation, Business, Natural & Health Sciences, Arts & Creative Enterprises, Communication & Media, Humanities & Social Sciences' },
       { label: 'Undergraduate benchmarks', value: 'Secondary average + IELTS Academic or TOEFL iBT + Grade 12 Math or SAT Math option' },
-      { label: 'Graduate entry', value: 'Zayed University Graduate Studies Deanship (`zu.ac.ae`)' },
+      { label: 'Graduate entry', value: 'Zayed University Graduate Studies Deanship (zu.ac.ae)' },
     ],
     sections: [
       {
@@ -125,7 +125,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International curriculum equivalency, merit aid & UAE residence visas',
         audience: 'international',
         bodyEn:
-          'International students completing British (IGCSE/A-Level), American, IB, Indian (CBSE/ISC), or other foreign secondary systems apply directly through Zayed University’s online undergraduate portal, supplying UAE Ministry of Education equivalency, valid IELTS Academic or TOEFL iBT scores, and SAT Math where required for quantitative tracks.\n\nInternational graduate candidates apply via the Graduate Studies Deanship. Admitted non-resident students coordinate UAE Student Residence Visa sponsorship and medical fitness steps; rules change frequently, so verify current tuition, scholarship, and visa procedures on `zu.ac.ae` and `u.ae` before acting.',
+          'International students completing British (IGCSE/A-Level), American, IB, Indian (CBSE/ISC), or other foreign secondary systems apply directly through Zayed University’s online undergraduate portal, supplying UAE Ministry of Education equivalency, valid IELTS Academic or TOEFL iBT scores, and SAT Math where required for quantitative tracks.\n\nInternational graduate candidates apply via the Graduate Studies Deanship. Admitted non-resident students coordinate UAE Student Residence Visa sponsorship and medical fitness steps; rules change frequently, so verify current tuition, scholarship, and visa procedures on zu.ac.ae and u.ae before acting.',
         sourceUrls: [
           'https://www.zu.ac.ae/main/en/undergraduate-programs/undergraduate-application',
           'https://www.zu.ac.ae/main/en/gsd/_extlinks/admissions',
@@ -204,7 +204,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International transcripts, scholarships & AUD-sponsored Dubai student visas',
         audience: 'international',
         bodyEn:
-          'International applicants apply online via AUD’s admissions portal ahead of the Fall (September), Spring (January), or Summer intakes, submitting official secondary or bachelor’s transcripts, IELTS Academic or TOEFL iBT results prior to matriculation, and portfolios where required for creative tracks.\n\nAUD offers merit-based undergraduate scholarships (such as the H.H. Sheikh Mohammed Bin Rashid Al Maktoum Scholarship) and sponsors full-time international students for a one-year renewable Dubai Student Residence Visa; rules change frequently, so verify current deadlines and visa rules on `aud.edu` and `u.ae`.',
+          'International applicants apply online via AUD’s admissions portal ahead of the Fall (September), Spring (January), or Summer intakes, submitting official secondary or bachelor’s transcripts, IELTS Academic or TOEFL iBT results prior to matriculation, and portfolios where required for creative tracks.\n\nAUD offers merit-based undergraduate scholarships (such as the H.H. Sheikh Mohammed Bin Rashid Al Maktoum Scholarship) and sponsors full-time international students for a one-year renewable Dubai Student Residence Visa; rules change frequently, so verify current deadlines and visa rules on aud.edu and u.ae.',
         sourceUrls: [
           'https://www.aud.edu/admissions/undergraduate/undergraduate-admissions/',
           'https://www.aud.edu/admissions/graduate/graduate-admissions/',
@@ -340,7 +340,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'Main campus', value: 'Technion City, Mount Carmel, Haifa (founded 1912; public institute of technology)' },
       { label: 'Core faculties', value: 'Computer Science, Viterbi Electrical & Computer Engineering, Aerospace, Data & Decision Sciences, Architecture, Math, Physics, Medicine' },
-      { label: 'Domestic route', value: 'Israeli Bagrut + NITE Psychometric Entrance Test (`technion.ac.il/en/admission/`)' },
+      { label: 'Domestic route', value: 'Israeli Bagrut + NITE Psychometric Entrance Test (technion.ac.il/en/admission/)' },
       { label: 'International route', value: 'Technion International BSc 1st-Year-in-English (SAT, ACT, or Psychometric) & Jacobs Graduate School advisor match' },
     ],
     sections: [
@@ -357,7 +357,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic Hebrew undergraduate (Sekhem) and Jacobs Graduate registration',
         audience: 'domestic',
         bodyEn:
-          'Domestic undergraduate applicants apply directly through Technion Admissions (`technion.ac.il/en/admission/`), where composite admission scores combine secondary matriculation (Bagrut, heavily weighting 5-unit mathematics and physics) with the National Institute for Testing and Evaluation (NITE) Psychometric Entrance Test.\n\nDomestic MSc and PhD researchers identify a faculty supervisor in their field and register through the Irwin & Joan Jacobs Graduate School (`int.technion.ac.il/programs/graduate-school/`).',
+          'Domestic undergraduate applicants apply directly through Technion Admissions (technion.ac.il/en/admission/), where composite admission scores combine secondary matriculation (Bagrut, heavily weighting 5-unit mathematics and physics) with the National Institute for Testing and Evaluation (NITE) Psychometric Entrance Test.\n\nDomestic MSc and PhD researchers identify a faculty supervisor in their field and register through the Irwin & Joan Jacobs Graduate School (int.technion.ac.il/programs/graduate-school/).',
         sourceUrls: [
           'https://www.technion.ac.il/en/admission/',
           'https://int.technion.ac.il/programs/graduate-school/',
@@ -367,7 +367,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Technion International BSc (SAT/ACT), English MSc/PhD & student visas',
         audience: 'international',
         bodyEn:
-          'International undergraduate candidates apply through Technion International (`int.technion.ac.il`) to the BSc in Mechanical Engineering or the First-Year-in-English engineering/science tracks (which combine English STEM coursework with intensive Hebrew preparation for transition into Technion’s faculties), submitting secondary transcripts plus an SAT, ACT, or NITE Psychometric score and TOEFL/IELTS where required.\n\nInternational MSc and PhD applicants contact a prospective faculty advisor first and submit an online application via Technion International and the Jacobs Graduate School (most research master’s and doctoral degrees include tuition fellowships and stipends). Admitted students apply for an A/2 Student Visa through their nearest diplomatic mission before arrival; rules change frequently, so verify current admission and consular requirements on official portals before acting.',
+          'International undergraduate candidates apply through Technion International (int.technion.ac.il) to the BSc in Mechanical Engineering or the First-Year-in-English engineering/science tracks (which combine English STEM coursework with intensive Hebrew preparation for transition into Technion’s faculties), submitting secondary transcripts plus an SAT, ACT, or NITE Psychometric score and TOEFL/IELTS where required.\n\nInternational MSc and PhD applicants contact a prospective faculty advisor first and submit an online application via Technion International and the Jacobs Graduate School (most research master’s and doctoral degrees include tuition fellowships and stipends). Admitted students apply for an A/2 Student Visa through their nearest diplomatic mission before arrival; rules change frequently, so verify current admission and consular requirements on official portals before acting.',
         sourceUrls: [
           'https://int.technion.ac.il/programs/bsc-in-engineering-1st-year-in-english/admission-and-costs/',
           'https://int.technion.ac.il/programs/graduate-school/',
@@ -578,7 +578,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'Main campus', value: 'Sakhir & Isa Town campuses, Kingdom of Bahrain (established 1986; national public university)' },
       { label: 'Eight colleges', value: 'Engineering, Information Technology, Science, Business Administration, Law, Health & Sport Sciences, Arts, Bahrain Teachers College' },
-      { label: 'Domestic portals', value: '`bahrain.bh` (Bahraini & non-Bahraini public-school graduates) or UoB SIS (private schools)' },
+      { label: 'Domestic portals', value: 'bahrain.bh (Bahraini & non-Bahraini public-school graduates) or UoB SIS (private schools)' },
       { label: 'International portal', value: 'UoB Electronic Admission System + IELTS / TOEFL for Preparatory Program exemption' },
     ],
     sections: [
@@ -592,10 +592,10 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         ],
       },
       {
-        headingEn: 'Government-school (`bahrain.bh`) vs private-school admission channels',
+        headingEn: 'Government-school (bahrain.bh) vs private-school admission channels',
         audience: 'domestic',
         bodyEn:
-          'Bahraini and non-Bahraini applicants who graduated from Bahrain government (public) secondary schools in the current or previous academic year submit undergraduate preferences via the Kingdom of Bahrain’s National Portal (`bahrain.bh`), whereas graduates of private secondary schools inside Bahrain apply via UoB’s Electronic Admission System (SIS), followed by aptitude assessments and IELTS/TOEFL screening for English Preparatory Program exemption.\n\nDomestic postgraduate applicants apply online under the Deanship of Graduate Studies and Scientific Research.',
+          'Bahraini and non-Bahraini applicants who graduated from Bahrain government (public) secondary schools in the current or previous academic year submit undergraduate preferences via the Kingdom of Bahrain’s National Portal (bahrain.bh), whereas graduates of private secondary schools inside Bahrain apply via UoB’s Electronic Admission System (SIS), followed by aptitude assessments and IELTS/TOEFL screening for English Preparatory Program exemption.\n\nDomestic postgraduate applicants apply online under the Deanship of Graduate Studies and Scientific Research.',
         sourceUrls: [
           'https://www.uob.edu.bh/study/undergraduate-programs/useful-resources/',
           'https://www.uob.edu.bh/deanship-of-graduate-studies-scientific-research/',
@@ -605,7 +605,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International SIS applications, Preparatory exemption & Bahrain visas',
         audience: 'international',
         bodyEn:
-          'Applicants who completed secondary or bachelor’s education outside Bahrain apply online through the University of Bahrain Electronic Admission System (`uob.edu.bh`), providing attested transcripts, passport records, and official IELTS Academic or TOEFL iBT results to qualify for direct faculty entry without the English Preparatory Program.\n\nNon-GCC international admits coordinate Higher Education Council attestation (`moe.gov.bh`) and Bahrain student residency sponsorship through UoB; rules change frequently, so verify current dates, fees, and visa steps on official Bahraini portals before acting.',
+          'Applicants who completed secondary or bachelor’s education outside Bahrain apply online through the University of Bahrain Electronic Admission System (uob.edu.bh), providing attested transcripts, passport records, and official IELTS Academic or TOEFL iBT results to qualify for direct faculty entry without the English Preparatory Program.\n\nNon-GCC international admits coordinate Higher Education Council attestation (moe.gov.bh) and Bahrain student residency sponsorship through UoB; rules change frequently, so verify current dates, fees, and visa steps on official Bahraini portals before acting.',
         sourceUrls: [
           'https://www.uob.edu.bh/study/undergraduate-programs/useful-resources/',
           'https://www.uob.edu.bh/deanship-of-graduate-studies-scientific-research/',
@@ -738,7 +738,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'Campus location', value: 'Education City, Doha, Qatar (opened 2004; branch campus awarding Pittsburgh CMU BS degrees)' },
       { label: 'Undergraduate majors', value: 'Computer Science, Artificial Intelligence, Information Systems, Business Administration, Biological Sciences' },
-      { label: 'Application platform', value: 'Common Application (`Common App`) — Early Decision & Regular Decision' },
+      { label: 'Application platform', value: 'Common Application (Common App) — Early Decision & Regular Decision' },
       { label: 'Testing rules', value: 'TOEFL iBT, IELTS Academic, or Duolingo English Test + major/curriculum-specific SAT or ACT rules' },
     ],
     sections: [
@@ -764,7 +764,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International Common App holistic review, Qatar Foundation aid & visas',
         audience: 'international',
         bodyEn:
-          'International applicants worldwide submit the Common Application directly to Carnegie Mellon University in Qatar (selecting CMU-Q separately from Pittsburgh on the Common App), attaching official secondary transcripts, teacher evaluations, official TOEFL iBT, IELTS Academic, or Duolingo English Test scores (unless meeting CMU-Q’s waiver criteria), and SAT or ACT results per first-choice major and curriculum rules.\n\nAdmitted international students can apply for Qatar Foundation need-based financial aid and Grants/Loans, and CMU-Q coordinates Qatar Educational Residence Visa sponsorship upon enrolment; rules change frequently, so verify current testing policies and visa steps on `qatar.cmu.edu` and `hukoomi.gov.qa` before acting.',
+          'International applicants worldwide submit the Common Application directly to Carnegie Mellon University in Qatar (selecting CMU-Q separately from Pittsburgh on the Common App), attaching official secondary transcripts, teacher evaluations, official TOEFL iBT, IELTS Academic, or Duolingo English Test scores (unless meeting CMU-Q’s waiver criteria), and SAT or ACT results per first-choice major and curriculum rules.\n\nAdmitted international students can apply for Qatar Foundation need-based financial aid and Grants/Loans, and CMU-Q coordinates Qatar Educational Residence Visa sponsorship upon enrolment; rules change frequently, so verify current testing policies and visa steps on qatar.cmu.edu and hukoomi.gov.qa before acting.',
         sourceUrls: [
           'https://www.qatar.cmu.edu/admission/how-to-apply/',
           QATAR_STUDENT_VISA_URL,
@@ -901,7 +901,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Doha campus', value: 'Al Tarfa, Doha, Qatar (established 2022 by Amiri Decision No. 13; national applied university)' },
       { label: 'Five colleges', value: 'Engineering & Technology, Computing & Information Technology, Business, Health Sciences, General Education' },
       { label: 'Placement & waivers', value: 'UDST English & Math Placement Tests — exempted via qualifying IELTS Academic, TOEFL iBT, SAT, or ACT' },
-      { label: 'Degree levels', value: 'Applied Diplomas, Applied Bachelor’s & Applied Master’s degrees (`udst.edu.qa`)' },
+      { label: 'Degree levels', value: 'Applied Diplomas, Applied Bachelor’s & Applied Master’s degrees (udst.edu.qa)' },
     ],
     sections: [
       {
@@ -916,7 +916,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Qatari citizen and resident direct online admissions & placement tests',
         audience: 'domestic',
         bodyEn:
-          'Qatari citizens (who qualify for tuition-exempt undergraduate policy per national rules) and children of Qatari mothers or Doha residents apply directly online on `udst.edu.qa`, booking UDST’s on-campus English and Mathematics Placement Tests unless presenting valid IELTS Academic, TOEFL iBT, SAT, or ACT exemption scores.',
+          'Qatari citizens (who qualify for tuition-exempt undergraduate policy per national rules) and children of Qatari mothers or Doha residents apply directly online on udst.edu.qa, booking UDST’s on-campus English and Mathematics Placement Tests unless presenting valid IELTS Academic, TOEFL iBT, SAT, or ACT exemption scores.',
         sourceUrls: [
           'https://www.udst.edu.qa/admissions-requirements',
           'https://www.udst.edu.qa/admissions/how-apply-0',
@@ -926,7 +926,7 @@ export const MIDDLE_EAST_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International applicant deadlines, test exemptions & Qatar student visas',
         audience: 'international',
         bodyEn:
-          'International applicants outside Qatar submit an earlier offshore online application window via `udst.edu.qa/admissions/how-apply-0`, uploading certified secondary or undergraduate transcripts (with official English translations where applicable) and official IELTS Academic, TOEFL iBT, SAT, or ACT scores to meet placement thresholds remotely.\n\nAdmitted international students complete UDST student sponsorship steps for a Qatar Educational Residence Visa and medical/QID issuance upon arrival in Doha; rules change frequently, so verify current international intake windows, Amiri/merit scholarships, and visa requirements on `udst.edu.qa` and `hukoomi.gov.qa` before acting.',
+          'International applicants outside Qatar submit an earlier offshore online application window via udst.edu.qa/admissions/how-apply-0, uploading certified secondary or undergraduate transcripts (with official English translations where applicable) and official IELTS Academic, TOEFL iBT, SAT, or ACT scores to meet placement thresholds remotely.\n\nAdmitted international students complete UDST student sponsorship steps for a Qatar Educational Residence Visa and medical/QID issuance upon arrival in Doha; rules change frequently, so verify current international intake windows, Amiri/merit scholarships, and visa requirements on udst.edu.qa and hukoomi.gov.qa before acting.',
         sourceUrls: [
           'https://www.udst.edu.qa/admissions-requirements',
           'https://www.udst.edu.qa/admissions/how-apply-0',

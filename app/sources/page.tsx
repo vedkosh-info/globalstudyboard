@@ -15,6 +15,7 @@ import { REGION_COUNTRY_NAME } from '@/lib/study-country';
 import { REGIONS, type RegionSlug } from '@/lib/regions';
 import { DOMESTIC_REGION_GUIDANCE } from '@/lib/domestic-routes';
 import { ADMISSIONS_CALENDARS } from '@/lib/admissions-calendar';
+import SourceHosts from '@/components/SourceHosts';
 import LastUpdated from '@/components/LastUpdated';
 import { SITE_REVIEWED } from '@/lib/site-meta';
 
@@ -242,15 +243,7 @@ function SourceList({ entries }: { entries: Entry[] }) {
 
 function Hosts({ entries }: { entries: Entry[] }) {
   return (
-    <ul className="gsb-src mt-2 grid gap-x-6 gap-y-1 list-none p-0 m-0 text-sm leading-relaxed break-words sm:grid-cols-2 lg:grid-cols-3">
-      {entries.map((e) => (
-        <li key={e.host}>
-          <a href={e.url} target="_blank" rel="noopener noreferrer">
-            {e.host}
-          </a>
-        </li>
-      ))}
-    </ul>
+    <SourceHosts rows={entries.map((e) => `${e.host} ${e.url.replaceAll(' ', '%20')}`).join('\n')} />
   );
 }
 

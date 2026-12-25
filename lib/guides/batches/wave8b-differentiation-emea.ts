@@ -438,7 +438,7 @@ export const WAVE8B_EMEA_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Filing Free on Official Portals, Scam Red Flags & Visa Separation',
         bodyEn:
-          'Genuine Gulf ministry and public-university scholarship portals never demand upfront broker payments to “unlock” or “guarantee” a state grant. Submit applications exclusively through official `.gov` / ministry platforms (such as studyinsaudi.sa/en) and accredited university websites.\n\nDecisions rest solely with official authorities, and student entry/residence visas remain governed by national immigration agencies. Rules change frequently — this is general information, not immigration or financial advice; verify every requirement on the official government source.',
+          'Genuine Gulf ministry and public-university scholarship portals never demand upfront broker payments to “unlock” or “guarantee” a state grant. Submit applications exclusively through official .gov / ministry platforms (such as studyinsaudi.sa/en) and accredited university websites.\n\nDecisions rest solely with official authorities, and student entry/residence visas remain governed by national immigration agencies. Rules change frequently — this is general information, not immigration or financial advice; verify every requirement on the official government source.',
       },
     ],
     faqs: [
@@ -1227,7 +1227,7 @@ export const WAVE8B_EMEA_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Comparing Student Work Caps & Post-Graduation Visa Rules',
         bodyEn:
-          'Every destination sets independent legal rules for term-time work hours, dependant accompaniment, health surcharges, and post-study work visas — in the UK, those sit on gov.uk/student-visa and gov.uk/graduate-visa.\n\nBecause governments adjust post-study durations, financial thresholds, and skilled-worker salary floors frequently, treat all immigration summaries as general information (never immigration advice) and read each country’s official `.gov` immigration website directly.',
+          'Every destination sets independent legal rules for term-time work hours, dependant accompaniment, health surcharges, and post-study work visas — in the UK, those sit on gov.uk/student-visa and gov.uk/graduate-visa.\n\nBecause governments adjust post-study durations, financial thresholds, and skilled-worker salary floors frequently, treat all immigration summaries as general information (never immigration advice) and read each country’s official .gov immigration website directly.',
       },
       {
         headingEn: 'Assembling a Five-Row Official Decision Matrix',

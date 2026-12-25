@@ -20,7 +20,7 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Campus & founding', value: 'Haidian District (Yan Yuan) & Xueyuan Road Health Science Center, Beijing (est. 1898)' },
       { label: 'Six academic faculties', value: 'Humanities, Social Sciences, Economics & Management, Science, Information Technology & Engineering, Health Science' },
       { label: 'Domestic route', value: 'National College Entrance Examination (Gaokao) & National Postgraduate Entrance Examination' },
-      { label: 'International portal', value: 'PKU International Students Division (`isd.pku.edu.cn`) + CSCA / PKU exam + HSK or TOEFL/IELTS' },
+      { label: 'International portal', value: 'PKU International Students Division (isd.pku.edu.cn) + CSCA / PKU exam + HSK or TOEFL/IELTS' },
     ],
     sections: [
       {
@@ -36,7 +36,7 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic Mainland Chinese admission via Gaokao and NPEE',
         audience: 'domestic',
         bodyEn:
-          'Domestic Chinese secondary-school graduates apply to Peking University’s bachelor’s and long-cycle clinical programmes through China’s provincial National College Entrance Examination (Gaokao) allocation system and Ministry of Education special-category schemes.\n\nAt graduate level, domestic candidates enter master’s and doctoral degrees either through examination-exempt university recommendation quotas from eligible Chinese universities or via the annual National Postgraduate Entrance Examination (NPEE, coordinated via `yz.chsi.com.cn` and `admission.pku.edu.cn`) followed by school-level re-examinations.',
+          'Domestic Chinese secondary-school graduates apply to Peking University’s bachelor’s and long-cycle clinical programmes through China’s provincial National College Entrance Examination (Gaokao) allocation system and Ministry of Education special-category schemes.\n\nAt graduate level, domestic candidates enter master’s and doctoral degrees either through examination-exempt university recommendation quotas from eligible Chinese universities or via the annual National Postgraduate Entrance Examination (NPEE, coordinated via yz.chsi.com.cn and admission.pku.edu.cn) followed by school-level re-examinations.',
         sourceUrls: [
           'https://english.pku.edu.cn/admissions.html',
           'https://admission.pku.edu.cn/',
@@ -47,7 +47,7 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International applications via PKU ISD, CSCA/HSK & X1/X2 student visas',
         audience: 'international',
         bodyEn:
-          'Foreign passport holders apply directly online through the Peking University International Students Division (`isd.pku.edu.cn`). International bachelor’s applicants sit required entrance assessments (including China Scholastic Competency Assessment / PKU examination papers and interviews where specified) alongside HSK transcripts, whereas international graduate applicants submit academic degrees, research proposals, letters of recommendation, and HSK (for Chinese-taught tracks) or TOEFL/IELTS (for English-taught tracks).\n\nApplicants seeking funding can pair their PKU application with Chinese Government Scholarship (CSC via `campuschina.org`), Beijing Government Scholarship, or Peking University Scholarship nominations. Admitted students use PKU’s admission notice and Visa Application Form (JW201/JW202) to apply for an X1 or X2 student visa at a Chinese embassy or visa centre; rules change frequently, so verify current requirements on official government and PKU portals before acting.',
+          'Foreign passport holders apply directly online through the Peking University International Students Division (isd.pku.edu.cn). International bachelor’s applicants sit required entrance assessments (including China Scholastic Competency Assessment / PKU examination papers and interviews where specified) alongside HSK transcripts, whereas international graduate applicants submit academic degrees, research proposals, letters of recommendation, and HSK (for Chinese-taught tracks) or TOEFL/IELTS (for English-taught tracks).\n\nApplicants seeking funding can pair their PKU application with Chinese Government Scholarship (CSC via campuschina.org), Beijing Government Scholarship, or Peking University Scholarship nominations. Admitted students use PKU’s admission notice and Visa Application Form (JW201/JW202) to apply for an X1 or X2 student visa at a Chinese embassy or visa centre; rules change frequently, so verify current requirements on official government and PKU portals before acting.',
         sourceUrls: [
           'https://english.pku.edu.cn/admissions.html',
           'https://www.isd.pku.edu.cn/',
@@ -80,8 +80,8 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
     sources: [
       { label: 'Peking University — About PKU & Six Faculties', url: 'https://english.pku.edu.cn/about.html' },
       { label: 'Peking University — Admissions Overview', url: 'https://english.pku.edu.cn/admissions.html' },
-      { label: 'Peking University Graduate Admissions Network (`admission.pku.edu.cn`)', url: 'https://admission.pku.edu.cn/' },
-      { label: 'China National Postgraduate Admissions Information Network (`yz.chsi.com.cn`)', url: 'https://yz.chsi.com.cn/' },
+      { label: 'Peking University Graduate Admissions Network (admission.pku.edu.cn)', url: 'https://admission.pku.edu.cn/' },
+      { label: 'China National Postgraduate Admissions Information Network (yz.chsi.com.cn)', url: 'https://yz.chsi.com.cn/' },
       { label: 'Peking University International Students Division (ISD)', url: 'https://www.isd.pku.edu.cn/' },
       { label: 'China Scholarship Council — Study in China Portal', url: CAMPUS_CHINA_URL },
       { label: 'China Scholastic Competency Assessment (CSCA)', url: CSCA_URL },
@@ -118,7 +118,7 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic Gaokao provincial admission and graduate entrance tracks',
         audience: 'domestic',
         bodyEn:
-          'Domestic Chinese undergraduate applicants compete through provincial National College Entrance Examination (Gaokao) batches, Strong Base foundational-science plans, and fine-arts testing for the Academy of Arts & Design via `join-tsinghua.edu.cn`.\n\nDomestic master’s and doctoral candidates enter either through Tsinghua’s recommended-exemptions track from qualified Chinese universities or through the national December written NPEE examination and departmental interviews via `yz.tsinghua.edu.cn`.',
+          'Domestic Chinese undergraduate applicants compete through provincial National College Entrance Examination (Gaokao) batches, Strong Base foundational-science plans, and fine-arts testing for the Academy of Arts & Design via join-tsinghua.edu.cn.\n\nDomestic master’s and doctoral candidates enter either through Tsinghua’s recommended-exemptions track from qualified Chinese universities or through the national December written NPEE examination and departmental interviews via yz.tsinghua.edu.cn.',
         sourceUrls: [
           'https://www.tsinghua.edu.cn/en/Admissions.htm',
           'https://www.join-tsinghua.edu.cn/',
@@ -129,7 +129,7 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International online application, CSCA/HSK rules & CSC scholarships',
         audience: 'international',
         bodyEn:
-          'Non-Chinese citizens holding a valid foreign passport apply directly through the Tsinghua University Online Application System across multiple annual application rounds. Undergraduate applicants undergo holistic document review plus required standardised competency testing (including CSCA / HSK and subject or portfolio assessments for design) and an interview; graduate applicants submit transcripts, degree certificates, two academic references, personal/research statements, and HSK or IELTS/TOEFL scores matching the programme’s teaching language.\n\nInternational candidates can apply concurrently for Chinese Government Scholarships (`campuschina.org`), Beijing Government Scholarships, and Tsinghua tuition awards. Once admitted, students use Tsinghua’s admission package and JW201/JW202 form to apply for an X1/X2 student visa; rules change frequently, so verify current criteria on official Chinese diplomatic and university pages before applying.',
+          'Non-Chinese citizens holding a valid foreign passport apply directly through the Tsinghua University Online Application System across multiple annual application rounds. Undergraduate applicants undergo holistic document review plus required standardised competency testing (including CSCA / HSK and subject or portfolio assessments for design) and an interview; graduate applicants submit transcripts, degree certificates, two academic references, personal/research statements, and HSK or IELTS/TOEFL scores matching the programme’s teaching language.\n\nInternational candidates can apply concurrently for Chinese Government Scholarships (campuschina.org), Beijing Government Scholarships, and Tsinghua tuition awards. Once admitted, students use Tsinghua’s admission package and JW201/JW202 form to apply for an X1/X2 student visa; rules change frequently, so verify current criteria on official Chinese diplomatic and university pages before applying.',
         sourceUrls: [
           'https://www.tsinghua.edu.cn/en/Admissions.htm',
           CAMPUS_CHINA_URL,
@@ -162,8 +162,8 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Tsinghua University — History (Established 1911)', url: 'https://www.tsinghua.edu.cn/en/About/History.htm' },
       { label: 'Tsinghua University — Schools & Departments', url: 'https://www.tsinghua.edu.cn/en/Schools___Departments.htm' },
       { label: 'Tsinghua University — Undergraduate & Graduate Admissions', url: 'https://www.tsinghua.edu.cn/en/Admissions.htm' },
-      { label: 'Tsinghua University — Domestic Undergraduate Admissions (`join-tsinghua.edu.cn`)', url: 'https://www.join-tsinghua.edu.cn/' },
-      { label: 'Tsinghua University — Graduate Admissions Network (`yz.tsinghua.edu.cn`)', url: 'https://yz.tsinghua.edu.cn/' },
+      { label: 'Tsinghua University — Domestic Undergraduate Admissions (join-tsinghua.edu.cn)', url: 'https://www.join-tsinghua.edu.cn/' },
+      { label: 'Tsinghua University — Graduate Admissions Network (yz.tsinghua.edu.cn)', url: 'https://yz.tsinghua.edu.cn/' },
       { label: 'China Scholarship Council — Study in China Portal', url: CAMPUS_CHINA_URL },
       { label: 'China Scholastic Competency Assessment (CSCA)', url: CSCA_URL },
     ],
@@ -199,7 +199,7 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic Japanese Common Test and graduate school entrance exams',
         audience: 'domestic',
         bodyEn:
-          'Domestic Japanese undergraduate candidates sit the national Common Test for University Admissions in January followed by Osaka University’s own second-stage written subject examinations (and interviews where applicable for clinical schools) for April matriculation.\n\nDomestic master’s and doctoral candidates apply directly to the relevant Osaka University graduate school during scheduled entrance examination windows (`osaka-u.ac.jp/ja/admissions`).',
+          'Domestic Japanese undergraduate candidates sit the national Common Test for University Admissions in January followed by Osaka University’s own second-stage written subject examinations (and interviews where applicable for clinical schools) for April matriculation.\n\nDomestic master’s and doctoral candidates apply directly to the relevant Osaka University graduate school during scheduled entrance examination windows (osaka-u.ac.jp/ja/admissions).',
         sourceUrls: [
           'https://www.osaka-u.ac.jp/en/admissions',
           'https://www.osaka-u.ac.jp/ja/admissions',
@@ -209,7 +209,7 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'English-taught October degrees, EJU April route, MEXT & CoE visas',
         audience: 'international',
         bodyEn:
-          'International applicants choose between two distinct pathways. For English-medium study (typically October intake), Osaka University offers direct overseas document-and-interview screening for the Human Sciences International Undergraduate Degree Program and the Chemistry-Biology Combined Major Program (using SAT/ACT/IB/A-Levels or national finals plus TOEFL/IELTS), alongside English-taught Special Integrated Science, Quantum Engineering Design, Biotechnology, and IT graduate courses (where contacting a prospective supervisor early is standard).\n\nFor Japanese-taught April undergraduate entry across all 11 schools, international candidates sit JASSO’s Examination for Japanese University Admission (EJU) plus faculty-specific exams and TOEFL/JLPT evidence. Admitted students coordinate MEXT / JASSO scholarship checks and obtain a Certificate of Eligibility (CoE) through Osaka University before lodging a Student visa; rules change frequently, so verify current procedures on `osaka-u.ac.jp` and `studyinjapan.go.jp`.',
+          'International applicants choose between two distinct pathways. For English-medium study (typically October intake), Osaka University offers direct overseas document-and-interview screening for the Human Sciences International Undergraduate Degree Program and the Chemistry-Biology Combined Major Program (using SAT/ACT/IB/A-Levels or national finals plus TOEFL/IELTS), alongside English-taught Special Integrated Science, Quantum Engineering Design, Biotechnology, and IT graduate courses (where contacting a prospective supervisor early is standard).\n\nFor Japanese-taught April undergraduate entry across all 11 schools, international candidates sit JASSO’s Examination for Japanese University Admission (EJU) plus faculty-specific exams and TOEFL/JLPT evidence. Admitted students coordinate MEXT / JASSO scholarship checks and obtain a Certificate of Eligibility (CoE) through Osaka University before lodging a Student visa; rules change frequently, so verify current procedures on osaka-u.ac.jp and studyinjapan.go.jp.',
         sourceUrls: [
           'https://www.osaka-u.ac.jp/en/admissions',
           JASSO_EJU_URL,
@@ -242,7 +242,7 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Osaka University — History of The University of Osaka (Founded 1931)', url: 'https://www.osaka-u.ac.jp/en/guide/about/history.html' },
       { label: 'Osaka University — Undergraduate & Graduate Schools', url: 'https://www.osaka-u.ac.jp/en/schools' },
       { label: 'Osaka University — Admissions & English-Taught Degree Programs', url: 'https://www.osaka-u.ac.jp/en/admissions' },
-      { label: 'Osaka University — Domestic Entrance Examination Information (`ja/admissions`)', url: 'https://www.osaka-u.ac.jp/ja/admissions' },
+      { label: 'Osaka University — Domestic Entrance Examination Information (ja/admissions)', url: 'https://www.osaka-u.ac.jp/ja/admissions' },
       { label: 'JASSO — Examination for Japanese University Admission (EJU)', url: JASSO_EJU_URL },
       { label: 'Study in Japan — Official Government Portal', url: STUDY_IN_JAPAN_URL },
     ],
@@ -262,7 +262,7 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
       { label: 'Main campus', value: 'Daan District & College of Medicine / Public Health campuses, Taipei (est. 1928)' },
       { label: 'Colleges & schools', value: 'Liberal Arts, Science, Life Science, Social Sciences, Medicine, Public Health, Engineering, Bio-Resources, Management, EECS, Law' },
       { label: 'Domestic Taiwan route', value: 'GSAT Star / Individual Application & July Distribution Admission + NTU graduate entrance exams' },
-      { label: 'International portal', value: 'NTU Office of International Affairs (`admissions.ntu.edu.tw`) — TOCFL or TOEFL/IELTS per track' },
+      { label: 'International portal', value: 'NTU Office of International Affairs (admissions.ntu.edu.tw) — TOCFL or TOEFL/IELTS per track' },
     ],
     sections: [
       {
@@ -278,7 +278,7 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'Domestic Taiwan undergraduate (GSAT & Distribution) and graduate selection',
         audience: 'domestic',
         bodyEn:
-          'Domestic Taiwan high-school graduates enter NTU bachelor’s programmes via the Star Plan, GSAT-based Individual Application (portfolio + second-stage departmental screening), or July Subject Ability Test / Distribution Admission placement coordinated with NTU’s Registry Division (`reg.aca.ntu.edu.tw`).\n\nDomestic master’s and doctoral candidates apply directly to NTU graduate institutes during autumn recommendation screening or spring written entrance examinations.',
+          'Domestic Taiwan high-school graduates enter NTU bachelor’s programmes via the Star Plan, GSAT-based Individual Application (portfolio + second-stage departmental screening), or July Subject Ability Test / Distribution Admission placement coordinated with NTU’s Registry Division (reg.aca.ntu.edu.tw).\n\nDomestic master’s and doctoral candidates apply directly to NTU graduate institutes during autumn recommendation screening or spring written entrance examinations.',
         sourceUrls: [
           'https://reg.aca.ntu.edu.tw/',
           'https://www.ntu.edu.tw/english/academics/academics.html',
@@ -288,7 +288,7 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
         headingEn: 'International OIA portal, TOCFL vs English tracks & Taiwan scholarships',
         audience: 'international',
         bodyEn:
-          'International degree applicants (confirm nationality and status rules under Taiwan Ministry of Education regulations before choosing between the International Student and Overseas Chinese / HK / Macao channels) apply directly online via NTU’s Office of International Affairs (`admissions.ntu.edu.tw/apply/`), choosing up to the permitted number of departments per intake.\n\nChinese-taught programmes typically require a TOCFL certificate (often Band A2/B1/B2 depending on department), whereas English-taught bachelor’s, master’s, and doctoral tracks require TOEFL iBT, IELTS, or TOEIC equivalents. Candidates can apply for NTU International Student Scholarships alongside the MOE Taiwan Scholarship (`taiwanscholarship.moe.gov.tw`) through their nearest Taipei representative office, then obtain a Resident Visa (`boca.gov.tw`) and Alien Resident Certificate (ARC) after admission; rules change frequently, so verify current requirements on official portals before acting.',
+          'International degree applicants (confirm nationality and status rules under Taiwan Ministry of Education regulations before choosing between the International Student and Overseas Chinese / HK / Macao channels) apply directly online via NTU’s Office of International Affairs (admissions.ntu.edu.tw/apply/), choosing up to the permitted number of departments per intake.\n\nChinese-taught programmes typically require a TOCFL certificate (often Band A2/B1/B2 depending on department), whereas English-taught bachelor’s, master’s, and doctoral tracks require TOEFL iBT, IELTS, or TOEIC equivalents. Candidates can apply for NTU International Student Scholarships alongside the MOE Taiwan Scholarship (taiwanscholarship.moe.gov.tw) through their nearest Taipei representative office, then obtain a Resident Visa (boca.gov.tw) and Alien Resident Certificate (ARC) after admission; rules change frequently, so verify current requirements on official portals before acting.',
         sourceUrls: [
           'https://admissions.ntu.edu.tw/apply/',
           TAIWAN_SCHOLARSHIP_URL,
@@ -325,7 +325,7 @@ export const ASIA_FLAGSHIP_GUIDES: Guide[] = [
     sources: [
       { label: 'National Taiwan University — History (Established 1928)', url: 'https://www.ntu.edu.tw/english/about/history.html' },
       { label: 'National Taiwan University — Colleges & Academic Units', url: 'https://www.ntu.edu.tw/english/academics/academics.html' },
-      { label: 'NTU Office of Academic Affairs — Registry & Domestic Admissions (`reg.aca.ntu.edu.tw`)', url: 'https://reg.aca.ntu.edu.tw/' },
+      { label: 'NTU Office of Academic Affairs — Registry & Domestic Admissions (reg.aca.ntu.edu.tw)', url: 'https://reg.aca.ntu.edu.tw/' },
       { label: 'NTU Office of International Affairs — Apply to NTU', url: 'https://admissions.ntu.edu.tw/apply/' },
       { label: 'MOE Taiwan Scholarship & Huayu Enrichment Scholarship Portal', url: TAIWAN_SCHOLARSHIP_URL },
       { label: 'Bureau of Consular Affairs (BOCA) — Resident Visas for Foreign Students', url: BOCA_RESIDENT_VISA_URL },

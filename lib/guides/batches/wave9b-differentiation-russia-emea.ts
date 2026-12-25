@@ -61,7 +61,7 @@ export const WAVE9B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPatc
         bullets: [
           'Non-EU/EEA degree students (>90 days) generally apply for a Polish national Type D study visa',
           'Extend multi-year legal stay inside Poland via a temporary residence permit for studies',
-          'Confirm current subsistence-fund, insurance, and consular rules on official `.gov.pl` sources',
+          'Confirm current subsistence-fund, insurance, and consular rules on official .gov.pl sources',
         ],
       },
       {
@@ -246,7 +246,7 @@ export const WAVE9B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPatc
       {
         headingEn: 'Distinguishing University Admission Waivers from Consular Visa Rules',
         bodyEn:
-          'Even where a European university waives an external test (for example, based on an English-medium bachelor’s degree) or accepts an online language test, the destination country’s consular study-visa or pre-consular verification authority may maintain its own list of recognised certificates.\n\nThis is general information, not immigration advice; rules change frequently — verify language rules separately on both the university’s admissions portal and the destination country’s official `.gov` / consular immigration website.',
+          'Even where a European university waives an external test (for example, based on an English-medium bachelor’s degree) or accepts an online language test, the destination country’s consular study-visa or pre-consular verification authority may maintain its own list of recognised certificates.\n\nThis is general information, not immigration advice; rules change frequently — verify language rules separately on both the university’s admissions portal and the destination country’s official .gov / consular immigration website.',
       },
       {
         headingEn: 'Four-Step Checklist Before Booking Your Language Test',
@@ -311,12 +311,12 @@ export const WAVE9B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPatc
       {
         headingEn: 'Cross-Checking the Host Medical University’s Official Domain',
         bodyEn:
-          'After listing every NMC criterion, inspect the foreign university’s own official domain (for example msu.ru or sechenov.ru in Russia alongside education-in-russia.com, farabi.university or nu.edu.kz in Kazakhstan, or ysmu.am in Armenia) — never a `.in` or `.com` consultancy clone — to verify state medical accreditation, whether all six clinical years are genuinely taught in English (not bilingual/Russian in hospital years), attached teaching hospitals, and whether foreign graduates legally qualify for local medical licensure in that country.',
+          'After listing every NMC criterion, inspect the foreign university’s own official domain (for example msu.ru or sechenov.ru in Russia alongside education-in-russia.com, farabi.university or nu.edu.kz in Kazakhstan, or ysmu.am in Armenia) — never a .in or .com consultancy clone — to verify state medical accreditation, whether all six clinical years are genuinely taught in English (not bilingual/Russian in hospital years), attached teaching hospitals, and whether foreign graduates legally qualify for local medical licensure in that country.',
       },
       {
         headingEn: 'Handling Unverified Agent Claims & Licensing Realities',
         bodyEn:
-          'If an agent claims "100% NMC compliance" or "bilingual study accepted" without pointing to verbatim clauses on both nmc.org.in and the university’s official `.ru` / `.kz` / `.am` / `.uz` / `.kg` domain, pause immediately and request written confirmation from the university’s official rectorate/admissions address.\n\nThis guide provides general educational information, not legal or medical-licensing advice; no organization can guarantee future FMGE/NExT clearance or NMC registration — rely strictly on nmc.org.in and neet.nta.nic.in.',
+          'If an agent claims "100% NMC compliance" or "bilingual study accepted" without pointing to verbatim clauses on both nmc.org.in and the university’s official .ru / .kz / .am / .uz / .kg domain, pause immediately and request written confirmation from the university’s official rectorate/admissions address.\n\nThis guide provides general educational information, not legal or medical-licensing advice; no organization can guarantee future FMGE/NExT clearance or NMC registration — rely strictly on nmc.org.in and neet.nta.nic.in.',
       },
     ],
     faqs: [
@@ -338,7 +338,7 @@ export const WAVE9B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPatc
       {
         questionEn: 'How do I distinguish a genuine university website from an agent’s mirror site?',
         answerEn:
-          'Use official state directories (such as studyinrussia.ru / education-in-russia.com or national CIS ministry portals) to locate the institution’s authentic `.ru`, `.kz`, `.am`, `.uz`, or `.kg` domain rather than third-party `.com` or `.in` agency domains.',
+          'Use official state directories (such as studyinrussia.ru / education-in-russia.com or national CIS ministry portals) to locate the institution’s authentic .ru, .kz, .am, .uz, or .kg domain rather than third-party .com or .in agency domains.',
       },
     ],
   },
@@ -954,7 +954,7 @@ export const WAVE9B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPatc
       {
         questionEn: 'Where do I verify Uzbekistan student-visa and local registration rules?',
         answerEn:
-          'Host universities coordinate invitation support after admission, while binding student-visa and temporary-registration rules are set by Republic of Uzbekistan authorities. Verify on official `.gov.uz` portals before travelling — this is general information, not immigration advice.',
+          'Host universities coordinate invitation support after admission, while binding student-visa and temporary-registration rules are set by Republic of Uzbekistan authorities. Verify on official .gov.uz portals before travelling — this is general information, not immigration advice.',
       },
     ],
   },
@@ -1000,7 +1000,7 @@ export const WAVE9B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPatc
         bullets: [
           'Non-EU/EEA stays >90 days: Czech long-stay study visa or long-term residence permit for the purpose of studies',
           'Requires official Czech admission deed, accommodation proof, bank/financial means, and compliant health insurance',
-          'Verify consular booking timelines and statutory CZK proof-of-funds thresholds on official `.gov.cz` portals',
+          'Verify consular booking timelines and statutory CZK proof-of-funds thresholds on official .gov.cz portals',
         ],
       },
       {
@@ -1087,7 +1087,7 @@ export const WAVE9B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPatc
       {
         headingEn: 'Eligibility Letter vs Facility-Sponsored Active Licence & Work Visas',
         bodyEn:
-          'Clearing classification, PSV, and Prometric yields professional registration / an eligibility letter (such as DHA Sheryan registration in Dubai or SCFHS classification), which converts into an active clinical licence to treat patients once a licensed hospital or clinic sponsors and activates your post (alongside malpractice cover).\n\nEmployment visas and Gulf residency permits are employer-sponsored under sovereign labour/immigration laws. This guide provides general professional-pathway information — never medical-licensing, legal, or immigration advice — and no agency can guarantee a grade, exam pass, or job; verify all rules on official regulator and `.gov` portals.',
+          'Clearing classification, PSV, and Prometric yields professional registration / an eligibility letter (such as DHA Sheryan registration in Dubai or SCFHS classification), which converts into an active clinical licence to treat patients once a licensed hospital or clinic sponsors and activates your post (alongside malpractice cover).\n\nEmployment visas and Gulf residency permits are employer-sponsored under sovereign labour/immigration laws. This guide provides general professional-pathway information — never medical-licensing, legal, or immigration advice — and no agency can guarantee a grade, exam pass, or job; verify all rules on official regulator and .gov portals.',
       },
     ],
     faqs: [
@@ -1150,15 +1150,15 @@ export const WAVE9B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPatc
           'Before signing a contract or ranking quota choices on education-in-russia.com, verify that both the Russian university and the specific engineering/IT degree code hold current Russian state accreditation (gosudarstvennaya akkreditatsiya), which governs state-recognized diplomas.',
         bullets: [
           'Cross-check the institution and degree on education-in-russia.com and studyinrussia.ru/en/',
-          'Verify current state-accreditation certificates published on the university’s official `.ru` website',
+          'Verify current state-accreditation certificates published on the university’s official .ru website',
           'Confirm the specific English- or Russian-taught profile is open for the upcoming intake',
-          'Disregard third-party agent brochures that cannot be matched to an official `.ru` page',
+          'Disregard third-party agent brochures that cannot be matched to an official .ru page',
         ],
       },
       {
         headingEn: 'Assembling a Verifiable Engineering & IT Shortlist',
         bodyEn:
-          'Track three to six candidate programmes (matching the six-university preference structure used on education-in-russia.com if applying for the state quota) in a comparison table recording exact state degree code, language of instruction, lab/thesis structure, entrance-exam subjects, official `.ru` URL, and current RUB tuition.\n\nRe-verify tuition schedules, quota windows, and visa-invitation timelines directly on official university portals before applying.',
+          'Track three to six candidate programmes (matching the six-university preference structure used on education-in-russia.com if applying for the state quota) in a comparison table recording exact state degree code, language of instruction, lab/thesis structure, entrance-exam subjects, official .ru URL, and current RUB tuition.\n\nRe-verify tuition schedules, quota windows, and visa-invitation timelines directly on official university portals before applying.',
       },
     ],
     faqs: [
@@ -1175,7 +1175,7 @@ export const WAVE9B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPatc
       {
         questionEn: 'How do I verify that a Russian engineering degree holds state accreditation?',
         answerEn:
-          'Confirm that the institution appears on official federal portals (education-in-russia.com / studyinrussia.ru/en/) and inspect the current state-accreditation documentation for your specific degree code on the university’s official `.ru` domain.',
+          'Confirm that the institution appears on official federal portals (education-in-russia.com / studyinrussia.ru/en/) and inspect the current state-accreditation documentation for your specific degree code on the university’s official .ru domain.',
       },
       {
         questionEn: 'Why can specialised Russian institutes outperform higher-ranked general universities in a specific tech field?',
@@ -1366,12 +1366,12 @@ export const WAVE9B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPatc
       {
         headingEn: 'Broader UK University International Bursaries, Vice-Chancellor & Faculty Awards',
         bodyEn:
-          'Alongside GREAT, almost every UK university publishes its own international funding catalogue (indexed via study-uk.britishcouncil.org/scholarships-funding and individual `.ac.uk` fees-and-funding pages): automatic academic-merit tuition discounts assessed at admission, competitive Vice-Chancellor’s or Dean’s partial/full tuition awards requiring essays, country/regional bursaries, and doctoral UKRI/studentship stipends.\n\nCheck stacking rules carefully — many UK universities allow only one tuition reduction or scholarship per student.',
+          'Alongside GREAT, almost every UK university publishes its own international funding catalogue (indexed via study-uk.britishcouncil.org/scholarships-funding and individual .ac.uk fees-and-funding pages): automatic academic-merit tuition discounts assessed at admission, competitive Vice-Chancellor’s or Dean’s partial/full tuition awards requiring essays, country/regional bursaries, and doctoral UKRI/studentship stipends.\n\nCheck stacking rules carefully — many UK universities allow only one tuition reduction or scholarship per student.',
       },
       {
-        headingEn: 'Applying Free Through Official `.ac.uk` & British Council Channels',
+        headingEn: 'Applying Free Through Official .ac.uk & British Council Channels',
         bodyEn:
-          'Legitimate GREAT Scholarships and `.ac.uk` university awards charge zero scholarship-broker fees, and no external consultancy can guarantee selection.\n\nBecause award values (for example partial tuition contributions toward overseas Master’s fees, leaving remaining tuition and UKVI living costs to budget for), eligible countries, and deadlines change each cycle, verify every figure directly on study-uk.britishcouncil.org and your target `.ac.uk` university website.',
+          'Legitimate GREAT Scholarships and .ac.uk university awards charge zero scholarship-broker fees, and no external consultancy can guarantee selection.\n\nBecause award values (for example partial tuition contributions toward overseas Master’s fees, leaving remaining tuition and UKVI living costs to budget for), eligible countries, and deadlines change each cycle, verify every figure directly on study-uk.britishcouncil.org and your target .ac.uk university website.',
       },
     ],
     faqs: [
@@ -1388,12 +1388,12 @@ export const WAVE9B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPatc
       {
         questionEn: 'Where should I search for other UK university scholarships beyond GREAT?',
         answerEn:
-          'Use the British Council’s Study UK funding directory (study-uk.britishcouncil.org/scholarships-funding) alongside the international scholarships and bursaries webpage of each shortlisted `.ac.uk` university.',
+          'Use the British Council’s Study UK funding directory (study-uk.britishcouncil.org/scholarships-funding) alongside the international scholarships and bursaries webpage of each shortlisted .ac.uk university.',
       },
       {
         questionEn: 'Is there any fee to apply for a GREAT Scholarship or UK university bursary?',
         answerEn:
-          'No — scholarship applications on official `.ac.uk` and British Council channels are free (apart from any standard university course-application fee where applicable); ignore anyone offering a paid "guaranteed scholarship."',
+          'No — scholarship applications on official .ac.uk and British Council channels are free (apart from any standard university course-application fee where applicable); ignore anyone offering a paid "guaranteed scholarship."',
       },
     ],
   },
@@ -1487,7 +1487,7 @@ export const WAVE9B_RUSSIA_EMEA_PATCHES: Record<string, GuideDifferentiationPatc
       {
         headingEn: 'Airline, Airport & Air-Cargo Operational Roles Without Job Guarantees',
         bodyEn:
-          'Graduates target commercial, analytical, and ground-operations functions across airport operators, airlines, ground-handling agents, MRO planning offices, and air-cargo logistics — such as terminal duty coordination, network/crew scheduling support, safety and quality-compliance administration, revenue/route analytics, or cargo operations.\n\nNo university or aviation academy can guarantee employment with a Gulf carrier, hub airport, or sponsor visa; hiring depends on operational internships, analytical skills, nationality/work-permit rules, and airline recruitment cycles. Verify placement and accreditation facts directly on official institutional and `.gov` websites.',
+          'Graduates target commercial, analytical, and ground-operations functions across airport operators, airlines, ground-handling agents, MRO planning offices, and air-cargo logistics — such as terminal duty coordination, network/crew scheduling support, safety and quality-compliance administration, revenue/route analytics, or cargo operations.\n\nNo university or aviation academy can guarantee employment with a Gulf carrier, hub airport, or sponsor visa; hiring depends on operational internships, analytical skills, nationality/work-permit rules, and airline recruitment cycles. Verify placement and accreditation facts directly on official institutional and .gov websites.',
       },
     ],
     faqs: [

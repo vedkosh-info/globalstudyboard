@@ -10,7 +10,7 @@ import { scoreTrackerHref } from '@/lib/tools';
 import ToolLink from '@/components/tools/ToolLink';
 import { COLLEGES } from '@/lib/colleges';
 import { REGIONS } from '@/lib/regions';
-import { rankGuidesForExam, primaryGuideForExam } from '@/lib/related-guides';
+import { rankGuidesForExam, primaryGuideForExam, relatedExamsFor } from '@/lib/related-guides';
 import ContentActions from '@/components/ContentActions';
 import PageQuickLinks from '@/components/PageQuickLinks';
 import RegionExplore from '@/components/RegionExplore';
@@ -281,10 +281,7 @@ export default async function ExamDetailPage({ params }: Props) {
   // dateModified and the sitemap; "Last verified" keeps lastVerified.
   const modified = examModified(exam);
 
-  // Related — other exams in the same region or domain (continuity, no dead ends).
-  const relatedExams = ENTRANCE_EXAMS.filter(
-    (e) => e.slug !== exam.slug && (e.region !== null || exam.region === null) && (e.region === exam.region || e.domain === exam.domain),
-  ).slice(0, 4);
+  const relatedExams = relatedExamsFor(exam);
 
   // Guides that cover this exam, ranked by how specifically they are ABOUT it
   // (explainers and dedicated prep/eligibility guides first). The featured

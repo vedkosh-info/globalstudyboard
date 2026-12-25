@@ -31,7 +31,7 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'NZ domestic enrolment with RealMe identity & University Entrance',
         audience: 'domestic',
         bodyEn:
-          'New Zealand citizens and permanent residents apply directly through EIT’s online domestic enrolment portal (`eit.ac.nz/students/futurestudents/enrolment-information/`), optionally verifying identity digitally via **RealMe** alongside NCEA Level 3 University Entrance (for bachelor’s degrees), discretionary adult entry, or clinical safety checks for Nursing.',
+          'New Zealand citizens and permanent residents apply directly through EIT’s online domestic enrolment portal (eit.ac.nz/students/futurestudents/enrolment-information/), optionally verifying identity digitally via **RealMe** alongside NCEA Level 3 University Entrance (for bachelor’s degrees), discretionary adult entry, or clinical safety checks for Nursing.',
         sourceUrls: ['https://www.eit.ac.nz/students/futurestudents/enrolment-information/'],
       },
       {
@@ -95,14 +95,14 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Year-round domestic portal applications & StudyLink support',
         audience: 'domestic',
         bodyEn:
-          'Domestic learners apply online at any point in the year via `nmit.ac.nz/study/apply`, uploading certified citizenship/residency ID and NCEA Level 3 University Entrance (or trade/portfolio prerequisites for Aviation, Maritime, Nursing, and CGI) before finalising StudyLink funding.',
+          'Domestic learners apply online at any point in the year via nmit.ac.nz/study/apply, uploading certified citizenship/residency ID and NCEA Level 3 University Entrance (or trade/portfolio prerequisites for Aviation, Maritime, Nursing, and CGI) before finalising StudyLink funding.',
         sourceUrls: ['https://www.nmit.ac.nz/study/apply'],
       },
       {
         headingEn: 'International academic & NZQA English entry across Levels 5–9',
         audience: 'international',
         bodyEn:
-          'International students apply directly online or via an NMIT-approved representative for English-language, diploma, bachelor’s, postgraduate diploma, and master’s programmes in Nelson or Blenheim, meeting country-specific academic and IELTS / TOEFL / PTE bands published on `nmit.ac.nz/international/entry-requirements` before lodging a Fee Paying Student Visa with Immigration New Zealand. Rules change frequently — verify current entry, fee, and visa requirements on `nmit.ac.nz` and Immigration New Zealand before acting.',
+          'International students apply directly online or via an NMIT-approved representative for English-language, diploma, bachelor’s, postgraduate diploma, and master’s programmes in Nelson or Blenheim, meeting country-specific academic and IELTS / TOEFL / PTE bands published on nmit.ac.nz/international/entry-requirements before lodging a Fee Paying Student Visa with Immigration New Zealand. Rules change frequently — verify current entry, fee, and visa requirements on nmit.ac.nz and Immigration New Zealand before acting.',
         sourceUrls: ['https://www.nmit.ac.nz/international/entry-requirements'],
       },
     ],
@@ -116,7 +116,7 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
       {
         questionEn: 'Where does NMIT list academic and English entry thresholds by qualification level?',
         answerEn:
-          'Level-by-level international academic and NZQA English proficiency tables are published on `nmit.ac.nz/international/entry-requirements`.',
+          'Level-by-level international academic and NZQA English proficiency tables are published on nmit.ac.nz/international/entry-requirements.',
         sourceUrls: ['https://www.nmit.ac.nz/international/entry-requirements'],
       },
     ],
@@ -158,14 +158,14 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Domestic online application, verified ID & clinical/audition steps',
         audience: 'domestic',
         bodyEn:
-          'Domestic learners choose their programme via `whitireiaweltec.ac.nz/enrolment-information/enrolment-process/how-to-apply` and submit a verified copy of their NZ passport or birth certificate plus NCEA transcripts — completing safety checks/interviews for Paramedicine and Nursing or portfolios/auditions at Te Auaha.',
+          'Domestic learners choose their programme via whitireiaweltec.ac.nz/enrolment-information/enrolment-process/how-to-apply and submit a verified copy of their NZ passport or birth certificate plus NCEA transcripts — completing safety checks/interviews for Paramedicine and Nursing or portfolios/auditions at Te Auaha.',
         sourceUrls: ['https://www.whitireiaweltec.ac.nz/enrolment-information/enrolment-process/how-to-apply'],
       },
       {
         headingEn: 'International Enrolments portal & Wellington Student Visas',
         audience: 'international',
         bodyEn:
-          'International applicants apply online via `whitireiaweltec.ac.nz/enrolment-information/international-enrolments` (or through an authorised agent) for Porirua, Petone, or Wellington City qualifications, meeting academic and IELTS / TOEFL / PTE English thresholds before applying to Immigration New Zealand for a Fee Paying Student Visa. Confirm current visa and clinical-placement rules before acting.',
+          'International applicants apply online via whitireiaweltec.ac.nz/enrolment-information/international-enrolments (or through an authorised agent) for Porirua, Petone, or Wellington City qualifications, meeting academic and IELTS / TOEFL / PTE English thresholds before applying to Immigration New Zealand for a Fee Paying Student Visa. Confirm current visa and clinical-placement rules before acting.',
         sourceUrls: ['https://www.whitireiaweltec.ac.nz/enrolment-information/international-enrolments'],
       },
     ],
@@ -225,14 +225,14 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Creative portfolio vs technical programming screening for NZ students',
         audience: 'domestic',
         bodyEn:
-          'Domestic applicants apply directly to Media Design School (`mediadesignschool.com/courses`): visual degrees (3D Animation & VFX, Game Art, Media Design, Master of Design) evaluate a creative **portfolio** alongside NCEA University Entrance, whereas Bachelor of Software Engineering (Game Programming / AI) evaluates mathematics/coding readiness.',
+          'Domestic applicants apply directly to Media Design School (mediadesignschool.com/courses): visual degrees (3D Animation & VFX, Game Art, Media Design, Master of Design) evaluate a creative **portfolio** alongside NCEA University Entrance, whereas Bachelor of Software Engineering (Game Programming / AI) evaluates mathematics/coding readiness.',
         sourceUrls: ['https://www.mediadesignschool.com/courses'],
       },
       {
         headingEn: 'International students: portfolios, IELTS/Cambridge & Auckland visas',
         audience: 'international',
         bodyEn:
-          'International applicants apply via `mediadesignschool.com/international-students` with certified transcripts, creative portfolios (where required), and NZQA-approved English proficiency (such as IELTS Academic or Cambridge English) before applying to Immigration New Zealand for a Fee Paying Student Visa. Confirm current portfolio guidelines and INZ rules before acting.',
+          'International applicants apply via mediadesignschool.com/international-students with certified transcripts, creative portfolios (where required), and NZQA-approved English proficiency (such as IELTS Academic or Cambridge English) before applying to Immigration New Zealand for a Fee Paying Student Visa. Confirm current portfolio guidelines and INZ rules before acting.',
         sourceUrls: ['https://www.mediadesignschool.com/international-students'],
       },
     ],
@@ -423,14 +423,14 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Domestic online enrolment & clinical selection for Medical Imaging/Nursing',
         audience: 'domestic',
         bodyEn:
-          'Domestic learners submit applications via `ucol.ac.nz/study-at-ucol/apply-now` with certified NZ citizenship/residency ID and NCEA Level 3 University Entrance — noting competitive earlier cut-offs, science prerequisites, interviews, and Children’s Act vetting for UCOL’s Bachelor of Applied Science (Medical Imaging Technology) and Bachelor of Nursing.',
+          'Domestic learners submit applications via ucol.ac.nz/study-at-ucol/apply-now with certified NZ citizenship/residency ID and NCEA Level 3 University Entrance — noting competitive earlier cut-offs, science prerequisites, interviews, and Children’s Act vetting for UCOL’s Bachelor of Applied Science (Medical Imaging Technology) and Bachelor of Nursing.',
         sourceUrls: ['https://www.ucol.ac.nz/study-at-ucol/apply-now'],
       },
       {
         headingEn: 'International admissions in Palmerston North / Whanganui & visas',
         audience: 'international',
         bodyEn:
-          'International applicants apply via `ucol.ac.nz/study-at-ucol/international-students` with verified academic transcripts and NZQA-aligned IELTS or TOEFL scores to obtain an Offer of Place before applying to Immigration New Zealand for a Fee Paying Student Visa. Confirm international seat availability (especially on capped health courses) before applying.',
+          'International applicants apply via ucol.ac.nz/study-at-ucol/international-students with verified academic transcripts and NZQA-aligned IELTS or TOEFL scores to obtain an Offer of Place before applying to Immigration New Zealand for a Fee Paying Student Visa. Confirm international seat availability (especially on capped health courses) before applying.',
         sourceUrls: ['https://www.ucol.ac.nz/study-at-ucol/international-students'],
       },
     ],
@@ -487,14 +487,14 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Domestic Course Finder application & interview steps',
         audience: 'domestic',
         bodyEn:
-          'New Zealand citizens and residents choose their programme on NorthTec’s Course Finder (`northtec.ac.nz/info/how-to-apply`) and submit the online application with verified identity and NCEA transcripts (completing pre-entry interviews and safety checks for Nursing and Social Work) to receive an Offer of Place.',
+          'New Zealand citizens and residents choose their programme on NorthTec’s Course Finder (northtec.ac.nz/info/how-to-apply) and submit the online application with verified identity and NCEA transcripts (completing pre-entry interviews and safety checks for Nursing and Social Work) to receive an Offer of Place.',
         sourceUrls: ['https://www.northtec.ac.nz/info/how-to-apply'],
       },
       {
         headingEn: 'International study at Whangārei & Immigration NZ Student Visas',
         audience: 'international',
         bodyEn:
-          'International applicants apply via `northtec.ac.nz/explore/international` for NZQA-approved programmes at the Whangārei campus, satisfying academic equivalence and NZQA English proficiency requirements before applying to Immigration New Zealand for a Fee Paying Student Visa. Rules change frequently — verify open international intakes and visa conditions on `northtec.ac.nz` and Immigration New Zealand before acting.',
+          'International applicants apply via northtec.ac.nz/explore/international for NZQA-approved programmes at the Whangārei campus, satisfying academic equivalence and NZQA English proficiency requirements before applying to Immigration New Zealand for a Fee Paying Student Visa. Rules change frequently — verify open international intakes and visa conditions on northtec.ac.nz and Immigration New Zealand before acting.',
         sourceUrls: ['https://www.northtec.ac.nz/explore/international'],
       },
     ],
@@ -550,14 +550,14 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Domestic online enrolment & New Plymouth campus support',
         audience: 'domestic',
         bodyEn:
-          'Domestic learners submit applications through WITT’s online enrolment portal (`witt.ac.nz/information-and-enrolment/domestic/how-to-apply-and-enrol`) with NCEA transcripts and verified NZ citizenship/residency documentation (plus Nursing safety checks where applicable).',
+          'Domestic learners submit applications through WITT’s online enrolment portal (witt.ac.nz/information-and-enrolment/domestic/how-to-apply-and-enrol) with NCEA transcripts and verified NZ citizenship/residency documentation (plus Nursing safety checks where applicable).',
         sourceUrls: ['https://www.witt.ac.nz/information-and-enrolment/domestic/how-to-apply-and-enrol'],
       },
       {
         headingEn: 'International online form, NZIHT graduate diplomas & NZ visas',
         audience: 'international',
         bodyEn:
-          'International applicants select eligible New Plymouth programmes on `international-study-programmes` and apply via WITT’s online international form (`how-to-apply-2`), providing degree/school transcripts and NZQA-approved English proficiency evidence to secure an Offer of Place for an Immigration New Zealand Fee Paying Student Visa. Rules change frequently — confirm current entry, fee, and INZ visa rules on `witt.ac.nz` before acting.',
+          'International applicants select eligible New Plymouth programmes on international-study-programmes and apply via WITT’s online international form (how-to-apply-2), providing degree/school transcripts and NZQA-approved English proficiency evidence to secure an Offer of Place for an Immigration New Zealand Fee Paying Student Visa. Rules change frequently — confirm current entry, fee, and INZ visa rules on witt.ac.nz before acting.',
         sourceUrls: [
           'https://www.witt.ac.nz/international-students/international-study-programmes',
           'https://www.witt.ac.nz/international-students/international-support-and-resources/how-to-apply-2',
@@ -617,14 +617,14 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Domestic online enrolment for studio & online cohorts',
         audience: 'domestic',
         bodyEn:
-          'New Zealand citizens and resident-visa holders submit Yoobee’s online enrolment form (`yoobee.ac.nz/about/enrolment`) with verified ID, NCEA University Entrance (for bachelor’s entry), and creative portfolios where specified for studio animation/design tracks.',
+          'New Zealand citizens and resident-visa holders submit Yoobee’s online enrolment form (yoobee.ac.nz/about/enrolment) with verified ID, NCEA University Entrance (for bachelor’s entry), and creative portfolios where specified for studio animation/design tracks.',
         sourceUrls: ['https://www.yoobee.ac.nz/about/enrolment'],
       },
       {
         headingEn: 'International students: NZQA-accredited study & Student Visas',
         audience: 'international',
         bodyEn:
-          'International applicants apply online or via an authorised agent (`yoobee.ac.nz/international-students`) for on-campus diplomas, bachelor’s, and postgraduate software/creative degrees in Auckland, Wellington, or Christchurch, demonstrating NZQA-aligned English proficiency before applying to Immigration New Zealand for a Fee Paying Student Visa. Rules change frequently — verify current entry, fee, and visa requirements on `yoobee.ac.nz` and Immigration New Zealand before acting.',
+          'International applicants apply online or via an authorised agent (yoobee.ac.nz/international-students) for on-campus diplomas, bachelor’s, and postgraduate software/creative degrees in Auckland, Wellington, or Christchurch, demonstrating NZQA-aligned English proficiency before applying to Immigration New Zealand for a Fee Paying Student Visa. Rules change frequently — verify current entry, fee, and visa requirements on yoobee.ac.nz and Immigration New Zealand before acting.',
         sourceUrls: ['https://www.yoobee.ac.nz/international-students'],
       },
     ],
@@ -697,7 +697,7 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'TAFE Queensland International (CRICOS) & Subclass 500 visas',
         audience: 'international',
         bodyEn:
-          'International applicants select CRICOS-registered courses across Brisbane, Gold Coast, Sunshine Coast, Darling Downs, Wide Bay, or Far North Queensland on `tafeqld.edu.au/international` and apply directly or via a registered agent with academic transcripts and published English proficiency evidence to obtain a CoE for the Australian Student Visa (Subclass 500). Rules change frequently — verify Genuine Student, fee, and visa rules on `tafeqld.edu.au` and Home Affairs before acting.',
+          'International applicants select CRICOS-registered courses across Brisbane, Gold Coast, Sunshine Coast, Darling Downs, Wide Bay, or Far North Queensland on tafeqld.edu.au/international and apply directly or via a registered agent with academic transcripts and published English proficiency evidence to obtain a CoE for the Australian Student Visa (Subclass 500). Rules change frequently — verify Genuine Student, fee, and visa rules on tafeqld.edu.au and Home Affairs before acting.',
         sourceUrls: ['https://tafeqld.edu.au/international'],
       },
     ],
@@ -760,14 +760,14 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Direct monthly/semester domestic entry (no ATAR cut-off required)',
         audience: 'domestic',
         bodyEn:
-          'Australian domestic applicants apply **directly online** (`endeavour.edu.au/apply-to-study/domestic-students`) rather than through state TACs, qualifying with Australian Year 12 completion (without a minimum ATAR score), a Certificate IV or higher, or mature-age pathways and accessing FEE-HELP where eligible.',
+          'Australian domestic applicants apply **directly online** (endeavour.edu.au/apply-to-study/domestic-students) rather than through state TACs, qualifying with Australian Year 12 completion (without a minimum ATAR score), a Certificate IV or higher, or mature-age pathways and accessing FEE-HELP where eligible.',
         sourceUrls: ['https://www.endeavour.edu.au/apply-to-study/domestic-students'],
       },
       {
         headingEn: 'CRICOS-registered natural-health degrees for Subclass 500 visas',
         audience: 'international',
         bodyEn:
-          'International Student Visa (Subclass 500) applicants apply directly via `endeavour.edu.au/apply-to-study/international-students` for Endeavour’s **CRICOS-registered** courses at designated campuses (including Bachelor of Health Science streams in Acupuncture Therapies, Chinese Medicine, Naturopathy, and Clinical Nutrition as listed on Endeavour’s CRICOS profile), meeting Year 12 equivalence, Endeavour’s course English entry standards, and Ahpra/CMBA English registration standards where applicable before CoE issuance. Rules change frequently — verify active CRICOS course-campus listings, fees, and visa requirements on `endeavour.edu.au` and Home Affairs before acting.',
+          'International Student Visa (Subclass 500) applicants apply directly via endeavour.edu.au/apply-to-study/international-students for Endeavour’s **CRICOS-registered** courses at designated campuses (including Bachelor of Health Science streams in Acupuncture Therapies, Chinese Medicine, Naturopathy, and Clinical Nutrition as listed on Endeavour’s CRICOS profile), meeting Year 12 equivalence, Endeavour’s course English entry standards, and Ahpra/CMBA English registration standards where applicable before CoE issuance. Rules change frequently — verify active CRICOS course-campus listings, fees, and visa requirements on endeavour.edu.au and Home Affairs before acting.',
         sourceUrls: [
           'https://www.endeavour.edu.au/about-us/college-profile',
           'https://www.endeavour.edu.au/apply-to-study/international-students',
@@ -784,7 +784,7 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
       {
         questionEn: 'Can onshore international Student Visa holders study every Endeavour course?',
         answerEn:
-          'No. Onshore Student Visa (Subclass 500) holders may only enrol in Endeavour courses and campus locations carrying active CRICOS registration (check `endeavour.edu.au/apply-to-study/international-students`).',
+          'No. Onshore Student Visa (Subclass 500) holders may only enrol in Endeavour courses and campus locations carrying active CRICOS registration (check endeavour.edu.au/apply-to-study/international-students).',
         sourceUrls: ['https://www.endeavour.edu.au/apply-to-study/international-students'],
       },
     ],
@@ -829,7 +829,7 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Direct online TAFE NSW enrolment (no UAC needed for degrees)',
         audience: 'domestic',
         bodyEn:
-          'Domestic NSW learners select their campus and course directly on `tafensw.edu.au/study/enrol-apply/how-to` with a Unique Student Identifier (USI) — applying directly to TAFE NSW for both Smart and Skilled VET courses and TAFE NSW Higher Education degrees (without needing an ATAR on most direct degree entries, and with FEE-HELP available on eligible degrees).',
+          'Domestic NSW learners select their campus and course directly on tafensw.edu.au/study/enrol-apply/how-to with a Unique Student Identifier (USI) — applying directly to TAFE NSW for both Smart and Skilled VET courses and TAFE NSW Higher Education degrees (without needing an ATAR on most direct degree entries, and with FEE-HELP available on eligible degrees).',
         sourceUrls: [
           'https://www.tafensw.edu.au/degrees',
           'https://www.tafensw.edu.au/study/enrol-apply/how-to',
@@ -839,7 +839,7 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'TAFE NSW International portal, packaged pathways & Subclass 500',
         audience: 'international',
         bodyEn:
-          'International applicants browse CRICOS-approved Sydney and regional NSW courses on `tafensw.edu.au/international` and apply online directly or through a registered TAFE NSW agent (including Diploma-to-Degree packages), submitting Year 12/equivalent transcripts and published English proficiency evidence to obtain a CoE for the Subclass 500 Student Visa. Rules change frequently — verify current entry, fee, and visa requirements on `tafensw.edu.au` and Home Affairs before acting.',
+          'International applicants browse CRICOS-approved Sydney and regional NSW courses on tafensw.edu.au/international and apply online directly or through a registered TAFE NSW agent (including Diploma-to-Degree packages), submitting Year 12/equivalent transcripts and published English proficiency evidence to obtain a CoE for the Subclass 500 Student Visa. Rules change frequently — verify current entry, fee, and visa requirements on tafensw.edu.au and Home Affairs before acting.',
         sourceUrls: ['https://www.tafensw.edu.au/international'],
       },
     ],
@@ -900,7 +900,7 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Year 12 VTAC entry vs direct local applications & Free TAFE',
         audience: 'domestic',
         bodyEn:
-          'Current Victorian Year 12 students apply to participating bachelor’s and associate degrees via **VTAC**, while non-Year-12 degree applicants and all vocational/apprenticeship/Victorian Free TAFE learners apply directly via `melbournepolytechnic.edu.au/study/how-to-enrol/local-students/` (completing auditions/portfolios or teacher-education entry requirements where specified by the course).',
+          'Current Victorian Year 12 students apply to participating bachelor’s and associate degrees via **VTAC**, while non-Year-12 degree applicants and all vocational/apprenticeship/Victorian Free TAFE learners apply directly via melbournepolytechnic.edu.au/study/how-to-enrol/local-students/ (completing auditions/portfolios or teacher-education entry requirements where specified by the course).',
         sourceUrls: [
           'https://www.melbournepolytechnic.edu.au/study/how-to-enrol/',
           'https://www.melbournepolytechnic.edu.au/study/how-to-enrol/local-students/',
@@ -910,7 +910,7 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'International Students portal & Melbourne Subclass 500 visas',
         audience: 'international',
         bodyEn:
-          'International applicants apply via `melbournepolytechnic.edu.au/students/international-students/` (directly or through an authorised agent) for CRICOS-registered ELICOS, VET diplomas, bachelor’s, and master’s degrees in Melbourne, meeting course academic and English proficiency requirements prior to CoE issuance for the Australian Subclass 500 Student Visa. Rules change frequently — verify current entry, fee, and visa requirements on `melbournepolytechnic.edu.au` and Home Affairs before acting.',
+          'International applicants apply via melbournepolytechnic.edu.au/students/international-students/ (directly or through an authorised agent) for CRICOS-registered ELICOS, VET diplomas, bachelor’s, and master’s degrees in Melbourne, meeting course academic and English proficiency requirements prior to CoE issuance for the Australian Subclass 500 Student Visa. Rules change frequently — verify current entry, fee, and visa requirements on melbournepolytechnic.edu.au and Home Affairs before acting.',
         sourceUrls: ['https://www.melbournepolytechnic.edu.au/students/international-students/'],
       },
     ],
@@ -968,7 +968,7 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Direct VET applications vs SATAC for Degrees & Dual Offers',
         audience: 'domestic',
         bodyEn:
-          'Domestic South Australian learners apply directly on `tafesa.edu.au/apply-enrol/how-to-apply` (with a USI and Upfront Assessment of Need where subsidised) for standard VET courses, whereas **TAFE SA Higher Education degrees** and **University Dual Offer** diploma-to-degree packages apply through **SATAC**.',
+          'Domestic South Australian learners apply directly on tafesa.edu.au/apply-enrol/how-to-apply (with a USI and Upfront Assessment of Need where subsidised) for standard VET courses, whereas **TAFE SA Higher Education degrees** and **University Dual Offer** diploma-to-degree packages apply through **SATAC**.',
         sourceUrls: [
           'https://www.tafesa.edu.au/courses/degrees-at-tafe-sa',
           'https://www.tafesa.edu.au/apply-enrol/how-to-apply',
@@ -978,7 +978,7 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'TAFE SA International packaged university offers & Subclass 500',
         audience: 'international',
         bodyEn:
-          'International applicants apply via `tafesa.edu.au/international` for standalone CRICOS diplomas/degrees in Adelaide or **packaged TAFE SA + South Australian public university** dual CoE pathways, meeting published academic and English language requirements for the Australian Subclass 500 Student Visa. Rules change frequently — verify current entry, fee, and visa requirements on `tafesa.edu.au` and Home Affairs before acting.',
+          'International applicants apply via tafesa.edu.au/international for standalone CRICOS diplomas/degrees in Adelaide or **packaged TAFE SA + South Australian public university** dual CoE pathways, meeting published academic and English language requirements for the Australian Subclass 500 Student Visa. Rules change frequently — verify current entry, fee, and visa requirements on tafesa.edu.au and Home Affairs before acting.',
         sourceUrls: ['https://www.tafesa.edu.au/international'],
       },
     ],
@@ -1034,14 +1034,14 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Direct portfolio / coding interview admission (no ATAR cut-off)',
         audience: 'domestic',
         bodyEn:
-          'Australian and New Zealand residents apply **directly online** via `aie.edu.au/apply/` rather than through state TACs: Art, Animation, VFX, and Design applicants present a creative **portfolio** at an AIE interview, while Game Programming applicants complete a C++/mathematics readiness task and interview (with VET Student Loans on Advanced Diplomas and FEE-HELP on Bachelor’s degrees).',
+          'Australian and New Zealand residents apply **directly online** via aie.edu.au/apply/ rather than through state TACs: Art, Animation, VFX, and Design applicants present a creative **portfolio** at an AIE interview, while Game Programming applicants complete a C++/mathematics readiness task and interview (with VET Student Loans on Advanced Diplomas and FEE-HELP on Bachelor’s degrees).',
         sourceUrls: ['https://aie.edu.au/apply/'],
       },
       {
         headingEn: 'CRICOS 02406F (VET) & 03986F (Higher Ed) international entry',
         audience: 'international',
         bodyEn:
-          'International applicants aged **18 or older** apply via `aie.edu.au/student-information/international-students/` — under **CRICOS 02406F** for AIE vocational courses or **CRICOS 03986F** (Sydney and Canberra) for AIE Institute higher-education degrees — completing the online portfolio/programming interview and meeting AIE’s published English language requirements (for 2026 vocational entry, IELTS 6.0 overall with minimum 5.5 Writing and 6.0 Listening, or higher where specified for degree tracks) before CoE issuance for the Australian Subclass 500 Student Visa. Rules change frequently — verify active CRICOS campus/course codes, English bands, and visa rules on `aie.edu.au` and Home Affairs before acting.',
+          'International applicants aged **18 or older** apply via aie.edu.au/student-information/international-students/ — under **CRICOS 02406F** for AIE vocational courses or **CRICOS 03986F** (Sydney and Canberra) for AIE Institute higher-education degrees — completing the online portfolio/programming interview and meeting AIE’s published English language requirements (for 2026 vocational entry, IELTS 6.0 overall with minimum 5.5 Writing and 6.0 Listening, or higher where specified for degree tracks) before CoE issuance for the Australian Subclass 500 Student Visa. Rules change frequently — verify active CRICOS campus/course codes, English bands, and visa rules on aie.edu.au and Home Affairs before acting.',
         sourceUrls: [
           'https://aie.edu.au/about-us/about-aie/',
           'https://aie.edu.au/student-information/international-students/',
@@ -1103,14 +1103,14 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'WA TAFE Admissions for full-time competitive courses & USI',
         audience: 'domestic',
         bodyEn:
-          'Local Western Australian residents obtain a **Unique Student Identifier (USI)** and submit full-time competitive course applications centrally through **WA TAFE Admissions** (`tasonline.tafe.wa.edu.au`, linked from `northmetrotafe.wa.edu.au/apply-and-enrol`) or enrol directly online for non-competitive/part-time and Fee-Free / Lower-Fees WA skill courses.',
+          'Local Western Australian residents obtain a **Unique Student Identifier (USI)** and submit full-time competitive course applications centrally through **WA TAFE Admissions** (tasonline.tafe.wa.edu.au, linked from northmetrotafe.wa.edu.au/apply-and-enrol) or enrol directly online for non-competitive/part-time and Fee-Free / Lower-Fees WA skill courses.',
         sourceUrls: ['https://www.northmetrotafe.wa.edu.au/apply-and-enrol'],
       },
       {
         headingEn: 'Centralized international admission via TAFE International WA (TIWA)',
         audience: 'international',
         bodyEn:
-          'All international Student Visa (Subclass 500) applications for North Metropolitan TAFE are managed centrally by the WA Government’s **TAFE International Western Australia (TIWA)** (`tafeinternational.wa.edu.au/about-tiwa`), which assesses Year 11/12 academic equivalence, published English proficiency requirements, and university-pathway packages before issuing the Confirmation of Enrolment (CoE). Rules change frequently — verify current entry, fee, and visa requirements on `tafeinternational.wa.edu.au` and Home Affairs before acting.',
+          'All international Student Visa (Subclass 500) applications for North Metropolitan TAFE are managed centrally by the WA Government’s **TAFE International Western Australia (TIWA)** (tafeinternational.wa.edu.au/about-tiwa), which assesses Year 11/12 academic equivalence, published English proficiency requirements, and university-pathway packages before issuing the Confirmation of Enrolment (CoE). Rules change frequently — verify current entry, fee, and visa requirements on tafeinternational.wa.edu.au and Home Affairs before acting.',
         sourceUrls: ['https://www.tafeinternational.wa.edu.au/about-tiwa'],
       },
     ],
@@ -1166,14 +1166,14 @@ export const ANZ_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Domestic WA enrolment, USI & VET Student Loans',
         audience: 'domestic',
         bodyEn:
-          'Regional WA and Australian domestic learners apply via `southregionaltafe.wa.edu.au/apply-and-enrol` (through WA TAFE Admissions for competitive full-time intakes or direct campus enrolment for non-competitive courses), supplying a **USI** and checking Lower Fees, Local Skills or federal VET Student Loan eligibility on approved diplomas.',
+          'Regional WA and Australian domestic learners apply via southregionaltafe.wa.edu.au/apply-and-enrol (through WA TAFE Admissions for competitive full-time intakes or direct campus enrolment for non-competitive courses), supplying a **USI** and checking Lower Fees, Local Skills or federal VET Student Loan eligibility on approved diplomas.',
         sourceUrls: ['https://www.southregionaltafe.wa.edu.au/apply-and-enrol'],
       },
       {
         headingEn: 'Regional WA international study (Albany, Bunbury & Margaret River) via TIWA',
         audience: 'international',
         bodyEn:
-          'International applicants seeking designated **regional WA** vocational study (primarily at CRICOS-approved **Albany**, **Bunbury**, and **Margaret River** campuses) apply centrally through **TAFE International Western Australia (TIWA)** (`tafeinternational.wa.edu.au/about-tiwa`), satisfying academic and published English proficiency criteria for CoE issuance and the Australian Subclass 500 Student Visa. Rules change frequently — verify active CRICOS campus/course availability, fees, and visa rules on `tafeinternational.wa.edu.au` and Home Affairs before acting.',
+          'International applicants seeking designated **regional WA** vocational study (primarily at CRICOS-approved **Albany**, **Bunbury**, and **Margaret River** campuses) apply centrally through **TAFE International Western Australia (TIWA)** (tafeinternational.wa.edu.au/about-tiwa), satisfying academic and published English proficiency criteria for CoE issuance and the Australian Subclass 500 Student Visa. Rules change frequently — verify active CRICOS campus/course availability, fees, and visa rules on tafeinternational.wa.edu.au and Home Affairs before acting.',
         sourceUrls: ['https://www.tafeinternational.wa.edu.au/about-tiwa'],
       },
     ],

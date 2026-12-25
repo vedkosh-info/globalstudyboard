@@ -574,7 +574,7 @@ export const PEER_WAVE2_UK_ANZ_ME_RUSSIA_GUIDES: Guide[] = [
         headingEn: 'Master’s, PhD, and international student admission steps',
         audience: 'international',
         bodyEn:
-          'Graduate applicants to MSc, MBA, and PhD programmes in computing, engineering, and business technology submit accredited bachelor’s/master’s transcripts and required English proficiency scores through PSUT’s online platform.\n\nNon-Jordanian applicants obtain Jordanian Ministry equivalency for foreign certificates and arrange entry visas and annual student residence permits after admission confirmation. Rules change frequently — verify current visa and equivalency rules on Jordan’s official government portal (`jordan.gov.jo`) and PSUT’s Deanship of Admissions before acting.',
+          'Graduate applicants to MSc, MBA, and PhD programmes in computing, engineering, and business technology submit accredited bachelor’s/master’s transcripts and required English proficiency scores through PSUT’s online platform.\n\nNon-Jordanian applicants obtain Jordanian Ministry equivalency for foreign certificates and arrange entry visas and annual student residence permits after admission confirmation. Rules change frequently — verify current visa and equivalency rules on Jordan’s official government portal (jordan.gov.jo) and PSUT’s Deanship of Admissions before acting.',
         sourceUrls: [
           'https://www.psut.edu.jo/en/application-form-and-your-admissions-platform',
           'https://jordan.gov.jo/Default/En',
@@ -630,7 +630,7 @@ export const PEER_WAVE2_UK_ANZ_ME_RUSSIA_GUIDES: Guide[] = [
         headingEn: 'Omani HEAC ministry-sponsored vs direct undergraduate entry',
         audience: 'domestic',
         bodyEn:
-          'Omani citizens competing for Ministry of Higher Education, Research and Innovation (MOHERI) internal scholarships apply centrally through the Higher Education Admission Centre (`heac.gov.om`) using Oman’s General Education Diploma, while self-funded domestic and transfer ("Advanced Standing") applicants apply directly through Sohar University’s Admission Portal.\n\nDirect entry into English-medium degree courses without the General Foundation Programme English component requires IELTS 5.0 (minimum 4.5 in each band), TOEFL iBT 58 / PBT 500, at least 61% on the Sohar University English Placement Test, or prior GFP completion at a MOHERI-recognised institution.',
+          'Omani citizens competing for Ministry of Higher Education, Research and Innovation (MOHERI) internal scholarships apply centrally through the Higher Education Admission Centre (heac.gov.om) using Oman’s General Education Diploma, while self-funded domestic and transfer ("Advanced Standing") applicants apply directly through Sohar University’s Admission Portal.\n\nDirect entry into English-medium degree courses without the General Foundation Programme English component requires IELTS 5.0 (minimum 4.5 in each band), TOEFL iBT 58 / PBT 500, at least 61% on the Sohar University English Placement Test, or prior GFP completion at a MOHERI-recognised institution.',
         sourceUrls: [
           'https://www.su.edu.om/how-to-apply/',
           'https://www.heac.gov.om/',
@@ -640,7 +640,7 @@ export const PEER_WAVE2_UK_ANZ_ME_RUSSIA_GUIDES: Guide[] = [
         headingEn: 'Postgraduate degrees and international student visas in Oman',
         audience: 'international',
         bodyEn:
-          'International undergraduate and postgraduate (Master’s, MBA, DBA, PhD) applicants apply directly online to Sohar University with attested secondary/university credentials (recognised for overseas equivalency) and required IELTS or TOEFL scores for English-medium degrees.\n\nAdmitted international students coordinate student entry visas through Sohar University and the Royal Oman Police immigration system. Rules change frequently — verify current Omani visa regulations on Royal Oman Police (`rop.gov.om`) before acting.',
+          'International undergraduate and postgraduate (Master’s, MBA, DBA, PhD) applicants apply directly online to Sohar University with attested secondary/university credentials (recognised for overseas equivalency) and required IELTS or TOEFL scores for English-medium degrees.\n\nAdmitted international students coordinate student entry visas through Sohar University and the Royal Oman Police immigration system. Rules change frequently — verify current Omani visa regulations on Royal Oman Police (rop.gov.om) before acting.',
         sourceUrls: [
           'https://www.su.edu.om/how-to-apply-pg/',
           'https://www.rop.gov.om/english/',
@@ -708,7 +708,7 @@ export const PEER_WAVE2_UK_ANZ_ME_RUSSIA_GUIDES: Guide[] = [
         headingEn: 'International students: credential attestation and Bahrain eVisa',
         audience: 'international',
         bodyEn:
-          'International applicants apply online via ADREG, submit attested transcripts and passport documentation for HEC equivalency review, and meet English proficiency requirements.\n\nOnce admitted, international students coordinate student entry visas and residence permits in Bahrain with Ahlia University’s International Relations / Student Affairs teams and Bahrain’s official eVisa portal. Rules change frequently — verify current visa requirements on `evisa.gov.bh` before acting.',
+          'International applicants apply online via ADREG, submit attested transcripts and passport documentation for HEC equivalency review, and meet English proficiency requirements.\n\nOnce admitted, international students coordinate student entry visas and residence permits in Bahrain with Ahlia University’s International Relations / Student Affairs teams and Bahrain’s official eVisa portal. Rules change frequently — verify current visa requirements on evisa.gov.bh before acting.',
         sourceUrls: [
           'https://www.ahlia.edu.bh/international-students/',
           'https://www.evisa.gov.bh/',
@@ -914,7 +914,7 @@ export const PEER_WAVE2_UK_ANZ_ME_RUSSIA_GUIDES: Guide[] = [
         headingEn: 'Doctoral & postgraduate testing and international C9 student visas',
         audience: 'international',
         bodyEn:
-          'International undergraduate medical and dental applicants apply through KazNMU’s Selection Committee for Foreign Applicants with notarised secondary transcripts (Chemistry, Biology, and English) and an admission interview; Indian nationals intending to practise in India must also hold a valid NEET-UG qualification under NMC rules.\n\nDoctoral (PhD) candidates submit accepted language certificates (such as IELTS Academic, TOEFL iBT/ITP, TOEIC, Duolingo, or KAZTEST where required) and sit the National Testing Center doctoral exam. Admitted foreign students obtain a Category C9 student visa via Kazakhstan’s migration authorities. Rules change frequently — verify current visa and health-ministry rules on `gov.kz` and KazNMU’s portal before acting.',
+          'International undergraduate medical and dental applicants apply through KazNMU’s Selection Committee for Foreign Applicants with notarised secondary transcripts (Chemistry, Biology, and English) and an admission interview; Indian nationals intending to practise in India must also hold a valid NEET-UG qualification under NMC rules.\n\nDoctoral (PhD) candidates submit accepted language certificates (such as IELTS Academic, TOEFL iBT/ITP, TOEIC, Duolingo, or KAZTEST where required) and sit the National Testing Center doctoral exam. Admitted foreign students obtain a Category C9 student visa via Kazakhstan’s migration authorities. Rules change frequently — verify current visa and health-ministry rules on gov.kz and KazNMU’s portal before acting.',
         sourceUrls: [
           'https://kaznmu.edu.kz/en/for-foreign-applicants/',
           'https://kaznmu.edu.kz/en/doctoral-studies-phd/',
@@ -978,7 +978,7 @@ export const PEER_WAVE2_UK_ANZ_ME_RUSSIA_GUIDES: Guide[] = [
         headingEn: 'MBA in Digital Transformation, International Special Track & A-2 visas',
         audience: 'international',
         bodyEn:
-          'Foreign nationals apply for undergraduate study either via the IUT Entrance Examination or through the International Student Special Admission track (document evaluation and interview). Graduate applicants to the MBA in Digital Transformation hold a bachelor’s degree, pass the IUT graduate entrance exam, and submit IELTS 5.5+ or TOEFL iBT 71+ (unless exempt via a qualifying English-medium degree).\n\nAdmitted international students arrange an Uzbekistan student entry visa and temporary residence registration with IUT support. Rules change frequently — verify current Uzbekistan visa procedures on `gov.uz` and IUT’s Admissions Office before acting.',
+          'Foreign nationals apply for undergraduate study either via the IUT Entrance Examination or through the International Student Special Admission track (document evaluation and interview). Graduate applicants to the MBA in Digital Transformation hold a bachelor’s degree, pass the IUT graduate entrance exam, and submit IELTS 5.5+ or TOEFL iBT 71+ (unless exempt via a qualifying English-medium degree).\n\nAdmitted international students arrange an Uzbekistan student entry visa and temporary residence registration with IUT support. Rules change frequently — verify current Uzbekistan visa procedures on gov.uz and IUT’s Admissions Office before acting.',
         sourceUrls: [
           'https://inha.uz/prospective-students/admissions/application-guideline/',
           'https://inha.uz/postgraduate/application-guideline-m/',

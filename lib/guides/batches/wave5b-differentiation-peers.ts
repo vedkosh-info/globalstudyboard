@@ -82,7 +82,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: '3-year English/Welsh/NI Honours vs 4-year Scottish MA/BSc structures',
         bodyEn:
-          'Higher education in the United Kingdom is subject-led from Day 1 rather than built around US-style undeclared general education: in England, Wales, and Northern Ireland most bachelor’s Honours degrees span **three years** (four with a sandwich placement or integrated master’s MEng/MSci) and taught master’s degrees span **12 months**, whereas in Scotland undergraduate Honours degrees typically span **four years**.\n\nCompare module tables and professional accreditations directly on official `.ac.uk` university sites and **ucas.com** (attributing any QS or Times Higher Education rank to its publisher).',
+          'Higher education in the United Kingdom is subject-led from Day 1 rather than built around US-style undeclared general education: in England, Wales, and Northern Ireland most bachelor’s Honours degrees span **three years** (four with a sandwich placement or integrated master’s MEng/MSci) and taught master’s degrees span **12 months**, whereas in Scotland undergraduate Honours degrees typically span **four years**.\n\nCompare module tables and professional accreditations directly on official .ac.uk university sites and **ucas.com** (attributing any QS or Times Higher Education rank to its publisher).',
         bullets: [
           'Pick your exact degree subject first — UK UCAS personal statements address one discipline across choices',
           'Note 3-year Honours in England/Wales/NI vs 4-year Honours in Scotland (1-year MSc/MA postgrad UK-wide)',
@@ -92,12 +92,12 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Five-choice UCAS undergraduate applications vs direct postgraduate portals',
         bodyEn:
-          'Nearly all full-time UK undergraduate degrees are applied for through **UCAS (ucas.com)** in a single online submission covering up to **five course choices** (capped at four choices for Medicine, Dentistry, or Veterinary Medicine), structured personal-statement questions, predicted/achieved grades, and one academic reference.\n\nTaught postgraduate (MSc, MA, LLM, MBA) and PhD applicants normally apply **directly** on each university’s `.ac.uk` postgraduate portal. Check mid-October (Oxbridge/Medicine) vs January equal-consideration UCAS deadlines on ucas.com.',
+          'Nearly all full-time UK undergraduate degrees are applied for through **UCAS (ucas.com)** in a single online submission covering up to **five course choices** (capped at four choices for Medicine, Dentistry, or Veterinary Medicine), structured personal-statement questions, predicted/achieved grades, and one academic reference.\n\nTaught postgraduate (MSc, MA, LLM, MBA) and PhD applicants normally apply **directly** on each university’s .ac.uk postgraduate portal. Check mid-October (Oxbridge/Medicine) vs January equal-consideration UCAS deadlines on ucas.com.',
       },
       {
         headingEn: 'A-Level / IB / international tariffs, IELTS SELT, and UCAT/LNAT tests',
         bodyEn:
-          'UK courses state academic entry offers in GCE A-Level grades (e.g. AAA–ABB), IB Diploma points/HL subjects, or country-specific international qualification tables (such as Indian Standard XII, US AP/SAT, or recognized International Foundation Years), paired with English proficiency via **IELTS Academic** (`ielts.org`) or another university-accepted test.\n\nClinical and selective degrees add national admissions tests — **UCAT** for Medicine/Dentistry, **LNAT** for participating Law faculties, and **TMUA/ESAT** or Oxford tests for selected STEM/Economics courses. Confirm exact offer conditions on the official course page.',
+          'UK courses state academic entry offers in GCE A-Level grades (e.g. AAA–ABB), IB Diploma points/HL subjects, or country-specific international qualification tables (such as Indian Standard XII, US AP/SAT, or recognized International Foundation Years), paired with English proficiency via **IELTS Academic** (ielts.org) or another university-accepted test.\n\nClinical and selective degrees add national admissions tests — **UCAT** for Medicine/Dentistry, **LNAT** for participating Law faculties, and **TMUA/ESAT** or Oxford tests for selected STEM/Economics courses. Confirm exact offer conditions on the official course page.',
       },
       {
         headingEn: 'Licensed Student Sponsor CAS, IHS surcharge, and the GOV.UK Student visa',
@@ -107,7 +107,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Overseas tuition bands, Chevening / Commonwealth awards, and bursaries',
         bodyEn:
-          'UK universities charge separate Home vs International/Overseas annual tuition rates (with laboratory and clinical courses priced higher than classroom degrees). External fully funded postgraduate schemes include **Chevening Scholarships** (1-year master’s) and **Commonwealth Scholarships**, alongside British Council GREAT Scholarships and automatic/application-based `.ac.uk` international merit waivers.\n\nNever pay third parties claiming "guaranteed UK scholarships" — verify award terms on official scheme pages.',
+          'UK universities charge separate Home vs International/Overseas annual tuition rates (with laboratory and clinical courses priced higher than classroom degrees). External fully funded postgraduate schemes include **Chevening Scholarships** (1-year master’s) and **Commonwealth Scholarships**, alongside British Council GREAT Scholarships and automatic/application-based .ac.uk international merit waivers.\n\nNever pay third parties claiming "guaranteed UK scholarships" — verify award terms on official scheme pages.',
       },
       {
         headingEn: 'UKVI eVisa onboarding, GP registration, and campus enrolment',
@@ -210,7 +210,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Checking the work condition on your UKVI eVisa / decision notice',
         bodyEn:
-          'Whether an international student may take paid or unpaid work in the United Kingdom is determined strictly by the conditions attached to their **UK Student visa** (`gov.uk/student-visa/work`) and displayed in their online **UKVI eVisa** share-code status. Full-time degree-level students sponsored by a higher-education provider with a track record of compliance normally receive restricted work permission, whereas short-term Visitor/part-time study routes prohibit work altogether.\n\nThis guide summarises official **GOV.UK** rules as general factual information, never legal or immigration advice. Rules change frequently — check your personal eVisa conditions and gov.uk/student-visa/work before accepting any shift.',
+          'Whether an international student may take paid or unpaid work in the United Kingdom is determined strictly by the conditions attached to their **UK Student visa** (gov.uk/student-visa/work) and displayed in their online **UKVI eVisa** share-code status. Full-time degree-level students sponsored by a higher-education provider with a track record of compliance normally receive restricted work permission, whereas short-term Visitor/part-time study routes prohibit work altogether.\n\nThis guide summarises official **GOV.UK** rules as general factual information, never legal or immigration advice. Rules change frequently — check your personal eVisa conditions and gov.uk/student-visa/work before accepting any shift.',
       },
       {
         headingEn: 'Weekly term-time caps: 20 hours (RQF Level 6+ degrees) vs 10 hours',
@@ -292,7 +292,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Authoritative verification on GOV.UK (gov.uk/student-visa)',
         bodyEn:
-          '**GOV.UK (`gov.uk/student-visa`)** is the sole statutory publication for UK Student visa fees, IHS rates, monthly London vs outside-London maintenance figures, tuberculosis (TB) test clinic lists, and student dependant rules (currently restricted largely to government-sponsored students and PhD/research-based postgraduate degrees).\n\nAlways read the live GOV.UK pages rather than relying on older consultancy PDFs.',
+          '**GOV.UK (gov.uk/student-visa)** is the sole statutory publication for UK Student visa fees, IHS rates, monthly London vs outside-London maintenance figures, tuberculosis (TB) test clinic lists, and student dependant rules (currently restricted largely to government-sponsored students and PhD/research-based postgraduate degrees).\n\nAlways read the live GOV.UK pages rather than relying on older consultancy PDFs.',
       },
       {
         headingEn: 'Credibility interviews and non-advice notice',
@@ -331,7 +331,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Fixed Irish statutory calendar for 20-hour vs 40-hour weeks',
         bodyEn:
-          'Unlike countries where each university’s semester dates define full-time holiday work, Irish Immigration sets **fixed national calendar windows** for Stamp 2 students (`irishimmigration.ie`): eligible Stamp 2 holders are commonly permitted up to **20 hours per week** during the rest of the year, and up to **40 hours per week** strictly during the two statutory holiday windows (**June, July, August, and September**, plus **15 December to 15 January** inclusive).\n\nVerify whether those statutory dates and weekly caps remain unchanged on **irishimmigration.ie** for your current registration year.',
+          'Unlike countries where each university’s semester dates define full-time holiday work, Irish Immigration sets **fixed national calendar windows** for Stamp 2 students (irishimmigration.ie): eligible Stamp 2 holders are commonly permitted up to **20 hours per week** during the rest of the year, and up to **40 hours per week** strictly during the two statutory holiday windows (**June, July, August, and September**, plus **15 December to 15 January** inclusive).\n\nVerify whether those statutory dates and weekly caps remain unchanged on **irishimmigration.ie** for your current registration year.',
         bullets: [
           'Standard academic-year cap on Stamp 2: up to 20 hours per week',
           'Statutory 40 hours/week windows: June–September (inclusive) and 15 December–15 January',
@@ -387,7 +387,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Ruprecht-Karls-Universität Heidelberg (Germany’s oldest university, in Baden-Württemberg)',
         bodyEn:
-          'Heidelberg University (**uni-heidelberg.de**), founded in 1386 in Heidelberg, Baden-Württemberg, is a German University of Excellence spanning twelve faculties across biosciences, medicine (Heidelberg & Mannheim faculties), physics and astronomy, mathematics and computer science, chemistry/earth sciences, law, economics/social sciences, philosophy, humanities, and modern languages.\n\nNote that Ruprecht-Karls-Universität Heidelberg in Germany (`uni-heidelberg.de`) is completely unrelated to Heidelberg University in Ohio, USA.',
+          'Heidelberg University (**uni-heidelberg.de**), founded in 1386 in Heidelberg, Baden-Württemberg, is a German University of Excellence spanning twelve faculties across biosciences, medicine (Heidelberg & Mannheim faculties), physics and astronomy, mathematics and computer science, chemistry/earth sciences, law, economics/social sciences, philosophy, humanities, and modern languages.\n\nNote that Ruprecht-Karls-Universität Heidelberg in Germany (uni-heidelberg.de) is completely unrelated to Heidelberg University in Ohio, USA.',
       },
       {
         headingEn: 'Checking NC-restricted vs open subjects and Bachelor’s vs Master’s entry',
@@ -397,7 +397,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'HZB school-leaving recognition (anabin / Studienkolleg) and APS certificates',
         bodyEn:
-          'Non-EU undergraduate applicants must hold a secondary diploma recognised as a German higher-education entrance qualification (**Hochschulzugangsberechtigung, HZB**) under Germany’s ZAB **anabin** framework (`study-in-germany.com`). Candidates whose 12-year school certificate requires a preparatory year first apply for Heidelberg’s **Studienkolleg** assessment test (*Aufnahmeprüfung*) leading to the *Feststellungsprüfung (FSP)*.\n\nApplicants holding qualifications from **India, China, or Vietnam** must also obtain an official **APS (Akademische Prüfstelle)** certificate prior to enrolment/visa steps — confirm current APS and preliminary-review rules on uni-heidelberg.de.',
+          'Non-EU undergraduate applicants must hold a secondary diploma recognised as a German higher-education entrance qualification (**Hochschulzugangsberechtigung, HZB**) under Germany’s ZAB **anabin** framework (study-in-germany.com). Candidates whose 12-year school certificate requires a preparatory year first apply for Heidelberg’s **Studienkolleg** assessment test (*Aufnahmeprüfung*) leading to the *Feststellungsprüfung (FSP)*.\n\nApplicants holding qualifications from **India, China, or Vietnam** must also obtain an official **APS (Akademische Prüfstelle)** certificate prior to enrolment/visa steps — confirm current APS and preliminary-review rules on uni-heidelberg.de.',
         bullets: [
           'Check direct HZB vs Studienkolleg (FSP) status under Germany’s ZAB / anabin rules',
           'Obtain mandatory APS verification early if your prior schooling/degree is from India, China, or Vietnam',
@@ -451,12 +451,12 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Six-year "Kierunek Lekarski" English Divisions at Polish public medical universities',
         bodyEn:
-          'In Poland — a European Union and Schengen member state — undergraduate medicine is taught as a **six-year long-cycle integrated Master’s degree (*jednolite studia magisterskie*, Kierunek Lekarski)** awarding the title **Lekarz (MD)** through dedicated **English Divisions** at public medical universities such as the Medical University of Warsaw, Medical University of Gdańsk, and Jagiellonian University Medical College (`study.gov.pl`).\n\nUnlike open-admission destinations, Polish public medical faculties screen international candidates through competitive Biology/Chemistry entrance exams and strict Polish **NAWA** secondary-credential verification.',
+          'In Poland — a European Union and Schengen member state — undergraduate medicine is taught as a **six-year long-cycle integrated Master’s degree (*jednolite studia magisterskie*, Kierunek Lekarski)** awarding the title **Lekarz (MD)** through dedicated **English Divisions** at public medical universities such as the Medical University of Warsaw, Medical University of Gdańsk, and Jagiellonian University Medical College (study.gov.pl).\n\nUnlike open-admission destinations, Polish public medical faculties screen international candidates through competitive Biology/Chemistry entrance exams and strict Polish **NAWA** secondary-credential verification.',
       },
       {
         headingEn: 'English Division science competency exams vs MCAT / UCAT / GAMSAT pathways',
         bodyEn:
-          'As documented on Poland’s official NAWA **Study in Poland** portal (`study.gov.pl`) and institutional English Division rules, Polish medical universities require applicants either to sit the university’s own written **Competency / Entrance Exam** in **Biology and Chemistry** (frequently paired with Physics/Mathematics questions and an oral structured interview, as at Gdańsk or Warsaw) OR — at institutions like the Medical University of Warsaw — to submit a qualifying **MCAT, GAMSAT, or UCAT** score within validity.\n\nHigh-school Biology and Chemistry must also appear on your Class 12 / IB / A-Level transcript; check each Polish medical university’s ORS recruitment portal for exact exam dates and point rubrics.',
+          'As documented on Poland’s official NAWA **Study in Poland** portal (study.gov.pl) and institutional English Division rules, Polish medical universities require applicants either to sit the university’s own written **Competency / Entrance Exam** in **Biology and Chemistry** (frequently paired with Physics/Mathematics questions and an oral structured interview, as at Gdańsk or Warsaw) OR — at institutions like the Medical University of Warsaw — to submit a qualifying **MCAT, GAMSAT, or UCAT** score within validity.\n\nHigh-school Biology and Chemistry must also appear on your Class 12 / IB / A-Level transcript; check each Polish medical university’s ORS recruitment portal for exact exam dates and point rubrics.',
         bullets: [
           'University-run written Biology & Chemistry entrance exam + interview at most Polish English Divisions',
           'Alternative international test pathway (MCAT, UCAT, or GAMSAT) accepted at selected universities such as Warsaw',
@@ -471,7 +471,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Auditing Polish MD + Staż Podyplomowy against India’s NMC FMGL rules',
         bodyEn:
-          'Indian citizens and OCIs must qualify in **NTA NEET-UG** (`neet.nta.nic.in`) prior to Polish medical admission (valid for three years per NMC). Crucially, under **NMC’s Foreign Medical Graduate Licentiate (FMGL) Regulations 2021** (`nmc.org.in/page/information-desk-for-students-to-study-abroad`), graduates must complete >=54 months of medical study, a **12-month practical clerkship/internship in the same foreign country/institution**, and hold legal eligibility to register/practise medicine in Poland.\n\nIn Poland, full medical licensing involves the six-year MD (which incorporates practical 6th-year clinical rotations under updated Polish standards) plus Poland’s postgraduate internship (*staż podyplomowy*) and **LEK** (Medical Final Examination, available in Polish/English rules per Polish Chamber of Physicians). Verify in writing how Poland’s 6th-year practical training vs *staż* + LEK maps onto current NMC FMGL advisories on **nmc.org.in** before enrolling.',
+          'Indian citizens and OCIs must qualify in **NTA NEET-UG** (neet.nta.nic.in) prior to Polish medical admission (valid for three years per NMC). Crucially, under **NMC’s Foreign Medical Graduate Licentiate (FMGL) Regulations 2021** (nmc.org.in/page/information-desk-for-students-to-study-abroad), graduates must complete >=54 months of medical study, a **12-month practical clerkship/internship in the same foreign country/institution**, and hold legal eligibility to register/practise medicine in Poland.\n\nIn Poland, full medical licensing involves the six-year MD (which incorporates practical 6th-year clinical rotations under updated Polish standards) plus Poland’s postgraduate internship (*staż podyplomowy*) and **LEK** (Medical Final Examination, available in Polish/English rules per Polish Chamber of Physicians). Verify in writing how Poland’s 6th-year practical training vs *staż* + LEK maps onto current NMC FMGL advisories on **nmc.org.in** before enrolling.',
         bullets: [
           'Qualify in NTA NEET-UG before admission (3-year NMC eligibility validity)',
           'Verify how Polish 6-year MD practical rotations, Staż Podyplomowy, and LEK map onto NMC FMGL 2021 rules',
@@ -491,7 +491,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Applying directly via official .edu.pl portals without "guaranteed seat" agents',
         bodyEn:
-          'Public Polish medical universities publish transparent PLN/EUR annual English Division fees and run direct online recruitment portals (ORS/IRK). Reject any consultancy promising to waive entrance exams or "guarantee NMC/EU licensing" — cross-check every requirement on `.edu.pl` sites, **study.gov.pl**, and **nmc.org.in**.',
+          'Public Polish medical universities publish transparent PLN/EUR annual English Division fees and run direct online recruitment portals (ORS/IRK). Reject any consultancy promising to waive entrance exams or "guarantee NMC/EU licensing" — cross-check every requirement on .edu.pl sites, **study.gov.pl**, and **nmc.org.in**.',
         bullets: [
           'Register directly on the Polish medical university’s official English Division ORS/IRK system',
           'Prepare apostilled Class 12 PCB transcripts and NAWA recognition documentation early',
@@ -536,7 +536,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Points-tested stream of Subclass 189: federal PR without state or employer nomination',
         bodyEn:
-          'Australia’s **Skilled Independent visa (subclass 189 — Points-tested stream)** (`immi.homeaffairs.gov.au`) is a federal permanent residence visa for invited skilled workers whose nominated occupation sits on Australia’s **Medium and Long-term Strategic Skills List (MLTSSL)** — requiring **zero** employer sponsorship, state/territory government nomination, or regional residence tie.\n\nThis guide provides high-level factual information only, never migration or legal advice (regulated in Australia under OMARA / legal-practice law). Migration settings change frequently — verify every criterion on **immi.homeaffairs.gov.au** before acting.',
+          'Australia’s **Skilled Independent visa (subclass 189 — Points-tested stream)** (immi.homeaffairs.gov.au) is a federal permanent residence visa for invited skilled workers whose nominated occupation sits on Australia’s **Medium and Long-term Strategic Skills List (MLTSSL)** — requiring **zero** employer sponsorship, state/territory government nomination, or regional residence tie.\n\nThis guide provides high-level factual information only, never migration or legal advice (regulated in Australia under OMARA / legal-practice law). Migration settings change frequently — verify every criterion on **immi.homeaffairs.gov.au** before acting.',
       },
       {
         headingEn: 'MLTSSL skills assessment and federal SkillSelect invitation rounds',
@@ -600,7 +600,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Two-gate permanent residence: State/Territory nomination + Home Affairs grant',
         bodyEn:
-          'Australia’s **Skilled Nominated visa (subclass 190)** (`immi.homeaffairs.gov.au`) is a points-tested **permanent residence** visa requiring formal nomination by one of Australia’s eight state or territory governments (NSW, Victoria, Queensland, South Australia, Western Australia, Tasmania, ACT, or Northern Territory) prior to a SkillSelect visa invitation.\n\nThis guide sets out general factual information only, never migration or legal advice. Because both federal rules and all eight state migration programs revise criteria mid-year, verify every detail on **immi.homeaffairs.gov.au** and the nominating state’s official migration portal before acting.',
+          'Australia’s **Skilled Nominated visa (subclass 190)** (immi.homeaffairs.gov.au) is a points-tested **permanent residence** visa requiring formal nomination by one of Australia’s eight state or territory governments (NSW, Victoria, Queensland, South Australia, Western Australia, Tasmania, ACT, or Northern Territory) prior to a SkillSelect visa invitation.\n\nThis guide sets out general factual information only, never migration or legal advice. Because both federal rules and all eight state migration programs revise criteria mid-year, verify every detail on **immi.homeaffairs.gov.au** and the nominating state’s official migration portal before acting.',
       },
       {
         headingEn: 'Broader occupation lists (MLTSSL + STSOL) and annual state nomination quotas',
@@ -652,7 +652,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         questionEn: 'Where are each state’s Subclass 190 occupation lists published?',
         answerEn:
-          'Each of Australia’s eight state and territory governments publishes its own Subclass 190 occupation list, onshore/offshore streams, and quota updates on its official `.gov.au` migration website.',
+          'Each of Australia’s eight state and territory governments publishes its own Subclass 190 occupation list, onshore/offshore streams, and quota updates on its official .gov.au migration website.',
       },
     ],
   },
@@ -669,7 +669,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Country-equivalent academic tariffs and creative folio / selection tasks',
         bodyEn:
-          'RMIT publishes country-by-country secondary equivalencies (converting Indian CBSE/ISC/state Class XII percentages, GCE A-Levels, IB Diploma scores, or US High School + SAT/ACT) alongside course-specific subject prerequisites such as VCE-equivalent Mathematical Methods.\n\nA hallmark of RMIT admissions in Architecture, Industrial/Communication Design, Animation, Fashion, Media, and Fine Art is the mandatory **selection task or digital folio** (and occasional interview), evaluated alongside academic grades. Check your exact BP/MC programme code on `rmit.edu.au` early.',
+          'RMIT publishes country-by-country secondary equivalencies (converting Indian CBSE/ISC/state Class XII percentages, GCE A-Levels, IB Diploma scores, or US High School + SAT/ACT) alongside course-specific subject prerequisites such as VCE-equivalent Mathematical Methods.\n\nA hallmark of RMIT admissions in Architecture, Industrial/Communication Design, Animation, Fashion, Media, and Fine Art is the mandatory **selection task or digital folio** (and occasional interview), evaluated alongside academic grades. Check your exact BP/MC programme code on rmit.edu.au early.',
         bullets: [
           'Academic qualification matched to RMIT’s country-specific entry table for your BP/MC course code',
           'Compulsory Selection Task / portfolio upload for Architecture, Design, Fashion, and Fine Art majors',
@@ -680,7 +680,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'RMIT English entry vs Home Affairs Subclass 500 student-visa English rules',
         bodyEn:
-          'RMIT’s English requirements page (`rmit.edu.au/.../english-requirements`) sets minimum bands per course across **IELTS Academic**, **TOEFL iBT**, **PTE Academic**, **C1 Advanced**, **RMIT English Worldwide (REW)** ELICOS levels, or recent recognised English-medium qualifications (where the RMIT course requires IELTS 6.5 or below and RMIT’s country/recency rules are met).\n\nWatch the admission-vs-visa split carefully: the Australian **Student visa (subclass 500, immi.homeaffairs.gov.au)** enforces its own statutory list of accepted English exams and minimum scores — **Duolingo English Test is NOT accepted for Subclass 500 visa purposes**, and TOEFL/IELTS/PTE visa minimums were raised by Home Affairs. Always verify both RMIT and Home Affairs tables.',
+          'RMIT’s English requirements page (rmit.edu.au/.../english-requirements) sets minimum bands per course across **IELTS Academic**, **TOEFL iBT**, **PTE Academic**, **C1 Advanced**, **RMIT English Worldwide (REW)** ELICOS levels, or recent recognised English-medium qualifications (where the RMIT course requires IELTS 6.5 or below and RMIT’s country/recency rules are met).\n\nWatch the admission-vs-visa split carefully: the Australian **Student visa (subclass 500, immi.homeaffairs.gov.au)** enforces its own statutory list of accepted English exams and minimum scores — **Duolingo English Test is NOT accepted for Subclass 500 visa purposes**, and TOEFL/IELTS/PTE visa minimums were raised by Home Affairs. Always verify both RMIT and Home Affairs tables.',
         bullets: [
           'Satisfy RMIT course-level IELTS Academic, PTE Academic, TOEFL iBT, C1 Advanced, or REW pathway levels',
           'Higher IELTS/PTE bands apply to Nursing, Education, Pharmacy, and Allied Health degrees',
@@ -700,7 +700,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Applying via RMIT’s international portal vs VTAC (onshore/IB Year 12)',
         bodyEn:
-          'International applicants holding overseas secondary or bachelor’s qualifications apply **directly through RMIT’s online international portal** (`rmit.edu.au/.../application-methods`) or via an RMIT-registered education representative. Only international students currently completing **Australian Year 12** (in Australia or offshore) or an **IB Diploma inside Australia or New Zealand** apply for undergraduate courses through **VTAC**.\n\nAccepting an unconditional RMIT offer and arranging Overseas Student Health Cover (OSHC) generates your **CoE** for lodging the Subclass 500 visa on `immi.homeaffairs.gov.au`. This is general factual information, not immigration advice — verify current visa and fee rules on official websites.',
+          'International applicants holding overseas secondary or bachelor’s qualifications apply **directly through RMIT’s online international portal** (rmit.edu.au/.../application-methods) or via an RMIT-registered education representative. Only international students currently completing **Australian Year 12** (in Australia or offshore) or an **IB Diploma inside Australia or New Zealand** apply for undergraduate courses through **VTAC**.\n\nAccepting an unconditional RMIT offer and arranging Overseas Student Health Cover (OSHC) generates your **CoE** for lodging the Subclass 500 visa on immi.homeaffairs.gov.au. This is general factual information, not immigration advice — verify current visa and fee rules on official websites.',
         bullets: [
           'Overseas qualifications (CBSE/ISC, overseas A-Levels/IB, bachelor’s) → RMIT International Portal (or RMIT agent)',
           'Australian Year 12 or IB inside Australia/NZ → VTAC undergraduate portal',
@@ -749,7 +749,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Bachelor of Computer Science vs BIT vs conversion/extension Master’s degrees',
         bodyEn:
-          'Australian CRICOS-registered universities structure computing qualifications across three distinct degree families (`studyaustralia.gov.au`): three-year **Bachelor of Computer Science / BSc** (four years with Honours or Bachelor of Software Engineering Honours), three-year applied **Bachelor of Information Technology (BIT)**, and 1.5-to-2-year postgraduate **Master of Information Technology, Master of Computer Science, Master of Data Science, or Master of Cyber Security** (many offering both a 2-year conversion stream for non-computing graduates and a 1.5-year advanced stream for CS graduates).\n\nCompare CRICOS duration, Honours/thesis options, and Work-Integrated Learning (WIL) studio units directly on each `.edu.au` course page.',
+          'Australian CRICOS-registered universities structure computing qualifications across three distinct degree families (studyaustralia.gov.au): three-year **Bachelor of Computer Science / BSc** (four years with Honours or Bachelor of Software Engineering Honours), three-year applied **Bachelor of Information Technology (BIT)**, and 1.5-to-2-year postgraduate **Master of Information Technology, Master of Computer Science, Master of Data Science, or Master of Cyber Security** (many offering both a 2-year conversion stream for non-computing graduates and a 1.5-year advanced stream for CS graduates).\n\nCompare CRICOS duration, Honours/thesis options, and Work-Integrated Learning (WIL) studio units directly on each .edu.au course page.',
       },
       {
         headingEn: 'Major tracks across AI, cybersecurity, software engineering, and cloud systems',
@@ -765,7 +765,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Calculus prerequisites for CS vs BIT and IELTS/PTE/TOEFL requirements',
         bodyEn:
-          'Check mathematics entry rules carefully: selective **Bachelor of Computer Science** and **Software Engineering** degrees at Group of Eight and ATN universities frequently mandate Australian Year 12 **Mathematical Methods** (calculus-based Class 12 / A-Level / IB Mathematics), whereas many **Bachelor of Information Technology (BIT)** and 2-year conversion **Master of IT** tracks accept general mathematics or any quantitative bachelor’s degree.\n\nEnglish proficiency is demonstrated via **IELTS Academic**, **PTE Academic**, **TOEFL iBT**, or **C1 Advanced** — cross-checking both the university’s course minimum and Home Affairs’ **Subclass 500** student-visa English rules (`immi.homeaffairs.gov.au`).',
+          'Check mathematics entry rules carefully: selective **Bachelor of Computer Science** and **Software Engineering** degrees at Group of Eight and ATN universities frequently mandate Australian Year 12 **Mathematical Methods** (calculus-based Class 12 / A-Level / IB Mathematics), whereas many **Bachelor of Information Technology (BIT)** and 2-year conversion **Master of IT** tracks accept general mathematics or any quantitative bachelor’s degree.\n\nEnglish proficiency is demonstrated via **IELTS Academic**, **PTE Academic**, **TOEFL iBT**, or **C1 Advanced** — cross-checking both the university’s course minimum and Home Affairs’ **Subclass 500** student-visa English rules (immi.homeaffairs.gov.au).',
       },
       {
         headingEn: 'Australian Computer Society (ACS) vs Engineers Australia accreditation',
@@ -780,7 +780,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'AUD tuition verification, Subclass 500 Genuine Student rules, and PR cautions',
         bodyEn:
-          'Australian international computing fees are charged per EFTSL / credit point in Australian dollars (AUD) and adjusted annually; check exact course schedules on official `.edu.au` sites and **studyaustralia.gov.au**.\n\nOnshore study requires an Australian **Student visa (subclass 500)** (`immi.homeaffairs.gov.au`), including Overseas Student Health Cover (OSHC), Genuine Student (GS) assessment, and financial-capacity proof. This is general factual information, not immigration advice — studying an ACS-accredited IT or CS degree never guarantees employment, Temporary Graduate (485) extensions, or skilled migration.',
+          'Australian international computing fees are charged per EFTSL / credit point in Australian dollars (AUD) and adjusted annually; check exact course schedules on official .edu.au sites and **studyaustralia.gov.au**.\n\nOnshore study requires an Australian **Student visa (subclass 500)** (immi.homeaffairs.gov.au), including Overseas Student Health Cover (OSHC), Genuine Student (GS) assessment, and financial-capacity proof. This is general factual information, not immigration advice — studying an ACS-accredited IT or CS degree never guarantees employment, Temporary Graduate (485) extensions, or skilled migration.',
       },
     ],
     faqs: [
@@ -878,7 +878,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Public research, technology, and vocational institutions in Sydney',
         bodyEn:
-          'Sydney hosts five public NSW universities alongside national/multi-state campuses and NSW’s public vocational provider (`studyaustralia.gov.au`). Where QS or Times Higher Education rankings inform your research, attribute them to the issuing publisher and edition year.',
+          'Sydney hosts five public NSW universities alongside national/multi-state campuses and NSW’s public vocational provider (studyaustralia.gov.au). Where QS or Times Higher Education rankings inform your research, attribute them to the issuing publisher and edition year.',
         bullets: [
           'The University of Sydney (sydney.edu.au, Camperdown/Darlington) & UNSW Sydney (Kensington)',
           'University of Technology Sydney (UTS, Ultimo/Central CBD), Macquarie University (Macquarie Park Metro), & Western Sydney University (Parramatta and Greater West campuses)',
@@ -888,7 +888,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Sydney weekly rent realities, rental bonds, and Subclass 500 financial proof',
         bodyEn:
-          'In Australia, residential rent is quoted **per week** (with a regulated four-week NSW Fair Trading rental bond) and Sydney consistently records the highest inner-suburb rents among Australian state capitals — making suburb choice (e.g. Parramatta, Burwood, Ashfield, Kingsford, or Marsfield vs inner Ultimo/Glebe PBSA studios) your single largest budget lever alongside groceries, utilities, and **Overseas Student Health Cover (OSHC)**.\n\nUse official university cost-of-living breakdowns (such as `sydney.edu.au`), **studyaustralia.gov.au**, and the statutory annual living-cost proof figure published on **immi.homeaffairs.gov.au** for the **Student visa (subclass 500)**.',
+          'In Australia, residential rent is quoted **per week** (with a regulated four-week NSW Fair Trading rental bond) and Sydney consistently records the highest inner-suburb rents among Australian state capitals — making suburb choice (e.g. Parramatta, Burwood, Ashfield, Kingsford, or Marsfield vs inner Ultimo/Glebe PBSA studios) your single largest budget lever alongside groceries, utilities, and **Overseas Student Health Cover (OSHC)**.\n\nUse official university cost-of-living breakdowns (such as sydney.edu.au), **studyaustralia.gov.au**, and the statutory annual living-cost proof figure published on **immi.homeaffairs.gov.au** for the **Student visa (subclass 500)**.',
         bullets: [
           'Australian leases quote rent weekly plus a standard 4-week NSW Rental Bonds Online deposit',
           'Compare on-campus residential colleges vs PBSA studios vs suburban rail-line share houses',
@@ -898,12 +898,12 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Transport for NSW: Opal cards, Sydney Metro/Trains/Light Rail, and adult-fare budgeting',
         bodyEn:
-          'Greater Sydney runs an integrated **Transport for NSW** network spanning suburban **Sydney Trains**, the automated driverless **Sydney Metro** (linking Tallawong, Macquarie Park, Chatswood, Martin Place, Central, and Sydenham), **L1–L3 Light Rail** (linking Central directly to UTS/Chinatown, Randwick/UNSW, and Circular Quay), buses, and Sydney Harbour ferries, paid via contactless cards or an **Opal** card.\n\nImportant NSW budgeting fact: unlike domestic NSW tertiary students, most full-fee **international** coursework students in NSW pay **Adult Opal fares** (benefiting from weekly Opal fare caps and off-peak discounts rather than domestic Concession Opal cards, unless enrolled on specific eligible Australian Government/research scholarships). Verify current NSW concession rules on `transportnsw.info`.',
+          'Greater Sydney runs an integrated **Transport for NSW** network spanning suburban **Sydney Trains**, the automated driverless **Sydney Metro** (linking Tallawong, Macquarie Park, Chatswood, Martin Place, Central, and Sydenham), **L1–L3 Light Rail** (linking Central directly to UTS/Chinatown, Randwick/UNSW, and Circular Quay), buses, and Sydney Harbour ferries, paid via contactless cards or an **Opal** card.\n\nImportant NSW budgeting fact: unlike domestic NSW tertiary students, most full-fee **international** coursework students in NSW pay **Adult Opal fares** (benefiting from weekly Opal fare caps and off-peak discounts rather than domestic Concession Opal cards, unless enrolled on specific eligible Australian Government/research scholarships). Verify current NSW concession rules on transportnsw.info.',
       },
       {
         headingEn: 'NSW international student support, beach/water safety, and Fair Work protections',
         bodyEn:
-          'Alongside campus international-student advisors, Study NSW operates arrival welcome desks and legal/tenancy signposting (`studyaustralia.gov.au`). Coastal beaches such as Bondi, Coogee, and Manly sit on surf ocean swells (always swim strictly between red-and-yellow surf-lifesaving flags), and international students working part-time within **Subclass 500** fortnightly hour caps hold full Australian **Fair Work Ombudsman** minimum-wage protections.\n\nThis is general factual information, not immigration or legal advice; verify current visa and work conditions on **immi.homeaffairs.gov.au**.',
+          'Alongside campus international-student advisors, Study NSW operates arrival welcome desks and legal/tenancy signposting (studyaustralia.gov.au). Coastal beaches such as Bondi, Coogee, and Manly sit on surf ocean swells (always swim strictly between red-and-yellow surf-lifesaving flags), and international students working part-time within **Subclass 500** fortnightly hour caps hold full Australian **Fair Work Ombudsman** minimum-wage protections.\n\nThis is general factual information, not immigration or legal advice; verify current visa and work conditions on **immi.homeaffairs.gov.au**.',
       },
     ],
     faqs: [
@@ -938,7 +938,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'British Columbia’s provincial post-secondary application hub (educationplannerbc.ca)',
         bodyEn:
-          '**EducationPlannerBC (EPBC, educationplannerbc.ca)** is the Province of British Columbia’s official common online application platform connecting applicants to BC’s public research universities — including the **University of British Columbia** (`you.ubc.ca`, Vancouver & Okanagan), **Simon Fraser University (SFU)**, **University of Victoria (UVic)**, and **UNBC** — alongside teaching universities (such as KPU, Capilano, VIU, UFV, TRU) and BC public colleges/institutes (such as BCIT, Langara, Douglas, and Camosun).\n\nBecause a few graduate faculties or specialist programs still use institutional portals, confirm on your target BC school’s admissions page before starting.',
+          '**EducationPlannerBC (EPBC, educationplannerbc.ca)** is the Province of British Columbia’s official common online application platform connecting applicants to BC’s public research universities — including the **University of British Columbia** (you.ubc.ca, Vancouver & Okanagan), **Simon Fraser University (SFU)**, **University of Victoria (UVic)**, and **UNBC** — alongside teaching universities (such as KPU, Capilano, VIU, UFV, TRU) and BC public colleges/institutes (such as BCIT, Langara, Douglas, and Camosun).\n\nBecause a few graduate faculties or specialist programs still use institutional portals, confirm on your target BC school’s admissions page before starting.',
         bullets: [
           'Single BC provincial account covering participating public universities, colleges, and institutes',
           'Covers UBC (Vancouver & Okanagan), SFU, UVic, UNBC, KPU, Langara, Douglas, Camosun, and peers',
@@ -958,7 +958,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Institution-specific questions (such as UBC’s Personal Profile) and separate CAD fees',
         bodyEn:
-          'Unlike Ontario’s OUAC (which bundles multiple choices into a base fee), EducationPlannerBC forwards each application **individually** as you check out per institution: you select an institution, pick its campus/degree choice(s) (for example first- and second-choice degrees at UBC on `you.ubc.ca/applying-ubc/`), complete institution-specific sections such as **UBC’s Personal Profile** essays or SFU/UVic supplemental questions, and pay that institution’s non-refundable CAD international application fee.\n\nBecause UBC’s main undergraduate deadline (historically mid-January, earlier for Major Entrance Scholarship consideration) closes months before rolling college diplomas, submit each institution ahead of its own deadline.',
+          'Unlike Ontario’s OUAC (which bundles multiple choices into a base fee), EducationPlannerBC forwards each application **individually** as you check out per institution: you select an institution, pick its campus/degree choice(s) (for example first- and second-choice degrees at UBC on you.ubc.ca/applying-ubc/), complete institution-specific sections such as **UBC’s Personal Profile** essays or SFU/UVic supplemental questions, and pay that institution’s non-refundable CAD international application fee.\n\nBecause UBC’s main undergraduate deadline (historically mid-January, earlier for Major Entrance Scholarship consideration) closes months before rolling college diplomas, submit each institution ahead of its own deadline.',
         bullets: [
           'Each BC institution charges its own CAD international vs domestic application fee at EPBC checkout',
           'Selective faculties (such as UBC Vancouver/Okanagan or SFU Beedie) embed supplemental essays/profiles',
@@ -1022,7 +1022,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Gateway Year 1 Life Sciences vs direct-entry BSc majors at Canadian universities',
         bodyEn:
-          'Undergraduate biological education across Canadian public universities (`univcan.ca`) is typically structured as a **four-year, 120-credit Bachelor of Science (BSc / Honours BSc)** (or three-year 90-credit general BSc; four years in Québec after CEGEP, or three years with CEGEP/IB/A-Level advanced standing). Many large faculties admit first-year students into a broad **Life Sciences or Faculty of Science gateway** covering two semesters of introductory biology, general/organic chemistry, calculus, and physics before competitive Year 2 admission into specialised majors.\n\nPopular upper-year streams include Molecular Genetics, Biochemistry, Microbiology & Immunology, Cell & Systems Biology, Neuroscience, Physiology, Pharmacology, Marine Biology, and Ecology & Evolutionary Biology.',
+          'Undergraduate biological education across Canadian public universities (univcan.ca) is typically structured as a **four-year, 120-credit Bachelor of Science (BSc / Honours BSc)** (or three-year 90-credit general BSc; four years in Québec after CEGEP, or three years with CEGEP/IB/A-Level advanced standing). Many large faculties admit first-year students into a broad **Life Sciences or Faculty of Science gateway** covering two semesters of introductory biology, general/organic chemistry, calculus, and physics before competitive Year 2 admission into specialised majors.\n\nPopular upper-year streams include Molecular Genetics, Biochemistry, Microbiology & Immunology, Cell & Systems Biology, Neuroscience, Physiology, Pharmacology, Marine Biology, and Ecology & Evolutionary Biology.',
       },
       {
         headingEn: 'Wet-lab practicals, field stations, and fourth-year Honours thesis projects',
@@ -1043,7 +1043,7 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Science Co-op alternating terms and IRCC Co-op Work Permit rules (canada.ca)',
         bodyEn:
-          'Many Canadian universities (such as Waterloo, UBC, SFU, UVic, Ottawa, Dalhousie, McMaster, and Toronto Scarborough) run structured **Science Co-op** streams adding 12–20 months of paid alternating four- or eight-month work terms in biotech, pharmaceutical QC, hospital research institutes, agri-food, or government labs (extending total graduation time to ~4.5–5 years).\n\nUnder **IRCC (`canada.ca/.../work/intern.html`)** rules, international students whose Canadian DLI curriculum requires a work placement or Co-op term must hold a valid **Co-op / Intern Work Permit** alongside their Study Permit before starting any placement. This is general factual information, not immigration advice — verify current IRCC Co-op and PGWP rules on **canada.ca**.',
+          'Many Canadian universities (such as Waterloo, UBC, SFU, UVic, Ottawa, Dalhousie, McMaster, and Toronto Scarborough) run structured **Science Co-op** streams adding 12–20 months of paid alternating four- or eight-month work terms in biotech, pharmaceutical QC, hospital research institutes, agri-food, or government labs (extending total graduation time to ~4.5–5 years).\n\nUnder **IRCC (canada.ca/.../work/intern.html)** rules, international students whose Canadian DLI curriculum requires a work placement or Co-op term must hold a valid **Co-op / Intern Work Permit** alongside their Study Permit before starting any placement. This is general factual information, not immigration advice — verify current IRCC Co-op and PGWP rules on **canada.ca**.',
       },
       {
         headingEn: 'Research/biotech roles, Job Bank context, and reality checks on Canadian MD/DDS seats',
@@ -1087,12 +1087,12 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Canada’s Pacific gateway: Metro Vancouver, Vancouver Island, Okanagan, and Northern BC',
         bodyEn:
-          'British Columbia (BC) spans distinct campus regions from **Metro Vancouver** (Vancouver, Burnaby, Surrey, New Westminster, Richmond, North Vancouver) and **Vancouver Island** (Victoria, Nanaimo) across the **Thompson-Okanagan** (Kelowna, Kamloops) to **Northern BC** (Prince George).\n\nCompare institutions on programme accreditation, PGWP eligibility (`canada.ca`), campus region, and full multi-year CAD budgets rather than city scenery alone.',
+          'British Columbia (BC) spans distinct campus regions from **Metro Vancouver** (Vancouver, Burnaby, Surrey, New Westminster, Richmond, North Vancouver) and **Vancouver Island** (Victoria, Nanaimo) across the **Thompson-Okanagan** (Kelowna, Kamloops) to **Northern BC** (Prince George).\n\nCompare institutions on programme accreditation, PGWP eligibility (canada.ca), campus region, and full multi-year CAD budgets rather than city scenery alone.',
       },
       {
         headingEn: 'Research/teaching universities and the BC Transfer System (bctransferguide.ca)',
         bodyEn:
-          'BC’s public post-secondary network combines four research universities (**UBC** Vancouver/Okanagan, **SFU**, **UVic**, **UNBC**), teaching-intensive/polytechnic universities (**KPU**, **Capilano**, **VIU**, **UFV**, **TRU**, **Emily Carr**, **BCIT**), and public community colleges (**Langara**, **Douglas**, **Camosun**, **Okanagan College**, **College of New Caledonia**).\n\nA signature institution of the province is the **BC Transfer System (`bctransferguide.ca`)**, managed by BCCAT: published course-to-course articulation agreements allow students to take accredited Year 1–2 university-transfer credits at a participating BC college and apply competitively to transfer into Year 3 at UBC, SFU, or UVic (transfer admission remains GPA-competitive, never automatic). Attribute any QS, THE, or Maclean’s ranking to its publisher.',
+          'BC’s public post-secondary network combines four research universities (**UBC** Vancouver/Okanagan, **SFU**, **UVic**, **UNBC**), teaching-intensive/polytechnic universities (**KPU**, **Capilano**, **VIU**, **UFV**, **TRU**, **Emily Carr**, **BCIT**), and public community colleges (**Langara**, **Douglas**, **Camosun**, **Okanagan College**, **College of New Caledonia**).\n\nA signature institution of the province is the **BC Transfer System (bctransferguide.ca)**, managed by BCCAT: published course-to-course articulation agreements allow students to take accredited Year 1–2 university-transfer credits at a participating BC college and apply competitively to transfer into Year 3 at UBC, SFU, or UVic (transfer admission remains GPA-competitive, never automatic). Attribute any QS, THE, or Maclean’s ranking to its publisher.',
         bullets: [
           'Research universities (UBC, SFU, UVic, UNBC) + applied polytechnics/teaching universities (BCIT, KPU, TRU, VIU)',
           'Course-by-course articulation published officially on bctransferguide.ca (BCCAT)',
@@ -1107,12 +1107,12 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Metro Vancouver housing costs, BC MSP health fee, and IRCC proof-of-funds',
         bodyEn:
-          'Housing in **Metro Vancouver** and **Victoria** ranks among the tightest and costliest rental markets in Canada, whereas smaller interior/northern BC cities can differ — always build a city-specific CAD budget using official university housing/tuition pages.\n\nInclude two BC-specific items in your budget: (1) British Columbia charges international study-permit holders a monthly **BC Medical Services Plan (MSP)** health-care coverage fee (plus private temporary bridge insurance during the initial ~3-month MSP waiting period), and (2) **IRCC (`canada.ca`)** enforces federal financial proof-of-funds minimums on top of first-year tuition and travel.',
+          'Housing in **Metro Vancouver** and **Victoria** ranks among the tightest and costliest rental markets in Canada, whereas smaller interior/northern BC cities can differ — always build a city-specific CAD budget using official university housing/tuition pages.\n\nInclude two BC-specific items in your budget: (1) British Columbia charges international study-permit holders a monthly **BC Medical Services Plan (MSP)** health-care coverage fee (plus private temporary bridge insurance during the initial ~3-month MSP waiting period), and (2) **IRCC (canada.ca)** enforces federal financial proof-of-funds minimums on top of first-year tuition and travel.',
       },
       {
         headingEn: 'Provincial admission (EPBC + BC PAL) vs federal IRCC Study Permit',
         bodyEn:
-          'This is general factual information, not immigration advice. Admission is decided provincially by each BC institution (often via **educationplannerbc.ca**), whereas permission to enter and study in Canada is decided federally by **IRCC (`canada.ca`)**.\n\nUnder federal allocation caps, most international study-permit applicants to BC institutions require a **British Columbia Provincial Attestation Letter (PAL)** issued through their admitting BC Designated Learning Institution alongside their Letter of Acceptance. Rules change frequently — verify current DLI, PAL, work-hour, and PGWP rules directly on **canada.ca** before paying deposits.',
+          'This is general factual information, not immigration advice. Admission is decided provincially by each BC institution (often via **educationplannerbc.ca**), whereas permission to enter and study in Canada is decided federally by **IRCC (canada.ca)**.\n\nUnder federal allocation caps, most international study-permit applicants to BC institutions require a **British Columbia Provincial Attestation Letter (PAL)** issued through their admitting BC Designated Learning Institution alongside their Letter of Acceptance. Rules change frequently — verify current DLI, PAL, work-hour, and PGWP rules directly on **canada.ca** before paying deposits.',
         bullets: [
           'Step 1 (Provincial/Institutional): Apply via educationplannerbc.ca / school portal → obtain LOA + BC PAL',
           'Step 2 (Federal): Lodge IRCC Study Permit on canada.ca with LOA, BC PAL, biometrics, and proof of funds',
@@ -1152,12 +1152,12 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Scope of the F-1 nonimmigrant academic student classification',
         bodyEn:
-          'The **F-1 nonimmigrant visa** (`travel.state.gov`) is the standard United States entry classification for international students admitted to a **full course of academic study** at an accredited US college, university, conservatory, or academic language-training program certified by the Department of Homeland Security’s **Student and Exchange Visitor Program (SEVP, studyinthestates.dhs.gov)** (vocational/non-academic technical programs use M-1, and sponsored exchange visitors use J-1).\n\nUS immigration statutes, SEVIS fees, and consular procedures change periodically — confirm every current rule on official `.gov` websites before acting.',
+          'The **F-1 nonimmigrant visa** (travel.state.gov) is the standard United States entry classification for international students admitted to a **full course of academic study** at an accredited US college, university, conservatory, or academic language-training program certified by the Department of Homeland Security’s **Student and Exchange Visitor Program (SEVP, studyinthestates.dhs.gov)** (vocational/non-academic technical programs use M-1, and sponsored exchange visitors use J-1).\n\nUS immigration statutes, SEVIS fees, and consular procedures change periodically — confirm every current rule on official .gov websites before acting.',
       },
       {
         headingEn: 'Form I-20, I-901 SEVIS fee, DS-160 filing, and US embassy interview',
         bodyEn:
-          'The F-1 process starts only **after** you accept an offer at an SEVP-certified US institution and submit financial documentation covering at least first-year Cost of Attendance, prompting your school’s **Designated School Official (DSO)** to issue **Form I-20 (Certificate of Eligibility for Nonimmigrant Student Status)** bearing your unique SEVIS ID.\n\nWith your Form I-20 in hand, you pay the federal **I-901 SEVIS Fee** (`fmjfee.com` linked via `studyinthestates.dhs.gov`), complete the online **Form DS-160** Nonimmigrant Visa Application, pay the Machine Readable Visa (MRV) application fee, and attend an in-person visa interview at a US Embassy or Consulate (new F-1 visas may be issued up to 365 days before the I-20 program start date, while initial US port-of-entry admission is permitted no more than **30 days** before that start date).',
+          'The F-1 process starts only **after** you accept an offer at an SEVP-certified US institution and submit financial documentation covering at least first-year Cost of Attendance, prompting your school’s **Designated School Official (DSO)** to issue **Form I-20 (Certificate of Eligibility for Nonimmigrant Student Status)** bearing your unique SEVIS ID.\n\nWith your Form I-20 in hand, you pay the federal **I-901 SEVIS Fee** (fmjfee.com linked via studyinthestates.dhs.gov), complete the online **Form DS-160** Nonimmigrant Visa Application, pay the Machine Readable Visa (MRV) application fee, and attend an in-person visa interview at a US Embassy or Consulate (new F-1 visas may be issued up to 365 days before the I-20 program start date, while initial US port-of-entry admission is permitted no more than **30 days** before that start date).',
         bullets: [
           'Receive SEVIS Form I-20 signed by your SEVP-certified university’s Designated School Official (DSO)',
           'Pay the mandatory DHS I-901 SEVIS Fee on your SEVIS ID prior to your consular appointment',
@@ -1168,12 +1168,12 @@ export const WAVE5B_PEERS_PATCHES: Record<string, GuideDifferentiationPatch> = {
       {
         headingEn: 'Authoritative .gov portals: Department of State and DHS Study in the States',
         bodyEn:
-          'Two federal `.gov` domains govern F-1 students: the **U.S. Department of State (`travel.state.gov`)** for DS-160 filing, MRV/reciprocity fees, embassy appointment wait times, and visa issuance; and **U.S. Department of Homeland Security (`studyinthestates.dhs.gov`)** for SEVP school certification, Form I-20/SEVIS rules, full-course-of-study maintenance, on-campus work limits, and **CPT / OPT** practical-training regulations.\n\nRely strictly on `.gov` pages and your university’s DSO / international student office rather than commercial agents.',
+          'Two federal .gov domains govern F-1 students: the **U.S. Department of State (travel.state.gov)** for DS-160 filing, MRV/reciprocity fees, embassy appointment wait times, and visa issuance; and **U.S. Department of Homeland Security (studyinthestates.dhs.gov)** for SEVP school certification, Form I-20/SEVIS rules, full-course-of-study maintenance, on-campus work limits, and **CPT / OPT** practical-training regulations.\n\nRely strictly on .gov pages and your university’s DSO / international student office rather than commercial agents.',
       },
       {
         headingEn: 'Nonimmigrant-intent adjudication, status maintenance, and non-advice notice',
         bodyEn:
-          'Under US immigration law (INA), F-1 visa issuance is adjudicated individually by a US consular officer assessing bona fide academic plans, financial sufficiency, and nonimmigrant ties; border admission and `I-94` ("D/S" Duration of Status) entry are separately determined by **U.S. Customs and Border Protection (CBP)**. No third party can guarantee an F-1 visa.\n\nThis page provides neutral factual information only, never legal or immigration advice — consult official `.gov` sources and a licensed US immigration attorney or your school’s DSO for case-specific questions.',
+          'Under US immigration law (INA), F-1 visa issuance is adjudicated individually by a US consular officer assessing bona fide academic plans, financial sufficiency, and nonimmigrant ties; border admission and I-94 ("D/S" Duration of Status) entry are separately determined by **U.S. Customs and Border Protection (CBP)**. No third party can guarantee an F-1 visa.\n\nThis page provides neutral factual information only, never legal or immigration advice — consult official .gov sources and a licensed US immigration attorney or your school’s DSO for case-specific questions.',
       },
     ],
     faqs: [

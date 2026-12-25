@@ -35,7 +35,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Direct rolling postgraduate applications, UKVI SELT & CAS',
         bodyEn:
-          'Applicants for MLitt, MDes, MRes, MSc, MArch, and PhD study apply directly online to GSA on a rolling basis, supplying transcripts, references, a Digital Portfolio, and a 500-word Portfolio Statement where required.\n\nInternational undergraduates apply via UCAS and postgraduates apply directly to GSA, providing UKVI-approved English test scores (such as IELTS for UKVI SELT) prior to CAS issuance for the UK Student visa. Rules change frequently — verify portfolio specifications and visa rules on `gsa.ac.uk` and GOV.UK before acting.',
+          'Applicants for MLitt, MDes, MRes, MSc, MArch, and PhD study apply directly online to GSA on a rolling basis, supplying transcripts, references, a Digital Portfolio, and a 500-word Portfolio Statement where required.\n\nInternational undergraduates apply via UCAS and postgraduates apply directly to GSA, providing UKVI-approved English test scores (such as IELTS for UKVI SELT) prior to CAS issuance for the UK Student visa. Rules change frequently — verify portfolio specifications and visa rules on gsa.ac.uk and GOV.UK before acting.',
         sourceUrls: [
           'https://www.gsa.ac.uk/study-at-the-gsa/postgraduate-degrees/how-to-apply',
           'https://www.gsa.ac.uk/study-at-the-gsa/international',
@@ -167,7 +167,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Doctoral research, recorded overseas auditions & UKVI requirements',
         audience: 'international',
         bodyEn:
-          'International musicians submit via UCAS Conservatoires plus Acceptd, choosing between live Manchester auditions, international audition venues, or full video auditions (doctoral MPhil/PhD applicants submit research proposals as specified on RNCM’s research pages).\n\nNon-UK offer-holders meet RNCM’s CEFR B2 / IELTS for UKVI SELT requirements to obtain a CAS for the UK Student visa. Verify annual repertoire lists on `rncm.ac.uk` before recording.',
+          'International musicians submit via UCAS Conservatoires plus Acceptd, choosing between live Manchester auditions, international audition venues, or full video auditions (doctoral MPhil/PhD applicants submit research proposals as specified on RNCM’s research pages).\n\nNon-UK offer-holders meet RNCM’s CEFR B2 / IELTS for UKVI SELT requirements to obtain a CAS for the UK Student visa. Verify annual repertoire lists on rncm.ac.uk before recording.',
         sourceUrls: [
           'https://www.rncm.ac.uk/study/apply/how-to-apply/',
           'https://www.rncm.ac.uk/study/international-students/',
@@ -233,7 +233,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'International UCAS / pathway entry, multiple intakes & Student visas',
         audience: 'international',
         bodyEn:
-          'International school-leavers apply via UCAS or UA92’s international route for direct Year 1 entry (across UA92’s multiple annual start dates where eligible for visa sponsorship) or join UA92 Global’s International Foundation / Integrated Year One pathways at Old Trafford, culminating in a Lancaster University bachelor’s award.\n\nApplicants provide country-equivalent high-school transcripts (such as A-Levels or the IB Diploma) and IELTS / UKVI-accepted English scores to receive a CAS for the UK Student visa. Rules change frequently — confirm intake availability and Student visa requirements on `ua92.ac.uk` and GOV.UK before acting.',
+          'International school-leavers apply via UCAS or UA92’s international route for direct Year 1 entry (across UA92’s multiple annual start dates where eligible for visa sponsorship) or join UA92 Global’s International Foundation / Integrated Year One pathways at Old Trafford, culminating in a Lancaster University bachelor’s award.\n\nApplicants provide country-equivalent high-school transcripts (such as A-Levels or the IB Diploma) and IELTS / UKVI-accepted English scores to receive a CAS for the UK Student visa. Rules change frequently — confirm intake availability and Student visa requirements on ua92.ac.uk and GOV.UK before acting.',
         sourceUrls: [
           'https://ua92.ac.uk/study-with-us/undergraduate/apply-to-ua92/how-to-apply/',
           'https://ua92.ac.uk/study-with-us/undergraduate/international-students/',
@@ -250,7 +250,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         questionEn: 'Does UA92 only enrol students in September?',
         answerEn:
-          'No. UA92’s modular block calendar supports multiple start dates across the year (verify eligible domestic vs international intake months on `ua92.ac.uk`).',
+          'No. UA92’s modular block calendar supports multiple start dates across the year (verify eligible domestic vs international intake months on ua92.ac.uk).',
         sourceUrls: ['https://ua92.ac.uk/study-with-us/undergraduate/apply-to-ua92/how-to-apply/'],
       },
     ],
@@ -302,7 +302,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Online postgraduate portal, SQE/LLM law & international admissions',
         bodyEn:
-          'Graduates targeting MSc, MA, MBA, Solicitors Qualifying Examination (SQE) preparation, or doctoral study submit directly via Leeds Beckett’s postgraduate portal (initial teacher training uses DfE Apply).\n\nOverseas applicants submit either through UCAS (undergraduate, with A-Levels, IB, or equivalent credentials) or directly through Leeds Beckett’s online international portal (`leedsbeckett.ac.uk/international-students/application-process/`), providing IELTS Academic, TOEFL iBT, or PTE Academic evidence ahead of CAS issuance for the UK Student visa. Rules change frequently — verify current entry, fee, and visa requirements on `leedsbeckett.ac.uk` and GOV.UK before acting.',
+          'Graduates targeting MSc, MA, MBA, Solicitors Qualifying Examination (SQE) preparation, or doctoral study submit directly via Leeds Beckett’s postgraduate portal (initial teacher training uses DfE Apply).\n\nOverseas applicants submit either through UCAS (undergraduate, with A-Levels, IB, or equivalent credentials) or directly through Leeds Beckett’s online international portal (leedsbeckett.ac.uk/international-students/application-process/), providing IELTS Academic, TOEFL iBT, or PTE Academic evidence ahead of CAS issuance for the UK Student visa. Rules change frequently — verify current entry, fee, and visa requirements on leedsbeckett.ac.uk and GOV.UK before acting.',
         sourceUrls: [
           'https://www.leedsbeckett.ac.uk/postgraduate/how-to-apply/',
           'https://www.leedsbeckett.ac.uk/international-students/application-process/',
@@ -369,7 +369,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Direct MA portal, international portfolios & UK Student visas',
         bodyEn:
-          'Postgraduate MA applicants apply directly via Leeds Arts University’s online portal accompanied by a 10–15 piece digital portfolio and study statement.\n\nInternational undergraduate candidates apply via UCAS (code L28, presenting A-Levels, IB Diploma, Foundation Diploma, or country-equivalent qualifications) and MA candidates apply directly online, submitting 10–15 digital portfolio pieces/auditions alongside IELTS for UKVI SELT or accepted English credentials before receiving a CAS for the UK Student visa. Rules change frequently — verify current portfolio briefs and visa rules on `leeds-art.ac.uk` and GOV.UK before acting.',
+          'Postgraduate MA applicants apply directly via Leeds Arts University’s online portal accompanied by a 10–15 piece digital portfolio and study statement.\n\nInternational undergraduate candidates apply via UCAS (code L28, presenting A-Levels, IB Diploma, Foundation Diploma, or country-equivalent qualifications) and MA candidates apply directly online, submitting 10–15 digital portfolio pieces/auditions alongside IELTS for UKVI SELT or accepted English credentials before receiving a CAS for the UK Student visa. Rules change frequently — verify current portfolio briefs and visa rules on leeds-art.ac.uk and GOV.UK before acting.',
         sourceUrls: [
           'https://www.leeds-art.ac.uk/apply/how-to-apply-postgraduate',
           'https://www.leeds-art.ac.uk/international/information-for-international-students',
@@ -434,7 +434,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Postgraduate online portal & international CAS pathway',
         bodyEn:
-          'Taught master’s (MSc, MA, LLM, MBA) and MPhil/PhD research candidates apply directly through LJMU’s postgraduate application portal (PGCE initial teacher education uses DfE Apply).\n\nInternational students apply via UCAS or directly to LJMU (including International Study Centre foundation/year-one routes), meeting IELTS / TOEFL / PTE requirements prior to CAS issuance for the UK Student visa. Confirm country-specific entry grades on `ljmu.ac.uk/international` before applying.',
+          'Taught master’s (MSc, MA, LLM, MBA) and MPhil/PhD research candidates apply directly through LJMU’s postgraduate application portal (PGCE initial teacher education uses DfE Apply).\n\nInternational students apply via UCAS or directly to LJMU (including International Study Centre foundation/year-one routes), meeting IELTS / TOEFL / PTE requirements prior to CAS issuance for the UK Student visa. Confirm country-specific entry grades on ljmu.ac.uk/international before applying.',
         sourceUrls: [
           'https://www.ljmu.ac.uk/study/postgraduate-students/how-to-apply',
           'https://www.ljmu.ac.uk/international',
@@ -492,14 +492,14 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Applying directly via the MyLSTM portal for MSc, DTM&H & PhD',
         bodyEn:
-          'Clinicians, bioscientists, and public-health practitioners apply directly online through the **MyLSTM** admissions portal (`lstmed.ac.uk/study/how-to-apply/`), uploading medical or honours degree transcripts, two academic/clinical references, and a personal statement (or supervisor-aligned research proposal for MPhil/PhD fellowships).',
+          'Clinicians, bioscientists, and public-health practitioners apply directly online through the **MyLSTM** admissions portal (lstmed.ac.uk/study/how-to-apply/), uploading medical or honours degree transcripts, two academic/clinical references, and a personal statement (or supervisor-aligned research proposal for MPhil/PhD fellowships).',
         sourceUrls: ['https://lstmed.ac.uk/study/how-to-apply/'],
       },
       {
         headingEn: 'International clinicians, scholarships, ATAS/English & UK visas',
         audience: 'international',
         bodyEn:
-          'International applicants choose between full-time Liverpool campus degrees and online global-health tracks via MyLSTM, demonstrating IELTS Academic or TOEFL iBT proficiency at the band specified for clinical vs non-clinical programmes.\n\nCampus students receive a CAS for the UK Student visa (or Standard Visitor route for short diplomas like the 3-month DTM&H where applicable). Rules change frequently — verify visa subtype and funding deadlines on `lstmed.ac.uk` and GOV.UK before acting.',
+          'International applicants choose between full-time Liverpool campus degrees and online global-health tracks via MyLSTM, demonstrating IELTS Academic or TOEFL iBT proficiency at the band specified for clinical vs non-clinical programmes.\n\nCampus students receive a CAS for the UK Student visa (or Standard Visitor route for short diplomas like the 3-month DTM&H where applicable). Rules change frequently — verify visa subtype and funding deadlines on lstmed.ac.uk and GOV.UK before acting.',
         sourceUrls: [
           'https://lstmed.ac.uk/study/how-to-apply/',
           'https://lstmed.ac.uk/study/fees-and-funding-international/',
@@ -561,7 +561,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Direct postgraduate portal, International College & UK Student visas',
         bodyEn:
-          'Applicants for MSc, MA, MBA, Bar/SQE law training, PGCE (via DfE Apply), and PhD/Professional Doctorates submit online via UWE Bristol’s postgraduate pages.\n\nInternational applicants apply via UCAS or directly to UWE Bristol (or UWE Bristol’s on-campus International College for foundation and International Year One pathways), providing IELTS, TOEFL, or PTE scores before CAS issuance. Verify course campus locations and visa rules on `uwe.ac.uk` and GOV.UK before acting.',
+          'Applicants for MSc, MA, MBA, Bar/SQE law training, PGCE (via DfE Apply), and PhD/Professional Doctorates submit online via UWE Bristol’s postgraduate pages.\n\nInternational applicants apply via UCAS or directly to UWE Bristol (or UWE Bristol’s on-campus International College for foundation and International Year One pathways), providing IELTS, TOEFL, or PTE scores before CAS issuance. Verify course campus locations and visa rules on uwe.ac.uk and GOV.UK before acting.',
         sourceUrls: [
           'https://www.uwe.ac.uk/courses/applying/postgraduate-applications',
           'https://www.uwe.ac.uk/courses/international-study',
@@ -623,7 +623,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'September/January Master’s, DfE PGCE & international pathways',
         bodyEn:
-          'Taught master’s (including two-year work-experience MSc options), online master’s, and PhD applicants apply directly online on Sheffield Hallam’s course pages, whereas PGCE teacher-training candidates apply via DfE Apply.\n\nInternational applicants submit via UCAS or directly to Sheffield Hallam, meeting IELTS, TOEFL, or PTE English thresholds prior to CAS issuance for the UK Student visa. Check January vs September intake availability on `shu.ac.uk` before applying.',
+          'Taught master’s (including two-year work-experience MSc options), online master’s, and PhD applicants apply directly online on Sheffield Hallam’s course pages, whereas PGCE teacher-training candidates apply via DfE Apply.\n\nInternational applicants submit via UCAS or directly to Sheffield Hallam, meeting IELTS, TOEFL, or PTE English thresholds prior to CAS issuance for the UK Student visa. Check January vs September intake availability on shu.ac.uk before applying.',
         sourceUrls: [
           'https://www.shu.ac.uk/study-here/postgraduate',
           'https://www.shu.ac.uk/study-here/international',
@@ -688,7 +688,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Applicant Portal Master’s/PhD & Newcastle/London international intakes',
         bodyEn:
-          'Postgraduate applicants apply directly through Northumbria’s online Applicant Portal for September and selected January intakes across Newcastle and London campuses.\n\nInternational applicants submit via UCAS or directly to Northumbria, providing IELTS, TOEFL, or PTE scores and financial documents to secure a CAS for the UK Student visa. Verify Newcastle vs London campus course listings on `northumbria.ac.uk` before applying.',
+          'Postgraduate applicants apply directly through Northumbria’s online Applicant Portal for September and selected January intakes across Newcastle and London campuses.\n\nInternational applicants submit via UCAS or directly to Northumbria, providing IELTS, TOEFL, or PTE scores and financial documents to secure a CAS for the UK Student visa. Verify Newcastle vs London campus course listings on northumbria.ac.uk before applying.',
         sourceUrls: [
           'https://www.northumbria.ac.uk/study-at-northumbria/postgraduate-study/application-guide/',
           'https://www.northumbria.ac.uk/international/',
@@ -751,7 +751,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Direct Master’s, Pre-Master’s pathways & UK Student visas',
         bodyEn:
-          'Taught master’s, pre-master’s certificates, MBA, and PhD research candidates apply directly online via Oxford Brookes’ postgraduate portal across September and selected January intakes.\n\nInternational students apply via UCAS, International Pathway courses, or directly online, fulfilling IELTS, TOEFL, or PTE Academic standards prior to CAS issuance. Check current entry tariffs and visa guidance on `brookes.ac.uk` and GOV.UK before acting.',
+          'Taught master’s, pre-master’s certificates, MBA, and PhD research candidates apply directly online via Oxford Brookes’ postgraduate portal across September and selected January intakes.\n\nInternational students apply via UCAS, International Pathway courses, or directly online, fulfilling IELTS, TOEFL, or PTE Academic standards prior to CAS issuance. Check current entry tariffs and visa guidance on brookes.ac.uk and GOV.UK before acting.',
         sourceUrls: [
           'https://www.brookes.ac.uk/study/courses/postgraduate',
           'https://www.brookes.ac.uk/study/international-students',
@@ -819,7 +819,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Direct online Master’s/PhD & international admissions rules',
         bodyEn:
-          'Postgraduate taught and research applicants apply directly online via ARU’s course pages.\n\nInternational applicants submit via UCAS or ARU’s international portal (noting country-specific approved-representative guidance published on `aru.ac.uk/international/how-to-apply`), satisfying IELTS / TOEFL / PTE Academic standards before CAS issuance for the UK Student visa. Rules change frequently — verify current entry, fee, and visa requirements on `aru.ac.uk` and GOV.UK before acting.',
+          'Postgraduate taught and research applicants apply directly online via ARU’s course pages.\n\nInternational applicants submit via UCAS or ARU’s international portal (noting country-specific approved-representative guidance published on aru.ac.uk/international/how-to-apply), satisfying IELTS / TOEFL / PTE Academic standards before CAS issuance for the UK Student visa. Rules change frequently — verify current entry, fee, and visa requirements on aru.ac.uk and GOV.UK before acting.',
         sourceUrls: [
           'https://www.aru.ac.uk/study/postgraduate',
           'https://www.aru.ac.uk/international/how-to-apply',
@@ -880,7 +880,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Direct MA/MSc (including Creative Writing & Placement MSc) & visas',
         bodyEn:
-          'Postgraduate candidates apply directly online to UEA for one-year MA/MSc degrees (with Creative Writing MA tracks requiring a creative writing sample), two-year Master’s with Placement Year tracks, and PhD research.\n\nInternational students apply via UCAS (UG), INTO UEA on-campus pathways, or directly online (PG), providing IELTS, TOEFL, or PTE scores before CAS issuance for the UK Student visa. Confirm current tariffs and visa rules on `uea.ac.uk` and GOV.UK before acting.',
+          'Postgraduate candidates apply directly online to UEA for one-year MA/MSc degrees (with Creative Writing MA tracks requiring a creative writing sample), two-year Master’s with Placement Year tracks, and PhD research.\n\nInternational students apply via UCAS (UG), INTO UEA on-campus pathways, or directly online (PG), providing IELTS, TOEFL, or PTE scores before CAS issuance for the UK Student visa. Confirm current tariffs and visa rules on uea.ac.uk and GOV.UK before acting.',
         sourceUrls: [
           'https://www.uea.ac.uk/study/postgraduate',
           'https://www.uea.ac.uk/study/international-students',
@@ -945,7 +945,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'International UCAS / IFP entry, Master’s portal & UK Student visas',
         bodyEn:
-          'Master’s (MSc, MA, LLM, Henley MBA) and doctoral candidates submit applications directly through the University of Reading postgraduate portal (`reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply`).\n\nInternational and EU undergraduates with A-Levels, IB, or direct Year 1 equivalence apply via **UCAS**, while school-leavers needing a bridge year can join Reading’s in-house **International Foundation Programme (IFP)**; offer-holders satisfy IELTS, TOEFL, or PTE Academic thresholds to obtain a CAS for the UK Student visa. Rules change frequently — verify current tariffs, fees, and visa requirements on `reading.ac.uk` and GOV.UK before acting.',
+          'Master’s (MSc, MA, LLM, Henley MBA) and doctoral candidates submit applications directly through the University of Reading postgraduate portal (reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply).\n\nInternational and EU undergraduates with A-Levels, IB, or direct Year 1 equivalence apply via **UCAS**, while school-leavers needing a bridge year can join Reading’s in-house **International Foundation Programme (IFP)**; offer-holders satisfy IELTS, TOEFL, or PTE Academic thresholds to obtain a CAS for the UK Student visa. Rules change frequently — verify current tariffs, fees, and visa requirements on reading.ac.uk and GOV.UK before acting.',
         sourceUrls: [
           'https://www.reading.ac.uk/ready-to-study/study/how-to-apply/how-to-apply-ug',
           'https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply',
@@ -1009,13 +1009,13 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'UCAS code G56, Fine Art/Design portfolios & music auditions',
         audience: 'domestic',
         bodyEn:
-          'Undergraduate applicants submit via UCAS under code **G56** (`GOLD`) using A-Levels, UAL/BTEC Extended Diplomas, Foundation Art Diplomas, or IB — uploading digital portfolios and attending online/campus interviews where requested by Art, Design, Curating, or Music.',
+          'Undergraduate applicants submit via UCAS under code **G56** (GOLD) using A-Levels, UAL/BTEC Extended Diplomas, Foundation Art Diplomas, or IB — uploading digital portfolios and attending online/campus interviews where requested by Art, Design, Curating, or Music.',
         sourceUrls: ['https://www.gold.ac.uk/apply/'],
       },
       {
         headingEn: 'Direct MA/MFA/MSc applications, PGCE & UK Student visas',
         bodyEn:
-          'Applicants for MA, MFA, MSc, MMus, and MPhil/PhD degrees apply directly online to Goldsmiths (whereas PGCE teacher-education candidates apply via DfE Apply).\n\nInternational undergraduates apply via UCAS (`G56`) or Goldsmiths International Pathways, and postgraduates apply directly online, meeting IELTS / TOEFL / PTE standards prior to CAS issuance. Verify portfolio deadlines and visa rules on `gold.ac.uk` and GOV.UK before acting.',
+          'Applicants for MA, MFA, MSc, MMus, and MPhil/PhD degrees apply directly online to Goldsmiths (whereas PGCE teacher-education candidates apply via DfE Apply).\n\nInternational undergraduates apply via UCAS (G56) or Goldsmiths International Pathways, and postgraduates apply directly online, meeting IELTS / TOEFL / PTE standards prior to CAS issuance. Verify portfolio deadlines and visa rules on gold.ac.uk and GOV.UK before acting.',
         sourceUrls: [
           'https://www.gold.ac.uk/apply/',
           'https://www.gold.ac.uk/international/',
@@ -1147,7 +1147,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'ATU Postgraduate Hub & ATU Global Non-EU direct portal',
         bodyEn:
-          'Applicants for full-time, part-time, and online NFQ Level 9 Master’s and Level 10 PhD programmes apply directly through ATU’s Postgraduate Hub (`atu.ie/study/postgraduate`).\n\nNon-EU international undergraduate and postgraduate students apply **directly through ATU Global** (`atu.ie/study/global`) rather than the CAO, providing school/degree transcripts and IELTS, TOEFL, or Duolingo English Test scores before lodging an Irish Study visa application where required. Rules change frequently — confirm current Irish visa and Stamp 2/1G conditions on official government websites before acting.',
+          'Applicants for full-time, part-time, and online NFQ Level 9 Master’s and Level 10 PhD programmes apply directly through ATU’s Postgraduate Hub (atu.ie/study/postgraduate).\n\nNon-EU international undergraduate and postgraduate students apply **directly through ATU Global** (atu.ie/study/global) rather than the CAO, providing school/degree transcripts and IELTS, TOEFL, or Duolingo English Test scores before lodging an Irish Study visa application where required. Rules change frequently — confirm current Irish visa and Stamp 2/1G conditions on official government websites before acting.',
         sourceUrls: [
           'https://www.atu.ie/study/postgraduate',
           'https://www.atu.ie/study/global',
@@ -1164,7 +1164,7 @@ export const UK_IRELAND_WAVE3A_GUIDES: Guide[] = [
       {
         questionEn: 'How do Non-EU students apply to ATU in Galway, Sligo, Mayo, or Donegal?',
         answerEn:
-          'Non-EU international applicants apply directly online through ATU Global (`atu.ie/study/global`) for both undergraduate and postgraduate degrees.',
+          'Non-EU international applicants apply directly online through ATU Global (atu.ie/study/global) for both undergraduate and postgraduate degrees.',
         sourceUrls: ['https://www.atu.ie/study/global'],
       },
     ],

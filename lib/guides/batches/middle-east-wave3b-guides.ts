@@ -120,7 +120,7 @@ export const MIDDLE_EAST_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Omani General Education Certificate, DU placement tests & SAT/IELTS waivers',
         audience: 'domestic',
         bodyEn:
-          'Omani school-leavers holding the General Education Certificate (or an approved equivalent) apply either through Oman’s Higher Education Admission Centre (`heac.gov.om`) or directly to Dhofar University. Entrants sit on-campus DU English, Math, and IT placement tests for foundation placement unless claiming exemption with qualifying IELTS Academic or SAT scores.\n\nApplicants to the Department of Postgraduate Studies submit recognized bachelor’s transcripts alongside an IELTS certificate (or approved equivalent) for English-taught master’s tracks.',
+          'Omani school-leavers holding the General Education Certificate (or an approved equivalent) apply either through Oman’s Higher Education Admission Centre (heac.gov.om) or directly to Dhofar University. Entrants sit on-campus DU English, Math, and IT placement tests for foundation placement unless claiming exemption with qualifying IELTS Academic or SAT scores.\n\nApplicants to the Department of Postgraduate Studies submit recognized bachelor’s transcripts alongside an IELTS certificate (or approved equivalent) for English-taught master’s tracks.',
         sourceUrls: [
           'https://www.du.edu.om/admission-requirements/',
           'https://www.du.edu.om/postgraduate-admission/',

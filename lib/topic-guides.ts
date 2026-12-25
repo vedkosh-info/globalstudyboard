@@ -37,3 +37,18 @@ export function topicsForGuide(guide: Guide): Topic[] {
   for (const t of TOPICS) if (t.guideSlugs.includes(guide.slug)) slugs.add(t.slug);
   return TOPICS.filter((t) => slugs.has(t.slug));
 }
+
+let unhubbed: Guide[] | null = null;
+
+/**
+ * Guides that sit in no topic hub, grouped like this one: same destination and
+ * category (government-recruitment guides, which have no destination, stay with
+ * each other). Without this, such a guide shows no "More in" block and is linked
+ * by almost nothing.
+ */
+export function unhubbedPeers(guide: Guide): Guide[] {
+  unhubbed ??= GUIDES.filter((g) => topicsForGuide(g).length === 0);
+  return unhubbed.filter(
+    (g) => g.region === guide.region && (g.region === null || g.category === guide.category),
+  );
+}

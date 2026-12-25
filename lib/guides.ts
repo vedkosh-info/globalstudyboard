@@ -236479,10 +236479,10 @@ const GUIDES_UKIE_P3: Guide[] = [
     {
       "headingEn": "Step 3: assessment and GMC registration",
       "id": "assessment-and-registration",
-      "bodyEn": "After the PA qualification, you must pass the national physician associate registration assessment and register with the regulator before you can practise as a PA. The physician associate profession is now regulated by the General Medical Council (GMC): GMC regulation began on 13 December 2024.\n\nThe GMC has stated that from 13 December 2026 it will be an offence to practise as a physician associate in the UK without GMC registration — there is a transition period during which the arrangements are being put in place. To register, applicants provide evidence of their qualifications and meet the GMC's standards, including a pass in an approved national PA registration assessment.\n\nBecause the assessment name, format, and registration requirements are set and being updated by the GMC, always confirm the current details on the GMC website rather than relying on older descriptions. Registration to practise is separate from completing the course.",
+      "bodyEn": "After the PA qualification, you must pass the national physician associate registration assessment and register with the regulator before you can practise as a PA. The physician associate profession is now regulated by the General Medical Council (GMC): GMC regulation began on 13 December 2024.\n\nThe transition period ended on 13 December 2026. Anyone working as a physician associate in the UK must now be registered with the GMC, and using the title without registration is an offence. To register, applicants provide evidence of their qualifications and meet the GMC's standards, including a pass in an approved national PA registration assessment.\n\nBecause the assessment name, format, and registration requirements are set and being updated by the GMC, always confirm the current details on the GMC website rather than relying on older descriptions. Registration to practise is separate from completing the course.",
       "bullets": [
         "PA profession regulated by the GMC — regulation began 13 December 2024",
-        "From 13 December 2026 it will be an offence to practise without GMC registration",
+        "Since 13 December 2026, using the title without GMC registration is an offence",
         "You must pass an approved national PA registration assessment and meet GMC standards",
         "Verify the current assessment and registration rules on the GMC site"
       ]
@@ -236506,7 +236506,7 @@ const GUIDES_UKIE_P3: Guide[] = [
     },
     {
       "questionEn": "Is the physician associate profession regulated?",
-      "answerEn": "Yes. The General Medical Council (GMC) began regulating physician associates on 13 December 2024, and the GMC has stated that from 13 December 2026 it will be an offence to practise as a PA in the UK without GMC registration. Always verify the current registration requirements on the GMC website.",
+      "answerEn": "Yes. The General Medical Council (GMC) began regulating physician associates on 13 December 2024. Since 13 December 2026, registration is a legal requirement and using the title without it is an offence. Always verify the current registration requirements on the GMC website.",
       "audience": "common"
     },
     {
@@ -236548,6 +236548,7 @@ const GUIDES_UKIE_P3: Guide[] = [
     }
   ],
   "lastVerified": "2026-07-03",
+  "contentUpdated": "2026-12-25",
   "keywords": [
     "physician associate UK",
     "PA MSc route",
@@ -236567,7 +236568,7 @@ const GUIDES_UKIE_P3: Guide[] = [
     },
     {
       "label": "Mandatory registration",
-      "value": "Offence to practise without GMC registration from 13 December 2026",
+      "value": "Required by law since 13 December 2026",
       "audience": "common"
     },
     {

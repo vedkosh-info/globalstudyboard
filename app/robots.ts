@@ -45,7 +45,17 @@ export default function robots(): MetadataRoute.Robots {
         // blocked outright. /account, /login and the base /search stay crawlable:
         // they carry `noindex`, and a robots-blocked URL can never have its
         // noindex read — leaving them crawlable is what keeps them out of the index.
-        disallow: ['/api/', '/auth/', '/admin', '/ask?*', '/search?*'],
+        // The Vercel visitor counters hold no content, yet they took about a third
+        // of Googlebot's requests (Search Console crawl stats, December 2026).
+        disallow: [
+          '/api/',
+          '/auth/',
+          '/admin',
+          '/ask?*',
+          '/search?*',
+          '/_vercel/insights/',
+          '/_vercel/speed-insights/',
+        ],
       },
       { userAgent: BULK_AND_TRAINING_CRAWLERS, disallow: '/' },
       { userAgent: META_AI_SEARCH_CRAWLER, disallow: '/' },

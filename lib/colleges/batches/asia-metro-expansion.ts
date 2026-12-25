@@ -32,7 +32,7 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
     city: 'Beijing',
     established: 1952,
     admissionExams: [],
-    applicationPlatform: 'Beihang International School Online Application (`is.buaa.edu.cn`)',
+    applicationPlatform: 'Beihang International School Online Application (is.buaa.edu.cn)',
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: false,
     instructionNote: {
@@ -95,7 +95,7 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International applicants apply online for bachelor’s, master’s, doctoral, and Chinese language programmes through Beihang University’s International School (`is.buaa.edu.cn/en/`).',
+        text: 'International applicants apply online for bachelor’s, master’s, doctoral, and Chinese language programmes through Beihang University’s International School (is.buaa.edu.cn/en/).',
         sourceUrl: 'https://is.buaa.edu.cn/en/',
         readOn: '2026-12-01',
       },
@@ -136,7 +136,7 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
     city: 'Beijing',
     established: 1940,
     admissionExams: [],
-    applicationPlatform: 'BIT International Student Center (`isc.bit.edu.cn`)',
+    applicationPlatform: 'BIT International Student Center (isc.bit.edu.cn)',
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: false,
     instructionNote: {
@@ -169,7 +169,7 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International students review BIT’s annual Undergraduate and Postgraduate International Admission Books and apply online via the Office of International Students (`isc.bit.edu.cn/admissionsaid/index.htm`).',
+        text: 'International students review BIT’s annual Undergraduate and Postgraduate International Admission Books and apply online via the Office of International Students (isc.bit.edu.cn/admissionsaid/index.htm).',
         sourceUrl: 'https://isc.bit.edu.cn/admissionsaid/index.htm',
         readOn: '2026-12-01',
       },
@@ -209,7 +209,7 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
     city: 'Taipei',
     established: 1927,
     admissionExams: [],
-    applicationPlatform: 'NCCU International Admission Portal (`admission.nccu.edu.tw/intladmission`)',
+    applicationPlatform: 'NCCU International Admission Portal (admission.nccu.edu.tw/intladmission)',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
     englishTaught: false,
     instructionNote: {
@@ -287,7 +287,7 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International degree-seeking applicants review NCCU’s February and September intake Admission Brochures and apply online through the Office of International Cooperation (`admission.nccu.edu.tw/intladmission`).',
+        text: 'International degree-seeking applicants review NCCU’s February and September intake Admission Brochures and apply online through the Office of International Cooperation (admission.nccu.edu.tw/intladmission).',
         sourceUrl: 'https://admission.nccu.edu.tw/intladmission',
         readOn: '2026-12-01',
       },
@@ -323,7 +323,7 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
     city: 'Taipei',
     established: 1912,
     admissionExams: [],
-    applicationPlatform: 'Taipei Tech Office of International Affairs (`oia.ntut.edu.tw`)',
+    applicationPlatform: 'Taipei Tech Office of International Affairs (oia.ntut.edu.tw)',
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: false,
     instructionNote: {
@@ -376,7 +376,7 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'Prospective international degree students review admission guidelines and apply online through Taipei Tech’s Office of International Affairs (`oia.ntut.edu.tw/p/412-1032-13828.php?Lang=en`).',
+        text: 'Prospective international degree students review admission guidelines and apply online through Taipei Tech’s Office of International Affairs (oia.ntut.edu.tw/p/412-1032-13828.php?Lang=en).',
         sourceUrl: 'https://oia.ntut.edu.tw/p/412-1032-13828.php?Lang=en',
         readOn: '2026-12-01',
       },
@@ -412,7 +412,7 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
     city: 'Bangkok',
     established: 1960,
     admissionExams: [],
-    applicationPlatform: 'KMUTT Admissions (`join.kmutt.ac.th/en` & `kmutt.ac.th/en/apply/`)',
+    applicationPlatform: 'KMUTT Admissions (join.kmutt.ac.th/en & kmutt.ac.th/en/apply/)',
     programLevels: ['bachelors', 'masters', 'phd'],
     englishTaught: false,
     instructionNote: {
@@ -480,14 +480,14 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
       {
         audience: 'domestic',
         level: 'all',
-        text: 'Prospective Thai undergraduate and graduate students select their admission round and apply online via KMUTT’s Apply portal (`kmutt.ac.th/en/apply/` / `join.kmutt.ac.th/en`).',
+        text: 'Prospective Thai undergraduate and graduate students select their admission round and apply online via KMUTT’s Apply portal (kmutt.ac.th/en/apply/ / join.kmutt.ac.th/en).',
         sourceUrl: 'https://www.kmutt.ac.th/en/apply/',
         readOn: '2026-12-01',
       },
       {
         audience: 'international',
         level: 'all',
-        text: 'International applicants review bachelor’s, master’s, and doctoral entry schedules and apply through KMUTT’s international admissions channel linked on `kmutt.ac.th/en/apply/`.',
+        text: 'International applicants review bachelor’s, master’s, and doctoral entry schedules and apply through KMUTT’s international admissions channel linked on kmutt.ac.th/en/apply/.',
         sourceUrl: 'https://www.kmutt.ac.th/en/apply/',
         readOn: '2026-12-01',
       },
@@ -521,7 +521,7 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
     country: 'thailand',
     city: 'Bangkok',
     admissionExams: [],
-    applicationPlatform: 'Kasetsart University International College (`kuic.ku.ac.th/admission/`) & Faculty Admissions',
+    applicationPlatform: 'Kasetsart University International College (kuic.ku.ac.th/admission/) & Faculty Admissions',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
     englishTaught: false,
     instructionNote: {
@@ -609,7 +609,7 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International applicants apply to Kasetsart University’s English-language degree programmes (typically due approximately three months before the August–December or January–May semester) and through Kasetsart University International College (`kuic.ku.ac.th/admission/`).',
+        text: 'International applicants apply to Kasetsart University’s English-language degree programmes (typically due approximately three months before the August–December or January–May semester) and through Kasetsart University International College (kuic.ku.ac.th/admission/).',
         sourceUrl: 'https://www.ku.ac.th/en/undergraduate-degree-program',
         readOn: '2026-12-01',
       },
@@ -648,7 +648,7 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
     country: 'japan',
     city: 'Higashihiroshima',
     admissionExams: [],
-    applicationPlatform: 'Hiroshima University Admissions (`hiroshima-u.ac.jp/en/nyugaku`)',
+    applicationPlatform: 'Hiroshima University Admissions (hiroshima-u.ac.jp/en/nyugaku)',
     programLevels: ['bachelors', 'masters', 'phd', 'professional'],
     englishTaught: false,
     instructionNote: {
@@ -726,7 +726,7 @@ export const ASIA_METRO_EXPANSION_BATCH: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'Applicants educated outside Japan consult the Hiroshima University International Admissions Office (HU-IAO) and school-specific guidelines on `hiroshima-u.ac.jp/en/nyugaku` before submitting undergraduate or graduate applications.',
+        text: 'Applicants educated outside Japan consult the Hiroshima University International Admissions Office (HU-IAO) and school-specific guidelines on hiroshima-u.ac.jp/en/nyugaku before submitting undergraduate or graduate applications.',
         sourceUrl: 'https://www.hiroshima-u.ac.jp/en/nyugaku',
         readOn: '2026-12-01',
       },

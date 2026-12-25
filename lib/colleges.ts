@@ -956,14 +956,14 @@ const LEGACY_COLLEGES: College[] = [
       {
         audience: 'domestic',
         level: 'all',
-        text: 'Malaysian citizens apply for undergraduate programmes via UPUOnline or UM’s Open Channel (SATU) and apply online via `apply.um.edu.my` for postgraduate programmes.',
+        text: 'Malaysian citizens apply for undergraduate programmes via UPUOnline or UM’s Open Channel (SATU) and apply online via apply.um.edu.my for postgraduate programmes.',
         sourceUrl: 'https://study.um.edu.my/how-to-apply',
         readOn: '2026-11-23',
       },
       {
         audience: 'international',
         level: 'all',
-        text: 'International applicants apply directly online for bachelor’s, master’s and doctoral programmes through the Universiti Malaya application portal (`apply.um.edu.my`).',
+        text: 'International applicants apply directly online for bachelor’s, master’s and doctoral programmes through the Universiti Malaya application portal (apply.um.edu.my).',
         sourceUrl: 'https://study.um.edu.my/how-to-apply',
         readOn: '2026-11-23',
       },
@@ -1137,7 +1137,7 @@ const LEGACY_COLLEGES: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International applicants apply directly online through the HKUST Undergraduate Admissions portal (`join.hkust.edu.hk`) or the Fok Ying Tung Graduate School online admissions system.',
+        text: 'International applicants apply directly online through the HKUST Undergraduate Admissions portal (join.hkust.edu.hk) or the Fok Ying Tung Graduate School online admissions system.',
         sourceUrl: 'https://join.hkust.edu.hk/admissions/international-qualifications',
         readOn: '2026-11-23',
       },
@@ -1241,7 +1241,7 @@ const LEGACY_COLLEGES: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'Overseas and international degree students apply online for bachelor’s, master’s and PhD programmes through the NTU Office of International Affairs admissions portal (`admissions.ntu.edu.tw`).',
+        text: 'Overseas and international degree students apply online for bachelor’s, master’s and PhD programmes through the NTU Office of International Affairs admissions portal (admissions.ntu.edu.tw).',
         sourceUrl: 'https://admissions.ntu.edu.tw/overseas-students/',
         readOn: '2026-11-23',
       },
@@ -1320,7 +1320,7 @@ const LEGACY_COLLEGES: College[] = [
       {
         audience: 'international',
         level: 'all',
-        text: 'International applicants apply online for bachelor’s, master’s and doctoral programmes (including English-taught flagship programmes) through the Peking University International Students Division (`isd.pku.edu.cn`).',
+        text: 'International applicants apply online for bachelor’s, master’s and doctoral programmes (including English-taught flagship programmes) through the Peking University International Students Division (isd.pku.edu.cn).',
         sourceUrl: 'https://english.pku.edu.cn/admissions.html',
         readOn: '2026-11-23',
       },

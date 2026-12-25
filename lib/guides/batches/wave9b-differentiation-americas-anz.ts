@@ -245,7 +245,7 @@ export const WAVE9B_AMERICAS_ANZ_PATCHES: Record<string, GuideDifferentiationPat
       {
         headingEn: 'International Tuition, OSHC & Subclass 500 Student Visa Verification',
         bodyEn:
-          'Annual international postgraduate fees and merit/RTP research scholarships vary across faculties and universities. On-campus international students must hold a CRICOS Confirmation of Enrolment (CoE), maintain Overseas Student Health Cover (OSHC), and satisfy Department of Home Affairs Student visa (subclass 500) financial, English, and Genuine Student criteria (immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500).\n\nThis guide provides general educational guidance only — not immigration, legal, or financial advice. Rules change frequently; verify all fees, CRICOS details, and visa requirements on official Australian university and `.gov.au` portals before applying.',
+          'Annual international postgraduate fees and merit/RTP research scholarships vary across faculties and universities. On-campus international students must hold a CRICOS Confirmation of Enrolment (CoE), maintain Overseas Student Health Cover (OSHC), and satisfy Department of Home Affairs Student visa (subclass 500) financial, English, and Genuine Student criteria (immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500).\n\nThis guide provides general educational guidance only — not immigration, legal, or financial advice. Rules change frequently; verify all fees, CRICOS details, and visa requirements on official Australian university and .gov.au portals before applying.',
       },
     ],
     faqs: [
@@ -490,7 +490,7 @@ export const WAVE9B_AMERICAS_ANZ_PATCHES: Record<string, GuideDifferentiationPat
           'Verify which of the eight universities holds professional accreditation in your exact discipline',
           'Check competitive / limited-entry Year-2 progression rules (especially in clinical health and veterinary tracks)',
           'Compare city-level accommodation budgets and Semester 1 (Feb/Mar) vs Semester 2 (Jul) intakes',
-          'Confirm current international tuition and entrance scholarships directly on each `.ac.nz` site',
+          'Confirm current international tuition and entrance scholarships directly on each .ac.nz site',
         ],
       },
       {
@@ -513,7 +513,7 @@ export const WAVE9B_AMERICAS_ANZ_PATCHES: Record<string, GuideDifferentiationPat
       {
         questionEn: 'Is there a central UCAS-style portal for applying to New Zealand universities?',
         answerEn:
-          'No. International applicants apply directly through each New Zealand university’s own online admissions portal; confirm intake deadlines and document rules on each `.ac.nz` website.',
+          'No. International applicants apply directly through each New Zealand university’s own online admissions portal; confirm intake deadlines and document rules on each .ac.nz website.',
       },
       {
         questionEn: 'Which New Zealand universities are commonly shortlisted for health sciences or engineering?',
@@ -720,7 +720,7 @@ export const WAVE9B_AMERICAS_ANZ_PATCHES: Record<string, GuideDifferentiationPat
       {
         headingEn: 'Comparing Two Southern-Hemisphere English-Medium Systems Without Declaring a Winner',
         bodyEn:
-          'Australia (studyaustralia.gov.au) and New Zealand (studywithnewzealand.govt.nz) share Southern-Hemisphere academic calendars (major February/March and July intakes), Commonwealth-style three-year bachelor’s / four-year Honours structures, and English-medium research universities — yet differ substantially in institutional scale, visa-financial formulas, and post-study work rules. Use the structural criteria below to compare specific course offers on official `.gov.au` and `.govt.nz` portals.',
+          'Australia (studyaustralia.gov.au) and New Zealand (studywithnewzealand.govt.nz) share Southern-Hemisphere academic calendars (major February/March and July intakes), Commonwealth-style three-year bachelor’s / four-year Honours structures, and English-medium research universities — yet differ substantially in institutional scale, visa-financial formulas, and post-study work rules. Use the structural criteria below to compare specific course offers on official .gov.au and .govt.nz portals.',
       },
       {
         headingEn: 'Sector Scale: Australia’s 40+ Universities vs New Zealand’s Eight Public Universities',
@@ -762,7 +762,7 @@ export const WAVE9B_AMERICAS_ANZ_PATCHES: Record<string, GuideDifferentiationPat
       {
         questionEn: 'Is studying in New Zealand consistently cheaper than studying in Australia?',
         answerEn:
-          'Not uniformly — total cost depends on currency rates (AUD vs NZD), city rent (for example Sydney or Auckland versus regional campuses), degree discipline, any university scholarship, and each government’s updated student-visa living-cost threshold. Compare official university and `.gov.au` / `.govt.nz` figures directly.',
+          'Not uniformly — total cost depends on currency rates (AUD vs NZD), city rent (for example Sydney or Auckland versus regional campuses), degree discipline, any university scholarship, and each government’s updated student-visa living-cost threshold. Compare official university and .gov.au / .govt.nz figures directly.',
       },
       {
         questionEn: 'Does Australia or New Zealand offer a guaranteed pathway to permanent residency?',

@@ -94,6 +94,16 @@ async function main() {
     if (/<meta name="(?:robots|googlebot|bingbot)" content="[^"]*\b(?:noindex|none)\b/i.test(head)) {
       errors.push(`${page}: noindex conflicts with sitemap inclusion`);
     }
+    // Bing warns above 1 MB: beyond it a crawler may not read the whole page.
+    const size = Buffer.byteLength(html);
+    // Code marks left in the text a reader sees (backticks, raw \\u escapes).
+    const text = html
+      .replace(/<(script|style)\b[\s\S]*?<\/\1>/g, '')
+      .replace(/<[^>]+>/g, ' ');
+    const stray = /.{0,30}(?:`|\\u[0-9a-f]{4}).{0,30}/i.exec(text);
+    if (stray) errors.push(`${page}: stray code mark in the text (${stray[0].trim()})`);
+    if (size > 1_000_000) errors.push(`${page}: ${size} bytes of HTML (limit 1000000)`);
+
     if (Array.from(html.matchAll(/<h1[\s>]/gi)).length !== 1) errors.push(`${page}: expected exactly one H1`);
 
     let breadcrumb = false;

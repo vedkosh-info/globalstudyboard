@@ -62,7 +62,6 @@ export default function FabDock() {
         type="button"
         className="gsb-dock-item gsb-dock-mobile"
         title="Menu"
-        aria-controls="mobile-menu-panel"
         onClick={() => document.dispatchEvent(new CustomEvent('gsb:openMobileMenu'))}
       >
         <Menu size={22} strokeWidth={2.25} aria-hidden="true" />

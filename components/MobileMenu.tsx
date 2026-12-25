@@ -82,7 +82,7 @@ export default function MobileMenu() {
         onClick={() => setOpen(!open)}
         aria-label={open ? 'Close menu' : 'Open menu'}
         aria-expanded={open}
-        aria-controls="mobile-menu-panel"
+        aria-controls={open ? 'mobile-menu-panel' : undefined}
         className="text-stone-700 p-1.5 rounded-md hover:bg-stone-100 transition-colors"
       >
         {open ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}

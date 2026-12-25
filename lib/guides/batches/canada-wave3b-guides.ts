@@ -296,7 +296,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       { label: 'Southern Alberta base', value: 'Lethbridge, Alberta (chartered 1967)' },
       { label: 'Five faculties/schools', value: 'Arts & Science (incl. Math & CS); Dhillon School of Business; Education; Fine Arts; Health Sciences' },
       { label: 'Split intake portals', value: 'ApplyAlberta (undergraduate) vs School of Graduate Studies (master’s & doctoral)' },
-      { label: 'Distinct Registrar pages', value: 'Undergraduate ELP (`ross/admissions/elp`) vs Graduate ELR (`ross/admissions/grad/elr`)' },
+      { label: 'Distinct Registrar pages', value: 'Undergraduate ELP (ross/admissions/elp) vs Graduate ELR (ross/admissions/grad/elr)' },
     ],
     sections: [
       {
@@ -356,7 +356,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       {
         questionEn: 'How does ULethbridge distinguish ELP from ELR in its Registrar documentation?',
         answerEn:
-          'ELP (`ross/admissions/elp`) governs undergraduate English proficiency, while ELR (`ross/admissions/grad/elr`) sets graduate-level thresholds across IELTS, TOEFL, Duolingo, CAEL, PTE, and Cambridge.',
+          'ELP (ross/admissions/elp) governs undergraduate English proficiency, while ELR (ross/admissions/grad/elr) sets graduate-level thresholds across IELTS, TOEFL, Duolingo, CAEL, PTE, and Cambridge.',
         sourceUrls: [
           'https://www.ulethbridge.ca/ross/admissions/elp',
           'https://www.ulethbridge.ca/ross/admissions/grad/elr',
@@ -481,7 +481,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'Edmonton milestone', value: 'Established 1971 in Edmonton, Alberta' },
       { label: 'Undergraduate units', value: 'Faculty of Arts & Science; Triffo School of Business; Faculty of Fine Arts & Communications; Faculty of Nursing' },
-      { label: 'Shared provincial hub', value: 'ApplyAlberta online portal (`macewan.ca/apply-enrol/`)' },
+      { label: 'Shared provincial hub', value: 'ApplyAlberta online portal (macewan.ca/apply-enrol/)' },
     ],
     sections: [
       {
@@ -588,7 +588,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Direct Canadian undergraduate, BEd & graduate submissions',
         audience: 'domestic',
         bodyEn:
-          'Canadian secondary, transfer, Bachelor of Education, and postgraduate applicants submit files directly on `msvu.ca` after reviewing course prerequisites and supplemental resume or reference rules.\n\nDomestic students access public grants and loans via Nova Scotia Student Assistance or their home province.',
+          'Canadian secondary, transfer, Bachelor of Education, and postgraduate applicants submit files directly on msvu.ca after reviewing course prerequisites and supplemental resume or reference rules.\n\nDomestic students access public grants and loans via Nova Scotia Student Assistance or their home province.',
         sourceUrls: [
           'https://www.msvu.ca/future-students/apply-now/',
           CANADA_PROVINCIAL_AID,
@@ -677,7 +677,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Maritime & Canadian online profile setup and clinical/BEd dates',
         audience: 'domestic',
         bodyEn:
-          'School-leavers and post-secondary transfers within Canada create an online profile via `cbu.ca/future-students/admissions/howtoapply/`, watching earlier document cutoffs on selective cohorts in the School of Nursing and School of Education and Health.\n\nNova Scotians and students from elsewhere in Canada arrange statutory tuition loans and non-repayable grants through their home jurisdiction’s student-aid portal.',
+          'School-leavers and post-secondary transfers within Canada create an online profile via cbu.ca/future-students/admissions/howtoapply/, watching earlier document cutoffs on selective cohorts in the School of Nursing and School of Education and Health.\n\nNova Scotians and students from elsewhere in Canada arrange statutory tuition loans and non-repayable grants through their home jurisdiction’s student-aid portal.',
         sourceUrls: [
           'https://www.cbu.ca/future-students/admissions/howtoapply/',
           CANADA_PROVINCIAL_AID,
@@ -769,7 +769,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'RRC Polytech International intakes, Catalogue ELR & PGWP checks',
         audience: 'international',
         bodyEn:
-          'Overseas candidates verify international-open seats on `rrc.ca/international/` and satisfy English Language Requirements (ELR) in the RRC Polytech Program & Course Catalogue using IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nRules change frequently — verify open Winnipeg intakes, Manitoba attestation letters, and IRCC field-of-study PGWP rules for polytechnic credentials on rrc.ca and canada.ca before acting.',
+          'Overseas candidates verify international-open seats on rrc.ca/international/ and satisfy English Language Requirements (ELR) in the RRC Polytech Program & Course Catalogue using IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nRules change frequently — verify open Winnipeg intakes, Manitoba attestation letters, and IRCC field-of-study PGWP rules for polytechnic credentials on rrc.ca and canada.ca before acting.',
         sourceUrls: [
           'https://www.rrc.ca/international/',
           'https://catalogue.rrc.ca/Information/ELR',
@@ -788,7 +788,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       {
         questionEn: 'Where are RRC Polytech’s official English score bands published?',
         answerEn:
-          'Score bands for IELTS, TOEFL iBT, Duolingo, CAEL, and PTE Academic are published in the RRC Polytech Program & Course Catalogue (`catalogue.rrc.ca/Information/ELR`).',
+          'Score bands for IELTS, TOEFL iBT, Duolingo, CAEL, and PTE Academic are published in the RRC Polytech Program & Course Catalogue (catalogue.rrc.ca/Information/ELR).',
         sourceUrls: ['https://catalogue.rrc.ca/Information/ELR'],
       },
     ],
@@ -824,7 +824,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'Institution & city', value: 'Institute of technology in Winnipeg, Manitoba' },
       { label: 'Application channel', value: 'Direct via MITT College Programs portal' },
-      { label: 'International hub', value: 'MITT International Student Supports (`mitt.ca`)' },
+      { label: 'International hub', value: 'MITT International Student Supports (mitt.ca)' },
     ],
     sections: [
       {
@@ -863,7 +863,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       {
         questionEn: 'Where do MITT applicants check programme-by-programme prerequisites?',
         answerEn:
-          'Academic prerequisites and open intake dates are published per credential inside MITT’s College Programs directory (`mitt.ca/programs/college-programs/`).',
+          'Academic prerequisites and open intake dates are published per credential inside MITT’s College Programs directory (mitt.ca/programs/college-programs/).',
         sourceUrls: ['https://mitt.ca/programs/college-programs/'],
       },
       {
@@ -939,7 +939,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Overseas seat checks, language benchmarks & Prairie study visas',
         audience: 'international',
         bodyEn:
-          'Foreign nationals verify open degree seats and document deadlines on `brandonu.ca/future-students/apply/international/` and meet Brandon’s English proficiency benchmark via recognized English-medium study or test scores in IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nFederal and provincial rules evolve — re-check Manitoba attestation exemptions for master’s candidates versus undergraduate entrants and current IRCC Study Permit / PGWP terms on brandonu.ca and canada.ca before acting.',
+          'Foreign nationals verify open degree seats and document deadlines on brandonu.ca/future-students/apply/international/ and meet Brandon’s English proficiency benchmark via recognized English-medium study or test scores in IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nFederal and provincial rules evolve — re-check Manitoba attestation exemptions for master’s candidates versus undergraduate entrants and current IRCC Study Permit / PGWP terms on brandonu.ca and canada.ca before acting.',
         sourceUrls: [
           'https://www.brandonu.ca/future-students/apply/international/',
           'https://www.brandonu.ca/future-students/apply/english-proficiency-requirements/',
@@ -1011,7 +1011,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Northern Manitoba & Canadian admissions and provincial aid',
         audience: 'domestic',
         bodyEn:
-          'Domestic learners apply online to The Pas, Thompson, or a regional UCN learning centre after checking course-specific Grade 12 prerequisites on `ucn.ca/admissions-info/`, pairing UCN study with Manitoba Student Aid or out-of-province government student loans.',
+          'Domestic learners apply online to The Pas, Thompson, or a regional UCN learning centre after checking course-specific Grade 12 prerequisites on ucn.ca/admissions-info/, pairing UCN study with Manitoba Student Aid or out-of-province government student loans.',
         sourceUrls: [
           'https://ucn.ca/admissions-info/',
           CANADA_PROVINCIAL_AID,
@@ -1106,7 +1106,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'International seat openings, language thresholds & work-permit checks',
         audience: 'international',
         bodyEn:
-          'Non-Canadian applicants verify international-designated cohorts on `saskpolytech.ca/about/organization/international.aspx` and clear Sask Polytech’s English proficiency threshold via exempted English-medium study or test scores in IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nFederal rules change — confirm Saskatchewan attestation requirements and IRCC eligible field-of-study PGWP rules for polytechnic credentials on saskpolytech.ca and canada.ca before acting.',
+          'Non-Canadian applicants verify international-designated cohorts on saskpolytech.ca/about/organization/international.aspx and clear Sask Polytech’s English proficiency threshold via exempted English-medium study or test scores in IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nFederal rules change — confirm Saskatchewan attestation requirements and IRCC eligible field-of-study PGWP rules for polytechnic credentials on saskpolytech.ca and canada.ca before acting.',
         sourceUrls: [
           'https://saskpolytech.ca/about/organization/international.aspx',
           'https://saskpolytech.ca/admissions/admission-requirements/english-language-proficiency-requirements.aspx',
@@ -1195,7 +1195,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Overseas applicants to FNUniv & federal study authorization',
         audience: 'international',
         bodyEn:
-          'Foreign nationals interested in FNUniv’s federated Regina programmes review academic eligibility, transcript rules, and application steps on `fnuniv.ca/admissions/international-students/` ahead of submission.\n\nImmigration policies change periodically — confirm Saskatchewan attestation requirements and federal IRCC Study Permit / PGWP conditions on fnuniv.ca and canada.ca before acting.',
+          'Foreign nationals interested in FNUniv’s federated Regina programmes review academic eligibility, transcript rules, and application steps on fnuniv.ca/admissions/international-students/ ahead of submission.\n\nImmigration policies change periodically — confirm Saskatchewan attestation requirements and federal IRCC Study Permit / PGWP conditions on fnuniv.ca and canada.ca before acting.',
         sourceUrls: [
           'https://www.fnuniv.ca/admissions/international-students/',
           IRCC_STUDY_PERMIT,
@@ -1335,7 +1335,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'Administrative seat', value: 'Stephenville, Newfoundland and Labrador (provincial community college)' },
       { label: 'Academic clusters', value: 'Engineering Technology; Business & Information Technology; Health Sciences; Academics, Applied Arts & Tourism' },
-      { label: 'Separate landing pages', value: 'Canadian Students (`cna.nl.ca/admissions/canadian-students`) vs Getting Started International' },
+      { label: 'Separate landing pages', value: 'Canadian Students (cna.nl.ca/admissions/canadian-students) vs Getting Started International' },
     ],
     sections: [
       {
@@ -1357,7 +1357,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Newfoundland & Canadian secondary prerequisites and aid',
         audience: 'domestic',
         bodyEn:
-          'Residents of Newfoundland and Labrador and applicants from across Canada review high-school subject minimums on `cna.nl.ca/admissions/canadian-students` before submitting an online CNA form, combining low Atlantic public college tuition with Newfoundland and Labrador Student Aid or home-province loan support.',
+          'Residents of Newfoundland and Labrador and applicants from across Canada review high-school subject minimums on cna.nl.ca/admissions/canadian-students before submitting an online CNA form, combining low Atlantic public college tuition with Newfoundland and Labrador Student Aid or home-province loan support.',
         sourceUrls: [
           'https://www.cna.nl.ca/admissions/canadian-students',
           CANADA_PROVINCIAL_AID,
@@ -1367,7 +1367,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'CNA Getting Started roadmap, English exams & Atlantic permits',
         audience: 'international',
         bodyEn:
-          'Foreign nationals begin on CNA’s dedicated Getting Started guide (`cna.nl.ca/Admissions/International/Getting-Started`) and International Students portal to check open seats and submit official scores from IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic where prior schooling does not waive testing.\n\nImmigration rules shift periodically — review Newfoundland and Labrador provincial attestation rules and federal IRCC eligible field-of-study PGWP criteria on cna.nl.ca and canada.ca before acting.',
+          'Foreign nationals begin on CNA’s dedicated Getting Started guide (cna.nl.ca/Admissions/International/Getting-Started) and International Students portal to check open seats and submit official scores from IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic where prior schooling does not waive testing.\n\nImmigration rules shift periodically — review Newfoundland and Labrador provincial attestation rules and federal IRCC eligible field-of-study PGWP criteria on cna.nl.ca and canada.ca before acting.',
         sourceUrls: [
           'https://www.cna.nl.ca/admissions/international-students',
           'https://www.cna.nl.ca/Admissions/International/Getting-Started',
@@ -1452,7 +1452,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'NSCC International document/language rules & non-degree PGWP checks',
         audience: 'international',
         bodyEn:
-          'International applicants verify open seats on `nscc.ca/international/` and satisfy NSCC’s document and language requirements via qualifying schooling or IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nRules change frequently — check Nova Scotia attestation rules and IRCC field-of-study PGWP eligibility for community-college credentials on nscc.ca and canada.ca before acting.',
+          'International applicants verify open seats on nscc.ca/international/ and satisfy NSCC’s document and language requirements via qualifying schooling or IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nRules change frequently — check Nova Scotia attestation rules and IRCC field-of-study PGWP eligibility for community-college credentials on nscc.ca and canada.ca before acting.',
         sourceUrls: [
           'https://www.nscc.ca/international/index.asp',
           'https://www.nscc.ca/international-students/admissions-and-costs/apply-to-nscc/international-requirements.aspx',
@@ -1524,7 +1524,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Yukon & Canadian eligibility checks and territorial student aid',
         audience: 'domestic',
         bodyEn:
-          'Domestic entrants consult `yukonu.ca/future-students/apply/eligibility` for secondary-school course prerequisites before applying online, accessing territorial student grants and federal-provincial loans via Yukon or their home jurisdiction.',
+          'Domestic entrants consult yukonu.ca/future-students/apply/eligibility for secondary-school course prerequisites before applying online, accessing territorial student grants and federal-provincial loans via Yukon or their home jurisdiction.',
         sourceUrls: [
           'https://www.yukonu.ca/future-students/apply',
           'https://www.yukonu.ca/future-students/apply/eligibility',
@@ -1535,7 +1535,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Future International Students hub, four English exams & Yukon permits',
         audience: 'international',
         bodyEn:
-          'International candidates check eligible Whitehorse intakes on `yukonu.ca/international/future-students` and prove English proficiency via IELTS Academic, TOEFL iBT, Duolingo English Test, or PTE Academic.\n\nRules change frequently — verify open international seats, Yukon territorial attestation steps, and IRCC Study Permit / PGWP conditions on yukonu.ca and canada.ca before acting.',
+          'International candidates check eligible Whitehorse intakes on yukonu.ca/international/future-students and prove English proficiency via IELTS Academic, TOEFL iBT, Duolingo English Test, or PTE Academic.\n\nRules change frequently — verify open international seats, Yukon territorial attestation steps, and IRCC Study Permit / PGWP conditions on yukonu.ca and canada.ca before acting.',
         sourceUrls: [
           'https://www.yukonu.ca/international/future-students',
           'https://www.yukonu.ca/future-students/apply/eligibility',
@@ -1611,7 +1611,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Regular Studies domestic intake windows & BC transfer planning',
         audience: 'domestic',
         bodyEn:
-          'High-school graduates and post-secondary transfers in Canada follow the filing instructions on `langara.ca/apply/apply-regular-studies`, checking prerequisite mathematics or science courses for Management, Science, or Nursing and Nutrition while arranging government financial support via StudentAid BC or their home jurisdiction.',
+          'High-school graduates and post-secondary transfers in Canada follow the filing instructions on langara.ca/apply/apply-regular-studies, checking prerequisite mathematics or science courses for Management, Science, or Nursing and Nutrition while arranging government financial support via StudentAid BC or their home jurisdiction.',
         sourceUrls: [
           'https://langara.ca/apply/apply-regular-studies',
           CANADA_PROVINCIAL_AID,
@@ -1621,7 +1621,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Langara English Test (LET), external scores & study permits',
         audience: 'international',
         bodyEn:
-          'Non-Canadian Regular Studies candidates review open cohorts on `langara.ca` and clear Langara’s English schedule either through its proprietary Langara English Test (LET) or via external scores from IELTS Academic, TOEFL iBT, Duolingo English Test, or CAEL.\n\nPolicy updates occur regularly — confirm term seat closures, BC provincial attestation steps, and federal IRCC Study Permit / PGWP eligibility by credential tier on langara.ca and canada.ca before acting.',
+          'Non-Canadian Regular Studies candidates review open cohorts on langara.ca and clear Langara’s English schedule either through its proprietary Langara English Test (LET) or via external scores from IELTS Academic, TOEFL iBT, Duolingo English Test, or CAEL.\n\nPolicy updates occur regularly — confirm term seat closures, BC provincial attestation steps, and federal IRCC Study Permit / PGWP eligibility by credential tier on langara.ca and canada.ca before acting.',
         sourceUrls: [
           'https://langara.ca/why-langara/international-student-experience',
           'https://langara.ca/apply/apply-regular-studies/english-requirements',
@@ -1693,7 +1693,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Real-time Broadway/Downtown seat checks & EducationPlannerBC',
         audience: 'domestic',
         bodyEn:
-          'Citizens and permanent residents inspect open cohort capacity across VCC’s Broadway and Downtown campuses on `vcc.ca/admission/how-to-apply/applying-to-vcc/` and submit their online form via EducationPlannerBC, combining study with StudentAid BC grants and loans.',
+          'Citizens and permanent residents inspect open cohort capacity across VCC’s Broadway and Downtown campuses on vcc.ca/admission/how-to-apply/applying-to-vcc/ and submit their online form via EducationPlannerBC, combining study with StudentAid BC grants and loans.',
         sourceUrls: [
           'https://www.vcc.ca/admission/how-to-apply/applying-to-vcc/',
           CANADA_PROVINCIAL_AID,
@@ -1703,7 +1703,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Overseas VCC cohort list, four language tests & work-permit rules',
         audience: 'international',
         bodyEn:
-          'Foreign nationals consult `vcc.ca/international-student/apply-to-vcc/how-to-apply/` to confirm which Broadway or Downtown cohorts accept overseas entrants and submit official results from IELTS Academic, TOEFL iBT, Duolingo English Test, or CAEL.\n\nVerify current rules carefully — federal IRCC PGWP field-of-study rules treat non-degree community-college diplomas differently from bachelor’s degrees such as Hospitality Management; check vcc.ca and canada.ca before acting.',
+          'Foreign nationals consult vcc.ca/international-student/apply-to-vcc/how-to-apply/ to confirm which Broadway or Downtown cohorts accept overseas entrants and submit official results from IELTS Academic, TOEFL iBT, Duolingo English Test, or CAEL.\n\nVerify current rules carefully — federal IRCC PGWP field-of-study rules treat non-degree community-college diplomas differently from bachelor’s degrees such as Hospitality Management; check vcc.ca and canada.ca before acting.',
         sourceUrls: [
           'https://www.vcc.ca/international-student/apply-to-vcc/how-to-apply/',
           'https://www.vcc.ca/international-student/apply-to-vcc/english-requirements/',
@@ -1768,7 +1768,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       {
         headingEn: 'North Shore campus & Creative, Global and Human Development faculties',
         bodyEn:
-          'Set on Metro Vancouver’s North Shore in North Vancouver, Capilano University (CapU) groups undergraduate bachelor’s degrees and applied credentials into five faculty clusters: Fine & Applied Arts; Business & Professional Studies; Arts & Sciences; Global & Community Studies; and Education, Health & Human Development.\n\nApplicants consult CapU’s Explore Our Areas of Study directory to match creative studio or academic prerequisites before starting the submission workflow on `capilanou.ca/admissions/`.',
+          'Set on Metro Vancouver’s North Shore in North Vancouver, Capilano University (CapU) groups undergraduate bachelor’s degrees and applied credentials into five faculty clusters: Fine & Applied Arts; Business & Professional Studies; Arts & Sciences; Global & Community Studies; and Education, Health & Human Development.\n\nApplicants consult CapU’s Explore Our Areas of Study directory to match creative studio or academic prerequisites before starting the submission workflow on capilanou.ca/admissions/.',
         bullets: [
           'Fine & Applied Arts (creative & studio disciplines)',
           'Global & Community Studies + Business & Professional Studies',
@@ -1783,7 +1783,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'North Vancouver domestic prerequisites, portfolios & BC student aid',
         audience: 'domestic',
         bodyEn:
-          'Secondary seniors and college transfers in Canada review course-by-course academic rules — plus creative portfolio, audition, or interview checkpoints in Fine & Applied Arts — on `capilanou.ca/admissions/`, financing tuition via StudentAid BC or home-province student aid.',
+          'Secondary seniors and college transfers in Canada review course-by-course academic rules — plus creative portfolio, audition, or interview checkpoints in Fine & Applied Arts — on capilanou.ca/admissions/, financing tuition via StudentAid BC or home-province student aid.',
         sourceUrls: [
           'https://www.capilanou.ca/admissions/',
           CANADA_PROVINCIAL_AID,
@@ -1793,7 +1793,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'CapU for International Students, test scores & study authorization',
         audience: 'international',
         bodyEn:
-          'Prospective overseas entrants review cohort openings on `capilanou.ca/programs--courses/capu-for-you/international-students/` and clear CapU’s English Language Requirements via exempted English-medium schooling or official scores from IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nConfirm current federal and BC rules on capilanou.ca and canada.ca — including BC attestation documentation and IRCC Study Permit / PGWP terms — before acting.',
+          'Prospective overseas entrants review cohort openings on capilanou.ca/programs--courses/capu-for-you/international-students/ and clear CapU’s English Language Requirements via exempted English-medium schooling or official scores from IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nConfirm current federal and BC rules on capilanou.ca and canada.ca — including BC attestation documentation and IRCC Study Permit / PGWP terms — before acting.',
         sourceUrls: [
           'https://www.capilanou.ca/programs--courses/capu-for-you/international-students/',
           'https://www.capilanou.ca/admissions/apply-to-capu/admission-requirements/english-language-requirements/',
@@ -1848,12 +1848,12 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
     region: 'canada',
     titleEn: 'University of the Fraser Valley (UFV Abbotsford) Guide',
     descriptionEn:
-      'Fraser Valley public university UFV in Abbotsford, BC: six academic faculties/colleges, EducationPlannerBC domestic vs `international.ufv.ca` overseas filing.',
+      'Fraser Valley public university UFV in Abbotsford, BC: six academic faculties/colleges, EducationPlannerBC domestic vs international.ufv.ca overseas filing.',
     readMinutes: 6,
     keyFacts: [
       { label: 'Fraser Valley seat', value: 'Abbotsford, British Columbia (bachelor’s & master’s public university)' },
       { label: 'Six academic divisions', value: 'College of Arts; Applied & Technical Studies; Business & Computing; Education, Community & Human Dev; Health Sciences; Science' },
-      { label: 'Separate web portals', value: 'EducationPlannerBC (`ufv.ca`) vs UFV International (`international.ufv.ca`)' },
+      { label: 'Separate web portals', value: 'EducationPlannerBC (ufv.ca) vs UFV International (international.ufv.ca)' },
     ],
     sections: [
       {
@@ -1874,17 +1874,17 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Fraser Valley & Canadian submissions on EducationPlannerBC',
         audience: 'domestic',
         bodyEn:
-          'Domestic secondary-school leavers, college transfers, and postgraduate applicants review prerequisite subjects on `ufv.ca/admissions/apply/` before lodging online forms via EducationPlannerBC and arranging government student aid through StudentAid BC or their home jurisdiction.',
+          'Domestic secondary-school leavers, college transfers, and postgraduate applicants review prerequisite subjects on ufv.ca/admissions/apply/ before lodging online forms via EducationPlannerBC and arranging government student aid through StudentAid BC or their home jurisdiction.',
         sourceUrls: [
           'https://www.ufv.ca/admissions/apply/',
           CANADA_PROVINCIAL_AID,
         ],
       },
       {
-        headingEn: 'Dedicated `international.ufv.ca` portal, 4 tests (no CAEL) & visas',
+        headingEn: 'Dedicated international.ufv.ca portal, 4 tests (no CAEL) & visas',
         audience: 'international',
         bodyEn:
-          'Unlike domestic applicants, foreign nationals submit transcripts and applications directly through UFV International (`international.ufv.ca/future-students/apply-to-ufv/`), where accepted standardized English options comprise IELTS Academic, TOEFL iBT, Duolingo English Test, and PTE Academic.\n\nRegulations evolve frequently — re-verify open Abbotsford cohorts, BC attestation procedures, and federal IRCC Study Permit / PGWP eligibility on international.ufv.ca and canada.ca before acting.',
+          'Unlike domestic applicants, foreign nationals submit transcripts and applications directly through UFV International (international.ufv.ca/future-students/apply-to-ufv/), where accepted standardized English options comprise IELTS Academic, TOEFL iBT, Duolingo English Test, and PTE Academic.\n\nRegulations evolve frequently — re-verify open Abbotsford cohorts, BC attestation procedures, and federal IRCC Study Permit / PGWP eligibility on international.ufv.ca and canada.ca before acting.',
         sourceUrls: [
           'https://international.ufv.ca/future-students/apply-to-ufv/',
           'https://international.ufv.ca/future-students/apply-to-ufv/english-language-requirements/',
@@ -1895,9 +1895,9 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
     ],
     faqs: [
       {
-        questionEn: 'Why does UFV maintain a separate `international.ufv.ca` subdomain for overseas students?',
+        questionEn: 'Why does UFV maintain a separate international.ufv.ca subdomain for overseas students?',
         answerEn:
-          'UFV International (`international.ufv.ca`) centralizes overseas intake availability, transcript upload, and English proficiency review, whereas domestic candidates route through `ufv.ca` and EducationPlannerBC.',
+          'UFV International (international.ufv.ca) centralizes overseas intake availability, transcript upload, and English proficiency review, whereas domestic candidates route through ufv.ca and EducationPlannerBC.',
         sourceUrls: [
           'https://www.ufv.ca/admissions/apply/',
           'https://international.ufv.ca/future-students/apply-to-ufv/',
@@ -1970,7 +1970,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'WorldVIU international applications, five language exams & permits',
         audience: 'international',
         bodyEn:
-          'Overseas undergraduate, graduate, and ESL pathway candidates apply directly via WorldVIU / VIU’s international steps on `viu.ca/apply` and prove English proficiency via IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nRules change frequently — verify Nanaimo deadlines, BC attestation letters, and IRCC Study Permit / PGWP conditions on viu.ca and canada.ca before acting.',
+          'Overseas undergraduate, graduate, and ESL pathway candidates apply directly via WorldVIU / VIU’s international steps on viu.ca/apply and prove English proficiency via IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nRules change frequently — verify Nanaimo deadlines, BC attestation letters, and IRCC Study Permit / PGWP conditions on viu.ca and canada.ca before acting.',
         sourceUrls: [
           'https://www.viu.ca/apply',
           'https://www.viu.ca/admissions/international',
@@ -2024,7 +2024,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
     readMinutes: 5,
     keyFacts: [
       { label: 'City & founding', value: 'Victoria, British Columbia (established 1971)' },
-      { label: 'Pre-apply check', value: 'Live Program Availability status page (`camosun.ca/admissions/program-availability`)' },
+      { label: 'Pre-apply check', value: 'Live Program Availability status page (camosun.ca/admissions/program-availability)' },
       { label: 'Four language exams', value: 'IELTS Academic, TOEFL iBT, CAEL, and PTE Academic' },
     ],
     sections: [
@@ -2042,7 +2042,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Victoria domestic application steps & StudentAid BC',
         audience: 'domestic',
         bodyEn:
-          'Canadian applicants check prerequisites and live seat status before applying as directed on `camosun.ca/admissions/how-apply`, financing studies via StudentAid BC or their home province.',
+          'Canadian applicants check prerequisites and live seat status before applying as directed on camosun.ca/admissions/how-apply, financing studies via StudentAid BC or their home province.',
         sourceUrls: [
           'https://camosun.ca/admissions/how-apply',
           'https://camosun.ca/admissions/program-availability',
@@ -2053,7 +2053,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Camosun Future International hub, four English tests & PGWP rules',
         audience: 'international',
         bodyEn:
-          'International applicants verify open seats via `camosun.ca/international/future` and meet Camosun’s international English proficiency standards through IELTS Academic, TOEFL iBT, CAEL, or PTE Academic.\n\nRules change frequently — verify live Victoria seat status, BC attestation letters, and IRCC field-of-study PGWP rules on camosun.ca and canada.ca before acting.',
+          'International applicants verify open seats via camosun.ca/international/future and meet Camosun’s international English proficiency standards through IELTS Academic, TOEFL iBT, CAEL, or PTE Academic.\n\nRules change frequently — verify live Victoria seat status, BC attestation letters, and IRCC field-of-study PGWP rules on camosun.ca and canada.ca before acting.',
         sourceUrls: [
           'https://camosun.ca/international/future',
           'https://camosun.ca/international/apply/admission-requirements/english-proficiency',
@@ -2066,7 +2066,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       {
         questionEn: 'Where do Camosun College applicants check if a Victoria intake is open or waitlisted?',
         answerEn:
-          'Camosun maintains a live Program Availability tracker at `camosun.ca/admissions/program-availability` for domestic and international cohorts.',
+          'Camosun maintains a live Program Availability tracker at camosun.ca/admissions/program-availability for domestic and international cohorts.',
         sourceUrls: ['https://camosun.ca/admissions/program-availability'],
       },
       {
@@ -2104,18 +2104,18 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
     region: 'canada',
     titleEn: 'Algonquin College (Ottawa & Pembroke) Guide: OCAS & IEC',
     descriptionEn:
-      'National-capital institute of technology Algonquin College (Ottawa, Pembroke & Online): `ontariocolleges.ca` domestic queue vs International Education Centre (IEC).',
+      'National-capital institute of technology Algonquin College (Ottawa, Pembroke & Online): ontariocolleges.ca domestic queue vs International Education Centre (IEC).',
     readMinutes: 6,
     keyFacts: [
       { label: 'Ontario valley sites', value: 'Ottawa, Pembroke, and Online delivery' },
-      { label: 'Separate intake engines', value: '`ontariocolleges.ca` (domestic) vs Algonquin International Education Centre (IEC)' },
+      { label: 'Separate intake engines', value: 'ontariocolleges.ca (domestic) vs Algonquin International Education Centre (IEC)' },
       { label: 'Three accepted tests', value: 'IELTS Academic, TOEFL iBT, and CAEL' },
     ],
     sections: [
       {
         headingEn: 'Ottawa Valley campuses, Online study & A–Z applied credentials',
         bodyEn:
-          'Serving Canada’s capital region from Ottawa alongside its Pembroke campus and Online division, Algonquin College is an Ontario institute of technology conferring honours bachelor’s degrees alongside Ontario college diplomas, advanced diplomas, and post-graduate certificates.\n\nAlgonquin separates admission processing completely by citizenship/residency status: Canadian residents file through the province-wide `ontariocolleges.ca` hub, whereas foreign nationals apply through Algonquin’s International Education Centre (IEC).',
+          'Serving Canada’s capital region from Ottawa alongside its Pembroke campus and Online division, Algonquin College is an Ontario institute of technology conferring honours bachelor’s degrees alongside Ontario college diplomas, advanced diplomas, and post-graduate certificates.\n\nAlgonquin separates admission processing completely by citizenship/residency status: Canadian residents file through the province-wide ontariocolleges.ca hub, whereas foreign nationals apply through Algonquin’s International Education Centre (IEC).',
         sourceUrls: [
           'https://www.algonquincollege.com/about/',
           'https://www.algonquincollege.com/programs/',
@@ -2126,7 +2126,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'OntarioColleges.ca equal-consideration calendar & OSAP funding',
         audience: 'domestic',
         bodyEn:
-          'Domestic school-leavers and adult learners rank Algonquin choices on `ontariocolleges.ca`, submitting transcripts ahead of Ontario’s equal-consideration milestone for oversubscribed Ottawa or Pembroke cohorts while applying for OSAP grants/loans or out-of-province student aid.',
+          'Domestic school-leavers and adult learners rank Algonquin choices on ontariocolleges.ca, submitting transcripts ahead of Ontario’s equal-consideration milestone for oversubscribed Ottawa or Pembroke cohorts while applying for OSAP grants/loans or out-of-province student aid.',
         sourceUrls: [
           'https://www.algonquincollege.com/future-students/how-to-apply/',
           ONTARIO_COLLEGES_APPLY,
@@ -2137,7 +2137,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'IEC overseas portal, 3-test English list (IELTS/TOEFL/CAEL) & visas',
         audience: 'international',
         bodyEn:
-          'Overseas entrants apply via Algonquin’s International Education Centre (`algonquincollege.com/international/`) and note its focused three-exam external testing table: IELTS Academic, TOEFL iBT, and CAEL.\n\nConfirm current federal and Ontario policies — including Ontario attestation rules and IRCC field-of-study PGWP rules distinguishing college diplomas/certificates from bachelor’s degrees — on algonquincollege.com and canada.ca before acting.',
+          'Overseas entrants apply via Algonquin’s International Education Centre (algonquincollege.com/international/) and note its focused three-exam external testing table: IELTS Academic, TOEFL iBT, and CAEL.\n\nConfirm current federal and Ontario policies — including Ontario attestation rules and IRCC field-of-study PGWP rules distinguishing college diplomas/certificates from bachelor’s degrees — on algonquincollege.com and canada.ca before acting.',
         sourceUrls: [
           'https://www.algonquincollege.com/international/',
           'https://www.algonquincollege.com/international/home/english-language-requirements/',
@@ -2150,7 +2150,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       {
         questionEn: 'Why do domestic and international Algonquin applicants use different websites?',
         answerEn:
-          'Ontario’s centralized `ontariocolleges.ca` portal processes domestic Algonquin seats, whereas Algonquin’s International Education Centre manages overseas seat availability, language verification, and Letters of Acceptance.',
+          'Ontario’s centralized ontariocolleges.ca portal processes domestic Algonquin seats, whereas Algonquin’s International Education Centre manages overseas seat availability, language verification, and Letters of Acceptance.',
         sourceUrls: [
           'https://www.algonquincollege.com/future-students/how-to-apply/',
           'https://www.algonquincollege.com/international/',
@@ -2204,7 +2204,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       {
         headingEn: '1965 Sault Ste. Marie roots & Cross-Cultural, Computing and Business faculties',
         bodyEn:
-          'Tracing its Sault Ste. Marie origins in northern Ontario to 1965, Algoma University organizes bachelor’s and master’s scholarship across five distinct faculties: Computer Science & Technology, Business & Economics, Cross-Cultural Studies, Humanities and Social Sciences, and Science.\n\nApplicants consult Algoma’s How to Apply roadmap (`algomau.ca/admissions/how-to-apply/`) to match secondary, college-transfer, or bachelor’s transcripts to their chosen intake.',
+          'Tracing its Sault Ste. Marie origins in northern Ontario to 1965, Algoma University organizes bachelor’s and master’s scholarship across five distinct faculties: Computer Science & Technology, Business & Economics, Cross-Cultural Studies, Humanities and Social Sciences, and Science.\n\nApplicants consult Algoma’s How to Apply roadmap (algomau.ca/admissions/how-to-apply/) to match secondary, college-transfer, or bachelor’s transcripts to their chosen intake.',
         bullets: [
           'Faculty of Computer Science & Technology + Faculty of Science',
           'Faculty of Business & Economics',
@@ -2219,7 +2219,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Ontario 4U/4M, transfer & master’s steps plus OSAP support',
         audience: 'domestic',
         bodyEn:
-          'Secondary seniors, Ontario college diploma transfers, and master’s applicants inside Canada follow the submission steps on `algomau.ca/admissions/how-to-apply/` and coordinate statutory grants and student loans through OSAP or their home jurisdiction.',
+          'Secondary seniors, Ontario college diploma transfers, and master’s applicants inside Canada follow the submission steps on algomau.ca/admissions/how-to-apply/ and coordinate statutory grants and student loans through OSAP or their home jurisdiction.',
         sourceUrls: [
           'https://algomau.ca/admissions/how-to-apply/',
           CANADA_PROVINCIAL_AID,
@@ -2229,7 +2229,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Overseas Algoma entrants, language benchmarks & Ontario permits',
         audience: 'international',
         bodyEn:
-          'Foreign nationals check open bachelor’s and master’s cohorts via `algomau.ca/students/international-students/` and clear Algoma’s English Language Requirements through recognized English-medium study or test scores in IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nGovernment regulations evolve — re-verify Ontario provincial attestation rules (noting graduate vs undergraduate distinctions) and IRCC Study Permit / PGWP terms on algomau.ca and canada.ca before acting.',
+          'Foreign nationals check open bachelor’s and master’s cohorts via algomau.ca/students/international-students/ and clear Algoma’s English Language Requirements through recognized English-medium study or test scores in IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nGovernment regulations evolve — re-verify Ontario provincial attestation rules (noting graduate vs undergraduate distinctions) and IRCC Study Permit / PGWP terms on algomau.ca and canada.ca before acting.',
         sourceUrls: [
           'https://algomau.ca/students/international-students/',
           'https://algomau.ca/admissions/admissions-requirements/english-language-requirements/',
@@ -2284,13 +2284,13 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'Northern Ontario city', value: 'North Bay, Ontario (public degree-granting university)' },
       { label: 'Three academic pillars', value: 'Faculty of Arts and Science; Faculty of Education and Professional Studies; School of Graduate Studies' },
-      { label: 'Dedicated applicant hubs', value: '`future.nipissingu.ca` (undergraduate) & School of Graduate Studies (`nipissingu.ca`)' },
+      { label: 'Dedicated applicant hubs', value: 'future.nipissingu.ca (undergraduate) & School of Graduate Studies (nipissingu.ca)' },
     ],
     sections: [
       {
         headingEn: 'North Bay public university: Arts & Science, Education & Graduate Studies',
         bodyEn:
-          'Set in North Bay between Lake Nipissing and Trout Lake in northern Ontario, Nipissing University concentrates bachelor’s and master’s teaching inside two undergraduate faculties — the Faculty of Arts and Science and the Faculty of Education and Professional Studies — complemented by its School of Graduate Studies.\n\nUndergraduate entrants begin on Nipissing’s dedicated future-student hub (`future.nipissingu.ca`), whereas research and course-based master’s candidates consult the School of Graduate Studies.',
+          'Set in North Bay between Lake Nipissing and Trout Lake in northern Ontario, Nipissing University concentrates bachelor’s and master’s teaching inside two undergraduate faculties — the Faculty of Arts and Science and the Faculty of Education and Professional Studies — complemented by its School of Graduate Studies.\n\nUndergraduate entrants begin on Nipissing’s dedicated future-student hub (future.nipissingu.ca), whereas research and course-based master’s candidates consult the School of Graduate Studies.',
         bullets: [
           'Faculty of Arts and Science',
           'Faculty of Education and Professional Studies',
@@ -2303,10 +2303,10 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         ],
       },
       {
-        headingEn: '`future.nipissingu.ca` undergraduate roadmap, Master’s & OSAP',
+        headingEn: 'future.nipissingu.ca undergraduate roadmap, Master’s & OSAP',
         audience: 'domestic',
         bodyEn:
-          'Domestic secondary-school seniors and post-secondary transfers follow the step-by-step instructions in Nipissing’s Undergraduate Application Guide (`future.nipissingu.ca/requirements/apply-undergrad/`), while domestic master’s candidates review departmental prerequisites via the School of Graduate Studies and arrange OSAP or home-province financial assistance.',
+          'Domestic secondary-school seniors and post-secondary transfers follow the step-by-step instructions in Nipissing’s Undergraduate Application Guide (future.nipissingu.ca/requirements/apply-undergrad/), while domestic master’s candidates review departmental prerequisites via the School of Graduate Studies and arrange OSAP or home-province financial assistance.',
         sourceUrls: [
           'https://future.nipissingu.ca/requirements/apply-undergrad/',
           'https://www.nipissingu.ca/academics/school-graduate-studies',
@@ -2317,7 +2317,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'North Bay International Student Support & study-permit planning',
         audience: 'international',
         bodyEn:
-          'Non-Canadian undergraduate and master’s candidates check open North Bay programmes, foreign transcript evaluation, and arrival guidance across `future.nipissingu.ca` and Nipissing’s International Student Support office prior to applying.\n\nFederal and provincial rules shift regularly — check Ontario attestation requirements (noting master’s vs undergraduate rules) and IRCC Study Permit / PGWP conditions on nipissingu.ca and canada.ca before acting.',
+          'Non-Canadian undergraduate and master’s candidates check open North Bay programmes, foreign transcript evaluation, and arrival guidance across future.nipissingu.ca and Nipissing’s International Student Support office prior to applying.\n\nFederal and provincial rules shift regularly — check Ontario attestation requirements (noting master’s vs undergraduate rules) and IRCC Study Permit / PGWP conditions on nipissingu.ca and canada.ca before acting.',
         sourceUrls: [
           'https://future.nipissingu.ca/requirements/apply-undergrad/',
           'https://future.nipissingu.ca/student-success/international-support/',
@@ -2330,7 +2330,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       {
         questionEn: 'How are undergraduate and postgraduate portals separated at Nipissing University?',
         answerEn:
-          'First-degree and professional-studies applicants use the Undergraduate Application Guide on `future.nipissingu.ca`, while master’s applicants consult the School of Graduate Studies on `nipissingu.ca`.',
+          'First-degree and professional-studies applicants use the Undergraduate Application Guide on future.nipissingu.ca, while master’s applicants consult the School of Graduate Studies on nipissingu.ca.',
         sourceUrls: [
           'https://future.nipissingu.ca/requirements/apply-undergrad/',
           'https://www.nipissingu.ca/academics/school-graduate-studies',
@@ -2339,7 +2339,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       {
         questionEn: 'What support unit assists overseas students arriving in North Bay?',
         answerEn:
-          'Nipissing’s International Student Support team (`future.nipissingu.ca/student-success/international-support/`) coordinates pre-arrival, orientation, and campus transition support.',
+          'Nipissing’s International Student Support team (future.nipissingu.ca/student-success/international-support/) coordinates pre-arrival, orientation, and campus transition support.',
         sourceUrls: ['https://future.nipissingu.ca/student-success/international-support/'],
       },
     ],
@@ -2381,7 +2381,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       {
         headingEn: 'Fennell, Stoney Creek, Airport Hangar & McMaster IAHS sites',
         bodyEn:
-          'Headquartered in Hamilton at the western end of Lake Ontario, Mohawk College distributes full-time honours bachelor’s degrees, diplomas, and certificates across four distinct facilities: Fennell Campus, Stoney Creek Campus, the Centre for Aviation Technology, and the Institute for Applied Health Sciences at McMaster (IAHS).\n\nProspective students match their chosen programme to its specific Hamilton facility on `mohawkcollege.ca/programs` before beginning the Step-3 application workflow.',
+          'Headquartered in Hamilton at the western end of Lake Ontario, Mohawk College distributes full-time honours bachelor’s degrees, diplomas, and certificates across four distinct facilities: Fennell Campus, Stoney Creek Campus, the Centre for Aviation Technology, and the Institute for Applied Health Sciences at McMaster (IAHS).\n\nProspective students match their chosen programme to its specific Hamilton facility on mohawkcollege.ca/programs before beginning the Step-3 application workflow.',
         bullets: [
           'Fennell Campus & Stoney Creek Campus (Hamilton)',
           'Institute for Applied Health Sciences at McMaster (IAHS)',
@@ -2396,7 +2396,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Hamilton prerequisite checks, selective IAHS/Aviation cohorts & OSAP',
         audience: 'domestic',
         bodyEn:
-          'Domestic school-leavers and mature entrants review secondary-school math, biology, chemistry, or physics requirements on `mohawkcollege.ca/future-students/apply` — noting intense demand at IAHS and Aviation — while arranging OSAP grants and loans or home-province aid.',
+          'Domestic school-leavers and mature entrants review secondary-school math, biology, chemistry, or physics requirements on mohawkcollege.ca/future-students/apply — noting intense demand at IAHS and Aviation — while arranging OSAP grants and loans or home-province aid.',
         sourceUrls: [
           'https://www.mohawkcollege.ca/future-students/apply',
           CANADA_PROVINCIAL_AID,
@@ -2406,7 +2406,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Mohawk overseas cohorts, Step-3 English scores & PGWP checks',
         audience: 'international',
         bodyEn:
-          'Foreign nationals verify open Hamilton cohorts via `mohawkcollege.ca/international-students` and satisfy Mohawk’s Step-3 English Language Requirements using IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nVerify current rules before paying deposits — confirm Ontario attestation letters and federal IRCC field-of-study PGWP rules for college credentials versus bachelor’s degrees on mohawkcollege.ca and canada.ca before acting.',
+          'Foreign nationals verify open Hamilton cohorts via mohawkcollege.ca/international-students and satisfy Mohawk’s Step-3 English Language Requirements using IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nVerify current rules before paying deposits — confirm Ontario attestation letters and federal IRCC field-of-study PGWP rules for college credentials versus bachelor’s degrees on mohawkcollege.ca and canada.ca before acting.',
         sourceUrls: [
           'https://www.mohawkcollege.ca/international-students',
           'https://www.mohawkcollege.ca/future-students/step-3-apply/admission-requirements/english-language-requirements',
@@ -2479,7 +2479,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'OntarioColleges.ca standalone vs OUAC collaborative degrees & OSAP',
         audience: 'domestic',
         bodyEn:
-          'Domestic applicants use `ontariocolleges.ca` for standalone Fanshawe certificates, diplomas, honours bachelor’s degrees, and graduate certificates, and use OUAC when applying for collaborative university-college degrees — funding studies via OSAP or home-province aid.',
+          'Domestic applicants use ontariocolleges.ca for standalone Fanshawe certificates, diplomas, honours bachelor’s degrees, and graduate certificates, and use OUAC when applying for collaborative university-college degrees — funding studies via OSAP or home-province aid.',
         sourceUrls: [
           'https://www.fanshawec.ca/admission-finance/how-to-apply/apply-now',
           ONTARIO_COLLEGES_APPLY,
@@ -2490,7 +2490,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Fanshawe International Hub, five language tests & Ontario permits',
         audience: 'international',
         bodyEn:
-          'International applicants check seat availability via `fanshawec.ca/international` and clear Fanshawe’s English rules through IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nRules change frequently — verify open London intakes, Ontario attestation letters, and IRCC field-of-study PGWP rules on fanshawec.ca and canada.ca before acting.',
+          'International applicants check seat availability via fanshawec.ca/international and clear Fanshawe’s English rules through IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nRules change frequently — verify open London intakes, Ontario attestation letters, and IRCC field-of-study PGWP rules on fanshawec.ca and canada.ca before acting.',
         sourceUrls: [
           'https://www.fanshawec.ca/international',
           'https://www.fanshawec.ca/admission-finance/before-applying/admission-requirements/english-requirements',
@@ -2503,7 +2503,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       {
         questionEn: 'When do domestic Fanshawe applicants file on OUAC rather than ontariocolleges.ca?',
         answerEn:
-          'Standalone Fanshawe certificates, diplomas, honours bachelor’s degrees, and graduate certificates use `ontariocolleges.ca`, whereas collaborative degrees use OUAC.',
+          'Standalone Fanshawe certificates, diplomas, honours bachelor’s degrees, and graduate certificates use ontariocolleges.ca, whereas collaborative degrees use OUAC.',
         sourceUrls: ['https://www.fanshawec.ca/admission-finance/how-to-apply/apply-now'],
       },
       {
@@ -2546,7 +2546,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
     keyFacts: [
       { label: 'City & founding', value: 'Toronto, Ontario (established 1966; Ontario’s first public college)' },
       { label: 'Three faculties', value: 'Applied Sciences, Engineering Tech, Trades & Transportation; Global Business & Creative Industries; Integrated Health & Community Care' },
-      { label: 'Degree directory', value: 'Honours bachelor’s degrees alongside college diplomas (`centennialcollege.ca`)' },
+      { label: 'Degree directory', value: 'Honours bachelor’s degrees alongside college diplomas (centennialcollege.ca)' },
     ],
     sections: [
       {
@@ -2568,7 +2568,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Toronto domestic application steps & OSAP loans/grants',
         audience: 'domestic',
         bodyEn:
-          'Canadian secondary-school and adult learners follow the application steps on `centennialcollege.ca/admissions/how-to-apply/`, coordinating public grants and loans via OSAP or their home province.',
+          'Canadian secondary-school and adult learners follow the application steps on centennialcollege.ca/admissions/how-to-apply/, coordinating public grants and loans via OSAP or their home province.',
         sourceUrls: [
           'https://www.centennialcollege.ca/admissions/how-to-apply/',
           CANADA_PROVINCIAL_AID,
@@ -2578,7 +2578,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'Centennial International Education, language rules & PGWP checks',
         audience: 'international',
         bodyEn:
-          'Overseas candidates verify open Toronto seats on `centennialcollege.ca/international-education/international-students/` and clear Centennial’s Language Proficiency Information rules using IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nRules change frequently — verify open Toronto intakes, Ontario attestation letters, and IRCC field-of-study PGWP distinctions between diplomas and degree programmes on centennialcollege.ca and canada.ca before acting.',
+          'Overseas candidates verify open Toronto seats on centennialcollege.ca/international-education/international-students/ and clear Centennial’s Language Proficiency Information rules using IELTS Academic, TOEFL iBT, Duolingo English Test, CAEL, or PTE Academic.\n\nRules change frequently — verify open Toronto intakes, Ontario attestation letters, and IRCC field-of-study PGWP distinctions between diplomas and degree programmes on centennialcollege.ca and canada.ca before acting.',
         sourceUrls: [
           'https://www.centennialcollege.ca/international-education/international-students/',
           'https://www.centennialcollege.ca/admissions/language-proficiency-information',
@@ -2597,7 +2597,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       {
         questionEn: 'Does Centennial College award bachelor’s degrees in addition to diplomas?',
         answerEn:
-          'Yes — Centennial publishes a dedicated Degree Programs directory (`centennialcollege.ca/programs-and-courses/degree-programs`) alongside its diploma and certificate offerings.',
+          'Yes — Centennial publishes a dedicated Degree Programs directory (centennialcollege.ca/programs-and-courses/degree-programs) alongside its diploma and certificate offerings.',
         sourceUrls: ['https://www.centennialcollege.ca/programs-and-courses/degree-programs'],
       },
     ],
@@ -2655,7 +2655,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
       {
         headingEn: 'Matching an INRS research supervisor & online graduate filing',
         bodyEn:
-          'Prospective MSc and doctoral researchers identify a faculty supervisor and research project inside one of the four INRS centres before lodging a direct online graduate application via `inrs.ca/en/studies/how-to-apply/`.',
+          'Prospective MSc and doctoral researchers identify a faculty supervisor and research project inside one of the four INRS centres before lodging a direct online graduate application via inrs.ca/en/studies/how-to-apply/.',
         sourceUrls: [
           'https://inrs.ca/en/studies/how-to-apply/',
           'https://inrs.ca/en/studies/graduate-programs/',
@@ -2676,7 +2676,7 @@ export const CANADA_WAVE3B_GUIDES: Guide[] = [
         headingEn: 'International MSc/PhD admission, Quebec CAQ & federal permits',
         audience: 'international',
         bodyEn:
-          'International graduate researchers confirm prior-degree equivalence, French institutional expectations, and supervisor alignment on `inrs.ca` before applying, then obtain Quebec Temporary Selection for Studies (CAQ) on `quebec.ca` prior to submitting an IRCC Study Permit.\n\nRules change frequently — verify current graduate funding, Quebec CAQ procedures, and federal IRCC rules on inrs.ca, quebec.ca, and canada.ca before acting.',
+          'International graduate researchers confirm prior-degree equivalence, French institutional expectations, and supervisor alignment on inrs.ca before applying, then obtain Quebec Temporary Selection for Studies (CAQ) on quebec.ca prior to submitting an IRCC Study Permit.\n\nRules change frequently — verify current graduate funding, Quebec CAQ procedures, and federal IRCC rules on inrs.ca, quebec.ca, and canada.ca before acting.',
         sourceUrls: [
           'https://inrs.ca/en/studies/future-students/',
           'https://inrs.ca/en/studies/graduate-programs/',

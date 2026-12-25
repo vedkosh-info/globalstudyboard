@@ -31,14 +31,14 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Russian domestic entry: Personal Account, EGE & internal exams',
         audience: 'domestic',
         bodyEn:
-          'Domestic applicants submit documents through the Moscow Polytech online Personal Account (`pravila-priema`) for state-funded budget or fee-paying places, competing on Unified State Examination (EGE) subject scores or university creative/vocational entrance tests.',
+          'Domestic applicants submit documents through the Moscow Polytech online Personal Account (pravila-priema) for state-funded budget or fee-paying places, competing on Unified State Examination (EGE) subject scores or university creative/vocational entrance tests.',
         sourceUrls: ['https://mospolytech.ru/en/postupayushchim/priem-v-universitet/pravila-priema/'],
       },
       {
         headingEn: 'Foreign applicants: Preparatory Russian year, legalization & visas',
         audience: 'international',
         bodyEn:
-          'Because Moscow Polytech’s degree programmes are taught primarily in Russian, foreign students without Russian fluency first enrol in its one-year **Preparatory Department** (`Podfak`) before sitting Moscow Polytech entrance tests for state-quota or commercial degree seats.\n\nApplicants submit notarized Russian translations of passports and transcripts, apostille or consular legalization, and foreign-education recognition (nostrification) where required to the Department for Work with Foreign Students to obtain a study visa invitation. Rules change frequently — verify current migration and admission deadlines on `mospolytech.ru` and official Russian government portals before acting.',
+          'Because Moscow Polytech’s degree programmes are taught primarily in Russian, foreign students without Russian fluency first enrol in its one-year **Preparatory Department** (Podfak) before sitting Moscow Polytech entrance tests for state-quota or commercial degree seats.\n\nApplicants submit notarized Russian translations of passports and transcripts, apostille or consular legalization, and foreign-education recognition (nostrification) where required to the Department for Work with Foreign Students to obtain a study visa invitation. Rules change frequently — verify current migration and admission deadlines on mospolytech.ru and official Russian government portals before acting.',
         sourceUrls: ['https://mospolytech.ru/en/postupayushchim/inostrannim-abiturientam/'],
       },
     ],
@@ -171,7 +171,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Three 100-point online tests (EMI), Preparatory year & visa steps',
         audience: 'international',
         bodyEn:
-          'International applicants targeting the **EMI General Medicine** Specialist track submit notarized Russian translations and legalized secondary transcripts to the NWSMU Admissions Department, sit **three online entrance tests in English, Chemistry, and Biology** (each graded on a 100-point scale), sign the study contract upon selection, and request a Russian study visa invitation — whereas foreign applicants choosing Russian-medium medical tracks can prepare first in NWSMU’s **Preparatory Department** (`szgmu.ru/eng/m/523/`).\n\nRules change frequently — verify your home medical council’s eligibility prerequisites (such as NEET-UG for Indian citizens) and official Russian visa rules before acting.',
+          'International applicants targeting the **EMI General Medicine** Specialist track submit notarized Russian translations and legalized secondary transcripts to the NWSMU Admissions Department, sit **three online entrance tests in English, Chemistry, and Biology** (each graded on a 100-point scale), sign the study contract upon selection, and request a Russian study visa invitation — whereas foreign applicants choosing Russian-medium medical tracks can prepare first in NWSMU’s **Preparatory Department** (szgmu.ru/eng/m/523/).\n\nRules change frequently — verify your home medical council’s eligibility prerequisites (such as NEET-UG for Indian citizens) and official Russian visa rules before acting.',
         sourceUrls: [
           'https://szgmu.ru/eng/s/171/',
           'https://szgmu.ru/eng/m/523/',
@@ -241,7 +241,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Virtual Admissions Committee for international Bachelor’s, MBA & PhD',
         audience: 'international',
         bodyEn:
-          'Foreign citizens confirm available instruction languages for their target programme, complete interview/admission screening, and register in Platonus through AlmaU’s Virtual Admissions Committee (`almau.edu.kz/en/admissions-committee/`), submitting notarized transcripts and passport documentation to obtain a Kazakhstan Category C9 student visa invitation. Rules change frequently — confirm current visa and credential-recognition rules on `almau.edu.kz` and `gov.kz` before acting.',
+          'Foreign citizens confirm available instruction languages for their target programme, complete interview/admission screening, and register in Platonus through AlmaU’s Virtual Admissions Committee (almau.edu.kz/en/admissions-committee/), submitting notarized transcripts and passport documentation to obtain a Kazakhstan Category C9 student visa invitation. Rules change frequently — confirm current visa and credential-recognition rules on almau.edu.kz and gov.kz before acting.',
         sourceUrls: [
           'https://almau.edu.kz/en/admissions-committee/',
           'https://almau.edu.kz/en/higher-education-bachelor-s-degree/',
@@ -308,7 +308,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'International eligibility, instruction languages & C9 visas',
         audience: 'international',
         bodyEn:
-          'Astana Medical University’s institutional profile serves Kazakh- and Russian-medium departments alongside designated international cohorts — prospective overseas students must confirm active English-taught intake availability, secondary Chemistry/Biology equivalence (nostrification), and admission interviews directly with AMU prior to paying any fees.\n\nApplicants planning medical licensure outside Kazakhstan must meet home-country rules (such as NEET-UG for Indian citizens) and obtain a Kazakhstan Category C9 student visa. Verify rules on `amu.edu.kz` and official government portals before acting.',
+          'Astana Medical University’s institutional profile serves Kazakh- and Russian-medium departments alongside designated international cohorts — prospective overseas students must confirm active English-taught intake availability, secondary Chemistry/Biology equivalence (nostrification), and admission interviews directly with AMU prior to paying any fees.\n\nApplicants planning medical licensure outside Kazakhstan must meet home-country rules (such as NEET-UG for Indian citizens) and obtain a Kazakhstan Category C9 student visa. Verify rules on amu.edu.kz and official government portals before acting.',
         sourceUrls: [
           'https://amu.edu.kz/en/about-university/',
           'https://amu.edu.kz/en/about-university/Accreditation/',
@@ -366,7 +366,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Kazakhstan domestic UNT rules, Medical Foundation & Master’s',
         audience: 'domestic',
         bodyEn:
-          'Domestic applicants apply under Republic of Kazakhstan higher-education rules (`smu.edu.kz/en/admission/admission-rules/`) using UNT Chemistry/Biology scores and psychometric testing (with a Medical Foundation track also published), while Master’s candidates choose between scientific-pedagogical and profile healthcare tracks.',
+          'Domestic applicants apply under Republic of Kazakhstan higher-education rules (smu.edu.kz/en/admission/admission-rules/) using UNT Chemistry/Biology scores and psychometric testing (with a Medical Foundation track also published), while Master’s candidates choose between scientific-pedagogical and profile healthcare tracks.',
         sourceUrls: [
           'https://smu.edu.kz/en/admission/admission-rules/',
           'https://smu.edu.kz/en/education-level/master-s-degree/',
@@ -376,7 +376,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'International undergraduate medical pathway & visa verification',
         audience: 'international',
         bodyEn:
-          'International school-leavers apply directly through Semey Medical University’s international undergraduate pathway (`bachelor-s-degree-for-international-students`), submitting translated secondary Chemistry/Biology transcripts, credential recognition documents, and Admission Committee interview clearance.\n\nConfirm active English-medium vs Russian/Kazakh instruction terms, home-regulator prerequisites (such as NEET-UG for Indian citizens), and Kazakhstan C9 visa rules on `smu.edu.kz` and `gov.kz` before acting.',
+          'International school-leavers apply directly through Semey Medical University’s international undergraduate pathway (bachelor-s-degree-for-international-students), submitting translated secondary Chemistry/Biology transcripts, credential recognition documents, and Admission Committee interview clearance.\n\nConfirm active English-medium vs Russian/Kazakh instruction terms, home-regulator prerequisites (such as NEET-UG for Indian citizens), and Kazakhstan C9 visa rules on smu.edu.kz and gov.kz before acting.',
         sourceUrls: ['https://smu.edu.kz/en/education-level/bachelor-s-degree-for-international-students/'],
       },
     ],
@@ -384,7 +384,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
       {
         questionEn: 'Where does Semey Medical University publish international undergraduate admission details?',
         answerEn:
-          'SMU publishes dedicated guidance for foreign applicants on `smu.edu.kz/en/education-level/bachelor-s-degree-for-international-students/` alongside its Admission Rules page.',
+          'SMU publishes dedicated guidance for foreign applicants on smu.edu.kz/en/education-level/bachelor-s-degree-for-international-students/ alongside its Admission Rules page.',
         sourceUrls: ['https://smu.edu.kz/en/education-level/bachelor-s-degree-for-international-students/'],
       },
       {
@@ -444,7 +444,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'English-taught MSc (with PoliTo mobility), PhD & international entry',
         bodyEn:
-          'Graduate engineers apply to TTPU’s **English-taught Master of Science** (which includes structured two-semester exchange mobility opportunities at Politecnico di Torino in Italy) or apply for basic doctoral (PhD) research requiring a Master’s diploma, published work, and an entrance exam/interview.\n\nInternational applicants coordinate admission and Uzbekistan student-visa support via `turin.uz/international-students/`. Rules change frequently — verify current test dates, language requirements, and visa rules on `turin.uz` and official Uzbek portals before acting.',
+          'Graduate engineers apply to TTPU’s **English-taught Master of Science** (which includes structured two-semester exchange mobility opportunities at Politecnico di Torino in Italy) or apply for basic doctoral (PhD) research requiring a Master’s diploma, published work, and an entrance exam/interview.\n\nInternational applicants coordinate admission and Uzbekistan student-visa support via turin.uz/international-students/. Rules change frequently — verify current test dates, language requirements, and visa rules on turin.uz and official Uzbek portals before acting.',
         sourceUrls: [
           'https://turin.uz/master-graduate/',
           'https://turin.uz/international-students/',
@@ -507,14 +507,14 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Direct online GPA + IELTS (or conditional ESL) admission — no DTM test',
         bodyEn:
-          'Both Uzbek citizens and international applicants apply **directly online** (`webster.uz/projects/webster/admissions`) without sitting Uzbekistan’s state DTM exam: undergraduate entry evaluates secondary completion transcripts (school/lyceum/college diploma + minimum GPA) and **IELTS Academic** (or equivalent TOEFL/Duolingo, with conditional English as a Second Language placement for slightly lower bands), while MBA/MA/MHA applicants submit a recognised Bachelor’s transcript, CV, and English proficiency.',
+          'Both Uzbek citizens and international applicants apply **directly online** (webster.uz/projects/webster/admissions) without sitting Uzbekistan’s state DTM exam: undergraduate entry evaluates secondary completion transcripts (school/lyceum/college diploma + minimum GPA) and **IELTS Academic** (or equivalent TOEFL/Duolingo, with conditional English as a Second Language placement for slightly lower bands), while MBA/MA/MHA applicants submit a recognised Bachelor’s transcript, CV, and English proficiency.',
         sourceUrls: ['https://www.webster.uz/projects/webster/admissions'],
       },
       {
         headingEn: 'International mobility across Webster campuses & Uzbek student visas',
         audience: 'international',
         bodyEn:
-          'Citizens of any country enrol on equal academic terms, gain access to inter-campus study mobility within Webster’s global network, and coordinate Uzbekistan student-visa invitations and temporary residence registration with the Tashkent campus student-services team. Verify active intake deadlines and visa rules on `webster.uz` and official Uzbek portals before acting.',
+          'Citizens of any country enrol on equal academic terms, gain access to inter-campus study mobility within Webster’s global network, and coordinate Uzbekistan student-visa invitations and temporary residence registration with the Tashkent campus student-services team. Verify active intake deadlines and visa rules on webster.uz and official Uzbek portals before acting.',
         sourceUrls: [
           'https://www.webster.uz/about',
           'https://www.webster.uz/projects/webster/admissions',
@@ -583,7 +583,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'International Faculty of Medical Education, NEET/licensure & visas',
         audience: 'international',
         bodyEn:
-          'Foreign applicants apply directly through SamMU’s **International Faculty of Medical Education** (`about_international_faculty`), submitting secondary Chemistry/Biology transcripts, passport translations, and institutional interview/assessment clearance (confirming English-medium vs Russian-medium cohort placement in writing on the official admission contract).\n\nVerify your home medical regulator’s rules (such as qualifying NEET-UG plus internship/licensing rules for Indian nationals) and Uzbekistan student-visa procedures on official portals before acting.',
+          'Foreign applicants apply directly through SamMU’s **International Faculty of Medical Education** (about_international_faculty), submitting secondary Chemistry/Biology transcripts, passport translations, and institutional interview/assessment clearance (confirming English-medium vs Russian-medium cohort placement in writing on the official admission contract).\n\nVerify your home medical regulator’s rules (such as qualifying NEET-UG plus internship/licensing rules for Indian nationals) and Uzbekistan student-visa procedures on official portals before acting.',
         sourceUrls: ['https://www.sammu.uz/en/pages/about_international_faculty'],
       },
     ],
@@ -637,7 +637,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Uzbekistan domestic entry & Faculty of International Medicine',
         bodyEn:
-          'Domestic students enter Uzbek- and Russian-medium clinical streams through Uzbekistan’s national testing schedule, while foreign applicants apply directly through BSMI’s **Faculty of International Medicine** (`bsmi.uz/en/faculty-of-international-medicine/`), confirming instruction language (English-taught international cohorts vs Russian/Uzbek tracks), secondary Chemistry/Biology transcripts, and joint-programme vs single-diploma terms.',
+          'Domestic students enter Uzbek- and Russian-medium clinical streams through Uzbekistan’s national testing schedule, while foreign applicants apply directly through BSMI’s **Faculty of International Medicine** (bsmi.uz/en/faculty-of-international-medicine/), confirming instruction language (English-taught international cohorts vs Russian/Uzbek tracks), secondary Chemistry/Biology transcripts, and joint-programme vs single-diploma terms.',
         sourceUrls: [
           'https://bsmi.uz/en/passport-of-the-institute/',
           'https://bsmi.uz/en/faculty-of-international-medicine/',
@@ -647,7 +647,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Home-country medical registration & Uzbekistan study visas',
         audience: 'international',
         bodyEn:
-          'International medical applicants must verify duration, clinical internship rules, and prior entrance requirements mandated by their home country’s medical council (such as NEET-UG for Indian citizens under NMC regulations) before signing an enrolment contract, then obtain an Uzbekistan student visa through BSMI’s international office. Rules change frequently — verify on `bsmi.uz` and official government portals before acting.',
+          'International medical applicants must verify duration, clinical internship rules, and prior entrance requirements mandated by their home country’s medical council (such as NEET-UG for Indian citizens under NMC regulations) before signing an enrolment contract, then obtain an Uzbekistan student visa through BSMI’s international office. Rules change frequently — verify on bsmi.uz and official government portals before acting.',
         sourceUrls: ['https://bsmi.uz/en/faculty-of-international-medicine/'],
       },
     ],
@@ -703,7 +703,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: 'Online AUCA admissions exams & New Generation Academy (NGA)',
         bodyEn:
-          'Both Kyrgyzstani and international undergraduate applicants apply via `auca.kg/en/admissions/` and register for AUCA’s undergraduate admissions examinations (confirming subject components and any official standardized-test exemptions published for your intake on `auca.kg/en/admissions/`); students needing a bridge year can apply to AUCA’s **New Generation Academy (NGA)**.',
+          'Both Kyrgyzstani and international undergraduate applicants apply via auca.kg/en/admissions/ and register for AUCA’s undergraduate admissions examinations (confirming subject components and any official standardized-test exemptions published for your intake on auca.kg/en/admissions/); students needing a bridge year can apply to AUCA’s **New Generation Academy (NGA)**.',
         sourceUrls: [
           'https://auca.kg/en/admissions/',
           'https://auca.kg/en/auca_at_a_glance/',
@@ -713,7 +713,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'English-medium MBA, LL.M. & MA degrees plus Kyrgyz study visas',
         audience: 'international',
         bodyEn:
-          'Bachelor’s graduates apply directly to AUCA for its MBA, MSc in Economics, LL.M., and MA tracks (Applied Psychology, Teaching MAT, Central Asian Studies, Anthropology, Journalism).\n\nAdmitted international students receive financial-aid consideration where eligible and coordinate Kyrgyz Republic study e-Visa / registration through AUCA’s international office. Rules change frequently — verify exam dates and visa rules on `auca.kg` and official Kyrgyz portals before acting.',
+          'Bachelor’s graduates apply directly to AUCA for its MBA, MSc in Economics, LL.M., and MA tracks (Applied Psychology, Teaching MAT, Central Asian Studies, Anthropology, Journalism).\n\nAdmitted international students receive financial-aid consideration where eligible and coordinate Kyrgyz Republic study e-Visa / registration through AUCA’s international office. Rules change frequently — verify exam dates and visa rules on auca.kg and official Kyrgyz portals before acting.',
         sourceUrls: ['https://auca.kg/en/graduate_programs/'],
       },
     ],
@@ -770,14 +770,14 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
       {
         headingEn: '12-year Chemistry/Biology schooling, verbal exam & mandatory NEET-UG',
         bodyEn:
-          'Undergraduate General Medicine applicants (`ism.edu.kg/undergraduate-applicants`) submit 12-year secondary school transcripts covering Chemistry, Biology, and English, passport copies, and — **mandatorily for Indian citizens** — a valid NTA **NEET-UG** qualification scorecard, then complete IHSM’s entrance interview and verbal examination.',
+          'Undergraduate General Medicine applicants (ism.edu.kg/undergraduate-applicants) submit 12-year secondary school transcripts covering Chemistry, Biology, and English, passport copies, and — **mandatorily for Indian citizens** — a valid NTA **NEET-UG** qualification scorecard, then complete IHSM’s entrance interview and verbal examination.',
         sourceUrls: ['https://ism.edu.kg/undergraduate-applicants'],
       },
       {
         headingEn: 'MPH, Residency & PhD in Health Sciences plus Kyrgyz study visas',
         audience: 'international',
         bodyEn:
-          'Medical and health-science graduates apply through IHSM’s Dean’s Office for Postgraduate Studies for the Master’s in Public Health (`ism.edu.kg/master-programs`), clinical residencies, or the PhD in Health Sciences (`ism.edu.kg/phd-programs`).\n\nAdmitted foreign students receive visa support for the Kyrgyz Republic Student Visa; always cross-check current NMC Foreign Medical Graduate Licentiate rules (course duration, internship, and registration) and Kyrgyz visa rules on official government portals before acting.',
+          'Medical and health-science graduates apply through IHSM’s Dean’s Office for Postgraduate Studies for the Master’s in Public Health (ism.edu.kg/master-programs), clinical residencies, or the PhD in Health Sciences (ism.edu.kg/phd-programs).\n\nAdmitted foreign students receive visa support for the Kyrgyz Republic Student Visa; always cross-check current NMC Foreign Medical Graduate Licentiate rules (course duration, internship, and registration) and Kyrgyz visa rules on official government portals before acting.',
         sourceUrls: [
           'https://ism.edu.kg/undergraduate-applicants',
           'https://ism.edu.kg/master-programs',
@@ -914,14 +914,14 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
         headingEn: 'Undergraduate & Master’s entrance assessments in Yerevan',
         audience: 'domestic',
         bodyEn:
-          'Domestic applicants in Armenia apply across RAU’s Russian-sector and Armenian-sector state-funded and fee-paying seats through subject entrance examinations published in RAU’s official admission disclosures (`rau.am/en/content/sveden`).',
+          'Domestic applicants in Armenia apply across RAU’s Russian-sector and Armenian-sector state-funded and fee-paying seats through subject entrance examinations published in RAU’s official admission disclosures (rau.am/en/content/sveden).',
         sourceUrls: ['https://rau.am/en/content/sveden'],
       },
       {
         headingEn: 'International Cooperation desk, Aspirantura & Armenian residency',
         audience: 'international',
         bodyEn:
-          'International Bachelor’s and Master’s candidates apply through RAU’s Department of International Cooperation (`prospectivestudents-faqs`), providing translated transcripts and Russian (or English for designated English-medium tracks) proficiency, while doctoral (`Aspirantura` & `Doktorantura`) candidates apply via `admission.rau.am/en/page/aspirantura-i-doktoratura`.\n\nVerify Armenian entry-visa and temporary student residence-card rules on official Armenian government portals before acting.',
+          'International Bachelor’s and Master’s candidates apply through RAU’s Department of International Cooperation (prospectivestudents-faqs), providing translated transcripts and Russian (or English for designated English-medium tracks) proficiency, while doctoral (Aspirantura & Doktorantura) candidates apply via admission.rau.am/en/page/aspirantura-i-doktoratura.\n\nVerify Armenian entry-visa and temporary student residence-card rules on official Armenian government portals before acting.',
         sourceUrls: [
           'https://rau.am/en/content/prospectivestudents-faqs',
           'https://admission.rau.am/en/page/aspirantura-i-doktoratura',
@@ -938,7 +938,7 @@ export const RUSSIA_WAVE3A_GUIDES: Guide[] = [
       {
         questionEn: 'Where do doctoral (Aspirantura) applicants apply at RAU Yerevan?',
         answerEn:
-          'Postgraduate research and doctoral candidates apply to RAU’s Postgraduate Studies and Doctoral School Department (`admission.rau.am/en/page/aspirantura-i-doktoratura`).',
+          'Postgraduate research and doctoral candidates apply to RAU’s Postgraduate Studies and Doctoral School Department (admission.rau.am/en/page/aspirantura-i-doktoratura).',
         sourceUrls: ['https://admission.rau.am/en/page/aspirantura-i-doktoratura'],
       },
     ],

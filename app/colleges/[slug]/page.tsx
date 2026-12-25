@@ -168,6 +168,17 @@ function hasAnyRanking(college: { ranking?: { qs?: number; the?: number; nirf?: 
   return Boolean(college.ranking?.qs || college.ranking?.the || college.ranking?.nirf);
 }
 
+/** What a categorised profile shows, for its search description: only the parts it has. */
+function profileContents(college: College): string {
+  const parts = [
+    college.organisation?.length ? 'faculties' : null,
+    college.applyLines?.length ? 'how to apply' : null,
+    college.admissionExams.length ? 'tests accepted' : null,
+  ].filter((part): part is string => part !== null);
+  const text = [...parts, 'official links'].join(', ').replace(/, (?=[^,]*$)/, ' and ');
+  return `${text[0].toUpperCase()}${text.slice(1)}.`;
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const college = getCollegeBySlug(slug);
@@ -183,7 +194,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return pageMetadata({
     title: collegeTitle(college, hasGuide, hasAnyRanking(college)),
     description: college.category
-      ? metaDescription(summary, 300)
+      ? `${summary} ${profileContents(college)}`
       : `${college.nameEn}, ${place}: admission requirements, courses, the entrance tests it accepts and how domestic and international students apply. ${summary}`,
     path: `/colleges/${college.slug}`,
     type: 'article',
